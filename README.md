@@ -1,3 +1,17 @@
+# 切换系统在瞬态约束下的最小干预与转换代价
+
+**最新研究稿 · 2026 年 12 月 12 日 · 未经同行评议**
+
+当每个时间区间都要控制放大时，最少的额外干预取决于哪些长期运行阶段值得访问，以及以什么顺序访问。新稿给出一阶变分公式，证明两阶段近似的误差倍数可以无界，并通过有限图的上下界证书及六维一致性算例检验结果。
+
+[研究首页与假设](universal/README.md) · [两页简报](universal/deliverables/01_研究成果简报.pdf) · [英文双栏稿](universal/deliverables/00_IEEE_Manuscript.pdf) · [中文论文](universal/deliverables/02_研究论文初稿.pdf) · [完整审阅包](universal/deliverables/研究成果完整包.zip)
+
+[实验报告](universal/deliverables/03_实验结果与图表.pdf) · [证明附册](universal/deliverables/04_理论推导与证明.pdf) · [近邻文献与内部审稿](universal/deliverables/05_文献调研与创新性分析.pdf) · [复算代码](universal/deliverables/06_实验源代码及复现说明.zip)
+
+新稿位于 [universal/](universal/) 子目录，复算入口为 `cd universal && bash run.sh experiments`。下文及根目录原有材料保留前一版二阶网络研究的独立复算路径。
+
+---
+
 # 切换惯性网络中最小干预的瞬态代价
 
 **The Transient Cost of Minimal Intervention in Switched Inertial Networks**

@@ -1,0 +1,70 @@
+\section{Examples and certification}\label{sec:examples}
+\subsection{Two active constraints}
+For a binary triple ending in $b$, let $P$ be zero on $000,111,010,101$ and one otherwise. Let $z=1$ for equal last bits and $-2$ otherwise. Use
+\[
+ f_{1,2}=12(b-1/2)\pm z+P,\qquad k_1=k_2=7
+\]
+with no gain tests. A single bit affects two $z$'s and three tolls at most, so $12>6+3$ proves order. The three pure phases $A=0^\infty$, $B'=1^\infty$, $C=(01)^\infty$ have velocities $(-5,-7),(7,5),(-2,2)$. Equal mixing gives zero in the interior, $\theta=1/2$, and prices $(1,1)/24$ give $r=P/12$. Directed costs in units of $1/12$ are distances on $A$--$C$--$B'$, as seen from the two-bit history graph.
+
+In any balanced tour total time at each phase must equal $T/3$. After merging consecutive equal visits, each $A$ or $B'$ visit lasts at most one by the second or first capacity and balance. Each such visit costs two incident distance units, counting both ends of the length-two edge separately. Thus total cost is at least $4T/36$. The tour $A,C,B',C$ with times $1,1/2,1,1/2$ has coordinate ranges seven and meets the bound. Hence $\kappa=1/9$. Neither channel may be removed in this calculation.
+
+\subsection{Independent finite optimization}
+For exact history-dependent scalar dynamics in each channel take multiplier $g_j2^{f_j}$, with a common fixed flag past. To remove this initialization ambiguity we report the optimum with \emph{selectable initial history} and empty reservoirs. The asymptotic coefficient is independent of this convention. For integer capacities $b_i^*$ attach states $q_i=0,\ldots,b_i^*$ to every history. A bit updates $q_i$ to $\max(0,q_i+f_i)$ and is deleted if any updated value exceeds its cap. All feasible flags are walks. Every walk has limiting upper flag density at most the maximum cycle mean, and a maximizing cycle can start with empty reservoirs by monotonicity of reflection. For \eqref{ring} changing an earlier bit can increase a later toll even on a window containing no changed bits. Accordingly the finite oracle below solves the \emph{lag-word relaxation}, namely the best feasible flag density itself. Without a separate window order check it gives a lower bound on causal edit cost, exact for the flag problem. The causal value at budget $B+C$ is at most that same edit bound for a fixed end allowance $C$ by \eqref{order}. In particular, the two problems have the same first coefficient. We use no finite-budget equality between them.
+
+\input{boundary}
+Policy iteration proposes integer labels $(p_i,q_i',h_i)$ at each graph vertex, with reduced gain $p_i/q_i'$ and bias $h_i/q_i'$. A separate verifier checks every allowed edge $i\xrightarrow{b}j$: the gain cannot increase, and at equality
+\[
+ h_i-h_j+p_i-bq_i'\ge0.
+\]
+The denominators agree in this case. Every cycle has constant gain, so summation bounds its mean. A returned periodic word attains the largest label and a second scan verifies its cyclic excursions. This certificate requires linear time in the graph size. No iteration-count bound on the search is used.
+\begin{table}[t]
+\caption{Exact flag optima and scaled shortfalls $B(1/2-\bar b)$}\centering\small
+\begin{tabular}{lrrrr}\toprule
+Case & $B$ & Vertices & Maximum mean & Scaled\\\midrule
+Ring, $k=2$ & 64 &11\,505&71/147&1.08844\\
+&256&45\,489&1321/2646&0.19350\\
+&1024&181\,425&5923/11850&0.17283\\
+&4096&725\,169&24361/48726&0.16812\\\midrule
+Two rates&8&12\,996&29/60&0.13333\\
+&32&202\,500&137/276&0.11594\\
+&80&1\,258\,884&353/708&0.11299\\\bottomrule
+\end{tabular}
+\end{table}
+For $k=2$ use $010,101,000110,111001$, $m=8$ and $H=30$. Prefix compression and partition refinement leave 177 history classes. The optimal 48\,726-step cycle at $B=4096$ has scaled shortfall $0.168124$, below the two-phase asymptote $1/3$ and close to $1/6$. At $B=64$ the asymptotic value is a poor numerical predictor. Exact rational bounds in Theorem~\ref{th:real} for $e=2^{-120}$ give $q<1.46\cdot10^{-11}$ and $\Delta<3.73\cdot10^{-20}$ for 256-dimensional positive matrices. These are existence bounds on calibrated parameters, separate from the finite flag computations.
+\fig{certificates}{Exact flag optimization for the four-phase ring and the two-resource example. Horizontal lines follow from the tour calculations. The vertical scales differ.}
+
+\subsection{An open class with two phases}
+Consider two strictly positive matrices $A_i=\rho_i B_i$ with Perron roots $\rho_0<g<1<\rho_1$, $A_1>A_0$ entrywise, and normalized positive Perron vectors $\ell_i B_i=\ell_i$, $B_i u_i=u_i$, $\ell_i u_i=1$. Assume there is a scaling with $\ell_j B_i>\ell_i$ componentwise for $j\ne i$. Set
+\[
+ h=\log(\rho_1/\rho_0),\quad a=\log(\rho_1/g),\quad
+ \Lambda=\log[(\ell_1u_0)(\ell_0u_1)] .
+\]
+For a past ending in $i$ let $x$ be its normalized positive ray. The next log increment for flag $j$ is
+\[
+ f=\log(\rho_j/g)+\log(\ell_j x/\ell_i x).
+\]
+Rays forget their past exponentially: if two positive input vectors have componentwise ratios between $s$ and $t$, their output ratios are weighted averages of these ratios. Weights in any two rows have common mass at least the minimum-to-maximum entry ratio of the matrix. Hence the spread contracts by a fixed factor. After one positive step all normalized columns are uniformly interior. Applying the spread argument without intermediate scaling and then normalizing gives the asserted forgetting. The increment telescopes up to bounded norm factors, and entrywise order proves \eqref{order} in the induced one-norm, hence in any fixed norm after an end allowance.
+
+The second term vanishes on stays and is uniformly positive at a flag change by the row inequalities. Thus $\theta=1-a/h$, the price is $1/h$, and the only critical phases are constant flags. The first departure from $i$ pays $\log(\ell_j u_i)/h$ exactly in residual, and continuing with $j$ attains that cost. A positive visit has duration at most $T_+=\min(k/a,l/\log\rho_1)$, and the positive fraction must equal $\theta$. The full-length visit and its balancing negative visit meet both caps. Hence
+\begin{equation}
+ \kappa=\frac{\theta\Lambda}{h}
+       \max\{a/k,(\log\rho_1)/l\}.\label{two}
+\end{equation}
+Indeed, for the gain the negative visit decreases faster than for the rate and the full gain displacement is negative.
+
+\subsection{Six-dimensional consensus test}
+Let eight nodes update $x_i^+=x_i+(I-A_b)(\bar x-x_i)$, where $\bar x$ is their mean. Every orthogonal disagreement coordinate evolves by $A_b$. Put $\rho_0=1/4,\rho_1=2,g=2^{-1/2}$, $\ell_0=\mathbf1^\top$, $\ell_1=(2,1/2,2,1/2,2,1/2)$ and
+\[
+ B_i=L_i^{-1}[(1-\zeta)J+\zeta T_i]L_i,\quad
+ L_i=\operatorname{diag}\ell_i,\quad\zeta=1/20.
+\]
+Here $J$ averages the six entries and $T_i=(3P_i+Q_i)/4$. With zero-based row lists of the identity the successive pairs are $(123450,103452)$ and $(203154,132504)$. Integer checks in the archive verify all inequalities, both determinants nonzero, and 36 independent words modulo 1009 after clearing denominators. Thus the real word span is the full matrix algebra. The representation has no common proper invariant subspace. Since both cross overlaps equal $5/4$, \eqref{two} gives $\kappa=\log(5/4)/2$ for unit restart alone.
+
+One explicit policy uses $s$ free steps then $s+\lfloor(j+1)\beta\rfloor-\lfloor j\beta\rfloor$ repeats at turn $j\ge0$, with
+\[
+ \beta=\tfrac43\log(5/4+3\zeta^s/4).
+\]
+In transformed probability coordinates a run of length at least $s$ mixes to $(1-\zeta^s)$ times uniform plus a remainder of mass $\zeta^s$ or less. Each exit factor is at most $5/4+3\zeta^s/4$. The two exit logs are paid by $1.5\beta$ per turn. On an arbitrary interval the complete turns have rounding deficit at most $1.5$. The two partial turns add at most $1.5s$ in base growth apart from a possible extra positive run paired with at least $s$ negative steps. At most four partial-turn exits cost at most one each. The first exit with unknown past can cost at most one extra. End norm conversion costs at most $\log(4\sqrt6)$. In fact one can use $\log(4\sqrt6)$ with \emph{three} partial exits by assigning exits to the ends of runs, since a proper initial suffix of a turn contains at most two exits and a proper terminal prefix at most one. Thus $1.5s+10$ log bits suffice. Entrywise order transfers the bound to realized flags. Taking upward approximations $\beta_s-\beta=o(1)$ preserves the coefficient as $s\to\infty$. The code uses a fixed $10^{-9}$ grid for the finite widths only.
+
+The balanced and always-upward-rounded ($s+1$ repeats) calendars have the same sufficient cap. Under 64 paired fair binary request streams of length 1536 at $s=16$, mean edits were 0.25276 and 0.25594. The paired difference was $-0.00318$ with an exploratory 95\% Student interval $[-0.00608,-0.00028]$. Across 63 paired comparisons the edit difference at this width did not survive Holm correction (raw $p=0.032$, adjusted $p=1$). The difference in log peak under constant positive unit forcing was $-0.306$ with interval $[-0.736,0.124]$. With request probability 0.9 the log peak difference changed sign. Equal dwell sometimes edits less but violates the rate on the lag input because the switch tolls are strictly positive. These diagnostics measure one forcing, not an induced norm. The proof covers the worst input. Numerical checks include every ordered pair of ten-bit words and 80-digit propagation on three widths.
+\fig{calendar}{An explicit finite-width certificate and paired request data. The large width panel uses the analytic budget upper bound. Bars in the right panel are marginal 95\% paired intervals.}

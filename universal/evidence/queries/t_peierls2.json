@@ -1,0 +1,57 @@
+{
+ "query": "The Peierls barrier and the dynamics of Lagrangian systems",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+Peierls+barrier+and+the+dynamics+of+Lagrangian+systems&rows=10",
+ "records": [
+  {
+   "doi": "10.1143/ptp.67.1305",
+   "title": "Phonon Dynamics in Peierls Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.1063/1.1656449",
+   "title": "Peierls-Barrier Minima",
+   "year": 1968
+  },
+  {
+   "doi": "10.1063/1.1709347",
+   "title": "Peierls Barrier Calculation",
+   "year": 1967
+  },
+  {
+   "doi": "10.1063/1.1708904",
+   "title": "Peierls Barrier Analysis",
+   "year": 1966
+  },
+  {
+   "doi": "10.1063/1.1714380",
+   "title": "Peierls-Barrier Minima",
+   "year": 1965
+  },
+  {
+   "doi": "10.1039/c6cp07478b",
+   "title": "Polaron dynamics in anisotropic Holstein–Peierls systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/1-4020-4696-0_1",
+   "title": "Lagrangian dynamics of mechanical systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lcsys.2019.2917822",
+   "title": "Closed-Form Barrier Functions for Multi-Agent Ellipsoidal Systems With Uncertain Lagrangian Dynamics",
+   "year": 2019
+  },
+  {
+   "doi": "10.1142/s0217751x14501577",
+   "title": "Peierls brackets in non-Lagrangian field theory",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/s00205-005-0375-4",
+   "title": "Lagrangian Gas Dynamics in Two Dimensions and Lagrangian systems",
+   "year": 2005
+  }
+ ]
+}

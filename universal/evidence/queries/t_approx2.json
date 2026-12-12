@@ -1,0 +1,57 @@
+{
+ "query": "The spectrum of Lyapunov exponents for nonconformal repellers",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+spectrum+of+Lyapunov+exponents+for+nonconformal+repellers&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/s00220-006-0084-3",
+   "title": "Multifractal Analysis for Lyapunov Exponents on Nonconformal Repellers",
+   "year": 2006
+  },
+  {
+   "doi": "10.1007/978-3-0348-0206-2_11",
+   "title": "Nonconformal Repellers",
+   "year": 2011
+  },
+  {
+   "doi": "10.1115/1.802953.paper57",
+   "title": "Lyapunov Exponents Spectrum Estimation",
+   "year": 2009
+  },
+  {
+   "doi": "10.3934/dcds.2010.26.291",
+   "title": "Measure of full dimension for some nonconformal repellers",
+   "year": 2010
+  },
+  {
+   "doi": "10.1017/cbo9781139343473",
+   "title": "Lyapunov Exponents",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-3-319-71261-1",
+   "title": "Lyapunov Exponents",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-3-032-08836-9_10",
+   "title": "Lyapunov Exponents",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-662-11281-6_5",
+   "title": "Lyapunov Exponents",
+   "year": 1998
+  },
+  {
+   "doi": "10.1201/9781482295412-37",
+   "title": "Lyapunov exponents",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-3-642-74346-7_6",
+   "title": "Lyapunov Exponents and the Spectrum in One Dimension",
+   "year": 1992
+  }
+ ]
+}

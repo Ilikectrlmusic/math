@@ -1,0 +1,57 @@
+{
+ "query": "Relative maximization of locally constant functions on subshifts of finite type",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Relative+maximization+of+locally+constant+functions+on+subshifts+of+finite+type&rows=10",
+ "records": [
+  {
+   "doi": "10.1090/s0002-9939-1991-1050016-4",
+   "title": "Sofic constant-to-one extensions of subshifts of finite type",
+   "year": 1991
+  },
+  {
+   "doi": "10.1007/bfb0082382",
+   "title": "Subshifts of finite type",
+   "year": 1976
+  },
+  {
+   "doi": "10.2307/2048505",
+   "title": "Sofic Constant-to-One Extensions of Subshifts of Finite Type",
+   "year": 1991
+  },
+  {
+   "doi": "10.1007/s00222-004-0392-1",
+   "title": "Subshifts of quasi-finite type",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/s10114-005-0540-6",
+   "title": "Chaos for Subshifts of Finite Type",
+   "year": 2005
+  },
+  {
+   "doi": "10.1515/dema-2005-0422",
+   "title": "FINITE SEQUENCES OF SUBSHIFTS OF FINITE TYPE",
+   "year": 2005
+  },
+  {
+   "doi": "10.1214/10-aop636",
+   "title": "Random subshifts of finite type",
+   "year": 2012
+  },
+  {
+   "doi": "10.4064/fm-150-1-67-96",
+   "title": "Locally constant functions",
+   "year": 1996
+  },
+  {
+   "doi": "10.1080/14689360701582378",
+   "title": "Functions for relative maximization",
+   "year": 2007
+  },
+  {
+   "doi": "10.1017/s0143385797069873",
+   "title": "Entropy and finite generators for locally compact subshifts",
+   "year": 1997
+  }
+ ]
+}

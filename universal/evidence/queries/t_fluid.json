@@ -1,0 +1,57 @@
+{
+ "query": "Fluid limits and stability of multiclass queueing networks",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Fluid+limits+and+stability+of+multiclass+queueing+networks&rows=10",
+ "records": [
+  {
+   "doi": "10.1109/9.543999",
+   "title": "Stability conditions for multiclass fluid queueing networks",
+   "year": 1996
+  },
+  {
+   "doi": "10.1109/tac.1997.553697",
+   "title": "Correction to \"Stability Conditions for Multiclass Fluid Queueing Networks\"",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-1-4757-2418-9_3",
+   "title": "Stability of Open Multiclass Queueing Networks via Fluid Models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/9.384230",
+   "title": "Stability of acyclic multiclass queueing networks",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/s10626-020-00321-1",
+   "title": "Pathwise stability of multiclass queueing networks",
+   "year": 2020
+  },
+  {
+   "doi": "10.1214/aoap/1177004699",
+   "title": "Fluid Approximations and Stability of Multiclass Queueing Networks: Work-Conserving Disciplines",
+   "year": 1995
+  },
+  {
+   "doi": "10.14711/thesis-b650980",
+   "title": "Stability and diffusion approximation of multiclass queueing networks",
+   "year": null
+  },
+  {
+   "doi": "10.1109/9.471210",
+   "title": "Stability and convergence of moments for multiclass queueing networks via fluid limit models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1214/aoap/1177004601",
+   "title": "Transience of Multiclass Queueing Networks Via Fluid Limit Models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1145/2188286.2188296",
+   "title": "Fluid limits of queueing networks with batches",
+   "year": 2012
+  }
+ ]
+}

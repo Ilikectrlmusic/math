@@ -1,0 +1,9 @@
+span 36 det numerators [-7827577896960, 977883651511418880] column margins [816, 3552]
+ordered pairs 59049 min ratio 4.988660260628151
+width 2 iid edit 0.27364 max node error 2.896580334369719e-14
+width 4 iid edit 0.2607 max node error 2.924377207161676e-14
+width 8 iid edit 0.25522 max node error 2.9277438767374294e-14
+width 16 iid edit 0.25276 max node error 2.925198618743306e-14
+width 32 iid edit 0.25044 max node error 2.0565988974564585e-14
+width 64 iid edit 0.25009 max node error 1.4784183616413093e-14
+width 128 iid edit 0.24908 max node error 1.4476333407439646e-14

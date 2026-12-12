@@ -1,0 +1,132 @@
+{
+ "query": "worst case loss online control optimal switching dwell-time stability performance",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=worst+case+loss+online+control+optimal+switching+dwell-time+stability+performance&rows=25&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "records": [
+  {
+   "doi": "10.1109/systol66549.2025.11267301",
+   "title": "A Dwell-Time Approach for Global Optimal Fault-Tolerant Control Performance: an Aeronautic Case",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ejcon.2025.101193",
+   "title": "Stability analysis of switching systems under the improved persistent dwell time strategy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1145/3580219.3580236",
+   "title": "Optimal Scheduling and Control Co-design of NCS with Dwell Time Switching Approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.isatra.2023.12.027",
+   "title": "New stability results for discrete-time switched systems under admissible edge-dependent average persistent dwell-time or admissible edge-dependent persistent dwell-time switching",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5521520",
+   "title": "Switching anti-windup control of gas turbine engines with average dwell-time",
+   "year": 2025
+  },
+  {
+   "doi": "10.1137/22m1482226",
+   "title": "Stability of Switched Affine Systems: Arbitrary and Dwell-Time Switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.59400/adecp3719",
+   "title": "Stability of totally-positive switched linear systems with mode-dependent average dwell time switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ccdc62350.2024.10588354",
+   "title": "Switching Model Predictive Control With Actuator Saturation And Average Dwell Time",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2023.09.023",
+   "title": "Absolute exponential stability of switching Lurie systems with time-varying delay via dwell time switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/oca.3167",
+   "title": "<i>H</i><sub>∞</sub> control of delayed switched systems under asynchronous switching: New results without the constraint between the switching delay and the dwell time of submodes",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tcst.2023.3343294",
+   "title": "Mixed-Integer Optimal Control for Switching Powertrain System With Dwell-Time Constraints",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.fraope.2026.100595",
+   "title": "Stability analysis of switched systems under weighted average persistent dwell time switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/icc69100.2025.11372394",
+   "title": "Finite-Time Model Predictive Control for Stability of Discrete-Time Switched Systems via Average Dwell Time",
+   "year": 2025
+  },
+  {
+   "doi": "10.70286/eoss-19.10.2026.003.124-131",
+   "title": "DWELL-TIME GUARD FOR FUNCTIONALLY STABLE STRATEGY SWITCHING IN SOFTWARE CONTROL SYSTEMS",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s40998-023-00647-0",
+   "title": "Robust Stability Analysis of Discrete-Time Switched Linear Systems with Dwell Time and Mode-Dependent Dwell Time Switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc63176.2024.10662541",
+   "title": "Study of Switching Control based on Dwell Time for Aero-Engines",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc56724.2024.10886088",
+   "title": "On LMIs for switching systems with switching constraints described by digraphs and non-uniform dwell-time ranges",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cac59555.2023.10451224",
+   "title": "Stability and L<sub>1</sub>-Gain Analysis for Switched Time-Delay Positive Systems With Persistent Dwell Time Switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/iscsic71840.2026.11796207",
+   "title": "Consensus Control for Multi-Agent Systems Under Switching Topologies Via State-Dependent Dwell-Time Switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s40313-024-01071-3",
+   "title": "New Criteria for Robust Exponential Stability of Uncertain Discrete-Time Switched Systems with Time-Varying Delay via Average Dwell Time Approach and Under Arbitrary Switching Signal",
+   "year": 2024
+  },
+  {
+   "doi": "10.3934/math.20231501",
+   "title": "Asynchronously switching control of discrete-time switched systems with a $ \\Phi $-dependent integrated dwell time approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.5043263",
+   "title": "Dynamic Programming for Mixed Integer Optimal Control Problems with Dwell Time Constraints",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/oca.3040",
+   "title": "Optimal tracking control for discrete‐time modal persistent dwell time switched systems based on Q‐learning",
+   "year": 2023
+  },
+  {
+   "doi": "10.48165/gjs.2025.2105",
+   "title": "Ulam-Hyers Stability with Explicit Bounds for Switched Integro-Differential Systems under Dwell-Time Switching",
+   "year": 2025
+  },
+  {
+   "doi": "10.55092/ae20260007",
+   "title": "Switching-dependent prescribed performance adaptive control for switched nonlinear systems with finite-time stability",
+   "year": 2026
+  }
+ ]
+}

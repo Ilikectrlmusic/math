@@ -1,0 +1,57 @@
+{
+ "query": "Computability of the lower spectral radius",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Computability+of+the+lower+spectral+radius&rows=10",
+ "records": [
+  {
+   "doi": "10.2307/2043734",
+   "title": "A Lower Bound for the Spectral Radius",
+   "year": 1980
+  },
+  {
+   "doi": "10.1112/plms/pdu058",
+   "title": "Continuity properties of the lower spectral radius",
+   "year": 2014
+  },
+  {
+   "doi": "10.1090/s0002-9939-1980-0580999-0",
+   "title": "A lower bound for the spectral radius",
+   "year": 1980
+  },
+  {
+   "doi": "10.3934/dcds.2018179",
+   "title": "Lower spectral radius and spectral mapping theorem for suprema preserving mappings",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s10255-006-6106-2",
+   "title": "Sharp upper and lower bounds for the Laplacian spectral radius and the spectral radius of graphs",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.laa.2021.08.026",
+   "title": "Lower bounds for the Laplacian spectral radius of graphs",
+   "year": 2021
+  },
+  {
+   "doi": "10.1137/24m1672456",
+   "title": "A Gripenberg-Like Algorithm for the Lower Spectral Radius",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/s0024-3795(96)00539-3",
+   "title": "Lower bounds for the spectral radius of a matrix",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-1-4684-9330-6_61",
+   "title": "Spectral Radius",
+   "year": 1982
+  },
+  {
+   "doi": "10.1007/978-1-4615-9976-0_10",
+   "title": "Spectral radius",
+   "year": 1974
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "query": "ergodic optimization subaction bounded discrepancy rotation sets maximizing measures",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=ergodic+optimization+subaction+bounded+discrepancy+rotation+sets+maximizing+measures&rows=25",
+ "records": [
+  {
+   "doi": "10.4064/fm-137-1-45-52",
+   "title": "Rotation sets and ergodic measures for torus homeomorphisms",
+   "year": 1991
+  },
+  {
+   "doi": "10.1007/s00039-015-0313-z",
+   "title": "Sets of bounded discrepancy for multi-dimensional irrational rotation",
+   "year": 2015
+  },
+  {
+   "doi": "10.1017/etds.2017.27",
+   "title": "Ground states and zero-temperature measures at the boundary of rotation sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.1525/9780520325340-032",
+   "title": "EXISTENCE OF BOUNDED INVARIANT MEASURES IN ERGODIC THEORY",
+   "year": 1967
+  },
+  {
+   "doi": "10.70675/4fde0006z3190z40aaz9ec8za25fe6e2cf44",
+   "title": "An Optimization Perspective on the Construction of Low-Discrepancy Point Sets",
+   "year": null
+  },
+  {
+   "doi": "10.1017/etds.2020.129",
+   "title": "Generic rotation sets",
+   "year": 2020
+  },
+  {
+   "doi": "10.1017/s0143385799141646",
+   "title": "Bounded recurrent sets for planar homeomorphisms",
+   "year": 1999
+  },
+  {
+   "doi": "10.1017/9781009215930.017",
+   "title": "Nice Sets for Analytic Maps",
+   "year": 2023
+  },
+  {
+   "doi": "10.1080/02331930903500340",
+   "title": "On volumes of bounded convex sets",
+   "year": 2010
+  },
+  {
+   "doi": "10.1215/ijm/1256053439",
+   "title": "Minimal sets and ergodic measures for $\\beta N \\backslash N$",
+   "year": 1969
+  },
+  {
+   "doi": "10.1017/s0143385700009329",
+   "title": "Rotation sets and Morse decompositions in twist maps",
+   "year": 1988
+  },
+  {
+   "doi": "10.4064/aa163-4-4",
+   "title": "Low-discrepancy point sets for non-uniform measures",
+   "year": 2014
+  },
+  {
+   "doi": "10.1017/etds.2017.22",
+   "title": "Lyapunov-maximizing measures for pairs of weighted shift operators",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/0165-0114(95)00368-1",
+   "title": "On non-monotonic fuzzy measures of Φ-bounded variation",
+   "year": 1997
+  },
+  {
+   "doi": "10.1090/surv/276/09",
+   "title": "Elements of ergodic theory",
+   "year": 2023
+  },
+  {
+   "doi": "10.1017/s0143385711000903",
+   "title": "Maximizing points and coboundaries for an irrational rotation on a circle",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.jmaa.2021.125090",
+   "title": "Mean ergodic theorems for power bounded measures",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.fss.2006.09.012",
+   "title": "Image thresholding using restricted equivalence functions and maximizing the measures of similarity",
+   "year": 2007
+  },
+  {
+   "doi": "10.1017/etds.2021.60",
+   "title": "A dichotomy for bounded displacement equivalence of Delone sets",
+   "year": 2021
+  },
+  {
+   "doi": "10.1017/etds.2020.41",
+   "title": "Maximizing Bernoulli measures and dimension gaps for countable branched systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1090/conm/485/09492",
+   "title": "Recurrence, ergodicity and invariant measures for cocycles over a rotation",
+   "year": 2009
+  },
+  {
+   "doi": "10.1017/etds.2018.38",
+   "title": "Pure point/continuous decomposition of translation-bounded measures and diffraction",
+   "year": 2018
+  },
+  {
+   "doi": "10.1142/s0218127498001625",
+   "title": "Bounded Geometry in the Supports of Ergodic Invariant Probability Measures",
+   "year": 1998
+  },
+  {
+   "doi": "10.1017/cbo9781139173049.011",
+   "title": "Ergodic measures",
+   "year": 1998
+  },
+  {
+   "doi": "10.1017/s0143385798117959",
+   "title": "Torus homeomorphisms whose rotation sets have empty interior",
+   "year": 1998
+  }
+ ]
+}

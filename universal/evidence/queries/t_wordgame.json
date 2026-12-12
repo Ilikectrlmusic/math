@@ -1,0 +1,57 @@
+{
+ "query": "zero-sum games for switching control of positive systems",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=zero-sum+games+for+switching+control+of+positive+systems&rows=10",
+ "records": [
+  {
+   "doi": "10.1109/tnn.2008.2000204",
+   "title": "Neurodynamic Programming and Zero-Sum Games for Constrained Control Systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1017/cbo9781316026786.017",
+   "title": "Zero-Sum Games",
+   "year": 2015
+  },
+  {
+   "doi": "10.1057/978-1-349-95189-5_1658",
+   "title": "Zero-Sum Games",
+   "year": 2018
+  },
+  {
+   "doi": "10.1017/9781108910118.009",
+   "title": "Zero-Sum Games",
+   "year": 2021
+  },
+  {
+   "doi": "10.1088/2058-7058/12/4/2",
+   "title": "Zero-sum games",
+   "year": 1999
+  },
+  {
+   "doi": "10.1057/978-1-349-94848-2_309-1",
+   "title": "Zero-Sum Games",
+   "year": 2016
+  },
+  {
+   "doi": "10.1057/978-1-137-00772-8_309",
+   "title": "Zero-Sum Games",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-1-349-21315-3_100",
+   "title": "Zero-sum Games",
+   "year": 1991
+  },
+  {
+   "doi": "10.1142/9789811246708_0003",
+   "title": "Zero-Sum Games",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/979-8-8688-3171-3_4",
+   "title": "Zero-Sum Games",
+   "year": 2026
+  }
+ ]
+}

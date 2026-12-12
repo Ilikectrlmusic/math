@@ -1,0 +1,57 @@
+{
+ "query": "Ergodic optimization in dynamical systems Jenkinson",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Ergodic+optimization+in+dynamical+systems+Jenkinson&rows=10",
+ "records": [
+  {
+   "doi": "10.1017/etds.2017.142",
+   "title": "Ergodic optimization in dynamical systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1080/14689360701450543",
+   "title": "Ergodic optimization for noncompact dynamical systems",
+   "year": 2007
+  },
+  {
+   "doi": "10.1080/14689367.2022.2100243",
+   "title": "Ergodic optimization for some dynamical systems beyond uniform hyperbolicity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1515/9783110298208",
+   "title": "Ergodic Theory and Dynamical Systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-1-4471-7287-1",
+   "title": "Ergodic Theory and Dynamical Systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/b978-0-12-164902-9.50020-4",
+   "title": "Small Noise Ergodic Dynamical Systems",
+   "year": 1976
+  },
+  {
+   "doi": "10.1090/gsm/242/04",
+   "title": "Dynamical systems and ergodic theory",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/cbo9781139173049",
+   "title": "Dynamical Systems and Ergodic Theory",
+   "year": 1998
+  },
+  {
+   "doi": "10.2996/kmj/1138843065",
+   "title": "Examples of ergodic dynamical systems",
+   "year": 1951
+  },
+  {
+   "doi": "10.1016/0001-8708(85)90040-4",
+   "title": "Ergodic theory and dynamical systems",
+   "year": 1985
+  }
+ ]
+}

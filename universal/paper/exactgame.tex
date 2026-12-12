@@ -1,0 +1,11 @@
+\begin{theorem}[A nonmonotone family]\label{th:non}
+Take integer $L\ge2$, initial flag zero, exact scalar growth as above and restart log cap $B$ only. For $B<2L$, $c(B)=1$. Otherwise, with $s=1+\lfloor B-2L\rfloor$,
+\[
+ c(B)=\max\left\{\frac{L}{L+1},\frac{2L+s}{2L+2s}\right\},
+ \qquad c_\infty=\frac{L}{L+1}.
+\]
+\end{theorem}
+\pf A run of $i\ge1$ ones, including the return to zero, consumes $2L+i-1$ growth in one interval. A return is compulsory because flag one grows. Thus no run fits below $2L$, and otherwise $i\le s$. On requests always asking for flag one, all zeros cost an edit. If there are $m$ complete runs containing $S$ ones in $n$ steps, total growth is $2S+2Lm-n$ up to a bounded endpoint term. Since $m\ge S/s$, the second lower bound follows. The opposite-flag adversary gave the first, even from the origin.
+
+Start each episode at flag zero and empty reflected sum. Pass until an accepted zero or $r=\min(s,4)$ consecutive accepted ones. In the latter case force the return. Force zeros until the reflected sum empties. The peak is at most $2L+r-1$. If a zero was accepted, each free step adds at most $L$, so draining needs at most $L$ forced steps per free step. In the cutoff case there are $r$ free and $2L+r$ forced decisions. Their forced fraction is the second expression with $r$ replacing $s$. It is decreasing in $r$ and at $r=4$ is at most $L/(L+1)$. Bounded episodes establish the claim. \ep
+Thus the ordered relaxation can fail already at order one. This nonordered family reaches its optimum at finite budget. Direct finite-horizon minimax recursions for six choices of $L$ and 124 integer budgets counted with multiplicity check the transitions independently.

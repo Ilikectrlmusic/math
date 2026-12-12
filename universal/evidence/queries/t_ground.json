@@ -1,0 +1,57 @@
+{
+ "query": "Max-plus version of the van der Waals law in thermodynamic formalism",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Max-plus+version+of+the+van+der+Waals+law+in+thermodynamic+formalism&rows=10",
+ "records": [
+  {
+   "doi": "10.1016/j.molstruc.2010.12.055",
+   "title": "Thermodynamic determination of van der Waals radii of metals",
+   "year": 2011
+  },
+  {
+   "doi": "10.3390/e22111208",
+   "title": "Thermodynamic Curvature of the Binary van der Waals Fluid",
+   "year": 2020
+  },
+  {
+   "doi": "10.1063/1.1789920",
+   "title": "Extended version of the van der Waals capillarity theory",
+   "year": 2004
+  },
+  {
+   "doi": "10.1002/9783527809080.cataz17735",
+   "title": "van der Waals,",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/0009-2614(77)80473-9",
+   "title": "Vibrational and thermodynamic properties of ArHX van der waals molecules",
+   "year": 1977
+  },
+  {
+   "doi": "10.1016/0031-8914(72)90093-6",
+   "title": "On the thermodynamic equivalence of Van Der Waals spin systems",
+   "year": 1972
+  },
+  {
+   "doi": "10.1007/s12045-010-0043-3",
+   "title": "van der Waals",
+   "year": 2010
+  },
+  {
+   "doi": "10.1515/zna-2000-11-1202",
+   "title": "Thermodynamic Functions at Isobaric Process of van der Waals Gases",
+   "year": 2000
+  },
+  {
+   "doi": "10.1017/cbo9780511535420.005",
+   "title": "Van der Waals",
+   "year": 2002
+  },
+  {
+   "doi": "10.1088/0031-9112/24/11/049",
+   "title": "Van der Waals",
+   "year": 1973
+  }
+ ]
+}

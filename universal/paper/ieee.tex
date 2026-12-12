@@ -1,0 +1,159 @@
+\documentclass[journal]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,cite,url}
+\usepackage[hidelinks,pdfauthor={},pdftitle={Intervention Under Transient Constraints}]{hyperref}
+\graphicspath{{../figures/}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\M}{\mathcal M}
+\newcommand{\F}{\mathcal F}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\pf}{\begin{IEEEproof}}
+\newcommand{\ep}{\end{IEEEproof}}
+\newcommand{\fig}[2]{\begin{figure}[!t]\centering\includegraphics[width=\linewidth]{#1.pdf}\caption{#2}\label{fig:#1}\end{figure}}
+\setlength{\emergencystretch}{1em}
+\allowdisplaybreaks
+\begin{document}
+\title{Intervention Under Transient Constraints: A Variational Law for Switched Systems}
+\author{}
+\markboth{Independent research manuscript, December 2026. Unreviewed draft.}{Intervention under transient constraints}
+\maketitle
+\begin{abstract}
+A causal supervisor edits a requested switching signal to protect a prescribed decay rate. What price does it pay for bounding amplification from every starting time? For ordered change-dependent dynamics with a H\"older representation of log growth, we identify the exact first correction to the minimum worst-case edit rate. On the scale of the log budget, the coefficient is the least directed transition cost per unit time along closed paths of critical invariant measures. The paths must respect every resource excursion, including those imposed by disturbance gains. The result covers a scalar rate without a nondegeneracy hypothesis and simultaneous rates under an interior condition. Even for strictly positive invertible matrix pairs, restricting these paths to two phases can overestimate the coefficient by an arbitrarily large factor. Two finite examples admit independent integer certificates. For general matrix switching we also prove a price duality, and show by a mortality reduction why no computable uniform prescription for releasing the budgets is possible.
+\end{abstract}
+\begin{IEEEkeywords}
+Constrained switching, ergodic optimization, induced gain, minimal intervention, transient growth.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{A}{ network} may have several slots of equal cost in a frame. A secondary task requests a slot assignment. The supervisor can accept it or modify it to protect the disagreement dynamics. An isolated burst of changes can amplify a perturbation even when the long-run decay requirement is met. Increasing the admissible transient reduces the need to intervene. We ask for the precise exchange rate.
+
+Event-triggered consensus for Euler--Lagrange agents distinguishes sensing from communication \cite{z01}. We study the ordering of a fixed quota of decisions. All requests may be adversarial, delivery is reliable, and the supervisor sees requests only. Our matrix example models a discrete consensus layer. It carries no assertion about nonlinear manipulator dynamics or attacks. An earlier draft in this project treated planar transpose pairs by spectral projections. Its two long regimes suggest that one might price a round trip between two extreme growth rates. That inference fails even by an unbounded factor.
+
+\subsection{Prior work and the mathematical question}
+Asymptotic repair measures the per-symbol cost of changing words \cite{percost}. Reactive enforcement and supervisory control impose deviation or local payoff criteria \cite{shield,local}. Games on subshifts alternate fixed and free moves \cite{winner}. Mean-payoff, energy and window games treat vector averages, available credit and deadlines \cite{hyper12,energy,window,sw25}. Here each interval has a bound on its \emph{total} excess regardless of length. Credit from contraction before the interval cannot be spent in it. Finite-buffer scheduling already couples fluid approximations and setup costs \cite{fluid}. Here the effective setup cost must be derived from microscopic paths. We optimize a separate asymptotic objective as these bounds diverge.
+
+Joint growth under language constraints \cite{constr,hy26}, minimax products \cite{kozyakin12} and matrix multiplication games \cite{asarin} provide related spectral viewpoints. A finite-horizon price and a queue argument, related to sample-path scheduling \cite{queue,sched24}, suffice to identify the unconstrained value. They do not identify the leading price of finite amplification. A bound on convergence that can be computed from arbitrary rational matrices encounters an undecidability obstruction.
+
+The geometric input comes from rotation sets \cite{rot}, constrained ergodic optimization \cite{opt,zero}, subactions \cite{ergo,cal} and transition barriers \cite{well}. We use known ideas about nonnegative residuals and accumulated action. The issue here is that an invariant mixture can be optimal while every trajectory realizing it must repeatedly change regimes to respect a finite excursion. Ordering the visits then matters. We prove a lower bound by extracting visits in chronological order and closing pieces of trajectories with small aggregate waste. A converse tracks generic points, cancels sublinear endpoint errors at bounded extra cost, and handles all cyclic windows. A separate argument treats a neutral ergodic optimizer, even with unbounded discrepancy. Sections~\ref{sec:finite}--\ref{sec:examples} derive computable reductions and test the predictions. Section~\ref{sec:arbitrary} specifies what survives without order.
+
+\section{Model and critical measures}\label{sec:model}
+Logs are base two. At integer $t\ge1$ a deterministic causal policy sees $x_t$ in a finite alphabet of size at least two, then outputs $y_t$ in the same alphabet. The initial symbol $y_0$ is fixed. Its cost is
+\[
+ c_\pi=\limsup_{n\to\infty}\sup_{x_1^n} n^{-1}
+ \sum_{t=1}^n{\bf1}_{y_t\ne x_t}.
+\]
+There are finitely many channels $j$ with transition products $\Phi_j(t,s)$ over steps $s+1,\ldots,t$. A typical example is $z_t=A_{j,b_t}z_{t-1}+w_t$, where $b_t={\bf1}_{y_t\ne y_{t-1}}$. We allow dependence on past flags. For each $g_j=2^{-d_j}\in(0,1)$ the origin constraint is
+\[
+ \limsup_n\sup_x n^{-1}\log\norm{\Phi_j(n,0)}\le -d_j.
+\]
+Let $c_\infty$ denote the infimum with this constraint only. In $c(B)$ we may additionally specify, for each channel,
+\begin{align}
+ \norm{\Phi_j(t,s)}&\le 2^{k_j B}g_j^{t-s}\quad(t\ge s),\label{restart}\\
+ \norm{w\mapsto z}_{\ell_{p_j}\to\ell_{q_j}}&\le2^{l_j B},\quad 1\le p_j\le q_j\le\infty.\label{gain}
+\end{align}
+Budgets $k_j,l_j\in(0,\infty]$ are fixed, infinity omits a test. In \eqref{gain}, $z_t=\sum_{s=0}^t\Phi_j(t,s)w_s$, with the same state norm throughout and an impulse allowed at time zero. Tests are uniform in requests. An impulse bounds every product by the gain. A kernel bound $K g^n$ yields gain at most $K/(1-g)$ by convolution and sequence-space inclusion.
+
+\subsection{Ordered additive representation}
+Let $X$ be the compact space of binary pasts, with distance $2^{-h}$ for $h$ matching recent bits. Write $T_b x$ for adjoining the newest flag $b$ to a past (we use $\xi$ below to distinguish pasts from requests). Along a path write $S_{s,t}f$ for the sum of $f(\xi_{i-1},b_i)$ and $S_n=S_{0,n}$. Assume bounded H\"older functions $f_j$ and a uniform $C$ such that
+\begin{gather}
+ \left|\log\norm{\Phi_j(t,s)}+d_j(t-s)-S_{s,t}f_j\right|\le C,\label{model}\\
+ S_n f_j(\xi,b)\le S_n f_j(\xi',b')+C \quad (b\le b').\label{order}
+\end{gather}
+The order in \eqref{order} is coordinatewise and applies to every pair of pasts. One consistent past in \eqref{model} suffices. Changing initial past costs a bounded sum of variations. Any common length-$h$ suffix bounds the change in a whole future sum by $C_0\rho^h$, with $0<\rho<1$. Throughout, constants can increase. These are substantive restrictions. We verify them for different classes below.
+
+Form the vector $F=(f_j,f_j-d_j)_j$ with corresponding capacities $a=(k_j,l_j)_j$. Write $\M$ for the invariant probabilities of the two-sided full shift, projected to the past and next flag when integrating. Assume $f_j(0^\infty,0)<0$ for every $j$ and at least one $f_j(1^\infty,1)>0$. Set
+\begin{equation}
+ \theta=\max_{\mu\in\M}\{\mu b:\mu F\le0\}.\label{theta}
+\end{equation}
+Compactness and strict feasibility give $0<\theta<1$. Separating the compact convex set of joint integrals from the open improving orthant gives $\alpha\ge0$ with $\max_\mu\mu(b-\alpha F)=\theta$. Indeed the objective coefficient is positive by strict feasibility and can be normalized to one. Complementarity forces all gain prices to vanish. Write $I=\{i:\alpha_i>0\}$, $J=I^c$.
+
+For $h=b-\theta-\alpha F$, take $u(\xi)=\sup_{n\ge0,b_1^n} S_n h$. Repeating each trial word periodically bounds its sum above by a uniform distortion constant. Common-past distortion gives H\"older continuity of $u$. Hence
+\begin{equation}
+ r(\xi,b)=\theta-b+\alpha F(\xi,b)+u(\xi)-u(T_b\xi)\ge0.\label{res}
+\end{equation}
+Any H\"older $u$ satisfying \eqref{res} may be used. A \emph{phase} $P$ is an ergodic invariant probability with $Pr=0$. Set $v(P)=PF$. On its two-sided support every step has zero residual. Let $K_P$ denote its projected past support.
+
+\begin{lemma}[Directed cost]\label{lem:d}
+For $\xi\in K_P,\ \eta\in K_Q$ define
+\[
+ D(P,Q)=\lim_{\delta\downarrow0}\ \inf
+ \{S_n r(\xi,w):\operatorname{dist}(T_w\xi,\eta)<\delta\}.
+\]
+Here $w$ ranges over finite flag words of length $n\ge0$. The cost is independent of representatives, is bounded, is zero on the diagonal and satisfies the triangle inequality. For any tolerance, bridges approximating it to this tolerance in endpoint and action can be chosen with uniformly bounded length.
+\end{lemma}
+\pf Use the same formula for individual points of the closure of the union of $K_P$. Every target has a zero-residual backwards history by compactness. Copying its last $h$ bits reaches distance $2^{-h}$ with bounded distortion, giving finiteness. Starting a word from two nearby pasts changes its sum by at most $C_0\rho^h$ and never increases their distance. Consequently one can follow a bridge by a second bridge, with arbitrarily small additional error, by choosing both accuracies small. This proves the triangle inequality. A generic dense recurrent orbit visits any two support neighborhoods in either order with zero cost. Shadow its segment from the first point to obtain zero cost inside one support. Moreover $D(\xi,\eta)\le C_0\rho^h$ for close points by shadowing arbitrarily long zero-cost returns of $\eta$ (use limits of recurrent supports for closure points). The triangle inequality now gives continuity in both arguments. A finite open cover of the compact product gives the uniform length bound. The argument also gives
+\[
+ D(P,Q)\le S_n r(\xi',w)+o(1)
+\]
+when both endpoints approach the respective supports, uniformly in $n$. For the last endpoint, append an arbitrarily accurate zero-cost return from its nearby support point and shadow it. \ep
+
+\section{The large-budget law}
+A tour consists of finitely many phases $P_i$ with positive durations $t_i$, cyclically ordered, with repetitions allowed. Let $Z$ integrate their piecewise constant velocities starting at zero, and let $T=\sum_i t_i$. Extend the velocity periodically. Require
+\begin{align}
+ Z_I(T)=0,\qquad Z_J(T)&\le0,\label{balance}\\
+ Z_h(t)-Z_h(s)&\le a_h\quad(0\le t-s\le T).\label{exc}
+\end{align}
+Inequality \eqref{exc} includes intervals crossing the join. Define
+\begin{equation}
+ \kappa=\inf_{\text{feasible tours}}
+       \frac{\sum_i D(P_i,P_{i+1})}{T}.\label{kap}
+\end{equation}
+For multiple rate constraints impose the following condition.
+\emph{Interior condition.} A fixed finite collection of phase velocities has convex combinations with $I$-projection equal to every point of a neighborhood of zero and $J$-coordinates at most $-\gamma$ for some $\gamma>0$. In fact a simplex around zero suffices. This is a condition on the optimizing face, stronger than strict feasibility in \eqref{theta}.
+
+\begin{theorem}[Excursion formula]\label{th:main}
+Under \eqref{model}--\eqref{order} and the strict tests above, for a single channel, or multiple channels satisfying the interior condition,
+\begin{equation}
+ c_\infty=1-\theta,\qquad
+ \lim_{B\to\infty} B[c(B)-c_\infty]=\kappa.\label{law}
+\end{equation}
+Finite periodic schedules of free and repeat decisions suffice for the upper limit. Neither the periods nor the number of phases are bounded in the statement.
+\end{theorem}
+We prove the interior case first. Shortening every duration of a balanced interior mixture gives a feasible tour. For any policy use a request distinct from the preceding output at each step. Such a word exists recursively; each repeat costs one edit. Any limit of empirical path measures is invariant and satisfies the mean constraints, whence $c_\infty\ge1-\theta$. Conversely a template of ones (free decisions) and zeros (repeat) lets all requests pass at free decisions. The resulting flags are dominated by the template. It suffices by \eqref{order} to build templates with slack.
+
+\subsection{Realizing a tour}
+Fix a tour, shrink times by $1-\epsilon$, and repeat it $L$ times, with $L$ fixed until $B$ tends to infinity. For each visit track a generic zero-residual history for $\lfloor B(1-\epsilon)t_i\rfloor$ steps. The maximum prefix error from the linear velocity is $o(B)$ by the ergodic theorem (split off a fixed initial segment). Between visits use Lemma~\ref{lem:d} to reach the chosen next past with accuracy sufficient for at most $\epsilon$ shadowing error, at action at most $D+\epsilon$. The actual end of a long visit is exponentially close to its support. The total action is at most $L\sum_i(D_i+3\epsilon)+O(1)$, and the scaled primitive converges uniformly to the shrunken path repeated $L$ times. End errors in $I$ and positive parts in $J$ are $o(B)$.
+
+This accuracy alone would lose the coefficient. Let $e$ be the actual net vector and pick $M\to\infty$, $M=o(B)$ dominating $1+\norm{e_I}+\norm{(e_J)_+}$ in ratio. On a small closed ball around zero use continuous mixture weights $\lambda_i(z)$ from barycentric interpolation on a containing simplex of the interior condition. Take generic prefix sums for these fixed phases, linearly interpolated at lengths $M\lambda_i(z)$. Their sum divided by $M$ on $I$, denoted $G_M(z)$, is $z+o(1)$ uniformly, and on $J$ is at most $-\gamma+o(1)$. Brouwer applied to
+\[
+ z\longmapsto z-G_M(z)-e_I/M
+\]
+gives exact correction on $I$ in this interpolation. Round lengths, concatenate the fixed number of pieces, and change to the eventual periodic past. These operations cost $O(1)$ in sums and action by bounded variation, independently of $L$. Append a bounded number of zeros before periodization to ensure every net sum is nonpositive, allowing also for the uniform periodization error. Active net sums remain bounded in absolute value.
+
+Every cyclic excursion is now within $(1-\epsilon)a_hB+o(B)$ for finite capacities because full turns have nonpositive net and the correction has length $o(B)$. The same comparison across a period join follows by splitting at the join and using the repeated limiting path. Thus \eqref{restart} and the origin tests hold. For \eqref{gain}, a length-$n$ product is bounded by a constant times $2^{(1-\epsilon/2)l_j B}g_j^{mN}$ where $N$ is the period and $m=\lfloor n/N\rfloor$. Indeed each full period has nonpositive normalized sum. Order costs only one bounded error for the whole interval. The kernel sum has an extra factor $O(N)/(1-g_j^N)$, absorbed by the slack since $N=O_L(B)$. Finally, summing \eqref{res} around the period gives
+\begin{equation}
+ \theta-\overline b=\overline r-\alpha\overline F.\label{id}
+\end{equation}
+The active net error contributes $O(1/L)$ after multiplication by $B$. Let $B$, then $L$ tend to infinity and then $\epsilon$ to zero. This proves the upper bound and the asserted origin value.
+
+\subsection{Extracting and closing visits}
+Take a sequence $B\to\infty$ along a finite lower limit $A$ of the scaled excess. Choose policies within $o(1/B)$ of the infimum. On their recursive request words choose horizons $n$ arbitrarily large multiples of $\lfloor LB\rfloor$, with fixed large $L$, so that the origin and cost upper errors are $o(1/B)$ and $B^2/n=o(1)$. Then
+\begin{align}
+ S_n r/n&\le (A+o(1))/B,\\
+ S_n F_i/n&=O(1/B)\ (i\in I),\quad
+ S_n F_j/n\le o(1/B)\ (j\in J).
+\end{align}
+Indeed $\bar b\ge\theta-(A+o(1))/B$, each mean is bounded above, and the nonnegative terms in \eqref{res} with strictly positive price control every active deficit. Every interval has increment at most $a_h B+O(1)$ for a finite cap, including gains by impulse testing.
+
+For each finitely capped $i\in I$ reflect its successive sums at zero,
+$Q^+=\max(0,Q+F_i)=Q+F_i+w_i$, starting at zero. Then $Q\le a_i B+O(1)$ and $\sum w_i=O(n/B+B)$. Partition into blocks of length $\lfloor LB\rfloor$. Fix a small tolerance $\delta$. Discard a block if its action exceeds $H$ or its total reflection exceeds $\delta B$. The fraction discarded is at most $(A+1)L/H+o(1)$ for fixed $L,H,\delta$. Choose $H$ so large this is less than $\delta/L$ for large $B$. In a retained block each active capped primitive, divided by $B$ and shifted by its initial $Q/B$, lies in $[-\delta,a_i+o(1)]$. All uncapped means together, when summed over retained blocks and divided by $B$ times their number, have upper error $O(\delta)+o(1)$ and active ones also have this lower error. The omitted steps have bounded velocity.
+
+\emph{Replacement claim.} Each retained scaled block can be replaced by a finite phase path of the same duration, with uniform primitive error at most $\delta$ and internal cost at most its action plus $\delta$. This holds uniformly for large $B$.
+To see this, suppose a sequence fails. Subdivide each block into a fixed number of equal cells of sufficiently small scaled length. Pass to convergent empirical measures on the two-sided histories of all cells, extending words arbitrarily at their ends. Each limit is invariant by telescoping and has zero residual since the block action is bounded. Its velocity is approximated arbitrarily well by a finite convex combination from its ergodic decomposition, with supports inside the cell limit support. At most $\dim F+1$ representatives suffice by convex approximation and Carath\'eodory. Choose actual nearby visits in the cell for these representatives, in their actual chronological order. This is possible since each fixed neighborhood of a support point is visited with positive limiting lower frequency. Use a diagonal choice of shrinking neighborhoods. Assign each representative its mixture share of the cell time. Errors at cell boundaries can be made arbitrarily small, and bounded velocities control internal errors. The disjoint time segments between consecutive visits pay the required directed costs up to $o(1)$ by Lemma~\ref{lem:d}. This contradicts failure.
+
+\emph{Closure claim.} All the replacements can be joined into one tour at cost at most $C_\delta$ per block beyond their internal costs, with capacities relaxed by $O(\delta)$, where constants are independent of $L,H$.
+For each finite active coordinate retain the block-specific shift just constructed. Connect the end of each shifted path to the shifted start of the next one, including the last to the first. On uncapped active coordinates give each connector the same displacement, the negative average net displacement per retained block, of size $O(\delta)+o(1)$. These prescribed active displacements are bounded independently of $L$. Choose one fixed sufficiently long duration $T_0$ for the connectors. The interior condition realizes their slopes by the fixed phases, with each inactive net at most $-\gamma T_0$. Choose $\gamma T_0>2+2\max_{a_h<\infty}a_h$ (empty maximum zero). Divide each mixture into many identical short cycles to keep every coordinate within $\delta$ of its straight interpolation. The number depends only on $\delta$ and the data. Directed costs are uniformly bounded. This proves the active range and balance conditions. Inactive uncapped totals are negative by the average bound. For a capped inactive coordinate, an interval meeting one block gains at most $a_h+O(\delta)$ including partial connectors. Each additional block entails a full connector with a larger negative displacement than the block's possible gain. This proves the cyclic bound and nonpositive totals, even across discarded blocks.
+
+Shrink all durations by a common $1-O(\delta)$ to remove this relaxation. Because action is nonnegative, the retained total action is at most the original one. We obtain
+\[
+ \kappa\le\frac{1}{1-O(\delta)}
+ \left(\frac{A}{1-\delta/L}+\frac{C_\delta+\delta}{L}\right).
+\]
+Take $L\to\infty$ and $\delta\downarrow0$. This proves the converse.
+
+\input{geometry}
+\input{examples}\input{price}

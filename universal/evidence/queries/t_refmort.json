@@ -1,0 +1,57 @@
+{
+ "query": "Unsolvability in 3×3 matrices",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Unsolvability+in+3%C3%973+matrices&rows=10",
+ "records": [
+  {
+   "doi": "10.1002/sapm1970491105",
+   "title": "Unsolvability in 3 × 3 Matrices",
+   "year": 1970
+  },
+  {
+   "doi": "10.1515/9783111331850-003",
+   "title": "3 Matrices",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.laa.2003.11.032",
+   "title": "Uniformly symmetrizable 3×3 matrices",
+   "year": 2004
+  },
+  {
+   "doi": "10.1088/0370-1328/74/5/422",
+   "title": "Decomposition of 3   3 Matrices",
+   "year": 1959
+  },
+  {
+   "doi": "10.1142/9789811200236_0007",
+   "title": "Diagonalization of 3 × 3 matrices",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/s10092-016-0202-3",
+   "title": "Square roots of \n                $${3\\times 3}$$\n                \n                    \n                                    \n                        \n                            3\n                            ×\n                            3\n                        \n                    \n                \n             matrices",
+   "year": 2016
+  },
+  {
+   "doi": "10.59899/did-mate-c3",
+   "title": "Capítulo 3: Matrices",
+   "year": 2024
+  },
+  {
+   "doi": "10.1090/mawrld/010/03",
+   "title": "Matrices (Chapter 3)",
+   "year": 1996
+  },
+  {
+   "doi": "10.1137/1.9780898719192.ch3",
+   "title": "3. Tridiagonal Matrices",
+   "year": 2002
+  },
+  {
+   "doi": "10.1137/1.9780898718003.ch3",
+   "title": "3. Sparse Matrices",
+   "year": 2003
+  }
+ ]
+}

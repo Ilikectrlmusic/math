@@ -1,0 +1,57 @@
+{
+ "query": "Mortality problem for 2 x 2 matrices is NP-hard",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Mortality+problem+for+2+x+2+matrices+is+NP-hard&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/978-3-642-32589-2_16",
+   "title": "Mortality for 2 ×2 Matrices Is NP-Hard",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-540-79126-3_35",
+   "title": "Reconstructing Binary Matrices with Neighborhood Constraints: An NP-hard Problem",
+   "year": 2008
+  },
+  {
+   "doi": "10.1145/1556154.1556167",
+   "title": "A simple NP-hard problem",
+   "year": 2009
+  },
+  {
+   "doi": "10.1006/jsco.1994.1060",
+   "title": "The STO-problem is NP-hard",
+   "year": 1994
+  },
+  {
+   "doi": "10.1007/11554714_8",
+   "title": "The String Barcoding Problem is NP-Hard",
+   "year": 2005
+  },
+  {
+   "doi": "10.1145/990518.990521",
+   "title": "An NP-hard problem in bipartite graphs",
+   "year": 1975
+  },
+  {
+   "doi": "10.1007/springerreference_5892",
+   "title": "NP, NP-Complete, NP-Hard",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-319-03780-6_31",
+   "title": "Touring Disjoint Polygons Problem Is NP-Hard",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/1-4020-0611-x_691",
+   "title": "NP, NP-Complete, NP-Hard",
+   "year": 2001
+  },
+  {
+   "doi": "10.1007/978-1-4419-1153-7_200533",
+   "title": "NP, NP-Complete, NP-Hard",
+   "year": 2013
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "query": "risk sensitive dynamic programming nonexpansive Shapley operator additive eigenvector deterministic games",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=risk+sensitive+dynamic+programming+nonexpansive+Shapley+operator+additive+eigenvector+deterministic+games&rows=25&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "records": [
+  {
+   "doi": "10.1080/00207179.2025.2491820",
+   "title": "Risk-aware controller implementation for risk-sensitive mean field games through a game-theoretic differential dynamic programming approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s13235-026-00701-6",
+   "title": "Semi-Markov Stopping Games with Risk-Sensitive Discounted Cost Criterion",
+   "year": 2026
+  },
+  {
+   "doi": "10.3934/jdg.2023024",
+   "title": "Risk-sensitive control, single controller games and linear programming",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.6336615",
+   "title": "RHDAT: Risk-Sensitive Heterogeneous Graph Dynamic Attention for Multi-Agent Cooperative Adversarial Games",
+   "year": 2026
+  },
+  {
+   "doi": "10.56557/ajpam/2025/v7i1212",
+   "title": "Monotonicity Analysis of the Rank-Shapley Value for Super-Additive Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s13235-025-00677-9",
+   "title": "Continuous-Time Zero-Sum Games for Markov Decision Processes Under the Risk-Sensitive First Passage Discounted Cost Criterion",
+   "year": 2025
+  },
+  {
+   "doi": "10.1101/2025.07.24.666489",
+   "title": "Spatial Needleman-Wunsch: A Deterministic Dynamic Programming Framework for Molecular Docking",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/07362994.2025.2470941",
+   "title": "Zero-sum games for piecewise deterministic Markov decision processes with risk-sensitive finite-horizon cost criterion",
+   "year": 2025
+  },
+  {
+   "doi": "10.1142/9789819811212_0006",
+   "title": "Adaptive Dynamic Programming for Discrete-Time Zero-Sum Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s13235-026-00715-0",
+   "title": "Introspection dynamics with mutation in additive games",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.5120748",
+   "title": "A Dynamic Contribution Evaluation Mechanism for Federated Learning Based on Bicooperative Games Shapley Value",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.orl.2023.01.008",
+   "title": "Contractivity of Bellman operator in risk averse dynamic programming with infinite horizon",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s13235-025-00670-2",
+   "title": "The Shapley Value Contribution to Explainable Artificial Intelligence: A Comprehensive Survey",
+   "year": 2025
+  },
+  {
+   "doi": "10.4324/9781003774051-1",
+   "title": "Utility maximization in a dynamic deterministic setting",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s13235-025-00658-y",
+   "title": "Guaranteed Cost Equilibrium in Infinite-Horizon Deterministic Linear-Quadratic Differential Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-9034420/v1",
+   "title": "Structural Recomputation Framework: A Deterministic Execution Abstraction for Memory-Constrained Dynamic Programming in Bioinformatics",
+   "year": 2026
+  },
+  {
+   "doi": "10.1609/aaai.v40i20.38770",
+   "title": "Shapley Value Approximation Based on k-Additive Games",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s13235-025-00683-x",
+   "title": "Markov perfect equilibria in stochastic growth models with quasi-hyperbolic discounting and risk-sensitive preferences",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.5050102",
+   "title": "The Shapley Value of Exact Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s13235-023-00513-y",
+   "title": "Deterministic Approximation of a Stochastic Imitation Dynamics with Memory",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/g17030029",
+   "title": "A Provable Semi-Infinite Programming Approach for Solving Constrained Dynamic Games",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.geb.2023.02.003",
+   "title": "The logit dynamic in supermodular games with a continuum of strategies: A deterministic approximation approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.5035447",
+   "title": "The Shapley Value of Exact Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.4476122",
+   "title": "Artificial Neural Networks to Solve Dynamic Programming Problems: A Bias-Corrected Monte Carlo Operator",
+   "year": 2023
+  },
+  {
+   "doi": "10.70534/dxkz9288",
+   "title": "Losing the Forest: Causal Shapley Additive Explanations for Interpretation of Population-Pharmacokinetic models",
+   "year": 2024
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "query": "The asymptotic cost of regular language repair",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+asymptotic+cost+of+regular+language+repair&rows=10",
+ "records": [
+  {
+   "doi": "10.1201/9781003467465-2",
+   "title": "Regular Asymptotic Expansions",
+   "year": 2024
+  },
+  {
+   "doi": "10.1515/9783112249130-007",
+   "title": "2717 Asymptotic and regular growth",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/bfb0103955",
+   "title": "Asymptotic behaviour of regular solutions",
+   "year": 2000
+  },
+  {
+   "doi": "10.1007/s11785-018-0833-2",
+   "title": "Asymptotic Dilation of Regular Homeomorphisms",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-3-030-67731-2_6",
+   "title": "Asymptotic Approximation by Regular Languages",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/s00453-019-00631-3",
+   "title": "Asymptotic Analysis of Regular Sequences",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/lics.2011.43",
+   "title": "Regular Repair of Specifications",
+   "year": 2011
+  },
+  {
+   "doi": "10.1214/aos/1069362311",
+   "title": "Asymptotic optimality of regular sequence designs",
+   "year": 1996
+  },
+  {
+   "doi": "10.1216/rmj-1986-16-1-111",
+   "title": "On regular growth and asymptotic stability",
+   "year": 1986
+  },
+  {
+   "doi": "10.1112/plms.12563",
+   "title": "Asymptotic enumeration of graphical regular representations",
+   "year": 2023
+  }
+ ]
+}

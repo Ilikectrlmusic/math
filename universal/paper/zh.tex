@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage{notes}
+\renewcommand{\docname}{02\quad 中文论文初稿}
+\hypersetup{pdftitle={切换系统在瞬态约束下的最小干预与转换代价}}
+\begin{document}
+\reporttitle{网络控制与动力系统 \quad / \quad 独立研究初稿}{\zhtitle}{\large\engtitle}
+\noindent\textbf{摘要}\quad 在每帧可用时隙数量固定的网络中，监督器需要修改部分请求以满足规定衰减率。本文研究从任意时刻重新计量的瞬态上界如何改变最小最坏改动率。在对数增长可由 Hölder 函数表示且变化位有序的系统中，给出对数预算增大时的精确首项。其系数是在多个累计增量约束下，沿临界遍历测度构成的闭路单位时间所需的最小有向转换代价。单通道涵盖中性最优测度，多通道要求最优速度具有内部配平能力。有限记忆情形给出二阶余项界。构造证明，即使只考虑严格正可逆矩阵对，将长期停留限制为两个阶段也可能任意倍高估代价。给出两种有限图的整数证书和六维一致性试验。对无序的一般矩阵，另证价格对偶及统一可计算预算界的障碍。\par
+\noindent\textbf{关键词}\quad 约束切换，瞬态放大，遍历优化，最小干预，诱导增益
+
+\medskip\noindent\textbf{Abstract}\quad A causal supervisor edits requests to protect a prescribed decay rate. For ordered change-dependent log growth with a Hölder representation, we determine the first correction to the minimum worst-case edit fraction as log transient budgets grow. It equals the least directed transition cost per unit time over closed paths of critical ergodic measures with constrained excursions. The scalar result covers neutral optimizers. Multiple rates require an interior condition. Restricting such paths to two phases can overestimate the coefficient by an unbounded factor even for positive invertible matrices. Integer certificates and a six-dimensional consensus application test the predictions. We also give a price duality and a computability obstruction for general matrix switching.\par
+\noindent\textbf{Keywords}\quad Constrained switching, transient growth, ergodic optimization, induced gain.
+\section{引言与研究位置}
+欧拉–拉格朗日智能体的分布式事件通信涉及本地传感与跨节点更新的分离\cite{z01}，安全一致性还涉及链路不可用\cite{z08,z11}。这里抽取一个在传输可靠时仍然存在的问题。网络中另一任务逐帧提出时隙偏好，控制器可接受或改动。连续放行可能先收缩再放大，从固定起点看满足指数率，此时较晚注入的扰动会承受整个放大段。提高允许放大倍数究竟能减少多少干预？
+
+逐字符修复和监督器合成已经讨论偏离输入的代价\cite{percost,shield,local}。子移位博弈含自由与指定选择\cite{winner}。多能量、向量平均收益和窗口博弈已有严格框架\cite{energy,hyper12,window,sw25}。本文每个区间限制的是累计超额，不能用区间开始前积累的收缩抵扣。约束谱半径和矩阵博弈刻画增长问题\cite{constr,asarin,kozyakin12}。旋转集、约束遍历优化、校正函数和双井势提供本研究的数学工具\cite{rot,opt,ergo,cal,well}。这里要由平稳混合追踪有限预算所迫使的转换次数和方向，并证明可实现的精确系数。
+\input{headerzh}
+\input{mainproof}
+\input{special}
+\input{dualzh}
+\section{实验与应用}
+\subsection{有限预算的证书与反例}
+历史图顶点附加各坐标反射量，加入一步后超过容量则删边。对整数容量 $b_i^*$，图规模为 $|V|\prod_i(b_i^*+1)$。二进制图出度至多二。策略迭代搜索变化位最大平均环，独立验证器对所有边检查有理增益不增、同增益偏置不等式及达到界的周期，复杂度对展开图为线性。算法与经典平均环问题相关\cite{karp}，不需要浮点收敛阈值。
+
+允许选择初始历史的变化词最优频率 $\bar b$ 给出因果改动率下界 $1-\bar b$。以该周期作为自由／保持模板时，先比较相同过去的有序词，再为进入每个窗口的不同历史支付固定裕度。因而可减去裕度再优化，得到对任意固定初始历史可行的上界。这个预算差可能真实存在。取历史 $10$，$f_t=-2+(5-b_{t-2})b_t$。预算 2 时，只有奇数步可变化，且一旦错过就永久失去机会。最优词交替，改动率下界为一半。请求者在仍可变化的奇数步要求保持，其他步要求变化，则至多一次请求可无代价接受，故 $c(2)=1$。预算 3 时奇数步放行，偶数步保持，中断后首次变化成本 3，其后每次变化成本 2，被间隔的保持抵消。故 $c(3)=1/2$。1024 步极小极大递推分别给出 1023 和 512 次改动。
+
+四阶段环取 $010,101,000110,111001$，$m=8,H=30$，压缩后 177 个历史类。每个窗口初始至多 8 笔费用受过去影响，预算扣减 $8\times3=24$ 即充分。$B=4096$ 时的 725169 个状态上，变化率为 $24361/48726$，再按扣减后的容量求上界得
+\[
+ 24365/48726\le c(4096)\le24221/48438.
+\]
+以严格正矩阵构造的 $e=2^{-120}$ 作有理数验证，得到 $q<1.46\times10^{-11}$ 和 $\Delta<3.73\times10^{-20}$。该存在界与有限历史图的数值求解分开报告。
+
+\subsection{两个同时有效的约束}
+三位块属于 $000,111,010,101$ 时令 $P=0$，其余为 1。末两位相同令 $z=1$，否则为 $-2$。取 $f_{1,2}=12(b-1/2)\pm z+P$，两容量均为 $7B$。一位改变至多影响两笔 $z$ 及三笔 $P$，$12>6+3$ 保证有序。临界阶段 $A,B',C$ 分别为全零、全一及交替，速度为 $(-5,-7),(7,5),(-2,2)$。等权混合给出零内点，$\theta=1/2$，价格各为 $1/24$，余量为 $P/12$。代价以 $1/12$ 为单位等于路径 $A$ 到 $C$ 再到 $B'$ 的无向图距离。
+
+平衡要求三者各占三分之一。合并相邻同阶段访问后，$A,B'$ 一次至多停留一单位时间，分别受第二、第一坐标约束。每次访问两端合计贡献两个距离单位，直接在两者之间的边长为二，分别分摊给两端。故费用率至少 $1/9$。按 $A,C,B',C$ 停留 $1,1/2,1,1/2$，两坐标范围都为 7，达到下界。首笔 $z$ 和前两笔 $P$ 的历史裕度合为 5。$B=80$ 时的 1258884 个状态及扣减容量问题给出 $355/708\le c(80)\le176/351$。
+\tightfig{certificates}{.84}{精确变化词优化的缩放超额与理论首项。左图的两阶段限制高估一倍。两图均截去最小的若干预算以显示趋近过程，完整范围见 03 及数据表。}
+
+\subsection{六维分歧动力学}
+严格正矩阵 $A_i=\rho_i B_i$ 满足 $\rho_0<g<1<\rho_1$，$A_1>A_0$ 逐项成立。取左右 Perron 向量 $\ell_i,u_i$，$\ell_i u_i=1$，满足 $\ell_j B_i>\ell_i$（$j\ne i$）。归一化正方向 $x$ 由过去决定。事实上两输入向量的分量比经矩阵作用后成为加权平均，各行权重有至少最小与最大矩阵元之比的共同质量，故最大最小比值之差几何收缩。正矩阵第一步将列送入单纯形内部，以上估计给出指数遗忘。对上一步为 $i$、本步为 $j$，可用
+$f=\log_2(\rho_j/g)+\log_2(\ell_j x/\ell_i x)$。求和除有界端点项即为对数增长。逐项正序给出区间序，第二项仅在旗标切换时严格为正。
+
+令 $h=\log_2(\rho_1/\rho_0)$，$a=\log_2(\rho_1/g)$，$\Lambda=\log_2[(\ell_1u_0)(\ell_0u_1)]$。两纯阶段给出 $\theta=1-a/h$，价格 $1/h$。从纯轨道第一次离开即支付全部必要费用，随后直接保持目标旗标达到。正段可用时长为 $\min(k/a,l/\log_2\rho_1)$，故
+$\kappa=\theta\Lambda\max(a/k,\log_2\rho_1/l)/h$。
+
+八节点同更新 $x_i^+=x_i+(I-A_b)(\bar x-x_i)$，均值保持，正交分歧坐标均满足上述模型。取 $\rho_0=1/4,\rho_1=2,g=2^{-1/2}$，$\ell_0=\mathbf1^\top,\ell_1=(2,1/2,2,1/2,2,1/2)$。令 $L_i=\operatorname{diag}\ell_i$，$B_i=L_i^{-1}(0.95J_*+0.05T_i)L_i$，$T_i$ 为两个置换的 $3:1$ 混合，具体行序见 03。整数证书表明矩阵满秩，两个矩阵的词张成 36 维全矩阵代数。交叉重叠均为 $5/4$，只约束单位重启时 $\kappa=\log_2(5/4)/2$。
+
+每轮先放行 $s$ 步，再保持 $s+\lfloor(j+1)\beta\rfloor-\lfloor j\beta\rfloor$ 步，$\beta=(4/3)\log_2(5/4+3(1/20)^s/4)$，$j$ 从零起。混合后的非均匀余量至多 $(1/20)^s$，两次出口费用由 $1.5\beta$ 覆盖。取整误差、两端残段及范数换算给出充分预算 $1.5s+10$，逐项估计见 03。与同一充分预算的每轮向上取整比较，$s=16$、64 条配对公平请求、每条 1536 步时，平均改动率分别为 0.25276 和 0.25594，配对差的边际 95\% 区间为 $[-0.00608,-0.00028]$。这项差异的双侧检验经 63 项 Holm 校正后不显著。固定强迫对数峰值差的区间包含零。偏置请求下峰值差反向，故不主张平均性能普遍占优。
+
+\section{讨论与结论}
+本文识别了仅凭平均增长无法恢复的有向转换成本。有限历史模型可用环比值计算，严格正可逆实现排除了零元素及奇异性是两阶段近似失效的必要原因。一般矩阵情形的价格构造采用已有的虚队列及向量优化思想\cite{queue,sched24}，不可计算性归约依赖已有死亡性定理\cite{mort}。这些基础工具的优先权归原文献。核心待审贡献是有向路径系数、其多约束闭合证明及任意倍损失实现。
+
+尚未覆盖正价速度只张成低维子空间的全部退化问题，未证明多阶段同值在任意扰动下稳定。对高维机电系统需单独证明序关系与历史遗忘。六维算例是离散一致性层，未经真实硬件验证。下一步应检验固定低维中必要阶段数是否有界，以及非周期临界集上的收敛速度。
+\subsection*{附录、复现与 AI 说明}
+04 给出可独立阅读的数学证明，03 给出实验与证书细节。研究的选题、检索、推导、实验代码、运行、核对与写作由 AI 完成。尚未经人工同行评审，未列作者、单位或基金。结果不能作为已确认优先权或发表资格的证明。
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

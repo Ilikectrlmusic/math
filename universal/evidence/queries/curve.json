@@ -1,0 +1,132 @@
+{
+ "query": "approachability repeated games convergence rates bounded cumulative loss smooth sets",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=approachability+repeated+games+convergence+rates+bounded+cumulative+loss+smooth+sets&rows=25",
+ "records": [
+  {
+   "doi": "10.1016/j.geb.2007.07.011",
+   "title": "Approachability with bounded memory",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.geb.2017.12.007",
+   "title": "Approachability of convex sets in generalized quitting games",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.geb.2008.03.008",
+   "title": "Approachability in repeated games: Computational aspects and a Stackelberg variant",
+   "year": 2009
+  },
+  {
+   "doi": "10.7551/mitpress/4702.003.0011",
+   "title": "Complexity Considerations in Repeated Games",
+   "year": 1998
+  },
+  {
+   "doi": "10.1287/moor.2021.0160",
+   "title": "Weak Approachability of Convex Sets in Absorbing Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/cbo9781139343275.013",
+   "title": "Reminder about Analytic Sets",
+   "year": 2015
+  },
+  {
+   "doi": "10.1142/s0219198916500171",
+   "title": "Repeated Bidding Games with Incomplete Information and Bounded Values: On the Exponential Speed of Convergence",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/bfb0077707",
+   "title": "Some characterizations of the topology of uniform convergence on order-bounded sets",
+   "year": 1976
+  },
+  {
+   "doi": "10.70675/015079daz1e0cz4bc4z992bz867781be7c90",
+   "title": "Approachability and constant payoff in stochastic games",
+   "year": null
+  },
+  {
+   "doi": "10.1006/game.1999.0725",
+   "title": "Repeated Games with Bounded Entropy",
+   "year": 2000
+  },
+  {
+   "doi": "10.1137/090749098",
+   "title": "Repeated Games and Qualitative Differential Games: Approachability and Comparison of Strategies",
+   "year": 2009
+  },
+  {
+   "doi": "10.2139/ssrn.2832722",
+   "title": "On Repeated Zero-Sum Games with Incomplete Information and Asymptotically Bounded Values",
+   "year": 2016
+  },
+  {
+   "doi": "10.2139/ssrn.4638664",
+   "title": "Convergence Rates in Resource Allocation Games",
+   "year": 2023
+  },
+  {
+   "doi": "10.1006/game.1994.1058",
+   "title": "Finitely Many Players with Bounded Recall in Infinitely Repeated Games",
+   "year": 1994
+  },
+  {
+   "doi": "10.1016/j.geb.2019.03.003",
+   "title": "Limits of correlation in repeated games with bounded memory",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/b978-0-12-370182-4.50010-6",
+   "title": "Bounded Rationality and Strategic Complexity in Repeated Games",
+   "year": 1990
+  },
+  {
+   "doi": "10.2139/ssrn.2723434",
+   "title": "How Fast Do Equilibrium Payoff Sets Converge in Repeated Games?",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/s10957-011-9797-3",
+   "title": "Approachability of Convex Sets in Games with Partial Monitoring",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/tpami.2024.3465535/mm1",
+   "title": "RoBoSS: A Robust, Bounded, Sparse, and Smooth Loss Function for Supervised Learning_supp1-3465535.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s13235-017-0217-7",
+   "title": "On Repeated Zero-Sum Games with Incomplete Information and Asymptotically Bounded Values",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.fss.2014.06.005",
+   "title": "The bounded convergence in measure theorem for nonlinear integral functionals",
+   "year": 2015
+  },
+  {
+   "doi": "10.1257/rct.5481-1.4000000000000001",
+   "title": "Infinitely Repeated Games with Changing Discount Rates: An Experimental Study.",
+   "year": 2020
+  },
+  {
+   "doi": "10.1257/rct.5481-1.1",
+   "title": "Infinitely Repeated Games with Changing Discount Rates: An Experimental Study.",
+   "year": 2020
+  },
+  {
+   "doi": "10.1257/rct.5481-1.2000000000000002",
+   "title": "Infinitely Repeated Games with Changing Discount Rates: An Experimental Study.",
+   "year": 2020
+  },
+  {
+   "doi": "10.1257/rct.5481",
+   "title": "Infinitely Repeated Games with Changing Discount Rates: An Experimental Study.",
+   "year": 2020
+  }
+ ]
+}

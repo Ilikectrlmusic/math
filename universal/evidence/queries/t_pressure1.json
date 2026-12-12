@@ -1,0 +1,57 @@
+{
+ "query": "The speed of convergence of the pressure at zero temperature",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+speed+of+convergence+of+the+pressure+at+zero+temperature&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/s11005-024-01785-0",
+   "title": "Norm convergence of confined fermionic systems at zero temperature",
+   "year": 2024
+  },
+  {
+   "doi": "10.1086/147194",
+   "title": "Energy and Pressure of a Zero-Temperature Plasma.",
+   "year": 1961
+  },
+  {
+   "doi": "10.1109/transducers.2011.5969152",
+   "title": "Zero temperature coefficient gas-sealed pressure sensor using mechanical temperature compensation",
+   "year": 2011
+  },
+  {
+   "doi": "10.1063/5.0287723",
+   "title": "Sound speed of the degenerate electron gas at zero temperature",
+   "year": 2025
+  },
+  {
+   "doi": "10.1137/140994848",
+   "title": "Nonlinear Diffusion Problems with Free Boundaries: Convergence, Transition Speed, and Zero Number Arguments",
+   "year": 2015
+  },
+  {
+   "doi": "10.1088/0951-7715/18/6/023",
+   "title": "A dynamical proof for the convergence of Gibbs measures at temperature zero",
+   "year": 2005
+  },
+  {
+   "doi": "10.3934/dcds.2021078",
+   "title": "Quadratic response and speed of convergence of invariant measures in the zero-noise limit",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.fuel.2024.131672",
+   "title": "Laminar flame speed regime at elevated temperature and pressure",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/cbo9780511494826.013",
+   "title": "Convergence through pressure",
+   "year": 2007
+  },
+  {
+   "doi": "10.1103/physreva.40.2611",
+   "title": "Convergence time in infinite-range neural networks with parallel dynamics at zero temperature",
+   "year": 1989
+  }
+ ]
+}

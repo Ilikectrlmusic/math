@@ -1,0 +1,132 @@
+{
+ "query": "regular repair languages sequential transducers Hamming cost streaming asymptotic cost",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=regular+repair+languages+sequential+transducers+Hamming+cost+streaming+asymptotic+cost&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/acc.2003.1239837",
+   "title": "Optimal control of regular languages with event disabling cost",
+   "year": null
+  },
+  {
+   "doi": "10.1017/9781108756945.004",
+   "title": "Classical Finite-State Automata and Regular Languages",
+   "year": 2019
+  },
+  {
+   "doi": "10.1080/07474946.2026.2723272",
+   "title": "Dynamic programming principle in cost-efficient sequential design: optimal update scheduling under cost constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-642-14162-1_47",
+   "title": "Regular Temporal Cost Functions",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-3-642-02930-1_12",
+   "title": "The Theory of Stabilisation Monoids and Regular Cost Functions",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-981-10-6523-1_4",
+   "title": "Cost Measurement for Internet Video Streaming",
+   "year": 2017
+  },
+  {
+   "doi": "10.5204/thesis.eprints.209917",
+   "title": "Cost effective functional response experiments via sequential design",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.7106878",
+   "title": "Repair the Claimants: De-linking Compensation from the Cost Base to Break Healthcare's Cost Ratchet",
+   "year": 2026
+  },
+  {
+   "doi": "10.35543/osf.io/e94u3",
+   "title": "A Free Software, Low Cost Video Conferencing and Streaming Solution",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/b978-044450423-4/50017-6",
+   "title": "Minimum Cost Sequential Analysis",
+   "year": 2001
+  },
+  {
+   "doi": "10.1080/07474948808836157",
+   "title": "A cost-based sequential test",
+   "year": 1988
+  },
+  {
+   "doi": "10.1016/0026-2714(87)90020-5",
+   "title": "On computing the repair cost of a maintained reliability system with known repair cost function and probability of repair",
+   "year": 1987
+  },
+  {
+   "doi": "10.1007/978-3-642-31585-5_8",
+   "title": "Streaming Tree Transducers",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.jvs.2017.06.004",
+   "title": "The Consequences of Real Life Practice of Early Abdominal Aortic Aneurysm Repair: A Cost-Benefit Analysis",
+   "year": 2017
+  },
+  {
+   "doi": "10.14418/wes01.2.117",
+   "title": "Extracting Cost Recurrences From Sequential and Parallel Functional Programs",
+   "year": null
+  },
+  {
+   "doi": "10.1108/sr.1998.08718caf.006",
+   "title": "Low cost modular digital/analogue output linear position transducers",
+   "year": 1998
+  },
+  {
+   "doi": "10.20868/upm.thesis.47165",
+   "title": "Architectures for Streaming in P2P and Cloud Scenarios with SDN-managed QoS Cost Functions",
+   "year": null
+  },
+  {
+   "doi": "10.1080/08823871.1995.10462291",
+   "title": "A Note on an Asymptotic Learning Curve",
+   "year": 1995
+  },
+  {
+   "doi": "10.1016/j.patcog.2004.03.025",
+   "title": "Inference of finite-state transducers from regular languages",
+   "year": 2005
+  },
+  {
+   "doi": "10.1145/2837614.2837647",
+   "title": "Kleenex: compiling nondeterministic transducers to deterministic streaming transducers",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-3-642-22012-8_1",
+   "title": "Nondeterministic Streaming String Transducers",
+   "year": 2011
+  },
+  {
+   "doi": "10.3103/s1066369x10060034",
+   "title": "Finite transducers and nondeterministic state complexity of regular languages",
+   "year": 2010
+  },
+  {
+   "doi": "10.2139/ssrn.7335899",
+   "title": "Retention Economics: A Cost-Benefit Analysis of Subscriber Retention in Digital Music Streaming",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.7663643",
+   "title": "A One-Backreference Boundary for Prioritized Backtracking Cost in Regular Expressions",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.7730700",
+   "title": "The Cost of Responding: Interaction Effort in Live Streaming",
+   "year": 2026
+  }
+ ]
+}

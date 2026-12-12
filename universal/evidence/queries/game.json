@@ -1,0 +1,132 @@
+{
+ "query": "matrix multiplication games entropy games minimax spectral radius positive matrices",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=matrix+multiplication+games+entropy+games+minimax+spectral+radius+positive+matrices&rows=25",
+ "records": [
+  {
+   "doi": "10.21136/am.1970.103266",
+   "title": "Generalization of the minimax method for calculation of the spectral radius of a matrix",
+   "year": 1970
+  },
+  {
+   "doi": "10.31224/6864",
+   "title": "Positive-Diagonal Bi-Matrix Games: Five Cases",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-1-84882-981-7_12",
+   "title": "Matrix Games Based on Graphs",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/b978-1-4831-9795-1.50016-4",
+   "title": "VECTOR SPACES AND MATRICES",
+   "year": 1959
+  },
+  {
+   "doi": "10.1007/978-1-4471-4321-5_4",
+   "title": "Matrices",
+   "year": 2012
+  },
+  {
+   "doi": "10.1017/cbo9780511529979.002",
+   "title": "Perron-Frobenius theory and matrix games",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-3-642-46955-8_100",
+   "title": "Convexity-Concavity: Matrices and Matrix Games",
+   "year": 1994
+  },
+  {
+   "doi": "10.1080/03081087.2016.1273877",
+   "title": "Minimax theorem for the spectral radius of the product of non-negative matrices",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.geb.2012.10.003",
+   "title": "Minimax play by teams",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/b978-0-08-023033-7.50011-7",
+   "title": "Minimax Theorem",
+   "year": 1980
+  },
+  {
+   "doi": "10.1515/9781400858538.173",
+   "title": "11. Playing Games in Theory",
+   "year": 1986
+  },
+  {
+   "doi": "10.1007/s13235-025-00666-y",
+   "title": "Minimax Equilibria of Discrete-Time Hybrid Markov Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-1-4471-6569-9_13",
+   "title": "Matrix Games Based on Graphs",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-1-4615-8768-2_18",
+   "title": "On the Minimax Principle and Zero-Sum Stochastic Differential Games",
+   "year": 1976
+  },
+  {
+   "doi": "10.1016/0899-8256(92)90019-o",
+   "title": "Mixed strategies in strictly competitive games: A further test of the minimax hypothesis",
+   "year": 1992
+  },
+  {
+   "doi": "10.1016/j.geb.2015.12.010",
+   "title": "An ordinal minimax theorem",
+   "year": 2016
+  },
+  {
+   "doi": "10.3390/g16060060",
+   "title": "Minimax Under Pressure: The Case of Tennis",
+   "year": 2025
+  },
+  {
+   "doi": "10.21136/cmj.1962.100539",
+   "title": "Norms and the spectral radius of matrices",
+   "year": 1962
+  },
+  {
+   "doi": "10.7551/mitpress/9674.003.0022",
+   "title": "Matrix Games and Their Logics",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.geb.2010.05.010",
+   "title": "Implementation in minimax regret equilibrium",
+   "year": 2011
+  },
+  {
+   "doi": "10.3390/g9030040",
+   "title": "Buying Optimal Payoffs in Bi-Matrix Games",
+   "year": 2018
+  },
+  {
+   "doi": "10.15352/bjma/1240336278",
+   "title": "Inner spectral radius of positive operator matrices",
+   "year": 2008
+  },
+  {
+   "doi": "10.31224/5005",
+   "title": "Pure-Strategy Equilibrium for Bi-matrix Games and Coordination Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/b978-1-4831-9795-1.50006-1",
+   "title": "THE NATURE OF OPTIMAL STRATEGIES FOR MATRIX GAMES",
+   "year": 1959
+  },
+  {
+   "doi": "10.1006/game.2000.0793",
+   "title": "Minimax Regret and Efficient Bargaining under Uncertainty",
+   "year": 2001
+  }
+ ]
+}

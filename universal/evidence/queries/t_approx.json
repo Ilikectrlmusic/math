@@ -1,0 +1,57 @@
+{
+ "query": "The lyapunov exponent and joint spectral radius of pairs of matrices are hard when not impossible to compute and to approximate",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+lyapunov+exponent+and+joint+spectral+radius+of+pairs+of+matrices+are+hard+when+not+impossible+to+compute+and+to+approximate&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/bf01219774",
+   "title": "The Lyapunov exponent and joint spectral radius of pairs of matrices are hard?when not impossible?to compute and to approximate",
+   "year": 1997
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582510",
+   "title": "Lyapunov exponent and joint spectral radius: some known and new results",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.1996.573624",
+   "title": "The spectral radius of a pair of matrices is hard to compute",
+   "year": null
+  },
+  {
+   "doi": "10.1137/110855272",
+   "title": "Joint Spectral Radius and Path-Complete Graph Lyapunov Functions",
+   "year": 2014
+  },
+  {
+   "doi": "10.3934/mcrf.2020011",
+   "title": "A convergent hierarchy of non-linear eigenproblems to compute the joint spectral radius of nonnegative matrices",
+   "year": 2020
+  },
+  {
+   "doi": "10.4064/sm-114-1-29-38",
+   "title": "On the joint spectral radius of commuting matrices",
+   "year": 1995
+  },
+  {
+   "doi": "10.1016/j.laa.2022.08.029",
+   "title": "On the joint spectral radius of nonnegative matrices",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/s10444-009-9130-y",
+   "title": "On the joint spectral radius of matrices of order 2 with equal spectral radius",
+   "year": 2009
+  },
+  {
+   "doi": "10.1117/12.717793",
+   "title": "A practical method to compute the largest Lyapunov exponent",
+   "year": 2006
+  },
+  {
+   "doi": "10.1007/s10955-022-02910-w",
+   "title": "Lyapunov Spectrum Properties and Continuity of the Lower Joint Spectral Radius",
+   "year": 2022
+  }
+ ]
+}

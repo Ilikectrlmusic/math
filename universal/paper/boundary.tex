@@ -1,0 +1,10 @@
+For the ring one may take $C=mQ$ because at most $m$ initial tolls depend on the incoming history after comparing the flags with a common past. For the vector example the first $z$ and first two tolls cost at most five per coordinate, so $C=5/7$ suffices in $B$ units.
+
+\emph{Strict separation at finite budget.} Start with history $10$, use one unit restart capacity and
+\[
+ f_t=-2+(5-b_{t-2})b_t .
+\]
+A bit increase adds at least four and removes at most one at a later step, giving order with end allowance one. At $B=2$ a one requires a one two steps earlier, so only odd steps can change, and the first omitted odd change kills that option forever. The best lag trace alternates, editing half the time. Request repeats on live odd steps and changes at all other steps. Every response pays one except possibly at the single abandonment. Thus $c(2)=1$. At $B=3$ allow all odd steps and force even repeats. A resumed change costs three after the reservoir has drained, and consecutive odd changes cost two each separated by decreases of two. The cap holds and $c(3)=1/2$ by the lag bound $f_t\ge4b_t-2$. Backward induction at horizon 1024 gives causal and lag edit counts $(1023,512)$ and $(512,512)$ respectively. The bounded shift can be necessary.
+
+
+Solving a second flag problem with the allowances subtracted gives rigorous online enclosures. For the ring at $B=4096$, $c(B)$ lies between $24365/48726$ and $24221/48438$. For the two rates at $B=80$, the interval is $[355/708,176/351]$. The upper endpoints come with periodic free/repeat words in the archive.

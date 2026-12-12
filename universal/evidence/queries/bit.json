@@ -1,0 +1,132 @@
+{
+ "query": "channel coding zero error feedback capacity constrained errors liar games online repair",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=channel+coding+zero+error+feedback+capacity+constrained+errors+liar+games+online+repair&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/isit.2007.4557493",
+   "title": "Capacity and Zero-Error Capacity of the Chemical Channel with Feedback",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/isit.2008.4595078",
+   "title": "Zero-error capacity for finite state channels with feedback and channel state information",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/isit.2000.866327",
+   "title": "The binary multiplying channel without feedback: new rate pairs in the zero-error capacity region",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2016.7541503",
+   "title": "The zero-error capacity of the Gelfand-Pinsker channel with a feedback link",
+   "year": 2016
+  },
+  {
+   "doi": "10.70675/d5e5ea5fz6571z42fcz8b84z8dafb00d1bc9",
+   "title": "Zero-error network information theory : graphs, coding for computing and source-channel duality",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2019.8849578",
+   "title": "Variable-length Coding Error Exponents for the AWGN Channel with Noisy Feedback at Zero-Rate",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/9780470544242.ch15",
+   "title": "The Zero Error Capacity of a Noisy Channel",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/18.335946",
+   "title": "Bounds on the zero-error capacity of the input-constrained bit-shift channel",
+   "year": 1994
+  },
+  {
+   "doi": "10.1109/spcom55316.2022.9840852",
+   "title": "A Feedback Capacity-Achieving Coding Scheme for the (d, ∞)-RLL Input-Constrained Binary Erasure Channel",
+   "year": 2022
+  },
+  {
+   "doi": "10.21236/ada235543",
+   "title": "Coding Capacity and Error Exponent of the Poisson Channel with Time Varying Parameters.",
+   "year": 1989
+  },
+  {
+   "doi": "10.1109/tit.1973.1055036",
+   "title": "On the zero-error capacity of a noisy channel with feedback (Corresp.)",
+   "year": 1973
+  },
+  {
+   "doi": "10.1109/isit.2010.5513304",
+   "title": "On zero-error source coding with feedback",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/isit.1993.748467",
+   "title": "A Bound on the Zero-Error List Coding Capacity",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9780470740415.ch1",
+   "title": "Information, Channel Capacity and Channel Modelling",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/18.841182",
+   "title": "New rate pairs in the zero-error capacity region of the binary multiplying channel without feedback",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/isit.2017.8006801",
+   "title": "Multiplexing zero-error and rare-error communications over a noisy channel with feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/isit.1994.395080",
+   "title": "On error exponents, coding and feedback for decoding delay constrained communication systems",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781118693803.ch6",
+   "title": "Source–Channel Coding with Feedback",
+   "year": 2022
+  },
+  {
+   "doi": "10.1017/cbo9780511921889.014",
+   "title": "The compound channel revisited: zero-error information theory and extremal combinatorics",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/netcod.2009.5191394",
+   "title": "Broadcast erasure channel with feedback - Capacity and algorithms",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/itw54588.2022.9965868",
+   "title": "On the Zero-Error Capacity of the Chemical Residual Channel",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/9781118693803.ch5",
+   "title": "Unequal Error Protection Source–Channel Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1201/9780203490310-24",
+   "title": "Constrained Coding and Error-Control Coding",
+   "year": 2004
+  },
+  {
+   "doi": "10.3389/fnhum.2016.00472",
+   "title": "Online Visual Feedback during Error-Free Channel Trials Leads to Active Unlearning of Movement Dynamics: Evidence for Adaptation to Trajectory Prediction Errors",
+   "year": 2016
+  },
+  {
+   "doi": "10.1090/dimacs/014/27",
+   "title": "A bound on the zero-error list coding capacity",
+   "year": 1993
+  }
+ ]
+}

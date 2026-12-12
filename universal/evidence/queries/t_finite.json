@@ -1,0 +1,57 @@
+{
+ "query": "The complexity of multi mean-payoff and multi-energy games",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+complexity+of+multi+mean-payoff+and+multi-energy+games&rows=10",
+ "records": [
+  {
+   "doi": "10.1016/j.ic.2015.03.001",
+   "title": "The complexity of multi-mean-payoff and multi-energy games",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/bfb0030814",
+   "title": "The complexity of mean payoff games",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/978-3-662-43951-7_11",
+   "title": "The Complexity of Ergodic Mean-payoff Games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1145/3121408",
+   "title": "The Complexity of Mean-Payoff Pushdown Games",
+   "year": 2017
+  },
+  {
+   "doi": "10.1145/2562059.2562116",
+   "title": "Energy and mean-payoff timed games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/0304-3975(95)00188-3",
+   "title": "The complexity of mean payoff games on graphs",
+   "year": 1996
+  },
+  {
+   "doi": "10.1109/lics.2005.26",
+   "title": "Mean-Payoff Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lics.2012.30",
+   "title": "Mean-Payoff Pushdown Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-642-15205-4_22",
+   "title": "Energy and Mean-Payoff Games with Imperfect Information",
+   "year": 2010
+  },
+  {
+   "doi": "10.3233/978-1-61499-627-9-179",
+   "title": "A Tutorial on Mean-payoff and Energy Games",
+   "year": 2016
+  }
+ ]
+}

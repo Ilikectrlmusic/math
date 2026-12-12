@@ -1,0 +1,57 @@
+{
+ "query": "Zero temperature limits of Gibbs measures for locally constant potentials",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Zero+temperature+limits+of+Gibbs+measures+for+locally+constant+potentials&rows=10",
+ "records": [
+  {
+   "doi": "10.1090/tran/7659",
+   "title": "A topological classification of locally constant potentials via zero-temperature measures",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/s10955-014-0943-9",
+   "title": "Zero Temperature Limits of Gibbs States for Almost-Additive Potentials",
+   "year": 2014
+  },
+  {
+   "doi": "10.1017/s014338571000026x",
+   "title": "Zero-temperature limit of one-dimensional Gibbs states via renormalization: the case of locally constant potentials",
+   "year": 2010
+  },
+  {
+   "doi": "10.1088/0951-7715/16/2/303",
+   "title": "Gibbs measures at temperature zero",
+   "year": 2002
+  },
+  {
+   "doi": "10.1017/jpr.2024.11",
+   "title": "R-positivity and existence of zero-temperature limits of Gibbs measures on nearest neighbors matrices – CORRIGENDUM",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s10955-011-0195-x",
+   "title": "Zero Temperature Limits of Gibbs Equilibrium States for Countable Markov Shifts",
+   "year": 2011
+  },
+  {
+   "doi": "10.1017/jpr.2023.59",
+   "title": "<i>R</i>\n                    -positivity and the existence of zero-temperature limits of Gibbs measures on nearest-neighbor matrices",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s10955-018-2010-4",
+   "title": "Constant-Length Random Substitutions and Gibbs Measures",
+   "year": 2018
+  },
+  {
+   "doi": "10.1088/0951-7715/18/6/023",
+   "title": "A dynamical proof for the convergence of Gibbs measures at temperature zero",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/s10955-023-03106-6",
+   "title": "Zero Temperature Limits for Quotients of Potentials in Countable Markov Shifts",
+   "year": 2023
+  }
+ ]
+}

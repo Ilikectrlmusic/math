@@ -1,0 +1,57 @@
+{
+ "query": "Winning through redundancy zero-error channel capacity",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Winning+through+redundancy+zero-error+channel+capacity&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/978-3-540-27824-5_15",
+   "title": "Zero-Error Capacity of a Quantum Channel",
+   "year": 2004
+  },
+  {
+   "doi": "10.1109/9780470544242.ch15",
+   "title": "The Zero Error Capacity of a Noisy Channel",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tit.1956.1056798",
+   "title": "The zero error capacity of a noisy channel",
+   "year": 1956
+  },
+  {
+   "doi": "10.1109/tit.2023.3318670",
+   "title": "Zero-Error Capacity of the Chemical Residual Channel",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/isit.2007.4557493",
+   "title": "Capacity and Zero-Error Capacity of the Chemical Channel with Feedback",
+   "year": 2007
+  },
+  {
+   "doi": "10.1504/ijes.2020.110646",
+   "title": "Zero-error channel capacity of quantum 5-symbol obfuscation model",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/itw54588.2022.9965868",
+   "title": "On the Zero-Error Capacity of the Chemical Residual Channel",
+   "year": 2022
+  },
+  {
+   "doi": "10.14209/sbrt.2024.1571034730",
+   "title": "Zero-Error Capacity and Invariant Subspace of a Quantum Channel",
+   "year": 2024
+  },
+  {
+   "doi": "10.1142/s0219749905000682",
+   "title": "QUANTUM ZERO-ERROR CAPACITY",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2_6",
+   "title": "Zero-Error Secrecy Capacity",
+   "year": 2016
+  }
+ ]
+}

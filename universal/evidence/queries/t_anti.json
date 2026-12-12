@@ -1,0 +1,57 @@
+{
+ "query": "Antinorms on cones duality and applications",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Antinorms+on+cones+duality+and+applications&rows=10",
+ "records": [
+  {
+   "doi": "10.1080/03081087.2021.1988885",
+   "title": "Antinorms on cones: duality and applications",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/0024-3795(91)90177-x",
+   "title": "On c-norms and c-antinorms on cones",
+   "year": 1991
+  },
+  {
+   "doi": "10.1090/gsm/084",
+   "title": "Cones and Duality",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/978-94-011-1138-6_14",
+   "title": "Duality of H-Cones",
+   "year": 1994
+  },
+  {
+   "doi": "10.1007/s40840-016-0375-6",
+   "title": "Duality and Its Applications to Optimality Conditions with Nonsolid Cones",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.jmaa.2007.03.052",
+   "title": "Duality on locally convex cones",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/s0377-2217(01)00258-2",
+   "title": "Multiobjective symmetric duality involving cones",
+   "year": 2002
+  },
+  {
+   "doi": "10.1016/j.camwa.2009.03.117",
+   "title": "Multiobjective mixed symmetric duality involving cones",
+   "year": 2010
+  },
+  {
+   "doi": "10.4310/jsg.241101003624",
+   "title": "Multiplicative structures on cones and duality",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/03081087808817234",
+   "title": "Faces and duality in convex cones",
+   "year": 1978
+  }
+ ]
+}

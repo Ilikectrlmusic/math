@@ -1,0 +1,87 @@
+\subsection{Scalar degeneracy}
+For one rate, the price on $f$ is positive, since maximizing the flag alone forces all ones. Any optimizing mixture has mean $f$ zero. If no critical ergodic measure has zero velocity $Pf$, both signs occur, giving the interior condition since $P(f-d)=Pf-d$. If one has zero velocity, a single stationary phase gives $\kappa=0$. We justify that this prediction is attainable.
+
+Follow a generic zero-residual path of that phase. Fix $\eta>0$ small and $L$ large. Cut whenever the absolute sum of $f$ since the preceding cut reaches $\eta B$ or the length reaches $\lfloor LB\rfloor$. For a long prefix of length $n$ with $m$ pieces, and fixed integer $h$, summing over offsets of disjoint $h$-blocks in each piece yields
+\[
+ \sum_{\text{pieces}} |S_{\rm piece} f|
+ \le h^{-1}\sum_{i=0}^{n-1}|S_{i,i+h} f| +2h\norm f_\infty m.
+\]
+There are at most $n/\lfloor LB\rfloor+1$ pieces not reaching threshold. Divide by $n$, take a generic limit for each $h$, then $B\to\infty$, then $h\to\infty$. The integral of $|S_h f|/h$ tends to zero by bounded convergence. Thus $\limsup_B\limsup_n Bm/n\le 1/L$.
+
+Choose $n$ sufficiently large that $|\bar f|\le B^{-2}$ and the cut rate approximates this bound. Center each piece sum by its length times $\bar f$, changing it by $o(1)$. Order these centered numbers, of total zero, each time taking a remaining term opposite to the current partial sum. Every endpoint then lies within $\eta B+O(1)$ of zero. Within pieces another $\eta B+O(1)$ suffices. Insert a fixed number of zeros after each piece to pay for distortion and the centering error, since zeros have strictly negative mean. In the periodic past every complete padded piece has actual increment at most its centered value. On a cyclic interval the two partial pieces add at most $4\eta B+O(1)$ beyond the complete-piece bound $2\eta B+O(1)$. Choose $6\eta$ below all finite caps. The normalized bound gives both constraints by convolution, regardless of period. The flag deficit before padding is $O(B^{-2}+1/n)$ by \eqref{res}. Padding costs $O(m/n)$, with constant independent of $L$. Letting $L$ increase completes Theorem~\ref{th:main}.
+
+\section{From measures to cycles}\label{sec:finite}
+For a single restart test $a_1=k<\infty$ and no gain test, put $v_P=Pf$. In the absence of a neutral phase,
+\begin{equation}
+ \kappa=\inf_{\text{alternating cycles}}
+       \frac{\sum D(P_i,P_{i+1})}{k\sum |v_{P_i}|^{-1}}.\label{ratio}
+\end{equation}
+Indeed, group a tour into maximal runs of one sign. Each has total displacement at most $k$ in magnitude by balance and the cyclic constraint. Retain its slowest visited phase for time $k/|v_P|$. The duration increases weakly, cost decreases weakly by the triangle inequality, and the new excursions alternate between the two endpoints. This gives \eqref{ratio} in both directions.
+
+The coefficient is positive precisely when velocities are bounded away from zero and the infimum of $D(P,Q)+D(Q,P)$ over opposite signs is positive (and no neutral phase exists). Necessity follows by testing pairs. For sufficiency cover the compact past set by $m$ sets of directed diameter below half this separation. In any $2m+2$ consecutive vertices two same-sign representatives share a set. The intervening path and the cheap return must pay for a round trip to an opposite vertex by the triangle inequality. This gives a positive average per edge by periodic repetition.
+
+\begin{theorem}[Finite memory]\label{th:finite}
+Suppose $f$ depends on a fixed number of bits and $k=1$ in \eqref{ratio}. Then
+\[
+ c(B)=1-\theta+\kappa/B+O(B^{-2}).
+\]
+For rational data the coefficient is computable by finite graph operations.
+\end{theorem}
+\pf On the finite history graph take $u$ from the finite maximum path problem (remove nonpositive reward cycles). Compute $\theta$ and a supporting price by a circulation linear program. Critical components are the strongly connected components of the zero-residual edges that contain cycles. A component with cycle means straddling zero admits a neutral ergodic process: strictly positive stationary edge flows with means on either side can be interpolated, yielding an irreducible stationary Markov chain. An exact zero cycle also suffices. More strongly, in the straddling case use two closed walks of opposite total at a common base, obtained by long repetitions and fixed connections. Choose each successive walk to oppose the cumulative sum. This bounds all excursions by a constant at zero residual and gives the exact origin value for sufficiently large budgets. For a zero cycle simply repeat it.
+
+Otherwise each component has one sign and its smallest absolute cycle mean $s_i>0$ is attained on a simple cycle. All points in the component communicate at zero cost. The directed costs are shortest residual paths on the full graph (the target past can be copied along zero edges). Thus \eqref{ratio} reduces to simple alternating cycles of components, by decomposition of closed walks. In particular one cycle attains it.
+
+For the lower estimate take a length-$n$ lag word of action $R$ and total reflection $W$ of $f$. The number of positive-residual edges is $O(R)$ since the alphabet graph is finite. Between them zero paths visit each component at most once before leaving, and spend a bounded number of steps outside components. Split at all these breaks. This gives $O(R+1)$ critical segments and $O(R+1)$ exceptional steps. Within each segment signed displacement in its component sign is at least $s_i$ times length minus a constant, by removing cycles. Group successive segments of the same sign, allowing exceptional steps between them. Their aggregate signed displacement per group is at most $B+O(1)$ plus the reflection inside the group and bounded error per exceptional step. This follows from $0\le Q\le B+O(1)$. Keep the slowest representative in each group. Summing yields
+\[
+ n\le B\sum_{\rm groups}1/s_i+C(R+W+1).
+\]
+The chosen visits in order cost at most $R$ internally. Close them with bounded extra cost, adding an opposite vertex if the first and last signs coincide. Equation~\eqref{ratio} bounds the sum by $(R+C)/\kappa$. On the other hand $n\theta-S_n b=R+\alpha_1 W+O(B+1)$ by reflection and \eqref{res}. Sending $n$ to infinity gives a deficit at least $\kappa/(B+C')$.
+
+For the upper estimate fix shortest bridges and the selected simple cycles. Each tour uses integer repetitions of each cycle to approximate displacement $\pm(B-C_*)$ with bounded error. Choose the repetition count at the last vertex to oppose the running endpoint error, including all bridge displacements, by rounding to a nearest integer. The cumulative endpoint stays within one last-cycle displacement of zero. All counts are positive for sufficiently large $B$. Because excursions inside one simple cycle and the bridges are bounded, a fixed $C_*$ makes all interval, order and model bounds fit. Action equals the directed sum per turn and lengths are $B\sum_i1/s_i+O(1)$. The accumulated $f$ stays bounded. Equation~\eqref{res} gives the claimed upper estimate. The rounded schedule can use a real accumulator, or a periodic rational approximation biased toward contraction. \ep
+
+\subsection{No dimension-free two-phase approximation}\label{sec:ring}
+For any $k\ge1$ take $k$ distinct primitive cyclic binary words of density $1/3$ beginning and ending with zero, e.g., $0^j1^j0^j$, $1\le j\le k$. Interleave each with its complement to form a ring of $2k$ phases. Let a pure edge be an $(m+1)$-block on one periodic path. Give pure edges toll $P=0$. From each phase splice its infinite left word at the marked cut directly to the next right word. Give the first of the $m$ crossing edges toll one and the remaining $m-1$ toll zero. All other edges have toll $Q=2k-1$.
+
+These paths have disjoint internal vertices for large $m$. Choose $h$ so that $h$ pure bits identify the word and rotation, and $m\ge3h$. Each mixed vertex has a side of length at least $h$, with a mismatch at its extension across the cut. It cannot be pure. For equal mixed vertices with cuts at $p\le q$, if $p\ge h$ the left phase is fixed and the mismatch forces $p=q$. The right argument works for $m-q\ge h$. Otherwise the middle identifies the right orbit of the first with the left orbit of the second, forcing an impossible pure block. This proves disjointness. Smaller orders can be checked directly.
+
+Use
+\begin{equation}
+ f=H(b-1/2)+P,\quad H\ge(m+1)Q.\label{ring}
+\end{equation}
+One bit increase changes at most $m+1$ tolls, proving order. Here $\theta=1/2$ by mixing opposite pure phases and $\alpha=1/H$, $r=P/H$. The only critical phases are pure. Distances times $H$ are forward ring distances, since any other edge costs at least the longest such distance. Velocities are $\pm H/6$. With unit restart capacity every edge between opposite signs costs at least $1/H$, attained all around the ring. Thus
+\begin{equation}
+ \kappa=1/6,\qquad \kappa_{\rm best\ pair}=k/6.\label{gap}
+\end{equation}
+This concerns the restriction of \eqref{ratio} to two visited phases. A two-state feedback device is a different restriction.
+
+\begin{theorem}[Positive invertible realization]\label{th:real}
+For any $k$ and tolerance $0<\tau<1$, strictly positive invertible flag matrices exist for which the two quantities in \eqref{gap} lie within relative error $\tau$ of their displayed values.
+\end{theorem}
+\pf Take $H>(m+1)Q$ and full length-$m$ history states, $d_*=2^m$. Let $D_b$ map each basis vector to its updated history, $J$ be the uniform column-stochastic matrix, and put
+\begin{align*}
+ L_b&=(1-e)D_b+e(I+J)/2,\\
+ A_b&=g\,2^{H(b-1/2)}L_b\operatorname{diag}(2^{P+\lambda}).
+\end{align*}
+Here $0<e<1$ and each diagonal uses the corresponding outgoing edges. The adjustment $\lambda_i$ applies to all pure edges of phase $i$ only. On the zero-sum space $D_b^m=0$ and $J=0$, while the quotient eigenvalue of $L_b$ is one. Thus $A_b$ is positive and invertible.
+
+We give quantitative details to control near-degenerate orbits. For $|\lambda_i|\le1$, the ratio of extreme weights is at most $L=2^{Q+2}$. Define
+\[
+ C=(L/(1-e))^m,\quad \delta=meC,\quad
+ q=2\delta(1+C),\quad E=4L\delta.
+\]
+After removing flag scalars, consider any $m$-step product normalized by its output mass on the probability simplex. Its all-$D$ part lies on the one correct history ray and has mass at least $a=(1-e)^m 2^{-m}$. The remaining part has column masses at most $me(2^{Q+1})^m=a\delta$. The normalized map differs from the correct basis vector by the remaining part minus its mass times that vector, divided by total mass. Its $\ell_1$ error is at most $2\delta$ and Lipschitz constant at most $q$, by the quotient inequality and total column bound $aC$. Choose $e$ small with $q<1/2$ and $E<1$.
+
+The normalized infinite-past direction is therefore continuous in the adjustments and exponentially insensitive to old bits. The additive log of the next column mass on this direction, after removing the scalar, is denoted $p'$. Its difference from $P+\lambda$ is at most $E$ since log mass is $2L$-Lipschitz. The actual log matrix norm has bounded total error by summing the differences for each initial column. Two histories agreeing in the last $m$ bits have discrepancy in the sum of $p'$ over any identical future at most $U=2mE/(1-q)$ by grouping future steps in $m$-blocks.
+
+On pure orbit $i$, write the mean of $p'$ as $\lambda_i+\epsilon_i(\lambda)$, where $|\epsilon_i|\le E$. Brouwer on $[-E,E]^{2k}$ applied to $-\epsilon$ gives a simultaneous zero. Fix these parameters. The potential $f'=H(b-1/2)+p'$ is ordered: increasing one bit costs at most $(m+1)(Q+4E)+U$ in adverse changes of $p'$. Take $e$ small enough that this is less than $H$.
+
+On any periodic path with total toll $S>0$ there are at most $mS$ nonpure edges. Indeed a zero-toll crossing segment follows a paid departure or a default edge, and reaches a pure vertex within $m$ edges unless interrupted. There are at most $S$ maximal pure runs. Each such run contributes at most $U+2E p_{\max}$ in absolute deviation, by comparison with its tuned orbit of period at most $p_{\max}$. Nonpure edges each contribute at most $2E$. Hence
+\begin{equation}
+ \left|\sum(p'-P)\right|\le \Delta S,\quad
+ \Delta=2E(m+p_{\max})+U.\label{dist}
+\end{equation}
+For pure periods the error is zero. Choose $\Delta<\tau$. The same mean inequalities hold for every invariant measure by periodically closing long samples with bounded end distortion and integrating. Thus the critical phases, their velocities and prices persist.
+
+To compare \emph{cycle} costs, take a fixed list of distinct consecutive phases. Approximate each new directed cost by a bridge between chosen representatives. Insert long pure waits of integral periods to restore each representative, then close periodically. The extra residual tends to zero as bridge accuracy increases, by shadowing zero-residual waits. The old toll on this cycle is at least the sum of the old shortest tolls since sufficiently accurate endpoints identify the length-$m$ states. Conversely take old shortest paths, insert arbitrarily long pure waits at visited vertices and close. Lemma~\ref{lem:d} bounds the new directed sum by this periodic action in the limit, using visits in the middle of the waits. On periodic paths the new action is exactly $\sum p'/H$. Applying \eqref{dist} in both directions proves the claimed relative comparison for each list, hence for the two infima. \ep
+
+The construction calibrates the phase means. It does not establish that many tied optimizing phases persist under arbitrary perturbations. Its dimension grows with the requested number of phases.

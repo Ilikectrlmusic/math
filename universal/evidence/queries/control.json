@@ -1,0 +1,132 @@
+{
+ "query": "switched systems stabilization joint spectral radius switching cost constrained switching",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=switched+systems+stabilization+joint+spectral+radius+switching+cost+constrained+switching&rows=25",
+ "records": [
+  {
+   "doi": "10.5772/7040",
+   "title": "Stabilization of saturated switching systems",
+   "year": 2009
+  },
+  {
+   "doi": "10.23919/ecc.2013.6669115",
+   "title": "Stability of switching systems and generalized joint spectral radius",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.sysconle.2016.06.012",
+   "title": "Stability analysis for planar discrete-time linear switching systems via bounding joint spectral radius",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/ascc.2017.8287565",
+   "title": "Stabilization of switched linear systems under arbitrary switching via switched observers",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.laa.2011.07.029",
+   "title": "A Gel’fand-type spectral radius formula and stability of linear constrained switching systems",
+   "year": 2012
+  },
+  {
+   "doi": "10.3934/dcdsb.2018277",
+   "title": "Minimax joint spectral radius and stabilizability of discrete-time linear switching control systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.laa.2013.06.028",
+   "title": "Generalized joint spectral radius and stability of switching systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.nahs.2020.100976",
+   "title": "Stability and stabilization of impulsive switched system with inappropriate impulsive switching signals under asynchronous switching",
+   "year": 2021
+  },
+  {
+   "doi": "10.1002/9781118862612.ch5",
+   "title": "Stability and Stabilization of Switched State‐Delayed Hybrid Systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/isic.2011.6045422",
+   "title": "Observer-driven switching stabilization of switched linear systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.automatica.2013.04.010",
+   "title": "Observer-driven switching stabilization of switched linear systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/icosc.2015.7153304",
+   "title": "Optimal control stabilization for switched systems under arbitrary switching",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/s11768-014-4093-z",
+   "title": "Design of two-layer switching rule for stabilization of switched linear systems with mismatched switching",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/acc45564.2020.9147899",
+   "title": "ISS Interval Observers for Nonlinear Switched Systems under Constrained Switching",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.nahs.2020.100872",
+   "title": "Stabilization for continuous-time switched linear systems: A mixed switching scheme",
+   "year": 2020
+  },
+  {
+   "doi": "10.23919/ecc54610.2021.9655134",
+   "title": "A randomized algorithm for the stabilization of switched nonlinear systems under restricted switching",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/control.2018.8516855",
+   "title": "Stabilization of Continuous-Time Switched Linear Systems Under Arbitrary Switching Via Reduced-Order Switched Observers",
+   "year": 2018
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9901784",
+   "title": "Event-trigger-based stabilization of switched linear systems with asynchronously switching",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ecc.2007.7068421",
+   "title": "Stabilization of nonlinear switched systems by state-dependant switching: A polytopic approach",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/978-3-031-23428-6_4",
+   "title": "Dynamic Optimization of Switched Systems with Free Switching Sequences",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/iccas47443.2019.8971718",
+   "title": "Stabilization of positive switched linear systems under state-dependent switching",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.sysconle.2016.09.005",
+   "title": "Stability and stabilization of switched stochastic systems under asynchronous switching",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-0-85729-256-8_3",
+   "title": "Constrained Switching",
+   "year": 2011
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483089",
+   "title": "Stochastic Stability of Impulsive Switched Systems with Constrained Switching and Impulses",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.5405368",
+   "title": "Stabilization of Switched Systems Under Asynchronous Switching Base on Admissible Chain-Dependent Average Dwell Time",
+   "year": 2025
+  }
+ ]
+}

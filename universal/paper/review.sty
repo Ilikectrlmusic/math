@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{review}[2026/12/12 Research review manuscript]
+\RequirePackage[a4paper,top=19mm,bottom=19mm,left=18mm,right=18mm,headheight=14pt,headsep=5mm,footskip=9mm]{geometry}
+\RequirePackage{fontspec}
+\setmainfont{Noto Serif CJK SC}[ItalicFont={Noto Serif CJK SC},ItalicFeatures={FakeSlant=.15}]
+\setsansfont{Noto Sans CJK SC}[ItalicFont={Noto Sans CJK SC},ItalicFeatures={FakeSlant=.15}]
+\setmonofont{DejaVu Sans Mono}[Scale=.80]
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 0.6pt minus 0.10pt
+\RequirePackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,longtable}
+\RequirePackage{titlesec,enumitem,fancyhdr,caption,xcolor,xurl,cite}
+\definecolor{ink}{HTML}{142F3A}
+\definecolor{bluegreen}{HTML}{136270}
+\definecolor{rulegray}{HTML}{C3CECF}
+\RequirePackage[unicode,colorlinks=true,linkcolor=bluegreen,urlcolor=bluegreen,citecolor=bluegreen]{hyperref}
+\hypersetup{pdfauthor={},pdfsubject={独立研究审阅材料，2026年12月12日}}
+\graphicspath{{../figures/}}
+\setlength{\columnsep}{6.5mm}
+\setlength{\parindent}{1.6em}
+\setlength{\parskip}{2.3pt plus .5pt minus .4pt}
+\setlength{\emergencystretch}{1.7em}
+\setlist[itemize,enumerate]{leftmargin=1.7em,nosep,topsep=2pt}
+\titleformat{\section}{\large\sffamily\bfseries\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{ink}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{1.1ex plus .5ex}{.4ex}
+\titlespacing*{\subsection}{0pt}{.85ex}{.2ex}
+\captionsetup{font=small,labelfont=bf,labelsep=quad,skip=4pt}
+\renewcommand{\figurename}{图}\renewcommand{\tablename}{表}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}\renewcommand{\proofname}{证明}
+\newtheorem{theorem}{定理}\newtheorem{lemma}{引理}\newtheorem{corollary}{推论}
+\newcommand{\R}{\mathbb R}\DeclareMathOperator{\tr}{tr}
+\newcommand{\sg}{\mathcal G}\newcommand{\sa}{\mathcal A}
+\newcommand{\docname}{科研审阅材料}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}切换系统的干预率与转换代价}
+\fancyhead[R]{\small\sffamily\color{ink}\docname}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}研究初稿\enspace ·\enspace 2026 年 12 月 12 日}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\newcommand{\reporttitle}[3]{\noindent{\small\sffamily\bfseries\color{bluegreen}#1}\par\vspace{2mm}
+{\noindent\fontsize{21}{28}\selectfont\sffamily\bfseries\color{ink}#2\par}
+\vspace{1mm}{\noindent\small #3\par}\vspace{3mm}\hrule height .6pt\vspace{3mm}}
+\newcommand{\fullfig}[3]{\begin{figure}[htbp]\centering\includegraphics[width=#2\linewidth]{#1.pdf}\caption{#3}\end{figure}}
+\newcommand{\sheetfig}[3]{\begin{center}\includegraphics[width=#2\linewidth]{#1.pdf}\captionof{figure}{#3}\end{center}}
+\raggedbottom

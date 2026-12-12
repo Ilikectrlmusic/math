@@ -1,0 +1,65 @@
+\section{Outside the ordered class}\label{sec:arbitrary}
+\subsection{Why flag order matters}
+Let the scalar normalized log be $-1$ on $00$, $1$ on $11$ and $L>1$ on either change of flag. The best invariant flag density is $1/2$: $f\ge 2b-1$ and mixing the constants attains it. But the adversary can request the flag opposite the preceding flag, using the previous output as reference. Every time the flag stays the same an edit is necessary. Every change of flag costs $L$ in growth and every stay saves at most one. Thus the edit rate is at least $L/(L+1)$. Optimizing a single flag trace can be arbitrarily misleading relative to the putative $1/2$ threshold.
+
+\input{exactgame}
+\subsection{A price formula without flag structure}
+Return to direct switching, with output matrix $M_{y_t}$ of arbitrary finite dimension. Allow a compact family of static matrix tuples with a common $g<1$. Write
+\[
+ X(w)=\log\left(\sup_M\norm{M_w}/g^{|w|}\right)
+\]
+where the log applies to the entire ratio. This is subadditive. Assume a word $w_0$ with $X(w_0)\le-\sigma|w_0|$, $\sigma>0$. For a length-$n$ causal decision tree with edit count $E$ and output word $y$, let
+\[
+ H_n(\lambda)=\frac1n\min_{\text{trees}}\max_{x_1^n}
+       [E+\lambda X(y)],\quad H(\lambda)=\inf_n H_n(\lambda).
+\]
+Take $0\cdot(-\infty)=0$. These finite problems can be computed by backwards recursion given exact terminal payoffs. With continuations $V_y$, $\max_x\min_y\{{\bf1}_{x\ne y}+V_y\}=\min(\max_y V_y,1+\min_y V_y)$ by testing an $x$ of largest continuation value. Thus each decision either accepts freely or forces a symbol, pricing the latter at one in the worst case.
+
+\begin{theorem}[Release of the caps]\label{th:dual}
+For arbitrary such tuples, with both criteria \eqref{restart}--\eqref{gain} at unit log scale,
+\[
+ c_\infty=\lim_{B\to\infty}c(B)
+   =\sup_{\lambda\ge0}H(\lambda).
+\]
+Finite-state controllers suffice in the limiting infimum. If $X$ is finite and $X(uv)\ge X(u)+X(v)-D$ for a fixed $D$, the excess is $O(B^{-1/2})$ with constructive constants.
+\end{theorem}
+\pf Concatenation gives subadditivity of $nH_n$ and hence convergence to its infimum. Testing any feasible policy on its prefixes proves the lower bound. Write $h_*=\sup H\ge0$. A forced contraction bounds $H(\lambda)\le1-\sigma\lambda$. On $[0,2/\sigma]$ one common block length $n$, a multiple of $|w_0|$, gives $H_n<h_*+\epsilon$ everywhere. Indeed each price has such a neighborhood by upper semicontinuity of finite tree payoffs, and a finite subcover has a common multiple. At zero use the pass-through tree and $X/n\le L$, with $L\ge1$.
+
+Clip terminal $X/n$ from below at $-C$, $C\ge\max(1,\sigma,L/\epsilon)$. For $\lambda\ge\epsilon/L$ clipped leaves have score at most zero if changed by clipping. At lower prices pass through. Consequently the same upper bound holds with clipped payoffs. Round clipped values upward on a fixed grid of spacing $\zeta<\min(1,\sigma/2)$. Maintain a queue $Q^+=\max(0,Q+z)$ of these realized rounded values starting at zero. At price $Q/V\le2/\sigma$ choose a tree achieving the clipped bound. Above that price force repeated $w_0$. Its rounded score is nonpositive. Thus $Q\le2V/\sigma+L+1$ and, with $C'=\max(C,L)+1$,
+\[
+ E/n+\frac{(Q^+)^2-Q^2}{2V}
+ \le h_*+\epsilon+2\zeta/\sigma+(C')^2/(2V).
+\]
+Summation handles the edit objective. Subadditivity and reflection bound $X$ on every interval by $n(2V/\sigma+3(L+1))$, including partial blocks. Convolution adds $\log(1/(1-g))$ bits for gain. This is a finite queue on a grid with finite block memory. Let $\epsilon,\zeta$ decrease and $V$ increase in this order.
+
+In the last case no clipping is needed since $X/n$ is bounded below by $\min_y X(y)-D$. An adversary maximizing the block score in every successive subtree gives $H_n\le H+\lambda D/n$ by the reverse inequality on concatenations. Choose $n$ a multiple of the reset length of order $\sqrt B$, $V$ of that order with product small enough for the displayed interval bound, and $\zeta=O(1/\sqrt B)$. This proves the rate. \ep
+
+\subsection{A computability boundary}
+\begin{theorem}\label{th:hard}
+Even for two rational orthogonally conjugate matrices each of spectral radius $1/4$, no product zero, $g=1/2$, there is no algorithm approximating $c_\infty$ with absolute error $<1/3$. There is no total computable integer budget prescription guaranteeing $c(B)-c_\infty<1/6$ on all such inputs, even if its guarantee is only required for the zero-value instances.
+\end{theorem}
+\pf Use the undecidability of mortality for finite sets of integer $3\times3$ matrices \cite{mort}. Include $N_0=I$ with the given $N_1,\ldots,N_{r-1}$. Write $E_j$ for injection into block $j$ and take $X E_j=E_{j+1\bmod r}$, $Y E_j=E_0N_j$. Form
+\[
+ F_0=\begin{pmatrix}X/4&2Y\\0&0\end{pmatrix},
+ \quad F_1=J F_0 J,
+ \quad M_i=F_i\oplus[1/4],
+\]
+where $J$ exchanges the two block rows. The scalar rules out mortality of the output pair and the diagonal blocks give the asserted radii. After the first output an occupied block sees $X/4$ on repeats and $2Y$ on changes. A zero original product $N_{j_m}\cdots N_{j_1}$ yields
+$Y X^{j_m}Y\cdots X^{j_1}Y=0$.
+Force one initialization symbol followed by the corresponding flags, then pass forever. The major block stays zero from the origin, so $c_\infty=0$.
+
+Conversely if no product of length up to $n$ vanishes, any $n$-step path with $S$ changes has norm at least $2^{-2n+3S}$ in Euclidean norm. Start in the block for the preceding output. The unscaled block product contains a nonzero integer column, since following any initial injection gives a product of at most $n$ of the original matrices or identities. In a nonmortal instance the origin test gives $\limsup S/n\le1/3$. The binary lag request therefore forces cost at least $2/3$. This proves the approximation gap.
+
+If a proposed integer $B\ge1$ works on zero-value instances, test mortality of the original set through length $2B$. In the absence of a zero that short, partition the lag path into windows of length $2B$. Either the restart bound or just the gain impulse bound forces $2^{-4B+3S}\le2^B$, hence $S/(2B)\le5/6$. Thus $c(B)\ge1/6$. A mortal instance could not have passed the budget guarantee, a contradiction. This finite test would decide mortality. The argument assumes totality, including on nonmortal inputs. \ep
+The dimension in this reduction grows with the input set size. The uncomputability result does not apply to the positive realization in Theorem~\ref{th:real} by any argument here.
+
+\section{Discussion}
+The excursion formula identifies a cost that is invisible to a stationary mixture. Directed ordering, time available to move between caps, and the ability to correct endpoint error all enter. The finite-memory result controls the next error order. The positive realization shows why optimizing only two critical regimes is insufficient even with strict positivity and invertibility. The general price formula is qualitative when a product lower bound is absent.
+
+Open questions include a replacement for the interior condition when active velocities span a proper affine subspace, rates for nonperiodic critical supports, and a dimension-dependent bound on the complexity of nearly optimal tours. The projection from plant physics to flag order must be verified for each application. No conclusion on a specific manipulator, stochastic attack model, or data-driven controller follows automatically.
+
+\subsection*{Reproducibility and disclosure}
+This is an independent AI-generated research draft without assigned authorship, affiliation or funding. AI performed the literature search, formulation, proofs, coding, runs, checks and writing. The accompanying archive contains scripts, integer witnesses, raw trajectories, version information, source-level reading records, counterexamples and a review checklist. The two proof routes and numerical verifiers have not been externally audited or peer reviewed. Priority remains open. No submission is implied.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

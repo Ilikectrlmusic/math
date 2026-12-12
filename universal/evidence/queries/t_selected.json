@@ -1,0 +1,57 @@
+{
+ "query": "Selection of ground states in the zero-temperature limit for a class of potentials",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Selection+of+ground+states+in+the+zero-temperature+limit+for+a+class+of+potentials&rows=10",
+ "records": [
+  {
+   "doi": "10.1137/110826333",
+   "title": "Selection of Ground States in the Zero Temperature Limit for a One-Parameter Family of Potentials",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/s00220-010-0997-8",
+   "title": "On the Zero-Temperature Limit of Gibbs States",
+   "year": 2010
+  },
+  {
+   "doi": "10.1017/s014338571000026x",
+   "title": "Zero-temperature limit of one-dimensional Gibbs states via renormalization: the case of locally constant potentials",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s10955-014-0943-9",
+   "title": "Zero Temperature Limits of Gibbs States for Almost-Additive Potentials",
+   "year": 2014
+  },
+  {
+   "doi": "10.4324/9780203722930-12",
+   "title": "United States: Ground Zero",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/s0375-9601(97)00213-2",
+   "title": "Zero-energy states for a class of quasi-exactly solvable rational potentials",
+   "year": 1997
+  },
+  {
+   "doi": "10.1142/s0217984918503293",
+   "title": "Zero energy states for a class of two-dimensional potentials in graphene",
+   "year": 2018
+  },
+  {
+   "doi": "10.3934/cpaa.2020298",
+   "title": "Ground states for a class of quasilinear Schrödinger equations with vanishing potentials",
+   "year": 2021
+  },
+  {
+   "doi": "10.1090/tran/7291",
+   "title": "Equilibrium states and zero temperature limit on topologically transitive countable Markov shifts",
+   "year": 2018
+  },
+  {
+   "doi": "10.1088/1126-6708/2009/11/015",
+   "title": "Zero temperature limit of holographic superconductors",
+   "year": 2009
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "query": "A general approach to the asymptotic behavior of a class of non-expansive operators",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=A+general+approach+to+the+asymptotic+behavior+of+a+class+of+non-expansive+operators&rows=10",
+ "records": [
+  {
+   "doi": "10.1070/rm1982v037n01abeh003211",
+   "title": "On a class of $ \\mathfrak{J}$-non-expansive operators",
+   "year": 1982
+  },
+  {
+   "doi": "10.1007/bf01149794",
+   "title": "Spectral asymptotic behavior of a class of integral operators",
+   "year": 1974
+  },
+  {
+   "doi": "10.1016/j.camwa.2010.09.043",
+   "title": "A quantitative asymptotic formula for a general class of discrete operators",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/bf01077148",
+   "title": "Asymptotic behavior of eigenvalues of non-self-adjoint operators",
+   "year": 1977
+  },
+  {
+   "doi": "10.1002/mma.70185",
+   "title": "Asymptotic Properties for a General Class of Szász–Mirakjan–Durrmeyer Operators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-981-13-2616-5_11",
+   "title": "General Approach to Constructing Non-Asymptotic Bounds",
+   "year": 2020
+  },
+  {
+   "doi": "10.7153/jmi-05-34",
+   "title": "Asymptotic behavior of Hardy operators",
+   "year": 2011
+  },
+  {
+   "doi": "10.1239/aap/1143936149",
+   "title": "Asymptotic behavior of a general class of mixture failure rates",
+   "year": 2006
+  },
+  {
+   "doi": "10.1023/a:1022492731958",
+   "title": "Exact asymptotic behavior of singular values of a class of integral operators",
+   "year": 1999
+  },
+  {
+   "doi": "10.1007/s10107-015-0964-4",
+   "title": "Convergence rates with inexact non-expansive operators",
+   "year": 2015
+  }
+ ]
+}

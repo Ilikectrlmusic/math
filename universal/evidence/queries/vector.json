@@ -1,0 +1,132 @@
+{
+ "query": "approachability vector payoffs repeated stochastic games convergence rates finite state",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=approachability+vector+payoffs+repeated+stochastic+games+convergence+rates+finite+state&rows=25",
+ "records": [
+  {
+   "doi": "10.1137/1.9781611974287.ch11",
+   "title": "Chapter 11: Games with Vector Payoffs: Approachability and Attainability",
+   "year": 2016
+  },
+  {
+   "doi": "10.1017/cbo9780511794216.015",
+   "title": "Repeated games with vector payoffs",
+   "year": 2013
+  },
+  {
+   "doi": "10.1017/9781108636049.016",
+   "title": "Repeated games with vector payoffs",
+   "year": 2020
+  },
+  {
+   "doi": "10.70675/015079daz1e0cz4bc4z992bz867781be7c90",
+   "title": "Approachability and constant payoff in stochastic games",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.geb.2005.06.005",
+   "title": "Approachable sets of vector payoffs in stochastic games",
+   "year": 2006
+  },
+  {
+   "doi": "10.1007/s13235-016-0198-y",
+   "title": "Approachability in Stackelberg Stochastic Games with Vector Costs",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-94-010-0189-2_24",
+   "title": "Stochastic Games with Borel Payoffs",
+   "year": 2003
+  },
+  {
+   "doi": "10.2139/ssrn.1427602",
+   "title": "Unattainable Payoffs for Repeated Games of Private Monitoring",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/0-387-27622-x_7",
+   "title": "Cooperative Stochastic Differential Games with Nontransferable Payoffs",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.4491762",
+   "title": "Payoffs, Beliefs and Cooperation in Infinitely Repeated Games",
+   "year": 2023
+  },
+  {
+   "doi": "10.1287/moor.2014.0693",
+   "title": "Attainability in Repeated Games with Vector Payoffs",
+   "year": 2015
+  },
+  {
+   "doi": "10.2139/ssrn.4994196",
+   "title": "Payoffs, Beliefs, and Cooperation in Infinitely Repeated Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/s0165-4896(96)00826-8",
+   "title": "On the distribution of pure strategy equilibria in finite games with vector payoffs",
+   "year": 1997
+  },
+  {
+   "doi": "10.1016/j.geb.2016.07.004",
+   "title": "Identification of payoffs in repeated games",
+   "year": 2016
+  },
+  {
+   "doi": "10.2139/ssrn.398",
+   "title": "Cooperative Games with Stochastic Payoffs: Deterministic Equivalents",
+   "year": 1997
+  },
+  {
+   "doi": "10.1016/j.geb.2008.03.008",
+   "title": "Approachability in repeated games: Computational aspects and a Stackelberg variant",
+   "year": 2009
+  },
+  {
+   "doi": "10.3934/jdg.2024006",
+   "title": "Evolutionary game with stochastic payoffs in a finite island model",
+   "year": 2024
+  },
+  {
+   "doi": "10.3982/te2270",
+   "title": "Bounding equilibrium payoffs in repeated games with private monitoring",
+   "year": 2017
+  },
+  {
+   "doi": "10.1257/rct.12816",
+   "title": "Payoffs, Beliefs, and Cooperation in Infinitely Repeated Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/cbo9781139343275.010",
+   "title": "Stochastic Games",
+   "year": 2015
+  },
+  {
+   "doi": "10.3982/ecta8565",
+   "title": "Repeated Games Where the Payoffs and Monitoring Structure Are Unknown",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/j.spa.2018.12.002",
+   "title": "Convergence, fluctuations and large deviations for finite state mean field games via the Master Equation",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/s00182-018-0634-x",
+   "title": "Equilibrium payoffs in repeated two-player zero-sum games of finite automata",
+   "year": 2018
+  },
+  {
+   "doi": "10.1093/acprof:oso/9780195300796.003.0008",
+   "title": "Bounding Equilibrium Perfect Public Equilibrium Payoffs",
+   "year": 2006
+  },
+  {
+   "doi": "10.1257/rct.12816-1.1",
+   "title": "Payoffs, Beliefs, and Cooperation in Infinitely Repeated Games",
+   "year": 2024
+  }
+ ]
+}

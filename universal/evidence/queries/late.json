@@ -1,0 +1,132 @@
+{
+ "query": "control scheduling weakly hard stabilization switched systems transient gain",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=control+scheduling+weakly+hard+stabilization+switched+systems+transient+gain&rows=25&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "records": [
+  {
+   "doi": "10.22541/au.171817887.70229205/v1",
+   "title": "On gain scheduling trajectory stabilization for nonlinear systems: theoretical insights and experimental results",
+   "year": 2024
+  },
+  {
+   "doi": "10.22541/au.171817887.70229205/v2",
+   "title": "On gain scheduling trajectory stabilization for nonlinear systems: theoretical insights and experimental results",
+   "year": 2024
+  },
+  {
+   "doi": "10.21203/rs.3.rs-7661582/v1",
+   "title": "PID Stabilization of Nonlinear Systems: Integrating Stabilizing Sets, Lyapunov Analysis, and Gain Scheduling",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ejcon.2023.100864",
+   "title": "Decentralized fixed-time uniform ISS stabilization of infinite networks of switched nonlinear systems with arbitrary switchings by small gain approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.6741393",
+   "title": "EDF-VD-based energy-efficient scheduling of mixed-criticality systems with weakly-hard constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tac.2023.3307951",
+   "title": "Finite-Time Stabilization of Uncertain Markovian Jump Systems: An Adaptive Gain-Scheduling Control Method",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.nahs.2026.101676",
+   "title": "Switched-gain observer and stabilization of positive complex networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/oca.3069",
+   "title": "Robust exponential stabilization and <i>L</i><sub>2</sub>‐gain analysis for saturated switched nonlinear systems subject to actuator failure under asynchronous switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.sysconle.2023.105712",
+   "title": "Optimization of transient performance for continuous-time switched linear autonomous systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1145/3748329",
+   "title": "<i>\n                      P\n                      <sup>2</sup>\n                      SDS\n                    </i>\n                    : A Polynomial-Time Pattern-Guided Stable Dynamic Scheduling for Weakly Hard Control Task Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/rnc.7784",
+   "title": "On Gain Scheduling Trajectory Stabilization for Nonlinear Systems: Theoretical Insights and Experimental Results",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3409206",
+   "title": "Stabilization of a Limit Cycle for Discrete-Time Switched Nonlinear Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.sysconle.2024.105755",
+   "title": "Feedback rectifiable pairs and stabilization of switched linear systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3572072",
+   "title": "Switched-Gain Observers for Linear Systems by Using Max/Min Lyapunov Functions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lcsys.2023.3263432",
+   "title": "Practical Stabilization of Switched Affine Systems: Model and Data-Driven Conditions",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.ejcon.2024.101056",
+   "title": "On ℓ2-performance of weakly-hard real-time control systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ejcon.2023.100925",
+   "title": "Lateral string stabilization of connected vehicles with time-varying longitude velocity based on gain-scheduling approach",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.sysconle.2026.106456",
+   "title": "Stabilization of linear switched systems with long constant input delay via average or averaging predictor feedbacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/lcsys.2026.3704098",
+   "title": "Fixed-Time Stabilization of Discrete-Time Switched Linear Systems With Preview Information",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.4612702",
+   "title": "Guaranteed Cost Extended Dissipative Stabilization of Switched It2 Fuzzy Systems Via Intermittent Control and its Applications",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3391659",
+   "title": "Feedback Stabilization of Discrete-Time Switched Systems Under Büchi-Constrained Signals",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/21642583.2024.2313321",
+   "title": "Generalized decentralized control for robust stabilization and $L_2$ gain of nonlinear interconnected systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11178663",
+   "title": "Fixed-Time Stabilization of Switched Nonlinear Systems With Asymmetric Output Constraints*",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lcsys.2022.3227182",
+   "title": "Data-Driven Gain Scheduling Control of Linear Parameter-Varying Systems Using Quadratic Matrix Inequalities",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10591143",
+   "title": "Gain-Scheduling Control Synthesis with Inescapability Conditions for Nonlinear Systems Under Input Saturation",
+   "year": 2024
+  }
+ ]
+}

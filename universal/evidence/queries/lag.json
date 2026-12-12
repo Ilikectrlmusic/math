@@ -1,0 +1,132 @@
+{
+ "query": "regret with switching costs optimal tradeoff worst-case adversary full information",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=regret+with+switching+costs+optimal+tradeoff+worst-case+adversary+full+information&rows=25",
+ "records": [
+  {
+   "doi": "10.2139/ssrn.2607881",
+   "title": "Worst-Case Approach to Strategic Optimal Portfolio Selection Under Transaction Costs and Trading Limits",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/isit45174.2021.9517925",
+   "title": "Online Caching with Optimal Switching Regret",
+   "year": 2021
+  },
+  {
+   "doi": "10.52202/085713-4877",
+   "title": "Near-Optimal Regret-Queue Length Tradeoff in Online Learning for Two-Sided Markets",
+   "year": 2025
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483023",
+   "title": "Regret-Optimal Controller for the Full-Information Problem",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/bfb0043627",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.1997.613004",
+   "title": "The optimal linear worst-case information rate",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ifacol.2021.06.167",
+   "title": "A case of optimal switching with signed switching costs",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.1683270",
+   "title": "Switching Costs and Information Technology - The Case of IT Outsourcing",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/j.ins.2022.07.097",
+   "title": "Best-worst Tradeoff method",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/focs57990.2023.00069",
+   "title": "Near Optimal Memory-Regret Tradeoff for Online Learning",
+   "year": 2023
+  },
+  {
+   "doi": "10.52202/079017-2488",
+   "title": "Online Convex Optimisation: The Optimal Switching Regret for all Segmentations Simultaneously",
+   "year": 2024
+  },
+  {
+   "doi": "10.1093/oso/9780197673423.003.0008",
+   "title": "Philosophical Perspective: Regret and Moral Costs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/bfb0043625",
+   "title": "Necessary conditions for optimal disturbance rejection in linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043621",
+   "title": "Optimal Control with a Worst-Case Performance Criterion and Applications",
+   "year": 1990
+  },
+  {
+   "doi": "10.1007/bfb0043624",
+   "title": "Optimal disturbance rejection and performance robustness in linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2007.4557586",
+   "title": "Optimal Watermark Embedding and Detection Strategies Under General Worst Case Attacks",
+   "year": 2007
+  },
+  {
+   "doi": "10.2139/ssrn.1923716",
+   "title": "Optimal Pricing of Services with Switching Costs",
+   "year": 2011
+  },
+  {
+   "doi": "10.1108/03684921311323635",
+   "title": "Worst‐case regret algorithms for selected optimization problems with interval uncertainty",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ic.2013.02.001",
+   "title": "Worst-case optimal exploration of terrains with obstacles",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/bfb0043870",
+   "title": "A worst case analysis for the optimal gradient method",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.2207905",
+   "title": "Worst-Case Portfolio Optimization with Proportional Transaction Costs",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/isit.2018.8437621",
+   "title": "Joint State Sensing and Communication: Optimal Tradeoff for a Memoryless Case",
+   "year": 2018
+  },
+  {
+   "doi": "10.1101/2023.11.20.567826",
+   "title": "Design of Worst-Case-Optimal Spaced Seeds",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/0020-0190(81)90093-4",
+   "title": "Worst-case optimal insertion and deletion methods for decomposable searching problems",
+   "year": 1981
+  },
+  {
+   "doi": "10.1016/0020-0190(90)90132-h",
+   "title": "The necessary and sufficient condition for the worst-case male optimal stable matching",
+   "year": 1990
+  }
+ ]
+}

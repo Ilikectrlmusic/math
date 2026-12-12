@@ -1,0 +1,57 @@
+{
+ "query": "Lower spectral radius for nonnegative matrices",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Lower+spectral+radius+for+nonnegative+matrices&rows=10",
+ "records": [
+  {
+   "doi": "10.1016/0024-3795(92)90072-i",
+   "title": "A sequence of lower bounds for the spectral radius of nonnegative matrices",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/macise49704.2020.00016",
+   "title": "Bounds on the Spectral Radius of Nonnegative Matrices",
+   "year": 2020
+  },
+  {
+   "doi": "10.7153/oam-01-32",
+   "title": "Optimization of the spectral radius of nonnegative matrices",
+   "year": 2007
+  },
+  {
+   "doi": "10.1016/j.laa.2022.08.029",
+   "title": "On the joint spectral radius of nonnegative matrices",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/0024-3795(90)90320-c",
+   "title": "The spectral radius of a product of nonnegative matrices",
+   "year": 1990
+  },
+  {
+   "doi": "10.1016/j.laa.2014.02.031",
+   "title": "Sharp bounds for the spectral radius of nonnegative matrices",
+   "year": 2014
+  },
+  {
+   "doi": "10.1080/03081087.2016.1246514",
+   "title": "On sharp bounds for spectral radius of nonnegative matrices",
+   "year": 2016
+  },
+  {
+   "doi": "10.1515/spma-2022-0165",
+   "title": "Bounds for the spectral radius of nonnegative matrices and generalized Fibonacci matrices",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.laa.2008.04.022",
+   "title": "Preservers of spectral radius, numerical radius, or spectral norm of the sum on nonnegative matrices",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/0024-3795(84)90020-x",
+   "title": "On convexity properties of the spectral radius of nonnegative matrices",
+   "year": 1984
+  }
+ ]
+}

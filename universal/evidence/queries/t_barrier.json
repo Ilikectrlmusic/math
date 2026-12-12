@@ -1,0 +1,57 @@
+{
+ "query": "Flatness is a criterion for selection of maximizing measures",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Flatness+is+a+criterion+for+selection+of+maximizing+measures&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/s10955-012-0497-7",
+   "title": "Flatness Is a Criterion for Selection of Maximizing Measures",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/bf01165831",
+   "title": "A criterion for tangential flatness",
+   "year": 1983
+  },
+  {
+   "doi": "10.1353/ajm.2013.0010",
+   "title": "Geometric Auslander criterion for flatness",
+   "year": 2013
+  },
+  {
+   "doi": "10.1090/s0002-9939-2012-11211-0",
+   "title": "An inductive analytic criterion for flatness",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/bf01425418",
+   "title": "A flatness criterion in Grothendieck categories",
+   "year": 1973
+  },
+  {
+   "doi": "10.1090/s0002-9939-02-06422-5",
+   "title": "Natural bound in Kwiecinski’s criterion for flatness",
+   "year": 2002
+  },
+  {
+   "doi": "10.1080/00927870601042159",
+   "title": "A Local Flatness Criterion for Complete Modules",
+   "year": 2006
+  },
+  {
+   "doi": "10.1049/el.2009.1977",
+   "title": "Note on measures for spectral flatness",
+   "year": 2009
+  },
+  {
+   "doi": "10.1090/s0002-9939-2015-12463-x",
+   "title": "A fast flatness testing criterion in characteristic zero",
+   "year": 2015
+  },
+  {
+   "doi": "10.1093/9780197809013.003.0025",
+   "title": "Objective Criterion Measures",
+   "year": 2026
+  }
+ ]
+}

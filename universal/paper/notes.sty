@@ -1,0 +1,17 @@
+\ProvidesPackage{notes}
+\RequirePackage{review}
+\linespread{1.14}\captionsetup{hypcap=false}
+\makeatletter\let\rawinput\@@input\makeatother
+\newcommand{\nn}{\mathcal N}
+\newcommand{\pp}{\mathcal P}
+\newcommand{\mc}{\mathcal C}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\E}{\mathbb E}
+\newcommand{\head}[2]{\noindent{\small\sffamily\bfseries\color{bluegreen}#1}\par\vspace{1mm}\noindent{\LARGE\sffamily\bfseries\color{ink}#2}\par\vspace{1mm}\hrule\vspace{1mm}}
+\newcommand{\tagline}[1]{\par\noindent{\sffamily\bfseries\color{bluegreen}#1}\par}
+\newcommand{\tightfig}[3]{\begin{center}\includegraphics[width=#2\linewidth]{#1.pdf}\captionof{figure}{#3}\end{center}}
+\newcommand{\source}[1]{\noindent{\footnotesize\color{bluegreen}数据与核验\quad #1}\par}
+\newcommand{\engtitle}{Intervention Under Transient Constraints: A Variational Law for Switched Systems}
+\newcommand{\zhtitle}{切换系统在瞬态约束下的最小干预与转换代价}
+\newcommand{\inset}[1]{\par\medskip\noindent\colorbox{bluegreen!7}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small #1}}\par\medskip}
+\AtBeginDocument{\setlength{\abovedisplayskip}{5pt plus 1pt}\setlength{\belowdisplayskip}{5pt plus 1pt}}

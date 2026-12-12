@@ -1,0 +1,57 @@
+{
+ "query": "switching costs optimal control problems fast switching slow switching asymptotic expansion",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=switching+costs+optimal+control+problems+fast+switching+slow+switching+asymptotic+expansion&rows=10",
+ "records": [
+  {
+   "doi": "10.1016/j.ijpe.2014.11.021",
+   "title": "Optimal supplier switching with volume-dependent switching costs",
+   "year": 2015
+  },
+  {
+   "doi": "10.1017/s0334270000008730",
+   "title": "A numerical algorithm for optimal control problems with switching costs",
+   "year": 1992
+  },
+  {
+   "doi": "10.1007/s11766-000-0015-6",
+   "title": "Averaging in optimal switching control problems",
+   "year": 2000
+  },
+  {
+   "doi": "10.1287/moor.2016.0783",
+   "title": "Finite-Horizon Optimal Multiple Switching with Signed Switching Costs",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.ifacol.2021.06.167",
+   "title": "A case of optimal switching with signed switching costs",
+   "year": 2021
+  },
+  {
+   "doi": "10.1037/e504152024-001",
+   "title": "Switching fast, switching slow: searching in memory for creative ideas",
+   "year": 2023
+  },
+  {
+   "doi": "10.1017/apr.2016.30",
+   "title": "Dynamic programming for discrete-time finite-horizon optimal switching problems with negative switching costs",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/0-387-24255-4_21",
+   "title": "Numerical Solutions of Optimal Switching Control Problems",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.1982.4787903",
+   "title": "Optimal Control of Diffusion Processes with Switching Costs",
+   "year": 1982
+  },
+  {
+   "doi": "10.1109/tnnls.2015.2388672",
+   "title": "Feedback Solution to Optimal Switching Problems With Switching Cost",
+   "year": 2016
+  }
+ ]
+}

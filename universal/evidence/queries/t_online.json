@@ -1,0 +1,57 @@
+{
+ "query": "Online control with adversarial disturbances",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Online+control+with+adversarial+disturbances&rows=10",
+ "records": [
+  {
+   "doi": "10.1109/cdc42340.2020.9304458",
+   "title": "Safety-Critical Online Control with Adversarial Disturbances",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cdc51059.2022.9993304",
+   "title": "LQR Control with Sparse Adversarial Disturbances",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/tac.2026.3721383",
+   "title": "On the Limits of Robust Control under Adversarial Disturbances",
+   "year": 2026
+  },
+  {
+   "doi": "10.52843/cassyni.ck59yy",
+   "title": "Set-based Online Adversarial Control of Unknown Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.sysconle.2025.106224",
+   "title": "Data-driven adversarial online control for unknown linear systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.5226608",
+   "title": "Data-Driven Adversarial Online Control For Unknown Linear Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tro.2023.3326318",
+   "title": "EVOLVER: Online Learning and Prediction of Disturbances for Robot Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.52202/079017-1525",
+   "title": "Online Control with Adversarial Disturbance for Continuous-time Linear Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/taes.2026.3653709",
+   "title": "Model-Free Adaptive Attitude Control for Partially Constrained Combined Spacecraft With Adversarial Disturbances",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/iros.2015.7353915",
+   "title": "Online robotic adversarial coverage",
+   "year": 2015
+  }
+ ]
+}

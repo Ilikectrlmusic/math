@@ -1,0 +1,132 @@
+{
+ "query": "upper capacity bounds finite memory energy mean payoff games strategy synthesis",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=upper+capacity+bounds+finite+memory+energy+mean+payoff+games+strategy+synthesis&rows=25",
+ "records": [
+  {
+   "doi": "10.1137/1.9781611973730.69",
+   "title": "The Value 1 Problem Under Finite-memory Strategies for Concurrent Mean-payoff Games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/s00453-016-0123-1",
+   "title": "Improved Pseudo-polynomial Bound for the Value Problem and Optimal Strategy Synthesis in Mean Payoff Games",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.tcs.2017.02.015",
+   "title": "Strategy recovery for stochastic mean payoff games",
+   "year": 2017
+  },
+  {
+   "doi": "10.70675/c6e65c1bz29c0z4f3fzb5eazd09dc8785f00",
+   "title": "Monotonic graphs for parity and mean-payoff games",
+   "year": null
+  },
+  {
+   "doi": "10.14711/thesis-b712122",
+   "title": "Lower and upper bounds on the channel capacity of restricted memory",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s00453-007-0175-3",
+   "title": "Simple Stochastic Games, Parity Games, Mean Payoff Games and Discounted Payoff Games Are All LP-Type Problems",
+   "year": 2007
+  },
+  {
+   "doi": "10.1145/2603088.2603096",
+   "title": "Finite-memory strategy synthesis for robust multidimensional mean-payoff objectives",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.ic.2024.105236",
+   "title": "Universal complexity bounds based on value iteration for stochastic mean payoff games and entropy games",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.2113838",
+   "title": "Nonparametric Sharp Bounds for Payoff Functions in 2x2 Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.70675/2e136eb2z2cbez4a3ezba2cz673d30a3b5ec",
+   "title": "Nonlinear Perron-Frobenius theory and mean-payoff zero-sum stochastic games",
+   "year": null
+  },
+  {
+   "doi": "10.3390/g13010019",
+   "title": "Mean-Payoff Games with ω-Regular Specifications",
+   "year": 2022
+  },
+  {
+   "doi": "10.26226/morressier.604907f51a80aac83ca25d8d",
+   "title": "Solving Mean-Payoff Games via Quasi Dominions",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.dam.2006.04.029",
+   "title": "A combinatorial strongly subexponential strategy improvement algorithm for mean payoff games",
+   "year": 2007
+  },
+  {
+   "doi": "10.2139/ssrn.2042502",
+   "title": "Existence of a Pure Strategy Equilibrium in Finite Symmetric Games Where Payoff Functions are Integrally Concave",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-540-79709-8_6",
+   "title": "Simple Stochastic Games, Mean Payoff Games, Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1038/s41598-025-85589-9",
+   "title": "A synthesis method for zero-sum mean-payoff asynchronous probabilistic games",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.4090456",
+   "title": "Solving Mean-Payoff Games Via Quasi Dominions",
+   "year": 2022
+  },
+  {
+   "doi": "10.46298/lmcs-19(1:16)2023",
+   "title": "Strategy Complexity of Point Payoff, Mean Payoff and Total Payoff Objectives in Countable MDPs",
+   "year": 2023
+  },
+  {
+   "doi": "10.1145/2562059.2562116",
+   "title": "Energy and mean-payoff timed games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tc.1979.1675327",
+   "title": "Aspects of the Upper Bounds of Finite Input-Memory and Finite Output-Memory Sequential Machines",
+   "year": 1979
+  },
+  {
+   "doi": "10.1109/isit.2003.1228305",
+   "title": "Delayed feedback capacity of finite-state machine channels: upper bounds on the feedforward capacity",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/j.dam.2013.12.005",
+   "title": "Existence of a pure strategy equilibrium in finite symmetric games where payoff functions are integrally concave",
+   "year": 2014
+  },
+  {
+   "doi": "10.1002/j.1538-7305.1983.tb03109.x",
+   "title": "Upper and Lower Bounds on Mean Throughput Rate and Mean Delay in Memory-Constrained Queueing Networks",
+   "year": 1983
+  },
+  {
+   "doi": "10.1109/lics.2012.30",
+   "title": "Mean-Payoff Pushdown Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.3233/978-1-61499-627-9-179",
+   "title": "A Tutorial on Mean-payoff and Energy Games",
+   "year": 2016
+  }
+ ]
+}

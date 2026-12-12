@@ -1,0 +1,132 @@
+{
+ "query": "positive matrices joint spectral radius switching games Barabanov norm extremal antinorm",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=positive+matrices+joint+spectral+radius+switching+games+Barabanov+norm+extremal+antinorm&rows=25",
+ "records": [
+  {
+   "doi": "10.21136/cpm.1980.118067",
+   "title": "$\\ell_{\\infty}$-norm of iterates and the spectral radius of matrices",
+   "year": 1980
+  },
+  {
+   "doi": "10.2139/ssrn.4773986",
+   "title": "Extremal Spectral Radius of Degree-Based Weighted Adjacency Matrices of Graphs with Given Order and Size",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.laa.2020.07.037",
+   "title": "An antinorm theory for sets of matrices: Bounds and approximations to the lower spectral radius",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582510",
+   "title": "Lyapunov exponent and joint spectral radius: some known and new results",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.laa.2008.04.022",
+   "title": "Preservers of spectral radius, numerical radius, or spectral norm of the sum on nonnegative matrices",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582512",
+   "title": "Duality results for the joint spectral radius and transient behavior",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.dam.2025.04.060",
+   "title": "Extremal results on the spectral radius of function-weighted adjacency matrices",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/0024-3795(74)90076-7",
+   "title": "On matrices having equal spectral radius and spectral norm",
+   "year": 1974
+  },
+  {
+   "doi": "10.1007/s11425-021-2067-4",
+   "title": "Berry-Esseen bounds and moderate deviations for the norm, entries and spectral radius of products of positive random matrices",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s10444-009-9130-y",
+   "title": "On the joint spectral radius of matrices of order 2 with equal spectral radius",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.laa.2010.08.038",
+   "title": "On the spectral radius and the spectral norm of Hadamard products of nonnegative matrices",
+   "year": 2011
+  },
+  {
+   "doi": "10.4064/sm-114-1-29-38",
+   "title": "On the joint spectral radius of commuting matrices",
+   "year": 1995
+  },
+  {
+   "doi": "10.1631/jzus.2003.0740",
+   "title": "On the<i>p</i>-norm joint spectral radius",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/j.dam.2024.10.025",
+   "title": "Extremal spectral radius of degree-based weighted adjacency matrices of graphs with given order and size",
+   "year": 2025
+  },
+  {
+   "doi": "10.23919/ecc.2013.6669115",
+   "title": "Stability of switching systems and generalized joint spectral radius",
+   "year": 2013
+  },
+  {
+   "doi": "10.33434/cams.1022686",
+   "title": "Gap Between Operator Norm and Spectral Radius for the Square of Antidiagonal Block Operator Matrices",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.jmaa.2008.05.003",
+   "title": "Spectral radius and infinity norm of matrices",
+   "year": 2008
+  },
+  {
+   "doi": "10.13001/1081-3810.3068",
+   "title": "Matrices of minimum norm satisfying certain prescribed band and spectral restrictions -- an extremal characterization of the discrete periodic Laplacian",
+   "year": 2015
+  },
+  {
+   "doi": "10.4310/maa.1998.v5.n1.a2",
+   "title": "The $p$-norm joint spectral radius for even integers",
+   "year": 1998
+  },
+  {
+   "doi": "10.1016/j.laa.2018.01.042",
+   "title": "Barabanov norms, Lipschitz continuity and monotonicity for the max algebraic joint spectral radius",
+   "year": 2018
+  },
+  {
+   "doi": "10.21136/cmj.1962.100539",
+   "title": "Norms and the spectral radius of matrices",
+   "year": 1962
+  },
+  {
+   "doi": "10.1007/s40314-016-0375-z",
+   "title": "On matrices having equal spectral radius and some matrix norm",
+   "year": 2016
+  },
+  {
+   "doi": "10.13001/1081-3810.1207",
+   "title": "Maps preserving spectral radius, numerical radius, spectral norm",
+   "year": 2007
+  },
+  {
+   "doi": "10.21236/ada060866",
+   "title": "An Extremal Problem for Positive Definite Matrices",
+   "year": 1978
+  },
+  {
+   "doi": "10.15352/bjma/1240336278",
+   "title": "Inner spectral radius of positive operator matrices",
+   "year": 2008
+  }
+ ]
+}

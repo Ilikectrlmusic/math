@@ -1,0 +1,12 @@
+test_automata_and_direction (__main__.Checks.test_automata_and_direction) ... ok
+test_lift_and_game (__main__.Checks.test_lift_and_game) ... ok
+test_oracle (__main__.Checks.test_oracle) ... ok
+test_raw (__main__.Checks.test_raw) ... ok
+test_resource (__main__.Checks.test_resource) ... ok
+test_symbolic (__main__.Checks.test_symbolic) ... ok
+test_uncompressed_small_graph (__main__.Checks.test_uncompressed_small_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.400s
+
+OK

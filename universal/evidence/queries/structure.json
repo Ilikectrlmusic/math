@@ -1,0 +1,132 @@
+{
+ "query": "subshifts topological entropy tree winning sets branching independence sets",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=subshifts+topological+entropy+tree+winning+sets+branching+independence+sets&rows=25",
+ "records": [
+  {
+   "doi": "10.1016/j.fss.2022.03.012",
+   "title": "Topological entropy of the extended tree map on the space of fuzzy numbers",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.fss.2015.12.013",
+   "title": "On fuzzy entropy and topological entropy of fuzzy extensions of dynamical systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.fss.2010.10.020",
+   "title": "Topological entropy of fuzzified dynamical systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.fss.2022.04.005",
+   "title": "On two notions of fuzzy topological entropy",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.fss.2013.05.013",
+   "title": "On the topological entropy on the space of fuzzy numbers",
+   "year": 2014
+  },
+  {
+   "doi": "10.1515/taa-2019-0003",
+   "title": "Entropy on noncompact sets",
+   "year": 2019
+  },
+  {
+   "doi": "10.12775/tmna.2024.024",
+   "title": "Rescaled-expansive flows: unstable sets and topological entropy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.fss.2017.01.004",
+   "title": "Dynamics and topological entropy for Zadeh's extension of a compact system",
+   "year": 2017
+  },
+  {
+   "doi": "10.3390/e19020046",
+   "title": "Topological Entropy Dimension and Directional Entropy Dimension for ℤ2-Subshifts",
+   "year": 2017
+  },
+  {
+   "doi": "10.1080/10236191003730522",
+   "title": "On the measure of scrambled sets of tree maps with zero topological entropy",
+   "year": 2010
+  },
+  {
+   "doi": "10.1112/jlms.12252",
+   "title": "Extender sets and measures of maximal entropy for subshifts",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.fss.2005.05.023",
+   "title": "Order-theoretic, topological, categorical redundancies of interval-valued sets, grey sets, vague sets, interval-valued “intuitionistic” sets, “intuitionistic” fuzzy sets and topologies",
+   "year": 2005
+  },
+  {
+   "doi": "10.1016/0165-0114(94)90288-7",
+   "title": "On relationship between modified sets, topological spaces and rough sets",
+   "year": 1994
+  },
+  {
+   "doi": "10.1201/9780203749807-11",
+   "title": "Bounded Sets and Compact Sets in Metrizable Topological Vector Spaces",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/0165-0114(91)90114-6",
+   "title": "Topological representation for fuzzy topological spaces",
+   "year": 1991
+  },
+  {
+   "doi": "10.4153/cmb-1991-082-1",
+   "title": "Independence for Sets of Topological Spheres",
+   "year": 1991
+  },
+  {
+   "doi": "10.1515/taa-2020-0106",
+   "title": "Algebraic entropy of endomorphisms of <i>M</i>-sets",
+   "year": 2021
+  },
+  {
+   "doi": "10.4064/sm152-3-4",
+   "title": "The topological entropy versus level sets for interval maps",
+   "year": 2002
+  },
+  {
+   "doi": "10.1016/0165-0114(87)90161-8",
+   "title": "Discrete sets in fuzzy topological spaces",
+   "year": 1987
+  },
+  {
+   "doi": "10.1090/conm/669/13426",
+   "title": "Recurrent sets, entropy and independence",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/s0165-0114(97)00117-6",
+   "title": "Three topological structures of smooth topological spaces",
+   "year": 1999
+  },
+  {
+   "doi": "10.1016/0165-0114(90)90194-b",
+   "title": "Interval random sets and entropy",
+   "year": 1990
+  },
+  {
+   "doi": "10.1016/j.fss.2016.02.005",
+   "title": "Topological characterizations of generalized fuzzy rough sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.fss.2026.109958",
+   "title": "An arctangent entropy decision tree based on explicit hesitation and its application in thrombus classification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1112/mtk.12142",
+   "title": "Topological properties and algebraic independence of sets of prime‐representing constants",
+   "year": 2022
+  }
+ ]
+}

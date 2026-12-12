@@ -1,0 +1,57 @@
+{
+ "query": "Optimal strategies multiobjective mean payoff games",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Optimal+strategies+multiobjective+mean+payoff+games&rows=10",
+ "records": [
+  {
+   "doi": "10.1142/s0129054112400345",
+   "title": "BLACKWELL OPTIMAL STRATEGIES IN PRIORITY MEAN-PAYOFF GAMES",
+   "year": 2012
+  },
+  {
+   "doi": "10.4204/eptcs.25.5",
+   "title": "Blackwell-Optimal Strategies in Priority Mean-Payoff Games",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/bf01768705",
+   "title": "Positional strategies for mean payoff games",
+   "year": 1979
+  },
+  {
+   "doi": "10.1109/lics.2005.26",
+   "title": "Mean-Payoff Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lics.2012.30",
+   "title": "Mean-Payoff Pushdown Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-319-41591-8_21",
+   "title": "Incentive Stackelberg Mean-Payoff Games",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-3-031-57228-9_3",
+   "title": "Stochastic Window Mean-Payoff Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.46298/lmcs-21(2:19)2025",
+   "title": "Stochastic Window Mean-Payoff Games",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-3-540-79709-8_6",
+   "title": "Simple Stochastic Games, Mean Payoff Games, Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0030814",
+   "title": "The complexity of mean payoff games",
+   "year": 1995
+  }
+ ]
+}

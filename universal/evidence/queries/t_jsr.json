@@ -1,0 +1,57 @@
+{
+ "query": "Minimax joint spectral radius and stabilizability of discrete-time linear switching control systems",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Minimax+joint+spectral+radius+and+stabilizability+of+discrete-time+linear+switching+control+systems&rows=10",
+ "records": [
+  {
+   "doi": "10.3934/dcdsb.2018277",
+   "title": "Minimax joint spectral radius and stabilizability of discrete-time linear switching control systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.sysconle.2016.06.012",
+   "title": "Stability analysis for planar discrete-time linear switching systems via bounding joint spectral radius",
+   "year": 2016
+  },
+  {
+   "doi": "10.1134/s1064226917060110",
+   "title": "Constructive stability and stabilizability of positive linear discrete-time switching systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1080/00207727408920084",
+   "title": "Stabilizability of linear discrete-time dynamical systems with retarded control",
+   "year": 1974
+  },
+  {
+   "doi": "10.1007/978-3-030-50936-1_93",
+   "title": "Stabilizability of Linear Discrete Time-Varying Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/icca.2002.1229557",
+   "title": "Asymtotic stabilizability switching control strategy for linear switching systems",
+   "year": null
+  },
+  {
+   "doi": "10.23919/ecc.1997.7082732",
+   "title": "Minimax control of distributed discrete time systems through spectral factorization",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-3-319-78449-6_2",
+   "title": "Stabilizability and Control Co-Design for Discrete-Time Switched Linear Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tac.2018.2794399",
+   "title": "Stabilizability of Discrete-Time Controlled Switched Linear Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.nahs.2007.11.007",
+   "title": "Stabilizability of linear switching systems",
+   "year": 2008
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "query": "Consensus of Euler-Lagrange Multiagent Systems With Distributed Event-Triggered Communications",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Consensus+of+Euler-Lagrange+Multiagent+Systems+With+Distributed+Event-Triggered+Communications&rows=10",
+ "records": [
+  {
+   "doi": "10.1109/tcyb.2026.3721396",
+   "title": "Consensus of Euler--Lagrange Multiagent Systems With Distributed Event-Triggered Communications",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11431-015-5987-9",
+   "title": "Distributed consensus for multiple Euler-Lagrange systems: An event-triggered approach",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/tcyb.2023.3282703",
+   "title": "Event-Triggered Consensus of Uncertain Euler–Lagrange Multiagent Systems Over Jointly Connected Digraphs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/jiot.2026.3733519",
+   "title": "Dynamic Event-Triggered Distributed Optimization Control for IoT-Enabled Euler–Lagrange Multiagent Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcyb.2021.3122339",
+   "title": "Distributed Dynamic Event-Triggered Control for Euler–Lagrange Multiagent Systems With Parametric Uncertainties",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2023.06.035",
+   "title": "Event-triggered fully distributed asymptotic consensus for leaderless multiple Euler-Lagrange systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tsmc.2019.2944857",
+   "title": "Distributed Optimal Consensus for Euler–Lagrange Systems Based on Event-Triggered Control",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ifacol.2022.05.041",
+   "title": "Distributed Dynamic Event-triggered Consensus Control for Multiple Euler-Lagrange Systems under Digraphs",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-981-96-2224-5_11",
+   "title": "Event-Triggered Consensus of Matrix-Weighted Multiple Euler-Lagrange Systems",
+   "year": 2025
+  }
+ ]
+}

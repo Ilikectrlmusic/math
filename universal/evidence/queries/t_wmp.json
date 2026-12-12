@@ -1,0 +1,57 @@
+{
+ "query": "Looking at mean-payoff and total-payoff through windows",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Looking+at+mean-payoff+and+total-payoff+through+windows&rows=10",
+ "records": [
+  {
+   "doi": "10.4204/eptcs.112.3",
+   "title": "Looking at Mean-Payoff and Total-Payoff through Windows",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ic.2015.03.010",
+   "title": "Looking at mean-payoff and total-payoff through windows",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-3-319-02444-8_10",
+   "title": "Looking at Mean-Payoff and Total-Payoff through Windows",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-319-24953-7_31",
+   "title": "Looking at Mean-Payoff Through Foggy Windows",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/s00236-017-0304-7",
+   "title": "Looking at mean payoff through foggy windows",
+   "year": 2017
+  },
+  {
+   "doi": "10.46298/lmcs-19(1:16)2023",
+   "title": "Strategy Complexity of Point Payoff, Mean Payoff and Total Payoff Objectives in Countable MDPs",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lics.2005.26",
+   "title": "Mean-Payoff Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-642-15375-4_19",
+   "title": "Mean-Payoff Automaton Expressions",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/lics.2012.30",
+   "title": "Mean-Payoff Pushdown Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-319-41591-8_21",
+   "title": "Incentive Stackelberg Mean-Payoff Games",
+   "year": 2016
+  }
+ ]
+}

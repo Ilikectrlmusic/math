@@ -1,0 +1,57 @@
+{
+ "query": "Markov decision processes with switching costs optimality of threshold policies",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Markov+decision+processes+with+switching+costs+optimality+of+threshold+policies&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/978-3-642-48417-9_72",
+   "title": "Average Optimality of Markov Decision Processes with Unbounded Costs",
+   "year": 1992
+  },
+  {
+   "doi": "10.1016/0167-6377(92)90040-a",
+   "title": "On strong average optimality of markov decision processes with unbounded costs",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/wcl.2013.052813.130213",
+   "title": "Markov Decision Processes with Threshold Based Piecewise Linear Optimal Policies",
+   "year": 2013
+  },
+  {
+   "doi": "10.1287/moor.2015.0775",
+   "title": "Optimality of Quasi-Open-Loop Policies for Discounted Semi-Markov Decision Processes",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.1999.832928",
+   "title": "Optimality equations in undiscounted Markov decision processes",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0022-247x(91)90244-t",
+   "title": "Average cost Markov Decision Processes: Optimality conditions",
+   "year": 1991
+  },
+  {
+   "doi": "10.3182/20050703-6-cz-1902.00363",
+   "title": "BIAS OPTIMALITY FOR MULTICHAIN MARKOV DECISION PROCESSES",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/tac.2021.3108121",
+   "title": "Online Reinforcement Learning of Optimal Threshold Policies for Markov Decision Processes",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2016.7799360",
+   "title": "Robust optimal policies for Markov decision processes with safety-threshold constraints",
+   "year": 2016
+  },
+  {
+   "doi": "10.1287/moor.2015.0777",
+   "title": "Optimality of Mixed Policies for Average Continuous-Time Markov Decision Processes with Constraints",
+   "year": 2016
+  }
+ ]
+}

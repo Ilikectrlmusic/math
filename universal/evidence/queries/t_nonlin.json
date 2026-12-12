@@ -1,0 +1,57 @@
+{
+ "query": "The Operator Approach to Entropy Games",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+Operator+Approach+to+Entropy+Games&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/s00224-019-09925-z",
+   "title": "The Operator Approach to Entropy Games",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-94-010-0189-2_27",
+   "title": "The Operator Approach to Zero-Sum Stochastic Games",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/bf02802505",
+   "title": "An operator approach to zero-sum repeated games",
+   "year": 2001
+  },
+  {
+   "doi": "10.1016/b978-0-12-816551-5.00017-4",
+   "title": "Cloud Operator Games",
+   "year": 2019
+  },
+  {
+   "doi": "10.4064/cm130-2-2",
+   "title": "Operator entropy inequalities",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-031-02104-6_3",
+   "title": "Relative Operator Entropy",
+   "year": 2022
+  },
+  {
+   "doi": "10.1142/s0217751x21500925",
+   "title": "Entanglement entropy from TFD entropy operator",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.physa.2007.05.001",
+   "title": "Quantum games entropy",
+   "year": 2007
+  },
+  {
+   "doi": "10.3934/jdg.2019003",
+   "title": "An accretive operator approach to ergodic zero-sum stochastic games",
+   "year": 2019
+  },
+  {
+   "doi": "10.9734/bpi/srnta/v3/2188",
+   "title": "Entropy Based Local Binary Pattern Operator: A Texture Segmentation Approach",
+   "year": 2024
+  }
+ ]
+}

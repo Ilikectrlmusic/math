@@ -1,0 +1,57 @@
+{
+ "query": "the lower spectral radius of non-negative matrices",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=the+lower+spectral+radius+of+non-negative+matrices&rows=10",
+ "records": [
+  {
+   "doi": "10.1007/s101140200157",
+   "title": "Spectral Radius of Non-negative Matrices and Digraphs",
+   "year": 2002
+  },
+  {
+   "doi": "10.1017/etds.2021.93",
+   "title": "Non-negative integral matrices with given spectral radius and controlled dimension",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.laa.2009.08.017",
+   "title": "Spectral radius of Hadamard product versus conventional product for non-negative matrices",
+   "year": 2010
+  },
+  {
+   "doi": "10.1215/s0012-7094-75-04244-1",
+   "title": "Some inequalities for the spectral radius of non-negative matrices and applications",
+   "year": 1975
+  },
+  {
+   "doi": "10.1080/03081087.2016.1273877",
+   "title": "Minimax theorem for the spectral radius of the product of non-negative matrices",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.laa.2022.09.012",
+   "title": "A lower bound for the spectral radius of complex matrices",
+   "year": 2023
+  },
+  {
+   "doi": "10.4153/cmb-1978-017-2",
+   "title": "The Spectral Radius of a Non-Negative Matrix",
+   "year": 1978
+  },
+  {
+   "doi": "10.1016/j.laa.2009.10.013",
+   "title": "Some lower bounds for the spectral radius of matrices using traces",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s11117-008-2188-9",
+   "title": "Inequalities for the spectral radius of non-negative functions",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/0024-3795(92)90054-e",
+   "title": "A sequence of lower bounds for the spectral radius of nonnegatfve matrices",
+   "year": 1992
+  }
+ ]
+}

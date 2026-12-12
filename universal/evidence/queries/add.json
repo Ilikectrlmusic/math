@@ -1,0 +1,132 @@
+{
+ "query": "almost additive sequences bounded distortion Lyapunov exponent joint spectral radius constrained products",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=almost+additive+sequences+bounded+distortion+Lyapunov+exponent+joint+spectral+radius+constrained+products&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/cdc.2005.1582510",
+   "title": "Lyapunov exponent and joint spectral radius: some known and new results",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bf01219774",
+   "title": "The Lyapunov exponent and joint spectral radius of pairs of matrices are hard?when not impossible?to compute and to approximate",
+   "year": 1997
+  },
+  {
+   "doi": "10.1017/cbo9780511546631.013",
+   "title": "Tensor Products and Joint Spectral Sets",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/j.laa.2012.02.022",
+   "title": "Bounds on the generalized and the joint spectral radius of Hadamard products of bounded sets of positive operators on sequence spaces",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/s10955-022-02910-w",
+   "title": "Lyapunov Spectrum Properties and Continuity of the Lower Joint Spectral Radius",
+   "year": 2022
+  },
+  {
+   "doi": "10.2139/ssrn.5783369",
+   "title": "The Largest Lyapunov exponent for products of rotationally invariant random matrices",
+   "year": 2025
+  },
+  {
+   "doi": "10.2514/6.1995-1491",
+   "title": "Almost-sure stability of two-degree-of-freedom mechanical systems - Lyapunov exponent approach",
+   "year": 1995
+  },
+  {
+   "doi": "10.23919/acc.1989.4790299",
+   "title": "On Largest Lyapunov Exponent Assignment and Almost Sure Stabilization of Hybrid Systems",
+   "year": 1989
+  },
+  {
+   "doi": "10.1007/s42452-019-1122-z",
+   "title": "Scale-wise Lyapunov exponent for bounded variation mappings",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/ccc52363.2021.9550754",
+   "title": "Semi-tensor Product Approach to Approximation of the Constrained Joint Spectral Radius",
+   "year": 2021
+  },
+  {
+   "doi": "10.5565/publmat_extra14_08",
+   "title": "Lyapunov exponent and almost sure asymptotic stability of a stochastic SIRS model",
+   "year": 2014
+  },
+  {
+   "doi": "10.3390/math14122207",
+   "title": "The Maximal Almost Sure Lyapunov Exponent of Three-Dimensional Linear Stratonovich Stochastic Differential Equations",
+   "year": 2026
+  },
+  {
+   "doi": "10.1080/17442509608834074",
+   "title": "Moment asymptotic behavior and almost sure lyapunov exponent of stochastic functional differential equations with finite delays via lyapunov-razumikhin method",
+   "year": 1996
+  },
+  {
+   "doi": "10.1007/978-3-642-15349-5_6",
+   "title": "On the Joint Spectral Radius for Bounded Matrix Languages",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/bfb0086670",
+   "title": "The Lyapunov exponent for products of infinite-dimensional random matrices",
+   "year": 1991
+  },
+  {
+   "doi": "10.1142/s0129054117500095",
+   "title": "Regular Sequences and the Joint Spectral Radius",
+   "year": 2017
+  },
+  {
+   "doi": "10.1080/03081087.2018.1484423",
+   "title": "Inequalities on the joint and generalized spectral and essential spectral radius of the Hadamard geometric mean of bounded sets of positive kernel operators",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.laa.2012.10.013",
+   "title": "Joint spectral radius, dilation equations, and asymptotic behavior of radix-rational sequences",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-1-4684-9172-2_1",
+   "title": "The Upper Lyapunov Exponent",
+   "year": 1985
+  },
+  {
+   "doi": "10.1007/bfb0076833",
+   "title": "Positivity of the exponent for stationary sequences of matrices",
+   "year": 1986
+  },
+  {
+   "doi": "10.1007/s00220-004-1261-x",
+   "title": "Almost Everywhere Positivity of the Lyapunov Exponent for the Doubling Map",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/s00220-020-03780-7",
+   "title": "Additive, Almost Additive and Asymptotically Additive Potential Sequences Are Equivalent",
+   "year": 2020
+  },
+  {
+   "doi": "10.3934/dcdsb.2020126",
+   "title": "Lyapunov exponent and variance in the CLT for products of random matrices related to random Fibonacci sequences",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/978-3-0348-0206-2_10",
+   "title": "Almost Additive Sequences",
+   "year": 2011
+  },
+  {
+   "doi": "10.1145/1967701.1967706",
+   "title": "Analysis of the joint spectral radius via lyapunov functions on path-complete graphs",
+   "year": 2011
+  }
+ ]
+}

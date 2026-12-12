@@ -1,0 +1,57 @@
+{
+ "query": "The zero temperature limit and selection of maximizing measures",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=The+zero+temperature+limit+and+selection+of+maximizing+measures&rows=10",
+ "records": [
+  {
+   "doi": "10.1088/0951-7715/21/5/005",
+   "title": "Maximizing measures of generic Hölder functions have zero entropy",
+   "year": 2008
+  },
+  {
+   "doi": "10.1088/0951-7715/16/2/303",
+   "title": "Gibbs measures at temperature zero",
+   "year": 2002
+  },
+  {
+   "doi": "10.1088/1126-6708/2009/11/015",
+   "title": "Zero temperature limit of holographic superconductors",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/s0921-4526(02)01885-9",
+   "title": "Superfluid in the zero-temperature limit",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/s40042-024-01115-6",
+   "title": "Physical phenomena for zero temperature limit",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s10955-012-0497-7",
+   "title": "Flatness Is a Criterion for Selection of Maximizing Measures",
+   "year": 2012
+  },
+  {
+   "doi": "10.1140/epjc/s10052-024-13540-9",
+   "title": "Hawking radiation at the zero temperature limit",
+   "year": 2024
+  },
+  {
+   "doi": "10.1023/b:jolt.0000029503.23955.5f",
+   "title": "Superfluid 3He in the Zero-Temperature Limit",
+   "year": 2004
+  },
+  {
+   "doi": "10.1103/physreva.98.012131",
+   "title": "Zero-temperature limit of thermodynamic quantum master equations",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s00220-010-0997-8",
+   "title": "On the Zero-Temperature Limit of Gibbs States",
+   "year": 2010
+  }
+ ]
+}

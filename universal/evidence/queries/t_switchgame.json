@@ -1,0 +1,57 @@
+{
+ "query": "Entropy games and matrix multiplication games",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Entropy+games+and+matrix+multiplication+games&rows=10",
+ "records": [
+  {
+   "doi": "10.5951/at.33.8.0022",
+   "title": "Multiplication Games",
+   "year": 1986
+  },
+  {
+   "doi": "10.1002/9780470317075.ch12",
+   "title": "Matrix games",
+   "year": 2001
+  },
+  {
+   "doi": "10.1142/9789812812537_0001",
+   "title": "Matrix games",
+   "year": 1996
+  },
+  {
+   "doi": "10.1007/978-1-4612-6341-8_1",
+   "title": "Matrix games",
+   "year": 1977
+  },
+  {
+   "doi": "10.1017/cbo9780511542633.010",
+   "title": "Matrix games",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/978-3-540-69291-1_12",
+   "title": "Matrix Games",
+   "year": 2008
+  },
+  {
+   "doi": "10.1201/9781003024682-6",
+   "title": "Matrix games",
+   "year": 2022
+  },
+  {
+   "doi": "10.1201/b14069-10",
+   "title": "Matrix games",
+   "year": 2013
+  },
+  {
+   "doi": "10.26526/conferencearticle_5c24b1d3312414.62254553",
+   "title": "Matrix games",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-981-15-6577-9_1",
+   "title": "Matrix Games",
+   "year": 2020
+  }
+ ]
+}

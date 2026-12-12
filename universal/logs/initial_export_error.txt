@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/math/universal/src/extended.py", line 109, in <module>
+    rows=[perturb(k) for k in (1,2,3,4,5,8)]
+          ^^^^^^^^^^
+  File "/workspace/math/universal/src/extended.py", line 35, in perturb
+    distortion_bound=f"{D.numerator}/{D.denominator}",pair_min=k/6,all_min=1/6,
+                       ^^^^^^^^^^^^^
+ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit

@@ -1,0 +1,132 @@
+{
+ "query": "bounding games infinite-state energy games mean-payoff finite memory",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=bounding+games+infinite-state+energy+games+mean-payoff+finite+memory&rows=25",
+ "records": [
+  {
+   "doi": "10.1007/s00453-007-0175-3",
+   "title": "Simple Stochastic Games, Parity Games, Mean Payoff Games and Discounted Payoff Games Are All LP-Type Problems",
+   "year": 2007
+  },
+  {
+   "doi": "10.3390/g13010019",
+   "title": "Mean-Payoff Games with ω-Regular Specifications",
+   "year": 2022
+  },
+  {
+   "doi": "10.70675/c6e65c1bz29c0z4f3fzb5eazd09dc8785f00",
+   "title": "Monotonic graphs for parity and mean-payoff games",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-540-79709-8_6",
+   "title": "Simple Stochastic Games, Mean Payoff Games, Parity Games",
+   "year": null
+  },
+  {
+   "doi": "10.1137/1.9781611973730.69",
+   "title": "The Value 1 Problem Under Finite-memory Strategies for Concurrent Mean-payoff Games",
+   "year": 2014
+  },
+  {
+   "doi": "10.70675/2e136eb2z2cbez4a3ezba2cz673d30a3b5ec",
+   "title": "Nonlinear Perron-Frobenius theory and mean-payoff zero-sum stochastic games",
+   "year": null
+  },
+  {
+   "doi": "10.26226/morressier.604907f51a80aac83ca25d8d",
+   "title": "Solving Mean-Payoff Games via Quasi Dominions",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.4090456",
+   "title": "Solving Mean-Payoff Games Via Quasi Dominions",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/s13235-019-00345-9",
+   "title": "Stationary Equilibria of Mean Field Games with Finite State and Action Space",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/s13235-025-00639-1",
+   "title": "Constant Payoff Property in Zero-Sum Stochastic Games with a Finite Horizon",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s13235-013-0075-x",
+   "title": "On Canonical Forms for Zero-Sum Stochastic Mean Payoff Games",
+   "year": 2013
+  },
+  {
+   "doi": "10.1006/game.1994.1046",
+   "title": "Zero-Sum Average Payoff Stochastic Games with General State Space",
+   "year": 1994
+  },
+  {
+   "doi": "10.1007/978-3-030-59837-2_3",
+   "title": "Master Equation for Finite State Mean Field Games with Additive Common Noise",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/s13235-016-0199-x",
+   "title": "A Potential Reduction Algorithm for Two-Person Zero-Sum Mean Payoff Stochastic Games",
+   "year": 2016
+  },
+  {
+   "doi": "10.1145/2562059.2562116",
+   "title": "Energy and mean-payoff timed games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1201/9781003582106-4",
+   "title": "Games with General Payoff Functions",
+   "year": 2025
+  },
+  {
+   "doi": "10.46298/theoretics.23.1",
+   "title": "Characterizing Omega-Regularity through Finite-Memory Determinacy of Games on Infinite Graphs",
+   "year": 2023
+  },
+  {
+   "doi": "10.7249/p0066",
+   "title": "Games with Continuous, Convex Payoff",
+   "year": 1949
+  },
+  {
+   "doi": "10.1109/lics.2012.30",
+   "title": "Mean-Payoff Pushdown Games",
+   "year": 2012
+  },
+  {
+   "doi": "10.29007/jcrz",
+   "title": "Tropical linear programming and parametric mean payoff games",
+   "year": null
+  },
+  {
+   "doi": "10.1007/11787006_27",
+   "title": "Deterministic Priority Mean-Payoff Games as Limits of Discounted Games",
+   "year": 2006
+  },
+  {
+   "doi": "10.1201/9781003755821-2",
+   "title": "But You Have Infinite Chances to Make a Post-Impression",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.tcs.2017.02.015",
+   "title": "Strategy recovery for stochastic mean payoff games",
+   "year": 2017
+  },
+  {
+   "doi": "10.21428/8bbb7f85.c3c0df0a",
+   "title": "Finite games and infinite science: what’s the difference?",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.4853643",
+   "title": "Limit-of-Finite Equilibria in Infinite Normal-Form Games",
+   "year": 2024
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "query": "bounded approachability online learning deterministic adversary response repeated games polytope",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=bounded+approachability+online+learning+deterministic+adversary+response+repeated+games+polytope&rows=25",
+ "records": [
+  {
+   "doi": "10.1017/9781009711265.008",
+   "title": "Blackwell Approachability and Regret Matching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.geb.2007.07.011",
+   "title": "Approachability with bounded memory",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.geb.2008.03.008",
+   "title": "Approachability in repeated games: Computational aspects and a Stackelberg variant",
+   "year": 2009
+  },
+  {
+   "doi": "10.7551/mitpress/4702.003.0011",
+   "title": "Complexity Considerations in Repeated Games",
+   "year": 1998
+  },
+  {
+   "doi": "10.64336/001c.163090",
+   "title": "Instability as insight: reinterpreting learning dynamics in repeated games through bounded rationality",
+   "year": 2026
+  },
+  {
+   "doi": "10.70675/015079daz1e0cz4bc4z992bz867781be7c90",
+   "title": "Approachability and constant payoff in stochastic games",
+   "year": null
+  },
+  {
+   "doi": "10.1006/game.1999.0725",
+   "title": "Repeated Games with Bounded Entropy",
+   "year": 2000
+  },
+  {
+   "doi": "10.2139/ssrn.2832722",
+   "title": "On Repeated Zero-Sum Games with Incomplete Information and Asymptotically Bounded Values",
+   "year": 2016
+  },
+  {
+   "doi": "10.1137/090749098",
+   "title": "Repeated Games and Qualitative Differential Games: Approachability and Comparison of Strategies",
+   "year": 2009
+  },
+  {
+   "doi": "10.46298/lmcs-22(2:18)2026",
+   "title": "Prover-Adversary games for systems over (non-deterministic) branching programs",
+   "year": 2026
+  },
+  {
+   "doi": "10.1006/game.1994.1058",
+   "title": "Finitely Many Players with Bounded Recall in Infinitely Repeated Games",
+   "year": 1994
+  },
+  {
+   "doi": "10.1016/j.geb.2019.03.003",
+   "title": "Limits of correlation in repeated games with bounded memory",
+   "year": 2019
+  },
+  {
+   "doi": "10.70675/a7899b72z58e6z4376zab79zb49d38b13187",
+   "title": "Sequential learning in repeated games",
+   "year": null
+  },
+  {
+   "doi": "10.1016/b978-0-12-370182-4.50010-6",
+   "title": "Bounded Rationality and Strategic Complexity in Repeated Games",
+   "year": 1990
+  },
+  {
+   "doi": "10.1007/s13235-017-0217-7",
+   "title": "On Repeated Zero-Sum Games with Incomplete Information and Asymptotically Bounded Values",
+   "year": 2017
+  },
+  {
+   "doi": "10.1093/oso/9780198830870.003.0025",
+   "title": "Long-term Response: 1. Deterministic Aspects",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9303995",
+   "title": "A Meta-Learning and Bounded Rationality Framework for Repeated Games in Adversarial Environments",
+   "year": 2020
+  },
+  {
+   "doi": "10.2139/ssrn.3830132",
+   "title": "Adaptive Learning in Finitely Repeated Games",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/sfcs.1995.492489",
+   "title": "Efficient algorithms for learning to play repeated games against computationally bounded adversaries",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2014.7040086",
+   "title": "Blackwell's approachability in stackelberg stochastic games: A learning version",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.jet.2017.02.011",
+   "title": "Repeated games with public deterministic monitoring",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.geb.2014.03.005",
+   "title": "Learning with bounded memory in games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/0022-0531(88)90153-6",
+   "title": "Repeated games with stationary bounded recall strategies",
+   "year": 1988
+  },
+  {
+   "doi": "10.2139/ssrn.673642",
+   "title": "The Combined Effects of Bounded Rationality and Moral Reasoning on Cooperative and Destructive Equilibria in Finitely Repeated Prisoners' Dilemma Games",
+   "year": 2005
+  },
+  {
+   "doi": "10.1006/game.1995.1002",
+   "title": "Bayesian Learning in Repeated Games",
+   "year": 1995
+  }
+ ]
+}

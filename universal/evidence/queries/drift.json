@@ -1,0 +1,132 @@
+{
+ "query": "Lyapunov optimization deterministic sample path drift plus penalty bounded queue size",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=Lyapunov+optimization+deterministic+sample+path+drift+plus+penalty+bounded+queue+size&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/lcomm.2020.3013125",
+   "title": "Lyapunov Drift-Plus-Penalty Optimization for Queues With Finite Capacity",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.vehcom.2026.101078",
+   "title": "Joint freshness and reliability optimization for V2I uplink scheduling in vehicular edge networks: A Lyapunov drift-plus-penalty approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/s24082399",
+   "title": "Lyapunov Drift-Plus-Penalty-Based Cooperative Uplink Scheduling in Dense Wi-Fi Networks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s12205-020-2072-0",
+   "title": "A Lyapunov Drift-Plus-Penalty-Based Multi-Objective Optimization of Energy Consumption, Construction Period and Benefit",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/wowmom.2012.6263779",
+   "title": "Distributed Lyapunov drift-plus-penalty routing for WiFi mesh networks with adaptive penalty weight",
+   "year": 2012
+  },
+  {
+   "doi": "10.2139/ssrn.7112659",
+   "title": "Online Dispatch of Multi-Resource Virtual Power Plants,Without Price Forecasts:,A Lyapunov Drift-Plus-Penalty Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tnet.2024.3374755/mm1",
+   "title": "When Lyapunov Drift Based Queue Scheduling Meets Adversarial Bandit Learning_supp1-3374755.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icns65417.2025.10976749",
+   "title": "Lyapunov Drift-Plus-Penalty Method for Atco System Making Optimal Decisions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/wcnc65185.2026.11555243",
+   "title": "Drift-Plus-Penalty Based Queue Management for Edge LLM Inference with Repeated Sampling",
+   "year": 2026
+  },
+  {
+   "doi": "10.13164/re.2022.0382",
+   "title": "Lyapunov Drift-Plus-Penalty Based Resource Allocation in IRS-Assisted Wireless Networks with RF Energy Harvesting",
+   "year": 2022
+  },
+  {
+   "doi": "10.5220/0014441200004055",
+   "title": "Finite Sample Maximum Delays in a Queue with Deterministic Service",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/infocom55648.2025.11044621",
+   "title": "Drift Plus Optimistic Penalty – A Learning Framework for Stochastic Network Optimization",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ton.2026.3727182",
+   "title": "Drift Plus Optimistic Penalty—A Learning Framework for Stochastic Network Optimization",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2021.3133311",
+   "title": "Lyapunov Optimization-Based Latency-Bounded Allocation Using Deep Deterministic Policy Gradient for 11ax Spatial Reuse",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.epsr.2026.114522",
+   "title": "Online dispatch of multi-resource virtual power plants without price forecasts: a Lyapunov drift-plus-penalty approach",
+   "year": 2027
+  },
+  {
+   "doi": "10.1109/tsp.2025.3619882/mm1",
+   "title": "Conformal Lyapunov Optimization: Optimal Resource Allocation under Deterministic Reliability Constraints_supp1-3619882.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1049/gtd2.70019",
+   "title": "An online distributed optimisation model solving the time‐coupled conundrum by the Lyapunov drift plus penalty method",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lcsys.2023.3345694",
+   "title": "A Distributed Buffering Drift-Plus-Penalty Algorithm for Coupling Constrained Optimization",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/electronics15153437",
+   "title": "Drift-Plus-Penalty-Based Joint Optimization of Computational Resource Scheduling, Power Control, and UAV Flight Decisions in UAV-Enabled Mobile Edge Computing",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-032-42261-3_46",
+   "title": "Predictive Lyapunov Drift-Plus-Penalty Control for Multi-Access Traffic Steering in 5G Heterogeneous Networks",
+   "year": 2027
+  },
+  {
+   "doi": "10.1109/iciscn67954.2026.11566237",
+   "title": "AI-Driven Quality of Service in Wireless Sensor Network Using Dueling Double Deep Q-Network with Lyapunov Drift-Plus-Penalty Method for Mobile Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/9780470611098.ch18",
+   "title": "Bounded‐size Path Packing Problems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/978-0-8176-8337-5_3",
+   "title": "Sample-Path Optimality in Average Markov Decision Chains Under a Double Lyapunov Function Condition",
+   "year": 2012
+  },
+  {
+   "doi": "10.1080/02331934.2014.967236",
+   "title": "A power penalty method for a bounded nonlinear complementarity problem",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tnet.2024.3374755",
+   "title": "When Lyapunov Drift Based Queue Scheduling Meets Adversarial Bandit Learning",
+   "year": 2024
+  }
+ ]
+}

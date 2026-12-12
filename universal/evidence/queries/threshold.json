@@ -1,0 +1,132 @@
+{
+ "query": "shield synthesis interference bounded deviation quantitative enforcement edit distance games online",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=shield+synthesis+interference+bounded+deviation+quantitative+enforcement+edit+distance+games+online&rows=25",
+ "records": [
+  {
+   "doi": "10.3982/qe444",
+   "title": "The empirical content of games with bounded regressors",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/isit45174.2021.9518244",
+   "title": "Trace Reconstruction with Bounded Edit Distance",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-3-319-04298-5_32",
+   "title": "Bounded Occurrence Edit Distance: A New Metric for String Similarity Joins with Edit Distance Constraints",
+   "year": 2014
+  },
+  {
+   "doi": "10.3982/qe266",
+   "title": "Minimum distance estimators for dynamic games",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/focs57990.2023.00135",
+   "title": "Optimal Algorithms for Bounded Weighted Edit Distance",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/bf01240567",
+   "title": "Games of bounded deviation, additivizations of games and asymptotic martingales",
+   "year": 1991
+  },
+  {
+   "doi": "10.1007/springerreference_57569",
+   "title": "Block Edit Distance",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2018.8618931",
+   "title": "Non-Interference Enforcement in Bounded Petri Nets",
+   "year": 2018
+  },
+  {
+   "doi": "10.1145/3717823.3718168",
+   "title": "Bounded Edit Distance: Optimal Static and Dynamic Algorithms for Small Integer Weights",
+   "year": 2025
+  },
+  {
+   "doi": "10.1115/detc1995-0083",
+   "title": "Interference Distance Calculation for Two Objects Bounded by Quadratic Surfaces",
+   "year": 1995
+  },
+  {
+   "doi": "10.3840/08002400",
+   "title": "Edit Distance",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.geb.2014.08.004",
+   "title": "Online concealed correlation and bounded rationality",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/s00453-008-9213-z",
+   "title": "Approximating Tree Edit Distance through String Edit Distance",
+   "year": 2008
+  },
+  {
+   "doi": "10.1145/1807406.1807434",
+   "title": "Bounded rationality in games",
+   "year": 2010
+  },
+  {
+   "doi": "10.46569/8w32rf845",
+   "title": "Edit Distance Patterns andEfcient Similarity JoinAlgorithms",
+   "year": null
+  },
+  {
+   "doi": "10.1021/acs.jcim.1c00232.s002",
+   "title": "Clustering of Synthetic Routes Using Tree Edit Distance",
+   "year": null
+  },
+  {
+   "doi": "10.1021/acs.jcim.1c00232.s001",
+   "title": "Clustering of Synthetic Routes Using Tree Edit Distance",
+   "year": null
+  },
+  {
+   "doi": "10.1142/9789812770202_0003",
+   "title": "Graph Edit Distance",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/978-3-319-27252-8_4",
+   "title": "Improving the Distance Accuracy of Bipartite Graph Edit Distance",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/focs54457.2022.00071",
+   "title": "Õ(n+poly(k))-time Algorithm for Bounded Tree Edit Distance",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-3-642-03784-9_2",
+   "title": "Constant Factor Approximation of Edit Distance of Bounded Height Unordered Trees",
+   "year": 2009
+  },
+  {
+   "doi": "10.1080/01587910600789522",
+   "title": "Using Massively Multiplayer Online Role‐Playing Games for Online Learning",
+   "year": 2006
+  },
+  {
+   "doi": "10.1021/acsomega.2c00173.s001",
+   "title": "Visualization of Topological Pharmacophore Space with Graph Edit Distance",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-319-27252-8_2",
+   "title": "Graph Edit Distance",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.ipl.2006.06.002",
+   "title": "A relation between edit distance for ordered trees and edit distance for Euler strings",
+   "year": 2006
+  }
+ ]
+}

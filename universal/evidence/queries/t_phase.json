@@ -1,0 +1,57 @@
+{
+ "query": "A note on selection of hyperbolic periodic orbits in a hyperbolic set",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=A+note+on+selection+of+hyperbolic+periodic+orbits+in+a+hyperbolic+set&rows=10",
+ "records": [
+  {
+   "doi": "10.1016/0022-0396(77)90003-1",
+   "title": "Hyperbolic periodic orbits",
+   "year": 1977
+  },
+  {
+   "doi": "10.2307/2373590",
+   "title": "Periodic Orbits for Hyperbolic Flows",
+   "year": 1972
+  },
+  {
+   "doi": "10.3934/dcds.2004.11.615",
+   "title": "A note on periodic orbits for singular-hyperbolic flows",
+   "year": 2004
+  },
+  {
+   "doi": "10.1007/978-3-662-09070-1_2",
+   "title": "Periodic Orbits of Hyperbolic Flows",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/0022-0396(78)90084-0",
+   "title": "Addendum to “hyperbolic periodic orbits”",
+   "year": 1978
+  },
+  {
+   "doi": "10.1090/s0002-9947-10-04947-0",
+   "title": "Lyapunov exponents of hyperbolic measures and hyperbolic periodic orbits",
+   "year": 2010
+  },
+  {
+   "doi": "10.3934/dcds.2006.16.505",
+   "title": "On hyperbolic measures and periodic orbits",
+   "year": 2006
+  },
+  {
+   "doi": "10.1090/s0002-9904-1969-12143-9",
+   "title": "Periodic orbits of hyperbolic diffeomorphisms and flows",
+   "year": 1969
+  },
+  {
+   "doi": "10.1016/0167-2789(91)90053-c",
+   "title": "Periodic orbits on the regular hyperbolic octagon",
+   "year": 1991
+  },
+  {
+   "doi": "10.1090/conm/469/09172",
+   "title": "Periodic orbits and holonomy for hyperbolic flows",
+   "year": 2008
+  }
+ ]
+}

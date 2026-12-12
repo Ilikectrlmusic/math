@@ -1,0 +1,132 @@
+{
+ "query": "optimization rotation sets at zero temperature asymptotic measures maximizing locally constant potentials barriers",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimization+rotation+sets+at+zero+temperature+asymptotic+measures+maximizing+locally+constant+potentials+barriers&rows=25",
+ "records": [
+  {
+   "doi": "10.1090/tran/7659",
+   "title": "A topological classification of locally constant potentials via zero-temperature measures",
+   "year": 2019
+  },
+  {
+   "doi": "10.1017/etds.2017.27",
+   "title": "Ground states and zero-temperature measures at the boundary of rotation sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.1017/s014338571000026x",
+   "title": "Zero-temperature limit of one-dimensional Gibbs states via renormalization: the case of locally constant potentials",
+   "year": 2010
+  },
+  {
+   "doi": "10.1080/02331930500100213",
+   "title": "Optimality conditions for maximizing a locally Lipschitz function",
+   "year": 2005
+  },
+  {
+   "doi": "10.1143/jpsj.63.2235",
+   "title": "Pseudopotential Theory for Interionic Interaction Potentials in Metals at Non-Zero Temperature. II. Temperature Dependence of Higher Order Terms in Asymptotic Expressions",
+   "year": 1994
+  },
+  {
+   "doi": "10.1021/jacs.6b07557.s002",
+   "title": "The Reaction Mechanism with Free Energy Barriers at Constant Potentials for the Oxygen Evolution Reaction at the IrO2 (110) Surface",
+   "year": null
+  },
+  {
+   "doi": "10.1021/jacs.6b07557.s001",
+   "title": "The Reaction Mechanism with Free Energy Barriers at Constant Potentials for the Oxygen Evolution Reaction at the IrO2 (110) Surface",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s00158-025-04097-6",
+   "title": "A unit-cell shape optimization approach for maximizing heat transfer in periodic fin arrays at constant solid temperature",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.6451200",
+   "title": "Residual entropy for the cosmological constant at absolute zero temperature",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.5427694",
+   "title": "Residual entropy for the cosmological constant at absolute zero temperature",
+   "year": 2025
+  },
+  {
+   "doi": "10.3233/asy-2008-0923",
+   "title": "Semiclassical reduction for magnetic Schrödinger operator with periodic zero-range potentials and applications",
+   "year": 2009
+  },
+  {
+   "doi": "10.3233/asy-2007-861",
+   "title": "Asymptotic behavior of weak solutions to nonlinear thermoviscoelastic systems with constant temperature boundary conditions",
+   "year": 2007
+  },
+  {
+   "doi": "10.1088/0951-7715/21/5/005",
+   "title": "Maximizing measures of generic Hölder functions have zero entropy",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.fss.2006.09.012",
+   "title": "Image thresholding using restricted equivalence functions and maximizing the measures of similarity",
+   "year": 2007
+  },
+  {
+   "doi": "10.1080/02331939508844108",
+   "title": "Properties of pareto sets in locally convex spaces",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/978-1-4757-9634-6_3",
+   "title": "Correlation Energies from Hartree-Fock Electrostatic Potentials at Nuclei and Generation of Electrostatic Potentials from Asymptotic and Zero-Order Information",
+   "year": 1981
+  },
+  {
+   "doi": "10.1093/imrn/rnag038",
+   "title": "Asymptotic Behavior of the Spectral Radius of Locally Constant Strongly Irreducible Cocycles",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/s0165-0114(97)00028-6",
+   "title": "Choquet integral and fuzzy measures on locally compact space",
+   "year": 1998
+  },
+  {
+   "doi": "10.32920/26052433",
+   "title": "Optimization of Neighborhood Form for Maximizing PV Production and Potential for Transformation Into a Net-Zero Energy Neighborhood",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-642-65183-0_4",
+   "title": "Sets of Capacity Zero. Sequences and Bounds for Potentials",
+   "year": 1972
+  },
+  {
+   "doi": "10.1002/9783433604663.ch3",
+   "title": "Net\n                    <scp>ZEB</scp>\n                    case study buildings, measures and solution sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.32920/26052433.v1",
+   "title": "Optimization of Neighborhood Form for Maximizing PV Production and Potential for Transformation Into a Net-Zero Energy Neighborhood",
+   "year": 2024
+  },
+  {
+   "doi": "10.3233/asy-151353",
+   "title": "Exact reconstruction of the nonnegative measures using model sets",
+   "year": 2016
+  },
+  {
+   "doi": "10.1186/s12982-026-02500-1",
+   "title": "Exploring means to overcome programmatic barriers in maximizing zero dose vaccination in India",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11117-017-0491-z",
+   "title": "Variational sets and asymptotic variational sets of proper perturbation map in parametric vector optimization",
+   "year": 2017
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "query": "Cell problems periodic homogenization optimal control networks state constraints",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.title=Cell+problems+periodic+homogenization+optimal+control+networks+state+constraints&rows=10",
+ "records": [
+  {
+   "doi": "10.1017/cbo9780511574795.011",
+   "title": "Optimal Control Problems with State Constraints",
+   "year": 1999
+  },
+  {
+   "doi": "10.1017/cbo9780511574795.012",
+   "title": "Optimal Control Problems with State Constraints",
+   "year": 1999
+  },
+  {
+   "doi": "10.1007/s12591-011-0097-z",
+   "title": "Homogenization of an Optimal Control Problem with State-constraints",
+   "year": 2011
+  },
+  {
+   "doi": "10.1007/bf02841552",
+   "title": "Homogenization of periodic optimal control problems via multi-scale convergence",
+   "year": 1998
+  },
+  {
+   "doi": "10.1201/9781420011159.ch3",
+   "title": "On the homogenization of optimal control problems on periodic graphs",
+   "year": 2007
+  },
+  {
+   "doi": "10.1201/9781420011159-7",
+   "title": "On the homogenization of optimal control problems on periodic graphs",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/978-3-030-69913-0_9",
+   "title": "Optimal Control Problems with State and Control Constraints",
+   "year": 2021
+  },
+  {
+   "doi": "10.1137/s0363012999357926",
+   "title": "Optimal Control Problems with Mixed Control-State Constraints",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/cdc.1994.410936",
+   "title": "Optimal control problems with state-dependent control constraints",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.1993.325932",
+   "title": "Optimal impulsive control problems with state constraints",
+   "year": null
+  }
+ ]
+}
