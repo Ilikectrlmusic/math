@@ -1,0 +1,153 @@
+Running certify
+283 10 0.9795740323473527
+theta 0.10649880139475697 0.10649880139475702
+Rmax 1.376802444292649 1.376802444292649
+logD 0.011694222626697857 0.011694223949740238
+c 0.003408143211672037 0.0034081436283129964
+kappaK 0.0011586543439051993 0.0011586544855491465
+kappaGain 0.0010898006241035984 0.0010898007573302703
+large_det 11.858224129643732 11.858224129643732
+C 1.292178691581015 1.8314374371834692
+m 0.5853653892767939 0.9428149493712128
+margin 0.7317082905552955 1.3401099317669554
+lam 0.017063032408017088 0.0802829038015747
+tau 0.009453017782007299 0.028356234829351967
+[0.3871617395430803, 0.3871617415547371]
+[0.40483694843947887, 0.40483695045113566]
+Running curvature
+q curvature 245.1834352009726 245.34186268534188
+Running laws
+outside [np.float64(0.9053223274938795), np.float64(1.1316529093673493), np.float64(1.1316529093673493), np.float64(1.0750702638989817)] expansion 1.3322676295501878e-15
+example  budget     s    theta             r           B        lower        upper  asymptotic  scaled_lb  scaled_ub
+ single restart 16384 0.500000  16384.138398 3981.195497 2.110062e-06 2.111780e-06    0.008401   0.999992   1.000806
+ single    gain 16384 0.500000  16384.138398 3678.536383 2.107629e-06 2.111780e-06    0.007753   0.999992   1.001961
+ family restart 16384 0.106499 137458.407495 5574.580009 2.078456e-07 2.080171e-07    0.001159   0.999998   1.000823
+ family    gain 16384 0.106499 137458.407495 5247.491425 2.076798e-07 2.080171e-07    0.001090   0.999998   1.001622
+Running memory
+rational intercept a 1.71149487892285397867040256 irrational beta 1.10997078210823933056998767
+symbolic identities checked
+Running network
+seed [('direct', np.float64(0.0)), ('lock', np.float64(0.6487)), ('dwell', np.float64(0.2956)), ('prefix', np.float64(0.2429)), ('previous', np.float64(0.3227)), ('rolling', np.float64(0.2796)), ('last', np.float64(0.3178)), ('vote', np.float64(0.279)), ('greedy', np.float64(0.2731)), ('no_internal', np.float64(0.2612)), ('no_whole', np.float64(0.2708)), ('no_suffix', np.float64(0.2731))]
+check last [0.64122015 0.99998925 0.67045118]
+check vote [0.64122015 0.99998925 0.67045118]
+check greedy [0.99006729 0.99998925 0.96620486]
+check no_internal [4.09256041 0.99998925 0.96620486]
+check no_whole [0.99006729 1.56540523 0.99756176]
+check no_suffix [0.99006729 0.99998925 0.96620486]
+seed 6912 max error 8.691318886620823e-13
+validation [('direct', np.float64(0.0)), ('lock', np.float64(0.6495)), ('dwell', np.float64(0.2959)), ('prefix', np.float64(0.2435)), ('previous', np.float64(0.3218)), ('rolling', np.float64(0.2783)), ('last', np.float64(0.3153)), ('vote', np.float64(0.2798)), ('greedy', np.float64(0.2747)), ('no_internal', np.float64(0.2624)), ('no_whole', np.float64(0.2718)), ('no_suffix', np.float64(0.2747))]
+check last [0.64122015 0.99998925 0.67045118]
+check vote [0.64122015 0.99998925 0.67045118]
+check greedy [0.99006729 0.99998925 0.96620486]
+check no_internal [5.90468415 0.99998925 0.96620486]
+check no_whole [0.99006729 1.58378759 0.99762434]
+check no_suffix [0.99006729 0.99998925 0.96620486]
+validation 6912 max error 9.18786254165615e-13
+Running benchmark
+        residual  periodic_radius  post_min  max_ratio_squared
+r                                                             
+66 -2.872525e-07         1.056765  0.000005           1.060030
+67 -1.291126e-07         1.016428  0.000007           1.017388
+68  5.000203e-04         0.977632  0.000509           0.999886
+69  1.316775e-03         0.940316  0.001322           0.999702
+70  2.081270e-03         0.904424  0.002083           0.999533
+envelope 81.0337922051099 1229.788944722407 691.815872271036 gain 52347.21366437413
+dwell 10
+seed                edit  log10_gain  log10_energy
+profile                                      
+all_one      0.0000      1.2567        0.9359
+alternating  0.4362      3.3149        6.7366
+bursts       0.4119      3.3149        6.7322
+iid          0.3743      3.4432        6.0383
+persistent   0.0003      2.2375        1.6591
+skew         0.1108      2.8985        3.0050
+validation                edit  log10_gain  log10_energy
+profile                                      
+all_one      0.0000      1.2567        0.9101
+alternating  0.4362      3.3149        6.6790
+bursts       0.4101      3.3149        6.6754
+iid          0.3735      3.4380        6.0385
+persistent   0.0004      2.2202        1.5619
+skew         0.1188      2.9101        2.8236
+Running stress
+policy   direct   dwell  greedy    last    lock   prefix  previous  rolling    vote
+wait                                                                               
+0       71.6274  1.6053  2.4521  2.4521  1.2567   1.6722    2.9795   1.6722  2.4521
+32      72.3820  1.6053  2.6575  2.4521  1.2567   1.7481    2.9795   1.6722  2.4521
+64      72.4112  1.6053  2.6319  2.4521  1.2567   2.3032    2.9795   1.6722  2.4521
+128     72.4138  1.6053  2.6352  2.4521  1.2567   3.3942    2.9795   1.6722  2.4521
+256     72.4138  1.6053  2.6350  2.4521  1.2567   5.4777    2.9795   1.6722  2.4521
+512     72.4138  1.6053  2.5860  2.4521  1.2567   9.7221    2.9795   1.6722  2.4521
+1024    72.4138  1.6053  2.6996  2.4521  1.2567  18.2539    4.9222   1.6722  2.4521
+2048    72.4138  1.6053  2.6753  2.4521  1.2567  35.1963    4.9222   1.6722  2.4521
+suffix search 8 (1.004548233017883, 0, 1, 3)
+Running lag
+ source     n     edit   change  max_run  log_peak
+ greedy   768 0.885417 0.114583        8  2.452135
+ greedy  4096 0.892578 0.107422        8  2.452135
+ greedy 32768 0.893799 0.106201        8  2.452135
+rolling   768 0.894531 0.105469        2  1.667155
+rolling  4096 0.896484 0.103516        2  1.667155
+rolling 32768 0.896790 0.103210        2  1.667155
+matched   768 0.872396 0.127604       20  3.314896
+matched  4096 0.892334 0.107666       20  3.314896
+matched 32768 0.896271 0.103729       20  3.314896
+   last   768 0.885417 0.114583        8  2.452135
+   last  4096 0.892578 0.107422        8  2.452135
+   last 32768 0.893799 0.106201        8  2.452135
+  dwell   768 0.899740 0.100260        1  1.644953
+  dwell  4096 0.899902 0.100098        1  1.644953
+  dwell 32768 0.899994 0.100006        1  1.644953
+Running tests
+test_calendar (tests.test_main.TestControl.test_calendar) ... ok
+test_certificate (tests.test_main.TestControl.test_certificate) ... ok
+test_counterexample (tests.test_main.TestControl.test_counterexample) ... ok
+test_mechanical_energy (tests.test_main.TestControl.test_mechanical_energy) ... ok
+test_private_cylinders (tests.test_main.TestControl.test_private_cylinders) ... ok
+test_roll (tests.test_main.TestControl.test_roll) ... ok
+test_similarity (tests.test_main.TestControl.test_similarity) ... ok
+test_trajectory (tests.test_main.TestControl.test_trajectory) ... ok
+test_window_word (tests.test_main.TestControl.test_window_word) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.561s
+
+OK
+seed [('direct', np.float64(0.0)), ('lock', np.float64(0.6487)), ('dwell', np.float64(0.2956)), ('prefix', np.float64(0.2429)), ('previous', np.float64(0.3227)), ('rolling', np.float64(0.3632)), ('last', np.float64(0.3178)), ('vote', np.float64(0.279)), ('greedy', np.float64(0.3142)), ('no_internal', np.float64(0.2612)), ('no_whole', np.float64(0.3143)), ('no_suffix', np.float64(0.3142))]
+check last [0.96183023 0.99998925 0.67045118]
+check vote [0.96183023 0.99998925 0.67045118]
+check greedy [0.96183023 0.99998925 0.96620486]
+check no_internal [6.13884061 0.99998925 0.96620486]
+check no_whole [0.96183023 1.01148832 0.96620486]
+check no_suffix [0.96183023 0.99998925 0.96620486]
+seed 6912 max error 9.429441409311969e-13
+validation [('direct', np.float64(0.0)), ('lock', np.float64(0.6495)), ('dwell', np.float64(0.2959)), ('prefix', np.float64(0.2435)), ('previous', np.float64(0.3218)), ('rolling', np.float64(0.3639)), ('last', np.float64(0.3153)), ('vote', np.float64(0.2798)), ('greedy', np.float64(0.3152)), ('no_internal', np.float64(0.2624)), ('no_whole', np.float64(0.3151)), ('no_suffix', np.float64(0.3152))]
+check last [0.96183023 0.99998925 0.67045118]
+check vote [0.96183023 0.99998925 0.67045118]
+check greedy [0.96183023 0.99998925 0.96620486]
+check no_internal [8.85702623 0.99998925 0.96620486]
+check no_whole [0.96183023 1.44111085 0.96620486]
+check no_suffix [0.96183023 0.99998925 0.96620486]
+validation 6912 max error 9.937922595356557e-13
+seed [('direct', np.float64(0.0)), ('lock', np.float64(0.6487)), ('dwell', np.float64(0.2956)), ('prefix', np.float64(0.2429)), ('previous', np.float64(0.3227)), ('rolling', np.float64(0.2796)), ('last', np.float64(0.3178)), ('vote', np.float64(0.279)), ('greedy', np.float64(0.2731)), ('no_internal', np.float64(0.2612)), ('no_whole', np.float64(0.2708)), ('no_suffix', np.float64(0.2731))]
+check last [0.64122015 0.99998925 0.67045118]
+check vote [0.64122015 0.99998925 0.67045118]
+check greedy [0.99006729 0.99998925 0.96620486]
+check no_internal [4.09256041 0.99998925 0.96620486]
+check no_whole [0.99006729 1.62063998 0.99756176]
+check no_suffix [0.99006729 0.99998925 0.96620486]
+seed 6912 max error 8.691318886620823e-13
+validation [('direct', np.float64(0.0)), ('lock', np.float64(0.6495)), ('dwell', np.float64(0.2959)), ('prefix', np.float64(0.2435)), ('previous', np.float64(0.3218)), ('rolling', np.float64(0.2783)), ('last', np.float64(0.3153)), ('vote', np.float64(0.2798)), ('greedy', np.float64(0.2747)), ('no_internal', np.float64(0.2624)), ('no_whole', np.float64(0.2718)), ('no_suffix', np.float64(0.2747))]
+check last [0.64122015 0.99998925 0.67045118]
+check vote [0.64122015 0.99998925 0.67045118]
+check greedy [0.99006729 0.99998925 0.96620486]
+check no_internal [5.90468415 0.99998925 0.96620486]
+check no_whole [0.99006729 1.65915397 0.99762434]
+check no_suffix [0.99006729 0.99998925 0.96620486]
+validation 6912 max error 9.18786254165615e-13
+Running plots
+Five vector figures, 400 dpi PNGs and three tables generated.
+
+real	5m34.515s
+user	5m24.091s
+sys	0m8.676s

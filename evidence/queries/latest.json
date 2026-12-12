@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=performance+guarantees+control+scheduling+weakly+hard+real+time+control+systems+transmission+constraints&rows=18&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1016/j.ejcon.2024.101056",
+   "title": "On ℓ2-performance of weakly-hard real-time control systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/s23104652",
+   "title": "Weakly Hard Real-Time Model for Control Systems: A Survey",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/rtss62706.2024.00025",
+   "title": "Performance Optimization and Stability Guarantees for Multi-tier Real-Time Control Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/rtas68450.2026.00011",
+   "title": "A Controller Synthesis Framework for Weakly-Hard Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.6741393",
+   "title": "EDF-VD-based energy-efficient scheduling of mixed-criticality systems with weakly-hard constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/rtas61025.2024.00043",
+   "title": "Work in Progress: Guaranteeing Weakly-Hard Timing Constraints in Server-Based Real-Time Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-031-41969-0_3",
+   "title": "Real-Time Scheduling and Reconfiguration",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cdc49753.2023.10384021",
+   "title": "Control of Bilinear Systems Using Gain-Scheduling: Stability and Performance Guarantees",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/rtas68450.2026.00008",
+   "title": "Weakly-Hard Real-Time Flow Scheduling in Time-Sensitive Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-031-45410-3_13",
+   "title": "Real-Time Operating Systems and Standards",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-031-41969-0_7",
+   "title": "Scheduling/Reconfiguration Based on Supervisory Control of STS",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.sysconle.2023.105608",
+   "title": "Designing communication networks for discrete-time consensus for performance and privacy guarantees",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/gcwkshp64532.2024.11100923",
+   "title": "Control-oriented Transmission Scheduling for Time-Sensitive Networked Control Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3355348",
+   "title": "Sensitivity Bounds for Quantum Control and Time-Domain Performance Guarantees",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/etfa61755.2024.10711035",
+   "title": "Guaranteeing Weakly-Hard Timing Constraints of Real-Time Server-Based Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5933314",
+   "title": "When Independent Constraints Collapse: Why Real-Time Systems Need a Missing Control Layer",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-031-41969-0_4",
+   "title": "Non-Preemptive Scheduling/Reconfiguration Based on Supervisory Control of TDES",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-031-41969-0_5",
+   "title": "Priority-Free Conditionally-Preemptive Real-Time Scheduling Based on R-W Method",
+   "year": 2023
+  }
+ ]
+}

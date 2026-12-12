@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=worst+case+peak+to+peak+gain+switched+systems+path+dependent+switching+disturbances+Lyapunov&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1007/bfb0119373",
+   "title": "Nonlinear controllers for minimizing the worst-case peak to peak gain",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0167-6911(92)90064-y",
+   "title": "On computing the worst-case peak gain of linear systems",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/cdc.1992.371407",
+   "title": "On computing the worst-case peak gain of linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.1997.612008",
+   "title": "Minimization of the worst-case peak to peak gain via dynamic programming: state feedback case",
+   "year": 1997
+  },
+  {
+   "doi": "10.1109/9.847104",
+   "title": "Minimization of the worst case peak-to-peak gain via dynamic programming: state feedback case",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/acssc.2015.7421231",
+   "title": "Determining fixed-point formats for a digital filter implementation using the worst-case peak gain measure",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/arith.2015.14",
+   "title": "Reliable Evaluation of the Worst-Case Peak Gain Matrix in Multiple Precision",
+   "year": 2015
+  },
+  {
+   "doi": "10.24200/sci.2020.54524.3793",
+   "title": "Global Practical Stabilization of Discrete-time Switched Affine Systems via Switched Lyapunov Functions and State-dependent Switching Functions",
+   "year": 2020
+  },
+  {
+   "doi": "10.21236/ada460049",
+   "title": "Robust Controller Design: Minimizing Peak-to-Peak Gain",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/access.2023.3312009",
+   "title": "Model-Dependent Energy-to-Peak Control for Switched Fuzzy Singular Systems With Dynamic Quantization",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icc.2011.5963448",
+   "title": "Worst Case and Expected Peak-to-Average Power Ratio for Orthonormal Systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/lssc.2024.3488001",
+   "title": "Analysis and Optimization of Parasitics-Induced Peak Frequency Shift in Gain-Boosted N-Path Switched-Capacitor Bandpass Filter",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ins.2022.07.141",
+   "title": "Energy-to-peak combined switching bumpless transfer control for switched interval type-2 fuzzy delayed systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.ymssp.2012.10.007",
+   "title": "Decoupling approximation design using the peak to peak gain",
+   "year": 2013
+  },
+  {
+   "doi": "10.3934/era.2023268",
+   "title": "Energy-to-peak control for switched systems with PDT switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.automatica.2026.113345",
+   "title": "Incremental peak-to-peak gain computation and regulation of discrete-time positive Luré systems using linear programming",
+   "year": 2027
+  },
+  {
+   "doi": "10.1016/b978-008044613-4.50007-0",
+   "title": "Designing Switched Observers for Switched Systems Using Multiple Lyapunov Functions and Dwell-Time Switching",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/cdc.1998.761936",
+   "title": "Stability of nonlinear systems with worst case power gain disturbances",
+   "year": null
+  }
+ ]
+}

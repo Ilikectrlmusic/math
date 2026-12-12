@@ -1,0 +1,58 @@
+\section{Rigidity and the number of states}
+The cost alone does not describe what a near optimizer must do. The slack in Lemma~\ref{lem:waste} constrains the organization of its output on the forcing request, even if the supervisor does not use a calendar.
+
+\begin{corollary}\label{co:rigid}
+Consider supervisors with $\nu c_\pi\le1-\theta+\kappa/M+\varepsilon_M$, where $\varepsilon_M\ge0$ and $\varepsilon_M=o(1/M)$. For the change runs on their forcing requests,
+\begin{equation}
+ \limsup_{n\to\infty}n^{-1}\sum_{i=1}^J(M-l_i)
+       =O(1/M+M\varepsilon_M).
+ \label{eq:def}
+\end{equation}
+Thus, for each fixed $\alpha<1$, a vanishing fraction of changes occur in runs shorter than $\alpha M$ as $M\to\infty$.
+\end{corollary}
+\begin{IEEEproof}
+For fixed caps, $S/n\ge\theta-\kappa/M-\varepsilon_M-o_n(1)$. Lemma~\ref{lem:over} bounds $W/n$ above by $(h/\Lambda)(\kappa/M+\varepsilon_M)+o_n(1)$. In \eqref{eq:waste}, the constant terms cancel since $h\kappa/\Lambda=\theta$. Each short run contributes at least $(1-\alpha)M$ to the deficit. This proves both assertions, taking the horizon limit first.
+\end{IEEEproof}
+
+\figwide{memory}{Constructed finite-state calendars at $\theta=1/2$. For even $s$ the mean lock is $s+\lceil j\beta\rceil/j$, using the least $j$ with upward error at most $1/s$. Integer locks use first differences of floors. Panel (a) counts a period position and a previous bit. Panel (b) uses the calendar cost bound and dashed limits $\beta/4$. These are constructions, not computed minima.}
+
+\begin{theorem}\label{th:memory}
+Fix a single mode satisfying \eqref{eq:class}. Count the internal states of a deterministic, time-invariant causal Mealy machine, with no external clock. For each cap pair a different machine is permitted. Call the accuracy second order if
+\begin{equation}
+ c_\pi\le1-\theta+\kappa/M+O(M^{-2}).
+ \label{eq:accuracy}
+\end{equation}
+\begin{enumerate}
+\item $O(M^2)$ states always suffice. $O(M)$ states suffice for every sufficiently large budget if and only if both $1/\theta$ and $\beta$ are rational.
+\item If $1/\theta$ is rational and $\beta$ irrational, the state count divided by $M$ tends to infinity even with an $o(1/M)$ error in place of $O(M^{-2})$.
+\item If $1/\theta$ is irrational, $O(M)$ states suffice with $o(1/M)$ error. At that accuracy every family needs $\Omega(M)$ states.
+\end{enumerate}
+\end{theorem}
+\begin{IEEEproof}
+On the causal forcing request the machine state and previous output form an autonomous map on at most $2N$ points, where $N$ is the number of states. After a transient the output is periodic, say of period $n\le2N$. Use circular change runs in one period. This is valid by applying \eqref{eq:def} to many periods and dividing by their number. At large $M$ both types of symbols occur in the change indicators. Indeed, the fraction of changes tends to $\theta\in(0,1)$ by the cost bound and the converse, or by direct application of the proof of \eqref{eq:finite} to the same forcing request.
+
+Suppose $N=O(M)$ on a sequence of budgets. With $j$ circular change runs and $S$ changes per period, \eqref{eq:def} gives
+\begin{equation}
+ 0\le jM-S=o(n),\qquad
+ S/n=\theta-\kappa/M+o(1/M).
+ \label{eq:circular}
+\end{equation}
+The deficit is $O(n/M)$ and the rate remainder $O(M^{-2})$ at second order. The first bound also shows $n=\Omega(M)$ and $j=O(1)$. Pass to a subsequence with $j$ fixed. Then $n/M\to j/\theta$, and
+\begin{equation}
+ n-S/\theta\longrightarrow j\kappa/\theta^2=j\beta .
+ \label{eq:arith}
+\end{equation}
+When $1/\theta$ is rational, the left side belongs to a fixed discrete rational lattice. This excludes irrational $\beta$, proving assertion 2 and part of assertion 1.
+
+Now suppose $1/\theta$ is irrational and the second-order bound and linear state count hold for every large $M$. Restrict to integer $M$ by taking $K=\exp(a_K M)$ and $G=\infty$. The possible integers $j$ and $e=jM-S$ are bounded. Equation \eqref{eq:arith} would force $M/\theta$ modulo one to approach the finite set of solutions to
+$jz-e/\theta+j\beta=0\pmod 1$ over those choices. The dense irrational rotation has a subsequence staying away from this set, a contradiction.
+
+For sufficiency, use the causal calendar. With $s$ even, $D_s<D$, hence any $\bar r\ge\chi s+\beta$ suffices for this single mode. Rounding up on a mesh $1/s$ yields at most $2s$ blocks per period of \eqref{eq:calendar}, with $O(s)$ symbols per block. Storing the period position and previous output costs $O(s^2)$ states. If $\chi,\beta$ are rational, the unrounded mean has a fixed common denominator and costs $O(s)$ states. Choose $s=M-O(1)$ as in \eqref{eq:upper}. If $\chi$ is irrational, try the largest admissible even $s$ and the previous $\lfloor\sqrt M\rfloor$ even integers. The orbit of $\chi$ modulo one has maximal gap tending to zero on initial segments, and translation preserves this property. For some candidate the upward distance from $\chi s+\beta$ to an even integer is $o(1)$. Use that fixed lock. Then $s/M\to1$ and the error is $o(1/M)$. Finally \eqref{eq:circular} forces $\Omega(M)$ states whenever $N/M$ is bounded, ruling out a sublinear subsequence.
+\end{IEEEproof}
+
+\subsection{Examples with identical change fractions}
+Before rescaling take $b=2,c=1/2,a=9/5$. Divide the matrix by three. Then $m=14/15$, $R=16/15$, $D=14/13$, and $g=\sqrt{mR}<1$ gives $\theta=1/2$. The number
+\[
+ \beta=2\log(14/13)/\log(8/7)
+\]
+is irrational by comparing powers of the prime 13. Keeping $b,c$ before rescaling, the continuous function $D^2-R/m$ is negative at $a=1$ and positive at $9/5$. At an interior root use a scaling factor strictly between $1/R$ and $1/\sqrt{mR}$, then choose $g$ by the same geometric mean of the scaled rates. This gives $\theta=1/2$ and $\beta=1$. Thus the same optimal fraction can entail different memory requirements. The result counts states. A binary implementation uses the logarithm of this count in bits.

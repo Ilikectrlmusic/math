@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=switched+linear+systems+input+to+state+stability+uniform+bounded+input+bounded+state+matrix+products&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1017/9781009024921.009",
+   "title": "Semi-bounded Input/State/Output Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1017/9781009024921.007",
+   "title": "Bounded Input/State/Output Systems in Continuous and Discrete Time",
+   "year": 2022
+  },
+  {
+   "doi": "10.1017/9781009024921.008",
+   "title": "Bounded Input/State/Output Systems in Continuous and Discrete Time",
+   "year": 2022
+  },
+  {
+   "doi": "10.1201/9781315116556-18",
+   "title": "Bounded Input stability",
+   "year": 2017
+  },
+  {
+   "doi": "10.14736/kyb-2017-3-0530",
+   "title": "Bounded-input-bounded-state stabilization of switched processes and periodic asymptotic controllability",
+   "year": 2017
+  },
+  {
+   "doi": "10.1201/9781315116556-14",
+   "title": "Bounded Input stability",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/ecc.2007.7068532",
+   "title": "A state bounding algorithm for linear systems with bounded input and bounded slew-rate",
+   "year": 2007
+  },
+  {
+   "doi": "10.1137/0614051",
+   "title": "Necessary and Sufficient Conditions for Bounded-Input/Bounded-state Stability of Discrete-Time, Bilinear Systems",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/0167-6911(87)90011-9",
+   "title": "Remarks on p-input bounded-state stability of linear controllable infinite-dimensional systems",
+   "year": 1987
+  },
+  {
+   "doi": "10.3724/sp.j.1004.2010.01115",
+   "title": "Feedback Control of Discrete Linear Switching Systems with Bounded State and Control Input in the Presence of Disturbances",
+   "year": 2010
+  },
+  {
+   "doi": "10.23919/acc.1983.4788126",
+   "title": "Linear Compensator Design for Bounded-Input Bounded-Output Stability of Nonlinear Systems",
+   "year": 1983
+  },
+  {
+   "doi": "10.1049/el:19700345",
+   "title": "Singular perturbation and bounded-input bounded-state stability",
+   "year": 1970
+  },
+  {
+   "doi": "10.23919/acc.1993.4792898",
+   "title": "Bounded-Input Bounded-Output Stability of Damped Linear Strings",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)40382-x",
+   "title": "A Liapunov-Like Characterization of Bounded Input Bounded State Stability",
+   "year": 1998
+  },
+  {
+   "doi": "10.1002/rnc.5273",
+   "title": "Uniform bounded input bounded output stability of fractional‐order delay nonlinear systems with input",
+   "year": 2020
+  },
+  {
+   "doi": "10.1115/imece1996-0417",
+   "title": "Bounded-Input Bounded-Output Stability of a Damped Nonlinear String",
+   "year": 1996
+  },
+  {
+   "doi": "10.1007/978-1-4612-3816-4_25",
+   "title": "Stability of Input-Output Linear Systems",
+   "year": 1998
+  },
+  {
+   "doi": "10.1016/s0009-2509(99)00524-2",
+   "title": "On a measure of bounded input/initial state bounded output stability over ball",
+   "year": 2000
+  }
+ ]
+}

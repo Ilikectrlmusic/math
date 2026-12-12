@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=joint+spectral+radius+constrained+switching+systems+state+dependent+dwell+time+growth+exponential+stabilization&rows=18&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.2139/ssrn.5405368",
+   "title": "Stabilization of Switched Systems Under Asynchronous Switching Base on Admissible Chain-Dependent Average Dwell Time",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/03081079.2025.2579727",
+   "title": "Dwell-time-based absolute exponential stabilization for switched positive Lur'e systems under asynchronous switching",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.nahs.2026.101688",
+   "title": "Stabilization of switched systems under asynchronous switching base on admissible chain-dependent average dwell time",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/fasta61401.2024.10595327",
+   "title": "Exponential Stability and Asynchronous Stabilization of Impulsive Switched Systems with Admissible Edge-dependent Average Dwell Time",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.isatra.2023.12.027",
+   "title": "New stability results for discrete-time switched systems under admissible edge-dependent average persistent dwell-time or admissible edge-dependent persistent dwell-time switching",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2024.107051",
+   "title": "Semi-time-dependent stabilization results for asynchronously switched systems: An extended persistent dwell time switching strategy involving admissible transition information",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/iscsic71840.2026.11796207",
+   "title": "Consensus Control for Multi-Agent Systems Under Switching Topologies Via State-Dependent Dwell-Time Switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2023.09.023",
+   "title": "Absolute exponential stability of switching Lurie systems with time-varying delay via dwell time switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.nahs.2024.101476",
+   "title": "On global exponential stability of discrete-time switching systems with dwell-time ranges: Novel induced LMIs for linear systems with delays",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.nahs.2023.101365",
+   "title": "Exponential stabilization of stochastic complex networks with Markovian switching topologies via intermittent discrete-time state observation control",
+   "year": 2023
+  },
+  {
+   "doi": "10.3934/math.20231501",
+   "title": "Asynchronously switching control of discrete-time switched systems with a $ \\Phi $-dependent integrated dwell time approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/en19092245",
+   "title": "State-Dependent Switching Control with Dwell Time Regulation for Three-Phase VSCs Based on 4D Switching Model",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cac59555.2023.10452025",
+   "title": "Extended Dissipative Stabilization for Dwell-Time-Constrained Discrete-Time Switched Linear Systems via Hybrid-Triggered Intermittent Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.4837405",
+   "title": "Stability Analysis and Stabilization of Discrete-Time Switched Nolinear Systems with Mode-Dependent Average Dwell Time Under Nested Actuator Saturation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s40998-023-00647-0",
+   "title": "Robust Stability Analysis of Discrete-Time Switched Linear Systems with Dwell Time and Mode-Dependent Dwell Time Switching",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s11768-026-00347-0",
+   "title": "Constrained output regulation of positive switched systems with mode-dependent average dwell time",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcsii.2023.3258481",
+   "title": "Extended Mode-Dependent Persistent Dwell-Time Switching With Multi-Stage Dependent Modification or Averaging for Discrete-Time Switched Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tase.2025.3541186",
+   "title": "State-Dependent Switching Control for Nonlinear Impulsive Switched Systems With Dwell Time",
+   "year": 2025
+  }
+ ]
+}

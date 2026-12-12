@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=minimum+Hamming+distortion+uniform+stability+switching+constrained+coding+runlength&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1109/isit.2011.6034135",
+   "title": "High-rate maximum runlength constrained coding schemes using nibble replacement",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isita.2010.5649236",
+   "title": "High-rate maximum runlength constrained coding schemes using base conversion",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s00190-012-0555-6",
+   "title": "Reference frame stability and nonlinear distortion in minimum-constrained network adjustment",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/itw54588.2022.9965911",
+   "title": "Linear Runlength-Limited Subcodes of Reed-Muller Codes and Coding Schemes for Input-Constrained BMS Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/isit.2010.5513307",
+   "title": "Robust multiresolution coding with Hamming distortion measure",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/tit.2012.2204034",
+   "title": "High-Rate Maximum Runlength Constrained Coding Schemes Using Nibble Replacement",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/pset62496.2024.10808374",
+   "title": "Voltage Stability-constrained Transmission Switching with the Minimum Number of Actions",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ciss.2006.286691",
+   "title": "Source-Aware Non-Uniform Transmission for Minimum Distortion",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.tcs.2021.06.006",
+   "title": "Constrained inverse minimum flow problems under the weighted Hamming distance",
+   "year": 2021
+  },
+  {
+   "doi": "10.1201/9780203490310-20",
+   "title": "Runlength Limited Sequences",
+   "year": 2004
+  },
+  {
+   "doi": "10.1109/isit.2007.4557099",
+   "title": "Delay-Constrained Source Coding for a Peak Distortion Measure",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/icip.1995.537611",
+   "title": "Rate-distortion-constrained statistical motion estimation for video coding",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.1993.748593",
+   "title": "Entropy-Constrained Subband Coding of Images Using a Perceptual Distortion Criteria",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2013.6620448",
+   "title": "Universal Wyner-Ziv coding for distortion constrained general side-information",
+   "year": 2013
+  },
+  {
+   "doi": "10.64898/2026.11.02.763621",
+   "title": "Model-Agnostic Decomposition of the Difference in Mean Response Between Two Groups via Game-Theoretic Attribution with Minimum-Switching-Distortion Coupling",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/intmag.1990.734741",
+   "title": "Runlength constrained recording codes with ancillary channels",
+   "year": 1990
+  },
+  {
+   "doi": "10.1007/978-1-4613-0403-6_53",
+   "title": "Distortion Policy of Buffer-Constrained Rate Control for Real-Time VBR Coder",
+   "year": 1996
+  },
+  {
+   "doi": "10.1007/s10898-005-6470-0",
+   "title": "Constrained Inverse Minimum Spanning Tree Problems under the Bottleneck-Type Hamming Distance",
+   "year": 2006
+  }
+ ]
+}

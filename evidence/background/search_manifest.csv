@@ -1,0 +1,34 @@
+set,date_utc,service,search_field,term_or_filter,date_or_orcid_filter,sort_order,returned,archive
+CN2,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,非均匀采样 二阶 多智能体 一致性 周期 采样 控制 排列,,default ,12,search/CN2.json
+WHpattern,2026-12-10,Crossref /works,query.bibliographic,control robustness consecutive deadline misses pattern distribution stability periodic patterns,,default ,18,search/WHpattern.json
+author_recent,2026-12-10,Crossref /works,query.author + query.affiliation,Ruimei Zhang | Sichuan,"from-pub-date:2025-01-01,until-pub-date:2026-12-10",default ,100,search/author_recent.json
+chinese,2026-12-10,Crossref /works,query.bibliographic,二阶 多智能体 非均匀 采样 一致性 采样间隔 周期,,default ,18,search/chinese.json
+controlorder,2026-12-10,Crossref /works,query.bibliographic,optimal sampling sequence control systems scheduling periodic sampling sequence joint spectral radius,,default ,18,search/controlorder.json
+direct,2026-12-10,Crossref /works,query.bibliographic,nonuniform sampling sequences stabilization sampling period jitter destabilize stable sampling periodic sampling,,default ,18,search/direct.json
+fricke,2026-12-10,Crossref /works,query.title,"trace identities SL(2,C) character varieties rank two free group",,default ,8,search/fricke.json
+jitter,2026-12-10,Crossref /works,query.bibliographic,robust stability sampled data systems aperiodic timing jitter switched systems Lyapunov,,default ,18,search/jitter.json
+learn,2026-12-10,Crossref /works,query.bibliographic,learning event-triggered control communication stability scheduling multi-agent,,default ,18,search/learn.json
+mech,2026-12-10,Crossref /works,query.bibliographic,second order consensus sampled position continuous velocity feedback damping multiagent,,default ,18,search/mech.json
+near2,2026-12-10,Crossref /works,query.title,Consensus of second-order multi-agent systems with sampled position data,,default ,20,search/near2.json
+near3,2026-12-10,Crossref /works,query.title,stability periodic sampling sequences nonuniform sampling control sampling patterns,,default ,18,search/near3.json
+near4,2026-12-10,Crossref /works,query.title,stability performance control systems patterns of deadline misses,,default ,18,search/near4.json
+near5,2026-12-10,Crossref /works,query.title,Stabilizing aperiodic sampled-data systems by periodic sampling sequences,,default ,16,search/near5.json
+near6,2026-12-10,Crossref /works,query.title,optimal sampling patterns control system sampling sequence monodromy,,default ,14,search/near6.json
+neck,2026-12-10,Crossref /works,query.bibliographic,spectrum periodic Jacobi transfer matrices rearrangement sequences trace matrix products Sturmian maximization,,default ,18,search/neck.json
+newWH,2026-12-10,Crossref /works,query.title,weakly hard control stability deadline misses,"from-pub-date:2023-01-01,until-pub-date:2026-12-10",default ,20,search/newWH.json
+newcons,2026-12-10,Crossref /works,query.title,sampled-data consensus second-order multi-agent systems,"from-pub-date:2023-01-01,until-pub-date:2026-12-10",default ,22,search/newcons.json
+newrd,2026-12-10,Crossref /works,query.title,sampling synchronization reaction diffusion neural networks,"from-pub-date:2023-01-01,until-pub-date:2026-12-10",default ,15,search/newrd.json
+orcid_recent,2026-12-10,Crossref /works,filter,"orcid:0000-0002-6996-5412,from-pub-date:2023-01-01,until-pub-date:2026-12-10","orcid:0000-0002-6996-5412,from-pub-date:2023-01-01,until-pub-date:2026-12-10",published desc,23,search/orcid_recent.json
+order,2026-12-10,Crossref /works,query.bibliographic,order of sampling intervals periodic nonuniform sampling sampled-data stability monodromy,,default ,18,search/order.json
+orderexact,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,stability periodic nonuniform sampling sampled virtual spring damper scheduling sampling interval permutations alternating sampling periods stability,,default ,12,search/orderexact.json
+overview,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,Recent developments on the stability of systems with aperiodic sampling an overview,,default ,12,search/overview.json
+periodic,2026-12-10,Crossref /works,query.bibliographic,stability periodic nonuniform sampling linear feedback sampling pattern optimal sample scheduling,,default ,18,search/periodic.json
+quartz,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,sampling jitter haptic stability virtual walls varying sampling time haptic rendering,,default ,12,search/quartz.json
+sched,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,non-equidistant sampling patterns linear sampled-data control periodic sampling sequences eigenvalues stability,,default ,18,search/sched.json
+schur,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,Jury stability criterion second order discrete system polynomial stability Inners Stability of Dynamic Systems,,default ,18,search/schur.json
+swap,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,matrix trace inequalities rearrangement words two by two matrices spectral radius products binary words,,default ,18,search/swap.json
+traceorder,2026-12-10,Crossref /works,query.bibliographic,trace matrix inequalities rearrangement words two by two matrices spectral radius products binary words,,default ,18,search/traceorder.json
+wall,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,passivity stability haptic virtual wall variable sampling rate nonuniform sampling virtual spring mass damper,,default ,18,search/wall.json
+walltime,2026-12-10,Crossref /works,扩展主题检索；完整参数字典未留存,aperiodic sampling haptic virtual wall varying sampling period jitter stability exact,,default ,18,search/walltime.json
+weak,2026-12-10,Crossref /works,query.bibliographic,weakly hard real-time control stability deadline miss patterns ordering periodic control,,default ,18,search/weak.json
+words,2026-12-10,Crossref /works,query.bibliographic,trace of words in two by two matrices matrix commutator spectral radius matrix products rearrangements,,default ,18,search/words.json

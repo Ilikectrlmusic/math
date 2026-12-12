@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=multi-agent+control+communication+transmission+scheduling+stability+bound+networked+control+systems&rows=18&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1002/9781119885825.fmatter",
+   "title": "Front Matter",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch1",
+   "title": "Introduction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.index",
+   "title": "Index",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch7",
+   "title": "Distributed Consensus over Undirected Fading Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch5",
+   "title": "Multisensor Kalman Filtering with Intermittent Measurements",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825",
+   "title": "Control over Communication Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch2",
+   "title": "Stabilization over Power Constrained Fading Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch4",
+   "title": "Linear‐Quadratic Optimal Control of NCSs with Random Input Gains",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch8",
+   "title": "Distributed Consensus over Directed Fading Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch11",
+   "title": "Synchronization of the Delayed Vicsek Model",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.series",
+   "title": "Books in the IEEE Press Series on Control Systems Theory and Applications",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch3",
+   "title": "Stabilization over Gaussian Finite‐State Markov Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch10",
+   "title": "Distributed Consensus over Markovian Packet Loss Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch9",
+   "title": "Distributed Consensus over Networks with Communication Delay and Packet Dropouts",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icc64753.2024.10883675",
+   "title": "Co-design of Polynomial Control Law and Communication Scheduling Strategy for Multi-Loop Networked Control Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119885825.ch6",
+   "title": "Remote State Estimation with Stochastic Event‐Triggered Sensor Schedule and Packet Drops",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/gcwkshp64532.2024.11100923",
+   "title": "Control-oriented Transmission Scheduling for Time-Sensitive Networked Control Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179396",
+   "title": "A Multi-Layer Leader-Follower Formation Control Strategy for Networked Multi-Agent Systems Under Communication Delays",
+   "year": 2025
+  }
+ ]
+}

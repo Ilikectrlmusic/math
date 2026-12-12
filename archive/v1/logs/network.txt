@@ -1,0 +1,16 @@
+seed [('direct', np.float64(0.0)), ('lock', np.float64(0.6487)), ('dwell', np.float64(0.2956)), ('prefix', np.float64(0.2429)), ('previous', np.float64(0.3227)), ('rolling', np.float64(0.3632)), ('last', np.float64(0.3178)), ('vote', np.float64(0.279)), ('greedy', np.float64(0.3142)), ('no_internal', np.float64(0.2612)), ('no_whole', np.float64(0.3143)), ('no_suffix', np.float64(0.3142))]
+check last [0.96183023 0.99998925 0.67045118]
+check vote [0.96183023 0.99998925 0.67045118]
+check greedy [0.96183023 0.99998925 0.96620486]
+check no_internal [6.13884061 0.99998925 0.96620486]
+check no_whole [0.96183023 1.01148832 0.96620486]
+check no_suffix [0.96183023 0.99998925 0.96620486]
+seed 6912 max error 9.429441409311969e-13
+validation [('direct', np.float64(0.0)), ('lock', np.float64(0.6495)), ('dwell', np.float64(0.2959)), ('prefix', np.float64(0.2435)), ('previous', np.float64(0.3218)), ('rolling', np.float64(0.3639)), ('last', np.float64(0.3153)), ('vote', np.float64(0.2798)), ('greedy', np.float64(0.3152)), ('no_internal', np.float64(0.2624)), ('no_whole', np.float64(0.3151)), ('no_suffix', np.float64(0.3152))]
+check last [0.96183023 0.99998925 0.67045118]
+check vote [0.96183023 0.99998925 0.67045118]
+check greedy [0.96183023 0.99998925 0.96620486]
+check no_internal [8.85702623 0.99998925 0.96620486]
+check no_whole [0.96183023 1.44111085 0.96620486]
+check no_suffix [0.96183023 0.99998925 0.96620486]
+validation 6912 max error 9.937922595356557e-13

@@ -1,0 +1,76 @@
+\section{An interval-certified mechanical family}
+\figwide{modes}{Interior extrema in the sampled network at common gain one. The lines are the two locations enclosed by interval arithmetic. The curves use ordinary floating-point evaluation for visualization.}
+Take $\gamma=1$, $g=0.98$, and require the same supervisor and scalar gain for all static nonzero modes in $\mathcal J=[0.0011,0.46]$. This is a common design problem. A single fixed graph with a known spectrum is a different problem.
+
+\begin{theorem}\label{th:network}
+For \eqref{eq:mass} with this uncertainty set, the infimum over $k>0$ and supervisors satisfies \eqref{eq:law} with $O(M^{-2})$ remainder and the constants obtained at $k=1$ from $p\in[0.28,0.46]$. In particular,
+\begin{align*}
+ 0.1064988013947569&<\theta<0.1064988013947571,\\
+ 1.37680244429264&<R_b<1.37680244429266,\\
+ 0.0011586543&<a_K\kappa<0.0011586545,\\
+ 0.0010898006&<a_G\kappa<0.0010898008.
+\end{align*}
+All minimizers of $q_p$ are in $(0.387161739,0.387161742)$ and all maximizers of $R_p$ are in $(0.404836948,0.404836951)$.
+\end{theorem}
+\begin{IEEEproof}
+At $k=1$ the lower band is passive. In the basis with columns $(1,0)^\top,(1,-1)^\top$ up to $p=0.15$, and the identity thereafter up to $0.28$, the frame norms are less than $0.979575$. On the upper band the interval procedure below verifies \eqref{eq:class}, the enclosures, and $245.18<q''<245.35$ on $[0.38716,0.38717]$. This yields uniqueness of the minimizer and local quadratic separation. Smoothness gives the required Lipschitz condition. Apply Theorem~\ref{th:law}.
+
+For $k\le0.9$ take $\xi=0.0011$. At $p\le0.00099$ the cone $y>0,-1.01py\le v\le0$ is invariant. From \eqref{eq:hold}, $y^+\ge[1-p(h+0.01)]y$ and $0\ge v^+\ge-p(1+0.01e^{-h})y$. Use $e^{-h}<0.136$ and $1.00136<1.01(1-0.00099\cdot8.01)$. Each frame retains at least $1-20.04(0.00099)>g$ of the position. For $k\ge5$ take $\xi=0.46$. Then $p\ge2.3$, $\det H_h=e^{-h}+p[1-(1+h)e^{-h}]$ increases with $p$, and the frame determinant exceeds $11.858$. The norm of an $n$-frame product is at least its absolute determinant to the power $1/2$.
+
+For $0.9\le k\le5$, $k\mathcal J$ contains $[0.28,0.414]$. Both extremizers remain available. Since the output is common, \eqref{eq:finite} applies to those two modes with unchanged constants. Each eigenvalue can be realized by a suitably weighted complete graph. In the original modal coordinates the fixed similarity factors change $M$ by $O(1)$ uniformly in this argument, which affects only the second-order remainder.
+\end{IEEEproof}
+
+\subsection{Certificate and falsification checks}
+The interval unit is $10^{-20}$. Directed integer products, quotients, square roots and alternating Taylor bounds enclose \eqref{eq:hold}. For logs we reduce to $[1,2]$ by powers of two and use 26 odd terms of twice the inverse hyperbolic tangent, with argument at most $1/3$. The remaining tail is bounded by $2(1/3)^{53}/[53(1-1/9)]$. The traces and determinants are polynomials in $p$. Convert their combinations and derivatives to Bernstein form, bisect by de Casteljau subdivision, and intersect value bounds with centered first-derivative bounds. Keep every cell whose lower bound for $q_p$ or upper bound for $R_p$ can beat the respective point witness. There are 283 terminal cells overall in the high band and 10 in the passive band. A separate second-derivative evaluation uses 20 intervals and direct matrix multiplication. The integer enclosures are supplied with the code. The proof relies on these computations and has not been formally verified in a proof assistant.
+
+The two modes in Fig.~\ref{f:modes} have distinct roles. At $s=64$, a calendar sized only for $p_b$ admits a forcing word with growth factor at least $0.99332>g$ at $p_*$. This follows from \eqref{eq:over} with $S/n\to s/(s+\bar r)$ for an all-change free part followed by repeats. Conversely, using only $p_*$ underestimates the log growth of an uninterrupted 64-change run by about $0.861$. At $s=8$ the certified mean lock is $2262205625/33554432$, so the even locks have lengths 66 and 68. Directed rounding to a fixed grid is used for these examples only. The asymptotic construction refines the grid with $s$.
+
+\figwide{limit}{Lower and sufficient upper bounds on weighted excess cost. Each cap is imposed separately. $B$ is its log and $a$ its slope in \eqref{eq:budget}. In (b) the two lower curves nearly coincide. The plotted curves evaluate inequalities, not empirical controller optima.}
+\section{Online refinement and numerical assessment}
+\subsection{A supervisor for a known finite spectrum}
+Strict calendars can reject harmless requests. For finitely many known high modes we use the same free positions and permit additional changes during the lock. The following tests are performed in reflected coordinates with all factors divided by $g$. For a candidate change, provisionally fill the rest of the block with repeats. Let $L_0\ge1$ be a local tolerance and $\mathcal B(Z)=\max(\norm Z,\norm{PZ})$.
+\begin{enumerate}
+\item[I.] For every suffix $Z$ within the lock ending at the candidate, require $\mathcal B(Z)\le L_0 C$.
+\item[II.] For the planned complete block $Z$, require $\NN(Z)\le\mu^{r_i-\bar r}$.
+\item[III.] For each planned suffix $Z$ starting in the free part and ending at the block boundary, require $\norm Z\le C\mu^{-2}$.
+\end{enumerate}
+Accept if all tests pass in all modes. Otherwise repeat, as also done when a repeat is requested. Feasibility starts from the calendar. Repetition preserves the continuation and contracts $\mathcal B$ by at least the factor $\mu$ in the sense $\mathcal B(\mu UZ)\le\mu\mathcal B(Z)$, by \eqref{eq:decomp}. New one-step suffixes start at $\mathcal B(I)=C$. Hence the tests hold inductively.
+
+Test II handles complete blocks by Lemma~\ref{lem:cone}. Tests I and III bound an initial fragment ending on a boundary by $C\max(L_0,\mu^{-2})$. Test I bounds the lock part of a final fragment by $L_0 C$. Thus \eqref{eq:upper} holds with
+\begin{equation}
+ K_0=\max_p 2L_0 C^3\mu^{-2}\max(L_0,\mu^{-2}).
+ \label{eq:guard}
+\end{equation}
+The worst-case edit upper bound is unchanged. Maintaining suffix products and powers of $\mu U$ takes $O(|\PP|(r_i+s))$ operations and real words per decision in the worst case. The finite-state theorem concerns the calendar and does not treat real storage as a finite state.
+
+\subsection{Protocol}
+Use unit masses and the seven eigenvalues $0.46,0.445,0.40483695,0.38716174,0.35,0.05,0.0011$. The nonconstant orthonormal eigenvectors are permuted Helmert columns. Column $j$ has $j$ leading ones followed by $-j$ and zeros, divided by $\sqrt{j(j+1)}$. The nonincreasing spectrum gives nonpositive off-diagonals, also checked numerically. The permutations relabel one graph. Two batches of 96 seeds each generate initial unit Gaussian node coordinates and requests for 768 frames. Revisions used information from both batches. The second is a repeated benchmark, not an untouched confirmatory sample. All simulations are local and synthetic.
+
+In addition to the calendar, preview vote and guard ($L_0=1.5$), we compare direct requests, constant zero, minimum dwell 10, a prefix guarantee, a previous growing-block credit policy and two rolling checks. A dwell of $\lceil\max_p\log C_p/\rho_p\rceil$ pays for each long constant run. Prefix tests $\mathcal B$ only from the origin with threshold $C$ in the reflected basis. Credit uses an input-independent reference with private bits and reclaims unused edits inside increasing blocks. It is a diagnostic from an earlier iteration. Rolling enforces I at every start with threshold $1.5C$. Matched uses the same rule with threshold $L_{\rm mat} C$, $L_{\rm mat}=K_0(R_b/g)^s/\max C$, sharing the sufficient worst-case envelope of the guard. The tightness of the two bounds need not coincide.
+
+\begin{table}[!t]\centering
+\caption{Mean edit fractions and forced response, second batch. The last column is the mean base-ten log peak on fair i.i.d. requests.}
+\label{tab:cost}\footnotesize
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Policy & i.i.d. & Persistent & Skewed & Log peak\\\midrule
+\rawinput tables/compact.tex
+\bottomrule\end{tabular}
+\end{table}
+
+We record a reproducible forced response using the burst mode and the constant input $(1,1)^\top/\sqrt2$ from time zero. Positivity bounds the peak induced gain on that finite word and mode between this peak and $\sqrt2$ times the peak by componentwise domination. This statistic is not the global gain. Damping energy is excluded from the sampled effort $\sum h p^2 y_i^2/8$ summed over modes. A node-coordinate DOP853 solve on 12 traces of 32 frames agreed with the modal flow to relative error below $10^{-11}$.
+
+\subsection{Results and negative controls}
+In Fig.~\ref{f:limit}, at $s=16384$ the gain-only lower and upper ratios to the leading term are 0.999998 and 1.001622. At $s=8$ the prefactors matter. The lower bound is a converse, so the gap is not an estimate of policy regret. For an independent check we adapted the quadratic multinorm test of \cite{constr} to $s$ free layers with two choices per layer and one return edge of $r$ repeats. At $s=8$ a constant $r=68$ gives positive post-solve residuals in all five modes. For $r=67$ the all-change free segment and locked return have normalized spectral radius at least 1.0164 in one mode. The latter is a direct obstructing word, independent of solver feasibility. The balanced lock uses a smaller mean than 68.
+
+Table~\ref{tab:cost} shows that typical cost depends on the input. Persistent requests flip independently with probability 0.1 each frame. Skewed requests are independent with probability 0.9 of one. On fair independent inputs the guard reduced edits relative to the calendar by 3.83 percentage points (paired bootstrap 95\% interval 3.34--4.31). On skewed inputs it increased them by 10.19 points. Compared with Matched it spent 2.97 more points on fair inputs but reduced the mean log peak by 1.149. Rolling had both lower mean edits and lower log peak on these inputs. We find no general average-case dominance. The paired sign test for edit differences against Rolling gives Holm-adjusted $p=0.627$ across the 72 comparisons. Bootstrap intervals concern means and sign tests concern directional probabilities.
+
+\figwide{delay}{(a) A run of zeros precedes 512 alternating requests. The measured burst-mode peak can be large even with a fixed-origin bound. (b) Guard and calendar at $s=8,12,16,24,32$ on the same 24 seeds. Labels indicate free length. Wider free portions can increase peaks.}
+The causal forcing requests were generated separately for each policy and replayed from the saved binary strings. At 32768 frames, edit fractions were 0.89380 for Guard, 0.89627 for Matched and 0.89679 for Rolling. These are finite lower witnesses for worst-case prefix performance, not uniformly ordered guarantees. After 2048 initial zeros and 512 alternating requests, the prefix policy gave a log peak of 35.20, compared with 2.68 for Guard (Fig.~\ref{f:delay}). Removing tests I or II led to normalized test values of 5.90 and 1.58 in the second batch audit. A separate 74-frame word exceeded III by 0.45\% while passing I and II. Violating a sufficient test alone does not prove instability.
+
+\section{Limitations and conclusion}
+The structural assumptions exclude arbitrary matrix pairs, state-informed scheduling, varying network modes and nonlinear manipulators. No cryptographic channel, hostile traffic or actuation constraints are modeled. Small independent hold jitter was evaluated with fixed decisions, without a robustness theorem. Both the phase preferences and the graph are synthetic. The exponential law is asymptotic, and at modest budgets the finite inequalities should guide design. Exact nonasymptotic minimization, sharper state-count bounds for irrational parameters and uncertainty in damping remain open.
+
+For the class studied, long-run minimal intervention requires unbounded transients. The projection overlap quantifies the cost of breaking alternating runs into shorter ones. The same mechanism links saturation of a gain budget to arithmetic constraints on a finite supervisor. The mechanical reduction illustrates why the average and transient bottlenecks must be estimated separately.
+
+\section*{Research and verification disclosure}
+An AI assistant performed the literature search, mathematical development, code generation, numerical runs and drafting. Branches of the numerical analysis were checked by separate implementations in the same environment. No independent human review, hardware validation, sponsorship or peer review is represented. Source, seeds, enclosures, negative tests and supplemental derivations accompany this draft.

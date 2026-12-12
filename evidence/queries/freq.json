@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=stability+switched+systems+mode+dependent+switching+frequency+constraints+average+dwell+time+lower+bound&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1109/access.2018.2886381",
+   "title": "Stability of Switched Time-Delay Systems via Mode-Dependent Average Dwell Time Switching",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.isatra.2023.12.027",
+   "title": "New stability results for discrete-time switched systems under admissible edge-dependent average persistent dwell-time or admissible edge-dependent persistent dwell-time switching",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/access.2019.2894135",
+   "title": "Stability Analysis of Switched Positive Nonlinear Systems by Mode-Dependent Average Dwell Time Method",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9902560",
+   "title": "Event-triggered Control for Discrete-time Switched Systems under Multi-asynchronous Switching with Mode-dependent Average Dwell Time",
+   "year": 2022
+  },
+  {
+   "doi": "10.59400/adecp3719",
+   "title": "Stability of totally-positive switched linear systems with mode-dependent average dwell time switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.nahs.2021.101052",
+   "title": "Almost global stability of nonlinear switched systems with mode-dependent and edge-dependent average dwell time",
+   "year": 2021
+  },
+  {
+   "doi": "10.46719/dsa20202921",
+   "title": "Finite-Time Stability of Discrete Linear Singular Switched Positive Systems with\n            Time-Delay by a Mode-Dependent Average Dwell Time Approach",
+   "year": 2020
+  },
+  {
+   "doi": "10.2139/ssrn.4837405",
+   "title": "Stability Analysis and Stabilization of Discrete-Time Switched Nolinear Systems with Mode-Dependent Average Dwell Time Under Nested Actuator Saturation",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5405368",
+   "title": "Stabilization of Switched Systems Under Asynchronous Switching Base on Admissible Chain-Dependent Average Dwell Time",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.nahs.2013.01.005",
+   "title": "Stability and stabilization of positive switched systems with mode-dependent average dwell time",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.amc.2019.124730",
+   "title": "The new stability criteria of discrete-time switched systems with an improved mode dependent average dwell time approach",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.fraope.2026.100595",
+   "title": "Stability analysis of switched systems under weighted average persistent dwell time switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.isatra.2014.05.020",
+   "title": "Stability analysis for discrete-time switched systems with unstable subsystems by a mode-dependent average dwell time approach",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/ccdc.2014.6852431",
+   "title": "Stability analysis of switched nonlinear systems with an improved mode-dependent average dwell time method",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/access.2020.2971267",
+   "title": "Stability Analysis of Switched Systems Under Φ-Dependent Average Dwell Time Approach",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/isass.2019.8757702",
+   "title": "Robust stabilization for constrained switched positive linear systems with mode-dependent average dwell time",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/ccdc.2017.7978353",
+   "title": "Robust filter design for discrete-time switched fuzzy systems with mode-dependent average dwell-time",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.neunet.2016.07.009",
+   "title": "Stability analysis of switched cellular neural networks: A mode-dependent average dwell time approach",
+   "year": 2016
+  }
+ ]
+}

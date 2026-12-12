@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=weakly+hard+control+scheduling+co-design+resource+allocation+deadlines+transient+stability&rows=18&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1109/lcomm.2022.3211337",
+   "title": "Joint Scheduling and Resource Allocation for Packets With Deadlines and Priorities",
+   "year": 2023
+  },
+  {
+   "doi": "10.35534/er.0701010",
+   "title": "Water Resource Allocation, Scheduling and Control Processes, Models, Algorithms, and Software Implementation in Irrigation Areas",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ejcon.2025.101405",
+   "title": "Distributed allocation and resource scheduling algorithms resilient to link failure",
+   "year": 2025
+  },
+  {
+   "doi": "10.1017/9781009686044.018",
+   "title": "Truthful Mechanism Design for Computationally Hard Resource Allocation",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.5106465",
+   "title": "Dynamic Multi-Workflow Offloading and Scheduling with Resource Provisioning Under Soft Deadlines in an Uncertain Edge-Cloud Environment",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ccta62090.2026.11684232",
+   "title": "Control-Aware Radio Resource Allocation for Wireless Estimation Using Lyapunov-Based Priority Scheduling",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/iccc65529.2025.11148824",
+   "title": "Joint Resource Allocation and Controller Selection for Communication and Control Co-Design",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.6741393",
+   "title": "EDF-VD-based energy-efficient scheduling of mixed-criticality systems with weakly-hard constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/metms70800.2026.11706272",
+   "title": "Coordinated Longitudinal-Lateral Stability Control for Vehicle Emergency Braking Based on Stability-Margin Scheduling and Dynamic Weight Allocation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.jpdc.2026.105307",
+   "title": "Resource allocation and task scheduling policy for co-located clusters",
+   "year": 2026
+  },
+  {
+   "doi": "10.53941/cssc.2025.100005",
+   "title": "Distributed Constrained Optimization for Nonlinear Stochastic Multi-Agent Systems: Application to Resource Allocation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s10586-023-04249-7",
+   "title": "Resource allocation and aging priority-based scheduling of linear workflow applications with transient failures and selective imprecise computations",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/i2cacis65476.2025.11101086",
+   "title": "Dynamic Adapting Scheduling for HPC: Eliminating Job Failure through Robust Resource Allocation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/vdat63601.2024.10705675",
+   "title": "An Adaptive Strategy for Dynamic Resource Allocation and Scheduling for Multitasking NoC based Multicore Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.31224/3939",
+   "title": "Multi-mode project selection, scheduling and resource allocation with time dependent returns",
+   "year": 2024
+  },
+  {
+   "doi": "10.33514/1694-7851-2026-3/1-686-693",
+   "title": "CONSTRAINT-AWARE AND EXPLAINABLE TEMPORAL RESOURCE SCHEDULING FOR TEAM COLLABORATION: HARD-CONSTRAINT FILTERING, SOFT-SCORE RANKING, PROTOTYPE EVIDENCE, AND CONFLICT-DENSITY EVALUATION DESIGN",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.5522462",
+   "title": "Reinforcement Learning for Multi-Project Scheduling and Resource Allocation (RL-MPSRA)",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/asjc.70173",
+   "title": "Resource allocation game for secure transmission scheduling in two‐hop CPSs subject to strategic DoS attacks",
+   "year": 2026
+  }
+ ]
+}

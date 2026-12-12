@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=induced+lp+gains+constrained+switching+systems+multinorm+stability+performance&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1007/978-1-4612-0017-8_3",
+   "title": "Stability under Constrained Switching",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/j.automatica.2016.05.015",
+   "title": "Stability of discrete-time switching systems with constrained switching sequences",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-0-85729-256-8_3",
+   "title": "Constrained Switching",
+   "year": 2011
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483089",
+   "title": "Stochastic Stability of Impulsive Switched Systems with Constrained Switching and Impulses",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.nahs.2023.101425",
+   "title": "Learning stability guarantees for constrained switching linear systems from noisy observations",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lcsys.2020.3040234",
+   "title": "Stochastic Stability of Impulsive Switched Systems With Constrained Switching and Impulses",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.nahs.2016.03.001",
+   "title": "Deciding the boundedness and dead-beat stability of constrained switching systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.36227/techrxiv.11853273",
+   "title": "Lp-Stability of a Class of Volterra Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.36227/techrxiv.11853273.v1",
+   "title": "Lp-Stability of a Class of Volterra Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/smc.2019.8914046",
+   "title": "Constrained LP-trees",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/pset62496.2024.10808374",
+   "title": "Voltage Stability-constrained Transmission Switching with the Minimum Number of Actions",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s11071-026-12840-x",
+   "title": "Stochastic input-to-state stability of asynchronous hybrid delayed systems with constrained impulses and switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ecc.2015.7330975",
+   "title": "Constrained switched systems: Stability and performance",
+   "year": 2015
+  },
+  {
+   "doi": "10.1021/ja410860n.s001",
+   "title": "pH-Induced Stability Switching of the Bacteriophage HK97 Maturation Pathway",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312209",
+   "title": "Performance analysis for cone-preserving switched systems with constrained switching",
+   "year": 2025
+  },
+  {
+   "doi": "10.31390/gradschool_dissertations.581",
+   "title": "Stability problems in constrained pendulum systems and time-delayed systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.laa.2011.07.029",
+   "title": "A Gel’fand-type spectral radius formula and stability of linear constrained switching systems",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cdc.2010.5717847",
+   "title": "&amp;#x2112;&lt;inf&gt;2&lt;/inf&gt;-induced gains of switched systems and classes of switching signals",
+   "year": 2010
+  }
+ ]
+}

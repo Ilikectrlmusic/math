@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=transient+growth+bounds+joint+spectral+radius+switched+linear+systems+peak+norm&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1016/j.automatica.2022.110434",
+   "title": "Stability of shuffled switched linear systems: A joint spectral radius approach",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/0024-3795(87)90309-0",
+   "title": "A generalization of spectral radius, numerical radius, and spectral norm",
+   "year": 1987
+  },
+  {
+   "doi": "10.13001/1081-3810.1207",
+   "title": "Maps preserving spectral radius, numerical radius, spectral norm",
+   "year": 2007
+  },
+  {
+   "doi": "10.23919/acc.2019.8814951",
+   "title": "Remarks On The Generalized Lyapunov Operator Spectral Radius Stabilizability Condition in Switched Linear Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.laa.2007.12.009",
+   "title": "Duality results for the joint spectral radius and transient behavior",
+   "year": 2008
+  },
+  {
+   "doi": "10.1080/03081088408817624",
+   "title": "The generalized spectral radius, numerical radius and spectral norm",
+   "year": 1984
+  },
+  {
+   "doi": "10.1016/j.laa.2004.06.024",
+   "title": "On the accuracy of the ellipsoid norm approximation of the joint spectral radius",
+   "year": 2005
+  },
+  {
+   "doi": "10.1016/j.laa.2008.04.022",
+   "title": "Preservers of spectral radius, numerical radius, or spectral norm of the sum on nonnegative matrices",
+   "year": 2009
+  },
+  {
+   "doi": "10.1080/03081087.2023.2300676",
+   "title": "Upper bounds for the Euclidean spectral radius of operators via joint norms",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.sysconle.2020.104737",
+   "title": "Lower bounds and dense discontinuity phenomena for the stabilizability radius of linear switched systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/0024-3795(74)90076-7",
+   "title": "On matrices having equal spectral radius and spectral norm",
+   "year": 1974
+  },
+  {
+   "doi": "10.1016/j.laa.2017.07.020",
+   "title": "Bounds on the joint and generalized spectral radius of the Hadamard geometric mean of bounded sets of positive kernel operators",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-3-031-49555-7_7",
+   "title": "A Joint Spectral Radius for $$\\omega $$-Regular Language-Driven Switched Linear Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/03081087408817064",
+   "title": "On the Norm and Spectral Radius",
+   "year": 1974
+  },
+  {
+   "doi": "10.1016/j.laa.2012.02.022",
+   "title": "Bounds on the generalized and the joint spectral radius of Hadamard products of bounded sets of positive operators on sequence spaces",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.laa.2010.08.038",
+   "title": "On the spectral radius and the spectral norm of Hadamard products of nonnegative matrices",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/0024-3795(86)90277-6",
+   "title": "On the higher numerical radius and spectral norm",
+   "year": 1986
+  },
+  {
+   "doi": "10.1016/j.laa.2013.06.028",
+   "title": "Generalized joint spectral radius and stability of switching systems",
+   "year": 2013
+  }
+ ]
+}

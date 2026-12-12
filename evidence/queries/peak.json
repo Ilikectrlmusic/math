@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=transient+bounds+switching+systems+stability+overshoot+nonnormal+switching+performance&rows=18&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.2139/ssrn.7643894",
+   "title": "Sharp resolvent bounds for structured nonnormal matrices and their implications for transient stability",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-981-99-1039-7_3",
+   "title": "Switching Control of Synchronous Generators for Transient Stability Enhancement",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lcsys.2026.3708744",
+   "title": "Commutator-Driven Stability Bounds for Periodic Switching",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-981-99-1039-7_5",
+   "title": "Switching Control of Doubly-Fed Induction Generator-Based Wind Turbines for Transient Stability Enhancement of Wind Power Penetrated Power Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.48165/gjs.2025.2105",
+   "title": "Ulam-Hyers Stability with Explicit Bounds for Switched Integro-Differential Systems under Dwell-Time Switching",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.epsr.2025.112038",
+   "title": "Transient switching method for enhancing the synchronization stability of grid-forming inverters",
+   "year": 2025
+  },
+  {
+   "doi": "10.55092/ae20260007",
+   "title": "Switching-dependent prescribed performance adaptive control for switched nonlinear systems with finite-time stability",
+   "year": 2026
+  },
+  {
+   "doi": "10.30941/cestems.2026.00017",
+   "title": "A Novel Segment-switching Strategy with the Current Transient Overshoot Suppression for Segmented Long-Stator Linear Motor",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/southeastcon52093.2024.10500149",
+   "title": "Switching transient induced skin effect in Packet Energy Transfer systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cieec60922.2024.10583824",
+   "title": "Transient Stability Analysis of Paralleled Grid-Following Inverter and Virtual Synchronous Generator Considering Transient Mode Switching",
+   "year": 2024
+  },
+  {
+   "doi": "10.4028/p-m3e3xl",
+   "title": "Dynamic Switching Energy Monitoring during Gate Switching Stress to Evaluate Performance Degradation in Hard Switching Electric Power Conversion Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/powertech55446.2023.10202858",
+   "title": "Assessment of the Network Topological Impact of Line-Switching on Transient Stability",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icpre62586.2024.10768623",
+   "title": "Switching Governor Based Transient Stability Control of Multi-Machine Power Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/icpre62586.2024.10768496",
+   "title": "Switching Excitation Controller for Transient Stability of Multi-Machine Power Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-031-87065-1_35",
+   "title": "Dynamic Analysis of Transient Stability in Power Systems After Optimal Transmission Switching",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.automatica.2024.111576",
+   "title": "Converse Lyapunov results for switched systems with lower and upper bounds on switching intervals",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lcsys.2022.3220654",
+   "title": "Input-to-State Stability of Switched Nonlinear Time-Delay Systems With Asynchronous Switching: Event-Triggered Switching Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.57237/j.se.2023.04.001",
+   "title": "Stability of Switching Time Delay Systems",
+   "year": 2023
+  }
+ ]
+}

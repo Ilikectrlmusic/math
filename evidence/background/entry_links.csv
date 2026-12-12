@@ -1,0 +1,39 @@
+id,url,http,page_title,error
+SCHOOL,https://ccs.scu.edu.cn/info/1383/1141.htm,200,张瑞梅-四川大学网络空间安全学院,
+LAB,https://datasg.scu.edu.cn/info/1071/1062.htm,200,固定成员-四川大学数据安全防护与智能治理教育部重点实验室,
+DBLP,https://dblp.org/pid/193/2223.html,202,Making sure you're not a bot!,
+ORCID,https://orcid.org/0000-0002-6996-5412,200,ORCID,
+RG,https://www.researchgate.net/scientific-contributions/Ruimei-Zhang-2127089770,200,"Ruimei Zhang's research works | Sichuan University, Chengdu (SCU) and other places",
+GS,https://scholar.google.com/scholar?q=Ruimei+Zhang+Sichuan+University,429,https://scholar.google.com/scholar?q=Ruimei+Zhang+Sichuan+University,
+SD,https://www.sciencedirect.com/author/57194035100/ruimei-zhang,000,,"curl: (56) CONNECT tunnel failed, response 403"
+08_TRID,https://trid.trb.org/View/2591158,503,,
+08_RG,https://www.researchgate.net/publication/390784450,200,Secure Consensus for Multi-Agent Systems With Euler-Lagrange Dynamics and Multiple DoS Attacks | Request PDF,
+11_RG,https://www.researchgate.net/publication/379216548,200,Secure Distributed Control for Consensus of Multiple EL Systems Subject to DoS Attacks | Request PDF,
+14_RG,https://www.researchgate.net/publication/340486102,200,Fuzzy Adaptive Event-Triggered Sampled-Data Control for Stabilization of T–S Fuzzy Memristive Neural Networks With Reaction–Diffusion Terms | Request PDF,
+14_KCL,https://kclpure.kcl.ac.uk/portal/files/155335318/TFS_2020_0125R1_Final.pdf,403,Just a moment...,
+15_KCL,https://kclpure.kcl.ac.uk/portal/files/171106149/SMCA_22_01_0161Final.pdf,403,Just a moment...,
+01_DBLP,https://dblp.org/rec/journals/tcyb/ZhangLPZL26,202,Making sure you're not a bot!,
+02_DBLP,https://dblp.org/rec/journals/iotj/ZhangLZPL26,202,Making sure you're not a bot!,
+04_DBLP,https://dblp.org/rec/journals/iotj/ZhangZPCZ26,202,Making sure you're not a bot!,
+06_DBLP,https://dblp.org/rec/journals/iotj/YangZPZM26,202,Making sure you're not a bot!,
+08_DBLP,https://dblp.org/rec/journals/tits/ZhangLPZX25,202,Making sure you're not a bot!,
+11_DBLP,https://dblp.org/rec/journals/tsmc/ZhangWPZC24,202,Making sure you're not a bot!,
+13_DBLP,https://dblp.org/rec/journals/tcyb/ZhangZPLX21,202,Making sure you're not a bot!,
+12_PM,https://pubmed.ncbi.nlm.nih.gov/33055039/,203,pubmed.ncbi.nlm.nih.gov,
+16_PM,https://pubmed.ncbi.nlm.nih.gov/34587094/,203,pubmed.ncbi.nlm.nih.gov,
+17_PM,https://pubmed.ncbi.nlm.nih.gov/34723815/,203,pubmed.ncbi.nlm.nih.gov,
+12_IEEE,https://ieeexplore.ieee.org/document/9224825,202,,
+13_IEEE,https://ieeexplore.ieee.org/document/9113402,202,,
+17_IEEE,https://ieeexplore.ieee.org/document/9597488,202,,
+03_SD,https://www.sciencedirect.com/science/article/abs/pii/S092523122600843X,000,,"curl: (56) CONNECT tunnel failed, response 403"
+05_SD,https://www.sciencedirect.com/science/article/pii/S016501142600031X,000,,"curl: (56) CONNECT tunnel failed, response 403"
+07_SD,https://www.sciencedirect.com/science/article/pii/S001600322600712X,000,,"curl: (56) CONNECT tunnel failed, response 403"
+01_DOI,https://doi.org/10.1109/TCYB.2026.3721396,202,,
+03_DOI,https://doi.org/10.1016/j.neucom.2026.133446,000,,"curl: (56) CONNECT tunnel failed, response 403"
+04_DOI,https://doi.org/10.1109/JIOT.2026.3661592,202,,
+05_DOI,https://doi.org/10.1016/j.fss.2026.109792,000,,"curl: (56) CONNECT tunnel failed, response 403"
+07_DOI,https://doi.org/10.1016/j.jfranklin.2026.109118,000,,"curl: (56) CONNECT tunnel failed, response 403"
+09_DOI,https://doi.org/10.1109/TSMC.2024.3502677,202,,
+12_DOI,https://doi.org/10.1109/TNNLS.2020.3027284,202,,
+15_DOI,https://doi.org/10.1109/TSMC.2022.3166554,202,,
+16_DOI,https://doi.org/10.1109/TNNLS.2021.3110756,202,,

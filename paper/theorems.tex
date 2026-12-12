@@ -1,0 +1,146 @@
+\section{A sharp intervention law}
+For each mode write
+\begin{align}
+ C&=B/u,\quad \lambda=(a-u)/m,\quad \tau=(a^2-u^2)/R^2,\nonumber\\
+ D&=(1+Ca/v_0)/2,\quad \Lambda=\log D,\nonumber\\
+ \rho&=\log(g/m),\quad h=\log(R/m),\quad q_p=\rho/h .
+ \label{eq:params}
+\end{align}
+In particular $D>1$, since $a^2 B^2-u^2v_0^2=d^2(a^2-u^2)>0$. Also $0<\lambda,\tau<1$. Define
+\begin{align}
+ \theta&=\min_{\PP}q_p,\quad \A=\{p:q_p=\theta\},\quad
+ \chi=(1-\theta)/\theta,\nonumber\\
+ \beta&=\max_{\A}\Lambda_p/\rho_p,\qquad \kappa=\theta^2\beta,\nonumber\\
+ a_K&=\log(R_b/g),\qquad a_G=\log R_b,\nonumber\\
+ M&=\min\{(\log K)/a_K,(\log G)/a_G\}.
+ \label{eq:budget}
+\end{align}
+Here $0<\theta<1$. The two uses of the spectrum in \eqref{eq:budget} are essential.
+
+\begin{theorem}\label{th:law}
+Under \eqref{eq:class}, $\mathcal V_\nu(\infty,\infty)=1-\theta$. Every finite cap forces strictly larger cost. As $M\to\infty$, uniformly in the relative sizes of the caps,
+\begin{equation}
+ \mathcal V_\nu(K,G)=1-\theta+\kappa/M+o(M^{-1}).
+ \label{eq:law}
+\end{equation}
+The remainder is $O(M^{-2})$ for a finite family. The same holds for a compact metric family if $p\mapsto\Lambda_p/\rho_p$ is Lipschitz near $\A$ and $q_p-\theta\ge c_0\,{\rm dist}(p,\A)^2$ there for some $c_0>0$.
+\end{theorem}
+Consequently, in the second-order cases the log of the infimal feasible $G$, with only the gain cap active and $\nu c_\pi\le1-\theta+\delta$, is $a_G\kappa/\delta+O(1)$ as $\delta\downarrow0$. The corresponding constant for $K$ is $a_K\kappa$. These inverse relations follow by bracketing $M$ between $\kappa/\delta$ plus and minus a sufficiently large constant. They do not require attainment of an infimum.
+
+\subsection{A lower bound from projection overlaps}
+Reflect the state after step $t$ by $J^{y_t}$. A repeat gives $A=mU$ and a change gives $AJ=RV$, with
+\begin{equation}
+ U=P+\lambda(I-P),\quad V=Q-\tau(I-Q).
+ \label{eq:decomp}
+\end{equation}
+Put $t_0=\sqrt{b/c}$, $v=(1,t_0)^\top/\sqrt{1+t_0^2}$, $\ell=\sqrt{1+t_0^2}(1,1/t_0)/2$. Then $P=v\ell$ and $\norm P=C$. The symmetric matrix $AJ$ has a positive unit eigenvector $w$ for $R$, $Q=ww^\top$, and $\tr(PQ)=D$. In particular $\norm A=R$. Endpoint reflections are orthogonal on \emph{every} window.
+
+For an output word of length $n$, write $S=S_n$. Consider all maximal nonempty runs of repeats in its binary change indicators. Independently retain a run of length $r$ with probability $1-\lambda^r$. For each retained run count the changes $d_i$ since the preceding retained run, or since the beginning for the first one. Define
+\begin{equation}
+ W=\EE\sum_{\rm retained\ i}(1-\tau^{d_i}).
+\end{equation}
+This auxiliary randomness expands a deterministic product.
+
+\begin{lemma}\label{lem:over}
+On every window, with counts taken inside the window,
+\begin{equation}
+ \log\norm{\Phi}\ge n\log m+h S+\Lambda W .
+ \label{eq:over}
+\end{equation}
+\end{lemma}
+\begin{IEEEproof}
+Remove the factors $m$ and $R$. The scalar obtained by multiplying the normalized product on both sides by $w^\top,w$ is an expectation. Indeed $U^r=(1-\lambda^r)P+\lambda^r I$. If no projection remains the scalar is 1. Otherwise it is
+\[
+ D\prod_{i=2}^{k} D_{d_i},\qquad
+ D_j=\ell V^jv=D-(D-1)(-\tau)^j .
+\]
+The formula uses $Vw=w$ and $P=v\ell$. For even $j$, weighted arithmetic--geometric mean gives $D_j\ge D^{1-\tau^j}$, and odd $j$ only increases the bound. The first factor satisfies the same lower estimate for $d_1$. Taking the log of the expectation, applying Jensen's inequality, and bounding the scalar by the operator norm prove \eqref{eq:over}.
+\end{IEEEproof}
+
+For causal supervisors recursively specify the fixed input $x^{\rm req}_t=1-y_{t-1}$. Determinism and causality allow the entire input to be computed before execution. It gives $E_n=n-S$. For preview take an alternating input. Each pair of consecutive equal outputs requires at least one error, so $2E_n\ge n-1-S$. We call these the forcing requests. Applying \eqref{eq:over} at a minimizing mode and \eqref{eq:rate} already proves $\nu c_\pi\ge1-\theta$.
+
+\subsection{Paying for separated runs}
+Choose an active mode $p_*$ attaining $\beta$. Unsubscripted quantities in this subsection are evaluated there. Independently choose $p_b$ attaining $R_b$. Let $\eta=\log g$ if $K$ determines $M$, and $0$ otherwise. Set
+\begin{align}
+ q_b'&=(\eta-\log m_b)/(\log R_b-\eta),\nonumber\\
+ F_M&=M/(1-\tau^M),\quad
+ H_M=F_M+\frac{q_b'\lambda}{(1-\lambda)(1-\tau)} .
+\end{align}
+At $M=0$ use the continuous limit for $F_M$. Assume caps at least one. A unit impulse in \eqref{eq:caps} bounds every window norm by $G$. Lemma~\ref{lem:over} at $p_b$, discarding its overlap term, implies for any substring with $d'$ changes and $r'$ repeats
+\begin{equation}
+ d'\le M+q_b'r' .
+ \label{eq:substring}
+\end{equation}
+In particular, every uninterrupted change run has length at most $M$.
+
+\begin{lemma}\label{lem:waste}
+For all $M\ge0$, $S\le H_M W+F_M$. For sufficiently large $M$ and the lengths $l_1,\ldots,l_J$ of the nonempty maximal change runs,
+\begin{equation}
+ S+\epsilon_0\sum_{i=1}^J(M-l_i)\le H_M W+F_M ,
+ \quad \epsilon_0=(1-\lambda)^2(1-\tau)/2 .
+ \label{eq:waste}
+\end{equation}
+\end{lemma}
+\begin{IEEEproof}
+Split at the retained repeat runs and include a final, possibly empty gap. In each gap trim to its first and last changes. The remaining repeats are skipped. If their total length is $r'$ and the gap has $d'$ changes, \eqref{eq:substring} and concavity give
+\[
+ d'\le\min(d',M)+q_b'r'\le F_M(1-\tau^{d'})+q_b'r'.
+\]
+This works also for an empty gap. After taking expectations, the last gap costs at most $F_M$. Every internal skipped repeat run follows at least one change. Its expected skipped length is at most
+$r\lambda^r\le\lambda(1-\lambda^r)/(1-\lambda)$.
+When retained, such a run contributes at least $1-\tau$ to the sum defining $W$. Summing proves the first bound.
+
+Each original change run is an entire gap if its bordering repeat runs are retained, an event of probability at least $(1-\lambda)^2$ with missing borders automatic. On $1\le l\le M$, the concave function $F_M(1-\tau^l)-l$ vanishes at $M$ and is at least $(1-\tau)(M-l)/2$ by its chord for large $M$. Distinct isolated runs occupy distinct gaps. Keeping their slack before taking expectations proves \eqref{eq:waste}.
+\end{IEEEproof}
+
+Combining the first bound with \eqref{eq:over} and \eqref{eq:rate} yields the finite converse
+\begin{equation}
+ \mathcal V_\nu(K,G)-(1-\theta)
+ \ \ge\ \frac{\theta\Lambda}{hH_M+\Lambda}.
+ \label{eq:finite}
+\end{equation}
+Indeed $h S+\Lambda W\le n\rho+o(n)$ and each forcing request gives $\nu E_n\ge n-1-S$. Thus the loss is strictly positive, and $H_M=M+O(1)$ gives the claimed leading coefficient.
+
+\subsection{An exact upper comparison on a cone}
+Let $\mathcal C$ be the nonnegative cone of slopes in $[1/t_0,t_0]$, including zero. For a product $Z$ in reflected coordinates, including positive scalar multiples, set $\NN(Z)=\ell Zv$.
+\begin{lemma}\label{lem:cone}
+For products $Z,Y$ of $A,AJ$,
+\begin{align}
+ \NN(ZY)&\le\NN(Z)\NN(Y),\qquad \norm Z\le2C\NN(Z).
+ \label{eq:cone}
+\end{align}
+If $Z$ has $s$ factors, then $\NN(Z)\le R^sD_s$, with equality for $s$ changes.
+\end{lemma}
+\begin{IEEEproof}
+$A$ preserves $\mathcal C$ by its increasing slope map with fixed point $t_0$. Reflection preserves the interval and therefore so do the transposes. In the expansion of $Yv$ along $v$ and $(1,-t_0)^\top$, the first coefficient is $\NN(Y)$ and the second is nonnegative. The row $\ell Z$ has slope at least $1/t_0$, hence acts nonpositively on the second vector. This proves the product inequality. A unit input is dominated in absolute value by $\sqrt{1+t_0^2}v\le2Cv$. For $z\in\mathcal C$, $\norm z\le\ell z$ since the unit ray at $v$ has the largest angle with $\ell^\top$. Positivity gives the norm bound.
+
+After division by $R$, each free factor is $V$ or $VJ$. The image of $\mathcal C$ by $V$ has slope at least one. Its minimum occurs at $t_0$ and the numerator minus denominator there is $(t_0-1)(b+u+c-a)\ge0$. In the scalar sandwich with endpoints $\ell,v$, replace any $VJ$ by $V$. The vector to the right has slope at least one, including when it equals $v$. The transpose of the row to the left, after multiplication by $V$, also has slope at least one. For any two such vectors $x,y$, $x^\top(I-J)y=(x_1-x_2)(y_1-y_2)\ge0$. Each replacement can only increase the scalar. The result is $\ell V^s v=D_s$.
+\end{IEEEproof}
+The additional inequality on $a$ has content. Taking $(a,b,c)=(5,2,1/2)$ gives $\NN(VJV)\simeq1.13165>\NN(V^2)\simeq1.07507$. A common rescaling leaves the normalized comparison unchanged.
+
+\subsection{An implementable calendar}
+Fix a large positive integer $s$. Let
+\begin{align}
+ b_s&=\max_{p\in\PP}
+ \frac{s\log(R_p/g)+\log D_{p,s}}{\rho_p},\quad \bar r\ge b_s,\nonumber\\
+ r_i&=2\{\lfloor(i+1)\bar r/2\rfloor-\lfloor i\bar r/2\rfloor\},
+ \quad i=0,1,\ldots .
+ \label{eq:calendar}
+\end{align}
+In each block accept $s$ requests and repeat the final phase $r_i$ times. With preview let the final free position and the following $r_i$ positions vote together. Their common majority makes at most $r_i/2$ errors. There are still at most $s$ free factors. Integers $r_i$ differ in aggregate from $k\bar r$ by less than 2 on any $k$ consecutive blocks. The final incomplete block has bounded length for fixed budgets. Therefore
+\begin{equation}
+ \nu c_\pi\le\bar r/(s+\bar r).
+ \label{eq:edits}
+\end{equation}
+
+Set $\mu=m/g$. Normalize all factors by $g$. Since $\ell U=\ell$, a complete block has $\NN$ at most $\mu^{r_i-\bar r}$ by Lemma~\ref{lem:cone}. A consecutive product of complete blocks thus has norm at most $2C\mu^{-2}$. An initial partial block ending at a boundary consists of repeats alone or includes the full repeat segment. Its norm is at most $C\mu^{-2}$ by $\norm{U^r}\le C$ and $\mu^{\bar r}\max(1,R/g)^s\le1$. A final partial block or a window inside one block has norm at most $C(R_b/g)^s$. Consequently
+\begin{align}
+ K&\le K_0(R_b/g)^s,\quad K_0=\max_{\PP}2C^3\mu^{-4},\nonumber\\
+ G&\le G_0 R_b^s,\quad G_0=(R_b-1)^{-1}+K_0/(1-g)
+ \label{eq:upper}
+\end{align}
+as sufficient bounds on the achieved constants. For the second inequality sum $\min\{R_b^i,K_0(R_b/g)^s g^i\}$ over lags, splitting at $s$. The scalar convolution estimate on $\ell_f$ and its embedding in $\ell_j$ prove the stated gain result.
+
+Choose $s=\lfloor M-c_1\rfloor$ with $c_1\ge\max(\log K_0/a_K,\log G_0/a_G)$ and $\bar r=b_s+O(1/s)$ rounded upward. Uniformly $\log D_{p,s}=\Lambda_p+O((\max\tau)^s)$. The largest slope in \eqref{eq:calendar} is $\chi$, attained on $\A$. Compactness implies $b_s=\chi s+\beta+o(1)$, by taking limit points of maximizing modes after subtracting the largest slope. Under quadratic separation, the gain over $\beta$ is bounded by $\max_{z\ge0}(c_2z-sc_3z^2)+O((\max\tau)^s)=O(1/s)$. For a finite family the other slopes have a fixed gap. Expanding \eqref{eq:edits} gives \eqref{eq:law} with the stated remainders. Without caps the infimum follows by taking $s\to\infty$. It is also attained under \eqref{eq:rate} alone by blocks of length $i$, with $\lfloor\theta i\rfloor$ initial free positions and a constant suffix. The causal suffix repeats the last bit (or zero), and preview uses its own majority. Each block costs at most a factor $C$ over $g^i$ and an incomplete block has length $O(\sqrt n)$. The rounding and boundary losses are sublinear. This completes the proof of Theorem~\ref{th:law}.
+
+\input{states}

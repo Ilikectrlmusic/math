@@ -1,0 +1,86 @@
+{
+  "probe": 0.445,
+  "theta": 0.5,
+  "g": 0.98,
+  "band": [
+    0.0011,
+    0.46
+  ],
+  "high": [
+    0.28,
+    0.46
+  ],
+  "display_pair": [
+    0.387162,
+    0.404837
+  ],
+  "s_grid": [
+    8,
+    10,
+    12,
+    16,
+    20,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    4096,
+    16384
+  ],
+  "seed_start": 126001,
+  "seed_count": 96,
+  "nframes": 768,
+  "validation_start": 129001,
+  "hold": 2,
+  "second": 8,
+  "services": [
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "levels": [
+    0,
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "profiles": [
+    "iid",
+    "persistent",
+    "alternating",
+    "bursts",
+    "skew",
+    "all_one"
+  ],
+  "calendars": [
+    "direct",
+    "lock",
+    "dwell",
+    "prefix",
+    "previous",
+    "rolling",
+    "last",
+    "vote",
+    "greedy",
+    "no_internal",
+    "no_whole",
+    "no_suffix"
+  ],
+  "spectrum": [
+    0.46,
+    0.445,
+    0.40483695,
+    0.38716174,
+    0.35,
+    0.05,
+    0.0011
+  ],
+  "default_s": 8
+}

@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=shield+synthesis+optimal+quantitative+reactive+safety+systems+minimal+deviation&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.3390/en18112982",
+   "title": "Optimal Reactive Power Dispatch Planning Considering Voltage Deviation Minimization in Power Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/naps.2010.5619974",
+   "title": "Optimal storage coordination for minimal wind generation schedule deviation",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/j.ress.2003.10.011",
+   "title": "Optimal major and minimal maintenance policies for deteriorating systems",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/j.ress.2017.01.018",
+   "title": "Incorporating assumption deviation risk in quantitative risk assessments: A semi-quantitative approach",
+   "year": 2017
+  },
+  {
+   "doi": "10.32388/dqgkrw",
+   "title": "Minimal Deviation Melanoma",
+   "year": 2020
+  },
+  {
+   "doi": "10.23880/oajco-16000191",
+   "title": "The Token Transition-Minimal Deviation AdenocarcinomaUterine Cervix",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/fmcad.2019.8894264",
+   "title": "Shield Synthesis for Real: Enforcing Safety in Cyber-Physical Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.22541/au.161344642.20131239/v1",
+   "title": "Globally Optimal Synthesis of Heat Exchanger Networks.Part III:Non-isothermal Mixing in Minimal and Non-Minimal Networks",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/asap.2000.862381",
+   "title": "Minimal complexity hierarchical loop representations of SFG processors for optimal high level synthesis",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tsmc.2026.3712064",
+   "title": "Improved Optimal Formation Safety Control for Multi-UAVs Based on Position Deviation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-323-54763-5.50023-4",
+   "title": "Adenocarcinoma, Minimal Deviation",
+   "year": 2018
+  },
+  {
+   "doi": "10.32388/88dq9y",
+   "title": "Cervical Mucinous Adenocarcinoma, Minimal Deviation Type",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/iros55552.2023.10342496",
+   "title": "Efficient Symbolic Approaches for Quantitative Reactive Synthesis with Finite Tasks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/prs.12065",
+   "title": "An intelligent HAZOP quantitative analysis method based on deviation duration",
+   "year": 2019
+  },
+  {
+   "doi": "10.70675/651d709ez844dz4875z8ce4z4aaa692837ea",
+   "title": "Synthesis of Interactive Reactive Systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.sysarc.2013.09.001",
+   "title": "High performance NoC synthesis using analytical modeling and simulation with optimal power and minimal IC area",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ress.2020.106946",
+   "title": "Optimal inspection models with minimal repair",
+   "year": 2020
+  },
+  {
+   "doi": "10.1049/cp.2009.1534",
+   "title": "A deviation based systems of systems safety view for modelling architectural frameworks",
+   "year": 2009
+  }
+ ]
+}

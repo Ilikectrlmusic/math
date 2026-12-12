@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=switched+systems+control+task+scheduling+transient+growth+communication+cost+overshoot+finite+automaton&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1002/dac.5695",
+   "title": "Deadline‐cost aware task scheduling algorithm in fog computing networks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9780470121177.ch7",
+   "title": "Communication Contention in Scheduling",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/spccs69331.2026.11588628",
+   "title": "Vehicle-Road-Cloud Collaborative Task Scheduling for Communication Restricted Edge Computing",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/11616269_3",
+   "title": "A Switched Finite-Time Controller Design Methodology",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s12555-015-0314-6",
+   "title": "Robust finite-time guaranteed cost control for impulsive switched systems with time-varying delay",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.nahs.2020.100884",
+   "title": "Event-triggered non-fragile finite-time guaranteed cost control for uncertain switched nonlinear networked systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1002/9780470121177.ch8",
+   "title": "Processor Involvement in Communication",
+   "year": 2006
+  },
+  {
+   "doi": "10.70675/507a582bz7cccz4af6zb853z0cfd4a587225",
+   "title": "Scheduling of probabilistic real-time control task systems with precedence constraints",
+   "year": null
+  },
+  {
+   "doi": "10.1515/math-2017-0141",
+   "title": "Guaranteed cost finite-time control of positive switched nonlinear systems with D-perturbation",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867304",
+   "title": "Switched Systems with Transient Unsustainable Modes",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/icisce.2018.00164",
+   "title": "Guaranteed Cost Finite-Time Control of Uncertain Discrete-Time Positive Switched Systems with Time Delay",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s12555-021-0699-3",
+   "title": "Dynamic Output Feedback Control and Guaranteed Cost Finite-time Boundedness for Uncertain Switched Linear Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tie.2026.3748254/mm1",
+   "title": "Gossip-Triggered Task-Motion Coordination for Multirobot Systems Under Task Precedence Constraints and Finite Communication Range_supp1-3748254.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1007/11616269",
+   "title": "Switched Finite Time Control of a Class of Underactuated Systems",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2022.09.034",
+   "title": "Finite-time guaranteed cost control for uncertain delayed switched nonlinear stochastic systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1155/2018/5790681",
+   "title": "Guaranteed Cost Finite‐Time Control of Discrete‐Time Positive Impulsive Switched Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/icsccw.2009.5379446",
+   "title": "Task Scheduling problem in distributed systems considering communication cost and precedence by population-based ACO",
+   "year": 2009
+  },
+  {
+   "doi": "10.1515/math-2019-0058",
+   "title": "Nonfragile observer-based guaranteed cost finite-time control of discrete-time positive impulsive switched systems",
+   "year": 2019
+  }
+ ]
+}

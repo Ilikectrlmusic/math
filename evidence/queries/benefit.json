@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=stabilizability+radius+feedback+nonuniform+exponential+estimates+switched+system+pointwise&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.2139/ssrn.4698236",
+   "title": "Exponential Stabilizability and Observability at the Target Imply Semiglobal Exponential Stabilizability by Templated Output Feedback",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.4744074",
+   "title": "Controllability and Feedback Stabilizability in a Nonuniform Framework",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/acc.2009.5159973",
+   "title": "State-feedback stabilizability in switched homogeneous systems",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/acc.2008.4587228",
+   "title": "Conditions for feedback stabilizability in switched linear systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/ddcls.2019.8908856",
+   "title": "Exponential Stabilizability Analysis for Constrained Switched System",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/acc.2019.8814951",
+   "title": "Remarks On The Generalized Lyapunov Operator Spectral Radius Stabilizability Condition in Switched Linear Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.sysconle.2024.105971",
+   "title": "Exponential stabilizability and observability at the target imply semiglobal exponential stabilizability by templated output feedback",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/acc.2014.6858913",
+   "title": "State-feedback stabilizability characterization for switched positive linear systems via lagrange duality",
+   "year": 2014
+  },
+  {
+   "doi": "10.5802/crmath.672",
+   "title": "Controllability and feedback stabilizability in a nonuniform framework",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/chicc.2017.8027729",
+   "title": "Stabilizability of second order switched systems via dynamic output feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/acc.2011.5991477",
+   "title": "State-feedback stabilizability, optimality, and convexity in switched positive linear systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/s0005-1098(97)00230-6",
+   "title": "Exponential Feedback Passivity and Stabilizability of Nonlinear Systems",
+   "year": 1998
+  },
+  {
+   "doi": "10.23919/acc.2018.8431388",
+   "title": "Characterization for a Relaxed State-Feedback Stabilizability Condition in Switched Linear Systems via Lagrange Duality",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/acc.2010.5530895",
+   "title": "Computationally efficient state-feedback stabilizability determination in switched linear systems with rank-one modes",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/acc.2010.5530647",
+   "title": "Quadratic stabilizability for polytopic uncertain continuous-time switched linear systems by output feedback",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/cdc.2008.4739145",
+   "title": "Generalized piecewise linear feedback stabilizability of controlled linear switched systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/acc.2005.1470562",
+   "title": "On the stabilizability of two-dimensional linear systems via switched output feedback",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.automatica.2010.08.013",
+   "title": "Exponential stabilization of the linearized Navier–Stokes equation by pointwise feedback noise controllers",
+   "year": 2010
+  }
+ ]
+}

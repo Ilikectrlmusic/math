@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage{notes}
+\renewcommand{\docname}{02\quad 中文研究论文初稿}
+\hypersetup{pdftitle={切换惯性网络中最小干预的瞬态代价}}
+\begin{document}
+\reporttitle{控制理论与多智能体系统\quad / \quad 原始研究初稿}{\zhtitle}{\large\engtitle}
+\noindent\textbf{摘要}\quad 采样调度器通过改动外部请求避免分歧模态失稳。即使总更新次数固定，从初始时刻规定指数衰减也允许后续窗口出现显著放大。本文在一类紧致二阶矩阵对上，同时约束任意起点的指数常数与扰动增益，求最小最坏干预率。将输出变化转化为两个正矩阵的乘积后，以谱投影的正展开估计每次中断交替段所产生的代价，以锥上的次乘性构造达到相同首项的日历。所得超额代价与两项归一化对数预算中的较小值成反比。近优性强制交替长度向预算上限集中。单模态下，二阶精度所需的确定性自动机能否用线性数量的状态实现，取决于两个参数的有理性。对具有共同标量增益的采样惯性网络，区间计算证实平均收缩和瞬态放大由不同内部模态决定。配对仿真同时给出平均改动减少与恶化的情形。\par
+\noindent\textbf{关键词}\quad 采样一致性，约束切换，有限状态监督，诱导增益，瞬态放大
+
+\smallskip\noindent\textbf{Abstract}\quad A phase supervisor may override requests while keeping the number of samples fixed. We derive the minimum worst-case intervention rate under simultaneous restart and induced-gain bounds for a compact class of planar transpose pairs. Its excess above the uncapped optimum scales as the reciprocal of the smaller normalized log budget. Positive expansions of spectral projections give a converse and constrain the lengths of alternating runs. A cone inequality supplies matching schedules. For a single mode an arithmetic criterion determines whether a linear number of states suffices at second-order accuracy. Interval computations separate the two extremizing modes in a sampled inertial network. Numerical tests reveal tradeoffs between average edits and forced peaks.\par
+\noindent\textbf{Keywords}\quad Sampled-data consensus, constrained switching, induced gain, finite-state control.
+\section{引言与相关研究}
+欧拉–拉格朗日多智能体的分布式触发可以分别处理本地感知和邻居通信\cite{z01}，安全一致性还涉及多通道不可用\cite{z08,z11}。这里假定传输可靠，将共享资源的冲突单独抽出。若一个任务在每帧希望使用某一时隙，控制任务能否用最少的改动实现一致性？当系统已经收缩很久时，允许连续放行可能仍满足固定起点的指数约束。此时新进入的扰动却会从零开始经历整个放大段。
+
+非周期采样和位置反馈一致性的研究已建立离散化与模态判别工具\cite{hetel,wang16,wang25}。弱硬实时控制用图描述截止期限违约并分析性能\cite{seidel,wh26}，约束谱半径和多范数适合检验指定语言\cite{constr,dead}。监督器合成、词修复与局部平均收益也已有研究\cite{shield,percost,travel,local}。本研究关心跨任意窗口的乘积范数约束如何改变允许调度器自行生成的输出语言，重点在干预率与增益之间的定量下界。首项系数需要区分每个交界的正代价，仅有乘积的有界误差不足以确定它。
+\newpage
+\head{模型与结论}{同样的四次采样，两种不同相位}
+\section{动力学与信息结构}
+连通无向图的拉普拉斯矩阵为 $L$，常正对角质量阵为 $\mathsf M$。控制输入在相邻更新间保持，本地阻尼连续作用。令 $\xi$ 为 $\mathsf M^{-1/2}L\mathsf M^{-1/2}$ 的非零特征值，$p=k\xi/\gamma^2$。在无量纲时间 $\gamma t$ 下对每一模态的位移和速度积分，得到
+\begin{equation}
+ \mathsf M\ddot x+\gamma\mathsf M\dot x=-kLx(t_i),\qquad
+ H_h(p)=\begin{pmatrix}1-p(h-1+e^{-h})&1-e^{-h}\\-p(1-e^{-h})&e^{-h}\end{pmatrix}.
+\end{equation}
+质心速度自行衰减，后文只处理分歧模态。相位0按间隔 $(2,8,8,2)$ 更新，相位1按 $(8,2,2,8)$ 更新。每帧20个时间单位，帧首计入、帧尾归下帧。另一任务可以分别使用第8或第2时隙。收到二元请求 $x_t^{\rm req}$ 后输出 $y_t$。若改动相位，记一次时隙让渡。两相位每帧的更新总数恒为4。
+
+令 $X=H_2,Y=H_8$，则 $F_0=XY^2X,F_1=YX^2Y$。考虑可同时相似化的紧致族
+\begin{equation}
+ F_0\sim A=\begin{pmatrix}a&c\\b&a\end{pmatrix},\qquad F_1\sim A^\top=JAJ,\qquad
+ b>c>0,\quad u=\sqrt{bc}<a\le u+b+c,
+\end{equation}
+$J$ 交换两坐标。标准形的可检条件见附件04。设 $B=(b+c)/2,d=(b-c)/2,v_0=\sqrt{a^2+d^2}$，并定义
+\[
+ m=a+u,\quad R=B+v_0,\; C=B/u,\; D=(1+Ca/v_0)/2,\quad
+ \rho=\log(g/m),\; h=\log(R/m),\; \Lambda=\log D.
+\]
+取 $\max m<g<1<R_b=\max R$。允许额外的被动模态，它们在各自固定范数下的单帧上界为 $g$。模态固定，全部模态共用同一输出。调度器仅观察请求。确定性因果策略看到当前请求，取 $\nu=1$。预知策略看到整个请求，取 $\nu=2$。初值 $y_0=0$，记前 $n$ 位改动数为 $E_n$，相位变化数为 $S_n$。
+\section{最优化问题}
+$\Phi_p(n,i)$ 表示第 $i+1$ 至 $n$ 帧乘积。要求从零时刻的最坏增长率不超过 $g$，并约束任意 $i$ 的乘积与扰动响应。对所有请求、模态与有限时域统一要求
+\begin{align}
+ &\limsup_n\sup_{x^{\rm req},p}\|\Phi_p(n,0)\|^{1/n}\le g,\qquad \|\Phi_p(n,i)\|\le K g^{n-i},\\
+ &(\mathcal T e)_n=\sum_{k=i}^n\Phi_p(n,k)e_k,\qquad \|\mathcal T\|_{\ell_f\to\ell_j}\le G,\quad 1\le f\le j\le\infty .
+\end{align}
+空间为标准坐标欧氏范数。$f=j=\infty$ 对应峰值，$f=j=2$ 对应能量增益。两预算可分别放开。记 $c_\pi=\limsup_n\sup_{x^{\rm req}}E_n/n$，$\mathcal V_\nu=\inf_\pi\nu c_\pi$。令
+\[
+ \theta=\min_p q_p,\quad q_p=\rho_p/h_p,\quad \beta=\max_{q_p=\theta}\Lambda_p/\rho_p,\quad
+ M=\min\left\{\frac{\log K}{\log(R_b/g)},\frac{\log G}{\log R_b}\right\}.
+\]
+\begin{theorem}
+无预算时 $\mathcal V_\nu=1-\theta$。任意一项预算有限都使它严格增大。$M\to\infty$ 时有
+\[
+ \mathcal V_\nu=1-\theta+\kappa/M+o(1/M),\qquad\kappa=\theta^2\beta .
+\]
+有限族或极小集附近满足二次分离且 $\Lambda/\rho$ 局部 Lipschitz 的族，余项为 $O(M^{-2})$。
+\end{theorem}
+\newpage
+\head{证明}{分段为什么必须付出正代价}
+\section{下界与达到首项的构造}
+输出后以 $J^{y_t}$ 反射坐标，重复和变化分别给出 $A=mU$ 与 $AJ=RV$。两个端点的反射保持范数。写
+\[
+ U=P+\lambda(I-P),\quad V=Q-\tau(I-Q),\quad
+ \lambda=(a-u)/m,\quad\tau=(a^2-u^2)/R^2.
+\]
+$P=v\ell$ 是 $A$ 的主投影，$v$ 为正单位右特征向量且 $\ell v=1$。$Q=ww^\top$ 为 $AJ$ 的正单位主特征向量所给的正交投影。直接得 $\tr(PQ)=D>1$，严格性来自 $a^2B^2-u^2v_0^2=d^2(a^2-u^2)>0$。
+\subsection{投影展开及任意窗口的代价}
+在变化指示串中，将每个极大重复段 $U^r$ 独立展开为权重 $1-\lambda^r$ 的 $P$ 和权重 $\lambda^r$ 的 $I$。若保留了 $k>0$ 个投影，令 $d_i$ 为自上一保留投影以来的变化数，首个从窗口起算。以 $w$ 从两侧夹住乘积，得到标量 $D\prod_{i=2}^k D_{d_i}$，其中 $D_l=D-(D-1)(-\tau)^l\ge D^{1-\tau^l}$。无投影时标量为1。取期望，利用对数凹性，
+\begin{equation}
+ \log\|\Phi\|\ge n\log m+hS_n+\Lambda W,\qquad W=\E\sum_{i=1}^k(1-\tau^{d_i}).
+\end{equation}
+在达到 $R_b$ 的模态上仅留前两项。由重启约束或单脉冲扰动，任意子串中 $d'$ 次变化和 $r'$ 次重复满足 $d'\le M+q'r'$，其中 $q'=(\eta-\log m_b)/(\log R_b-\eta)$，$\eta$ 按决定 $M$ 的预算分别取 $\log g$ 或0。回到取得 $\beta$ 的模态，用保留投影分段，每段裁到首末变化之间。由凹性
+\[
+ d'\le F_M(1-\tau^{d'})+q'r',\quad F_M=M/(1-\tau^M).
+\]
+取期望时，末段至多多付 $F_M$，内部被跳过的重复长度满足 $r\lambda^r\le\lambda(1-\lambda^r)/(1-\lambda)$。相应重复段若保留，至少贡献 $1-\tau$。故 $S_n\le H_M W+F_M$，$H_M=F_M+q'\lambda/[(1-\lambda)(1-\tau)]$。因果时预先递归设请求为 $1-y_{t-1}$，则 $E_n=n-S_n$。预知时取交替请求，则 $2E_n\ge n-1-S_n$。代入增长率约束得到
+\[
+ \mathcal V_\nu-(1-\theta)\ge\theta\Lambda/(hH_M+\Lambda).
+\]
+\subsection{锥上的块比较}
+令 $t_0=\sqrt{b/c}$。所有因子及其转置保持斜率区间 $[1/t_0,t_0]$。定义 $\nn(Z)=\ell Zv$ 满足 $\nn(ZY)\le\nn(Z)\nn(Y)$，因为 $Yv$ 沿 $(1,-t_0)^\top$ 的次特征分量非负，而 $\ell Z$ 在此方向非正。还有 $\|Z\|\le2C\nn(Z)$。条件 $a\le u+b+c$ 保证 $V$ 将锥映到斜率至少1的区域。在自由段夹积中将 $VJ$ 换成 $V$，增量为两斜率至少1的向量对应的 $(x_1-x_2)(y_1-y_2)\ge0$，故 $s$ 个自由因子的夹积不超过 $R^sD_s$。
+
+自由段后重复末位，平均重复长度取 $\bar r=\max_p[s\log(R_p/g)+\log D_{p,s}]/\rho_p$。用 $2\lfloor i\bar r/2\rfloor$ 的一阶差取偶数长度，预知时最后自由位连同锁定位投票。附件04证明跨块常数统一有界，$s=M-O(1)$ 可行。又 $\bar r=s(1-\theta)/\theta+\beta+o(1)$，展开 $\bar r/(s+\bar r)$ 即达下界首项。二次分离时锁长余项为 $O(1/s)$。无预算时取渐长块即达极限。
+\newpage
+\head{结构与应用}{从近优切换串到控制器状态数}
+\section{长度集中与算术条件}
+设策略的加权干预率至多是 $1-\theta+\kappa/M+\varepsilon_M$，$0\le\varepsilon_M=o(1/M)$。在上述施压请求上，极大连续变化段的长度 $l_i$ 均不超过 $M$。原段两侧的重复段同时被保留的概率至少为 $(1-\lambda)^2$。由凹函数 $F_M(1-\tau^l)-l$ 在 $[1,M]$ 的弦界，每个此类段可多收取正比于 $M-l_i$ 的代价。保留这部分余量可得
+\begin{equation}
+ \limsup_{n\to\infty}\frac1n\sum_i(M-l_i)=O(M^{-1}+M\varepsilon_M).
+\end{equation}
+因而几乎全部变化集中于长度接近 $M$ 的交替段。该性质只对指定施压输入成立。
+\begin{theorem}
+对单个严格模态、无外部时钟的时间齐次因果 Mealy 机，以 $O(M^{-2})$ 代价误差逼近主展开时，$O(M^2)$ 个状态总是足够。对所有大预算以 $O(M)$ 个状态实现，当且仅当 $1/\theta$ 和 $\beta$ 同时为有理数。
+\end{theorem}
+\begin{proof}
+在因果施压请求下，$N$ 状态机与前一输出合成至多 $2N$ 个状态的自主映射。若 $N=O(M)$，进入长度 $n\le2N$ 的周期后，记周期变化数为 $S$、循环变化段数为 $j$。对很多个周期使用式(6)，得 $jM-S=O(n/M)$，又 $S/n=\theta-\kappa/M+O(M^{-2})$。故 $n=\Omega(M)$ 且 $j$ 有界。沿 $j$ 固定的子列，$n/M\to j/\theta$ 且 $n-S/\theta\to j\beta$。若 $1/\theta$ 有理，左边在固定有理格点上，所以 $\beta$ 必有理。若 $1/\theta$ 无理，取整数 $M$，此时 $e=jM-S$ 为有界整数。$M/\theta$ 模1必须逼近有限多个方程 $jz-e/\theta+j\beta=0\bmod 1$ 的解，与无理旋转稠密性矛盾。
+
+取偶数 $s=M-O(1)$，有 $D_s<D$。按 $1/s$ 网格将 $s(1-\theta)/\theta+\beta$ 向上取整，至多 $2s$ 块的周期可实现。若两个参数都有理，原均值的分母有统一上界，只需常数块。记录周期位置与末位即可。
+\end{proof}
+\tightfig{memory}{.9}{两个最优切换比例均为 $1/2$ 的例子。左图展示特定构造的状态数除以 $s$，右图给出干预超额乘 $s$。曲线不代表穷举得到的最少状态。实例及精度变化见附件04。}
+\section{连续谱带上的共同设计}
+取 $\gamma=1,g=0.98,\xi\in[0.0011,0.46]$。$k=1$ 时低谱带共同收缩，高谱带 $[0.28,0.46]$ 上逐区间验证标准形。$k\le0.9$ 使慢模态衰减不足，$k\ge5$ 使高端帧行列式超过1。中间每个 $k$ 的可达集合都含两个决定性模态，故统一增益优化保留上述首项。整数区间包络给出 $\theta\approx0.106498801395$、$\kappa\approx0.0034081434$。主结果无需假定谱端点就是最坏模态。
+\newpage
+\head{验证与讨论}{当两个最坏模态不同}
+\tightfig{modes}{.87}{平均收缩约束最紧的位置在0.387162附近，单帧增长最强的位置在0.404837附近。实际的严格极值区间互不相交。}
+\section{算法与对照}
+有限已知谱上，在锁定时尝试接受切换，预填剩余帧为重复。所有乘积均按步除以 $g$，$\mu=m/g$。依次检查锁定段中止于当前位置的每一后缀满足 $\max(\|Z\|,\|PZ\|)\le1.5C$，计划整块满足 $\nn(Z)\le\mu^{r_i-\bar r}$，以及从自由段内各位置起算至计划块尾的后缀的范数不超过 $C\mu^{-2}$。失败就重复，重复保持原继续方案可行。对 $d_m$ 个已知模态，每帧用时和实数存储为 $O(d_m(s+r_i))$。连续谱带的日历证明不依赖在线测试。
+
+用八节点无向加权图、七个非零模态、768帧和两批各96个种子进行配对仿真。$s=8$ 时平均锁长67.418981，实际用66与68。测试含独立公平、以0.1概率翻转、严格交替、混合突发、偏置和常量请求。附加基线含驻留10帧、仅起点的检查、前版余额调度、两种滚动检查及预知投票。下表为第二批，完整参数、误差、消融和统计见附件03。
+\begin{center}\small\captionof{table}{改动率与给定单位扰动下的峰值。最后一列为独立公平输入的平均常用对数。}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+策略 & 独立公平 & 持续性 & 偏置 & 对数峰值\\\midrule
+\rawinput tables/compact.tex
+\bottomrule\end{tabular}\end{center}
+Guard 相比 Calendar 在独立公平输入下少改3.83个百分点，配对均值差的95\%自助区间为少改3.34至4.31个百分点。但在偏置请求下多改10.19个百分点。相同充分预算的 Matched 在独立公平请求下改动更少，平均对数峰值高1.149。较严的 Rolling 在该请求分布下两项均值均更小。采用各自施压请求的有限前缀进行压力测试时，32768帧下 Guard、Matched 与 Rolling 的改动率分别为0.89380、0.89627、0.89679。前缀测试不证明最优性。
+\newpage
+\head{解释与附录}{结论的适用范围}
+\tightfig{limit}{.94}{单独约束重启或增益时，两条解析界与首项之比趋近1。横坐标 $B$ 为对数预算，$a$ 分别为 $\log(R_b/g)$ 与 $\log R_b$。这些曲线不代表精确有限最优值。}
+\section{讨论与结论}
+本文论证了固定通信配额下的一个结构性障碍。若把最坏加权改动率限制在极限以上 $\delta$，在上述谱带上所需最小增益满足 $\log G_{\min}=\kappa\log R_b/\delta+O(1)$。约束任意起点指数常数时，只需将 $\log R_b$ 换成 $\log(R_b/g)$。可核查的贡献是投影展开得到的窗口损失、上下界首项匹配、近优段长集中和有限状态的算术判据。矩阵提升、监督器、峰值增益与词修复本身均有文献基础。没有主张排他性优先权。
+
+例中 $g$、谱带、时间单位及请求生成机制是合成设计。若放开状态信息、允许有向图或时变模态，反射与投影分解可能失效。外部任务的偏好也没有设备测量支持。有限预算时常数项可能主导实际性能，部署应依据有限上下界，不能以渐近等价直接给出允许时延。后续值得检验的是不满足锥映射条件的双矩阵类、无理参数时的状态数增长速率，以及有真实抖动记录的调度。
+\section*{附录\quad 可复核性说明}
+动力学的独立核验使用节点坐标DOP853积分，12条轨迹前32帧的最大相对差均小于 $10^{-11}$。另一条验证路径直接对增广生成元作高精度矩阵指数。符号检验覆盖投影、行列式及锥不等式。有限证书只对指定模型及输入区间成立。矩阵乘积枚举和半定规划是交叉检查，没有充当严格证明。附件04列出完整推导和私有随机位的扩展，附件05记录阅读层级与未排除的近邻，代码与表格均在配套目录中。
+\section*{AI辅助研究与验证披露}
+本研究由AI助手完成检索、建模、推导、程序实现、数据处理及文稿撰写。多个核验路径在同一环境中执行，仍可能共享概念错误。未经独立人工审阅或同行评议。没有作者、单位或资助归属声明，文中学者与项目仅为文献背景。
+\newpage\footnotesize\bibliographystyle{unsrt}\bibliography{references}
+\end{document}

@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=ergodic+optimisation+matrix+products+Sturmian+optimal+switching+frequency+devil+staircase&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1109/jlt.2005.856292",
+   "title": "Novel MEMS L-switching matrix optical cross-connect architecture: design and analysis-optimal and staircase-switching algorithms",
+   "year": 2005
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110574",
+   "title": "Non-Sturmian sequences of matrices providing the maximum growth rate of matrix products",
+   "year": 2022
+  },
+  {
+   "doi": "10.32920/ryerson.14645109",
+   "title": "Optimal switching frequency for aerospace power converter systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.32920/ryerson.14645109.v1",
+   "title": "Optimal switching frequency for aerospace power converter systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.24033/ast.313",
+   "title": "Simplicity of crossed products from ergodic actions of compact matrix pseudogroups",
+   "year": 2018
+  },
+  {
+   "doi": "10.70675/c20a0b3az6078z49a4z97daz714e5ea5ec1e",
+   "title": "Conception et optimisation de codes AL-FEC : les codes GLDPC-Staircase",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781118790953.ch6",
+   "title": "Design of High‐Frequency Transformer",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/ecce.2016.7855118",
+   "title": "Fixed frequency finite-state model predictive control for indirect matrix converters with optimal switching pattern",
+   "year": 2016
+  },
+  {
+   "doi": "10.17775/cseejpes.2019.03290",
+   "title": "An optimal six vector switching pattern in matrix converters for reducing harmonics and switching loss",
+   "year": 2020
+  },
+  {
+   "doi": "10.1017/etds.2024.39",
+   "title": "Indistinguishable asymptotic pairs and multidimensional Sturmian configurations",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/0022-247x(90)90367-o",
+   "title": "Ergodic problem for optimal stochastic switching",
+   "year": 1990
+  },
+  {
+   "doi": "10.1016/j.ejcon.2024.100989",
+   "title": "A numerical method for ergodic optimal control of switching diffusions with reflection",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9304513",
+   "title": "Numerical Method for Ergodic Optimal Control Problems of Switching Stochastic Differential Equations with Reflection",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/978-1-4613-2741-7_22",
+   "title": "Commensurability, Chaos, and the Devil′s Staircase",
+   "year": 1984
+  },
+  {
+   "doi": "10.1051/cocv/2026063",
+   "title": "The ergodic linear-quadratic optimal control problems for stochastic mean-field systems with periodic coefficients",
+   "year": 2026
+  },
+  {
+   "doi": "10.1017/etds.2022.32",
+   "title": "Regularity of calibrated sub-actions for circle expanding maps and Sturmian optimization",
+   "year": 2022
+  },
+  {
+   "doi": "10.1515/9783110461510-003",
+   "title": "Optimal norm approximation in ergodic theory",
+   "year": 2016
+  },
+  {
+   "doi": "10.1017/etds.2026.10357",
+   "title": "Isogenies of minimal Cantor systems: from Sturmian to Denjoy and interval exchanges",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=finite+state+switching+linear+systems+switching+stabilization+symbolic+controller+minimization+memory+constraints&rows=18",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "doi": "10.1017/cbo9780511816239.005",
+   "title": "Minimization of switching functions",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/swat.1966.20",
+   "title": "Reconsider the state minimization problem for stochastic finite state systems",
+   "year": 1966
+  },
+  {
+   "doi": "10.1049/cth2.12337",
+   "title": "A state‐dependent switching controller design approach for linear systems under control constraints",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/iccas47443.2019.8971718",
+   "title": "Stabilization of positive switched linear systems under state-dependent switching",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/med.2011.5983011",
+   "title": "Finite-time stabilization of switching linear systems with uncertain resetting times",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc.2006.377641",
+   "title": "Switching Stabilization and l2 Gain Performance Controller Synthesis for Discrete-Time Switched Linear Systems",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.sysconle.2012.10.007",
+   "title": "Stabilization and tracking for switching linear systems under unknown switching sequences",
+   "year": 2013
+  },
+  {
+   "doi": "10.3390/act10100261",
+   "title": "Stabilization of Switched Time-Delay Linear Systems through a State-Dependent Switching Strategy",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.7250821",
+   "title": "Partially Reversible Retirement under Borrowing Constraints: A Switching-Controller vs Singular-Controller Game",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.automatica.2013.01.055",
+   "title": "On stabilization of switching linear systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1002/eej.10082",
+   "title": "Switching of <i>H</i><sub>∞</sub> controller under constraints and decision of controller state at instance of the controller switching",
+   "year": 2002
+  },
+  {
+   "doi": "10.1007/978-1-4471-2900-4_8",
+   "title": "Stability and Stabilization of Positive Switching Linear Discrete-Time Systems",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cac48633.2019.8996614",
+   "title": "Bumpless Transfer for Switched Linear Systems Under Unknown Switching Sequences by Controller State Initialisation",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/access.2019.2954541",
+   "title": "Stabilization of Positive Switched Linear Time-Varying Systems With Delay Under State-Dependent Switching",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/cca.2006.285900",
+   "title": "Controller-switching Strategy for HDD Servo Systems with Measurement Errors and Constraints on State and Control Variables",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9304214",
+   "title": "Finite Data-Rate Feedback Stabilization of Continuous-Time Switched Linear Systems with Unknown Switching Signal",
+   "year": 2020
+  },
+  {
+   "doi": "10.2139/ssrn.7310718",
+   "title": "Partially Reversible Retirement under Borrowing Constraints: A Switching-Controller versus Singular-Controller Game",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2021.3068526",
+   "title": "Prescribed Finite Time Stabilization of Linear Systems With State Constraints",
+   "year": 2021
+  }
+ ]
+}
