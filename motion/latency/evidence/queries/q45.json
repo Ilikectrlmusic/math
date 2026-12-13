@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.title=deterministic+information+structure+common+information+nonstochastic+estimation+zero+error+control+worst+case+overlapping+partition&rows=20",
+ "q": "deterministic information structure common information nonstochastic estimation zero error control worst case overlapping partition",
+ "records": [
+  {
+   "doi": "10.1109/cdc.2015.7402085",
+   "title": "Nonstochastic information concepts for estimation and control",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/itw44776.2019.8989045",
+   "title": "Zero-Error Capacity of Multiple Access Channels via Nonstochastic Information",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/tac.1986.1104116",
+   "title": "Decentralized estimation and control with overlapping information sets",
+   "year": 1986
+  },
+  {
+   "doi": "10.1109/cdc.1984.272219",
+   "title": "Decentralized control and estimation with overlapping information sets",
+   "year": 1984
+  },
+  {
+   "doi": "10.1109/18.720537",
+   "title": "Zero-error information theory",
+   "year": 1998
+  },
+  {
+   "doi": "10.1556/aling.55.2008.3-4.6",
+   "title": "Information structure as information-based partition",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/tac.2025.3543563",
+   "title": "When Shannon Meets Nonstochastic Information: Communication and Estimation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tac.2013.2241491",
+   "title": "A Nonstochastic Information Theory for Communication and State Estimation",
+   "year": 2013
+  },
+  {
+   "doi": "10.1093/imamci/dnw031",
+   "title": "Zero-error convergence of iterative learning control using quantized error information",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2",
+   "title": "Quantum Zero-Error Information Theory",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2_4",
+   "title": "Classical Zero-Error Information Theory",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.cma.2016.10.007",
+   "title": "Worst-case multi-objective error estimation and adaptivity",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/eeei.2014.7005759",
+   "title": "Worst additive noise: An information-estimation view",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/cdc51059.2022.9992631",
+   "title": "Approximate Information States for Worst-case Control of Uncertain Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/itw.1989.761407",
+   "title": "Zero-error problems in information theory",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bf00540075",
+   "title": "Estimation and error free information",
+   "year": 1986
+  },
+  {
+   "doi": "10.1109/cdc.2012.6425874",
+   "title": "A nonstochastic information theory for feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/bf00935477",
+   "title": "Decentralized control with overlapping information sets",
+   "year": 1981
+  },
+  {
+   "doi": "10.1109/itw.2004.1405264",
+   "title": "Zero-error information and applications in cryptography",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0024445",
+   "title": "Zero-error codes for correlated information sources",
+   "year": 1997
+  }
+ ],
+ "date": "2026-12-13"
+}

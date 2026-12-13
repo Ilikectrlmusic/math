@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=causal+tree+codes+zero-error+capacity+anytime+control+delayed+communication+decentralized+systems&rows=20",
+ "q": "causal tree codes zero-error capacity anytime control delayed communication decentralized systems",
+ "records": [
+  {
+   "doi": "10.1109/isit50566.2022.9834523",
+   "title": "Zero Deletion/Insertion Codes and Zero Error Capacity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/itw.2014.6970816",
+   "title": "On the capacity and the zero-error capacity of k-resilient AND anti-collusion codes",
+   "year": 2014
+  },
+  {
+   "doi": "10.1017/cbo9781139172448.007",
+   "title": "Error-control codes",
+   "year": 1991
+  },
+  {
+   "doi": "10.15760/etd.2525",
+   "title": "Error codes in digital data communication systems",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/allerton.2011.6120303",
+   "title": "On the block error probability of finite-length codes in decentralized wireless networks",
+   "year": 2011
+  },
+  {
+   "doi": "10.70675/b71d6c58zca56z4ae9za928zdbdde2a712be",
+   "title": "Error-control codes and coded modulations for the optical fiber communication",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cc.2017.7927581",
+   "title": "Call for Papers - Error control codes for future communication and storage systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_9",
+   "title": "Decentralized Stabilization of Linear Systems via Limited Capacity Communication Networks",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/allerton.2012.6483445",
+   "title": "The zero-undetected-error capacity of discrete memoryless channels with feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-1-4615-9158-0_13",
+   "title": "Communication Codes and Error Control",
+   "year": 1980
+  },
+  {
+   "doi": "10.1109/isit.2016.7541413",
+   "title": "Erasure schemes using generalized polar codes: Zero-undetected-error capacity and performance trade-offs",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582657",
+   "title": "Shannon Zero Error Capacity and the Problem of Almost Sure Observability over Noisy Communication Channels",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582314",
+   "title": "Decentralized Stabilization of Linear Systems via Limited Capacity Communication Networks",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2011.6033847",
+   "title": "Linear error correcting codes with anytime reliability",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isit.2014.6875038",
+   "title": "An Elias bound on the Bhattacharyya distance of codes for channels with a zero-error capacity",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852296",
+   "title": "When is the zero-error capacity positive in the relay, multiple-access, broadcast and interference channels?",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/tcom.1973.1091756",
+   "title": "Probability of Error in Binary Communication Systems with Causal Band-Limiting Filters--Part I: Nonreturn-to-Zero Signal",
+   "year": 1973
+  },
+  {
+   "doi": "10.1109/allerton.2015.7446993",
+   "title": "Concentration to zero bit-error probability for regular LDPC codes on the binary symmetric channel: Proof by loop calculus",
+   "year": 2015
+  }
+ ],
+ "date": "2026-12-13"
+}

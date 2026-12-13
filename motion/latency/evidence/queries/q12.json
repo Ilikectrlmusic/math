@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.title=optimal+design+experiments+set+membership+estimation+bounded+errors+information+radius+input+design&rows=20",
+ "q": "optimal design experiments set membership estimation bounded errors information radius input design",
+ "records": [
+  {
+   "doi": "10.1109/cdc.2003.1272394",
+   "title": "On optimal input design in conditional set membership identification",
+   "year": null
+  },
+  {
+   "doi": "10.1080/0020717031000067439",
+   "title": "Optimal input design for set-membership identification of Hammerstein models",
+   "year": 2003
+  },
+  {
+   "doi": "10.3182/20110828-6-it-1002.03555",
+   "title": "Set Membership Parameter Estimation and Design of Experiments Using Homothety",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc.2003.1272424",
+   "title": "Set-membership identification for adaptive control: input design",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.1999.832847",
+   "title": "Optimal input design for Hammerstein (FIR) model identification with unknown but bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ifacol.2017.08.862",
+   "title": "Parameter estimation enhanced by optimal input design in a bounded-error context",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)56698-7",
+   "title": "Optimal non minimal experiment design for static non linear systems with set-membership errors",
+   "year": 1999
+  },
+  {
+   "doi": "10.2139/ssrn.4776110",
+   "title": "Optimal Membership Design",
+   "year": 2024
+  },
+  {
+   "doi": "10.1145/3736252.3742508",
+   "title": "Optimal Membership Design",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s00498-003-0135-7",
+   "title": "Weighted Average Errors in Set-Membership Estimation",
+   "year": 2003
+  },
+  {
+   "doi": "10.1515/amcs-2016-0038",
+   "title": "Recursive set membership estimation for output–error fractional models with unknown–but–bounded errors",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/s0167-7152(00)00201-7",
+   "title": "Optimal design of experiments subject to correlated errors",
+   "year": 2001
+  },
+  {
+   "doi": "10.1016/j.ast.2005.08.002",
+   "title": "Optimal input design for aircraft parameter estimation",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/systol.2019.8864737",
+   "title": "On-line Input Signal Design Based on State Set-membership Estimation for Active Fault Detection",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.jhydrol.2016.01.043",
+   "title": "Optimal input experiment design and parameter estimation in core-scale pressure oscillation experiments",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.1998.761848",
+   "title": "Optimal interpolation and estimation for n-D polynomial models with set membership errors",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0009026",
+   "title": "Optimal input design",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483281",
+   "title": "Optimal Input Design for Active Fault Estimation of LPV Systems under Set-Theoretic Framework",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10591267",
+   "title": "A New Optimal Design of Set-Theoretic Unknown Input Observer for Robust State Estimation",
+   "year": 2024
+  }
+ ],
+ "date": "2026-12-13"
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+recovery+linear+functionals+uniform+norm+measurement+errors+feasible+set+bounded+errors&rows=20",
+ "q": "optimal recovery linear functionals uniform norm measurement errors feasible set bounded errors",
+ "records": [
+  {
+   "doi": "10.1016/0005-1098(93)90020-t",
+   "title": "Feasible parameter set for linear models with bounded errors in all variables",
+   "year": 1993
+  },
+  {
+   "doi": "10.23919/acc.1991.4791319",
+   "title": "Feasible Parameter Set for Bilinear Systems from Records with Bounded Output Errors",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/cdc.1984.272342",
+   "title": "Optimal sampling schedule with unknown but bounded measurement errors: Families of linear models",
+   "year": 1984
+  },
+  {
+   "doi": "10.1515/auto-2020-0157",
+   "title": "Evaluation of methods for feasible parameter set estimation of Takagi-Sugeno models for nonlinear regression with bounded errors",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/cdc.2008.4739178",
+   "title": "A set-membership approach to consensus problems with bounded measurement errors",
+   "year": 2008
+  },
+  {
+   "doi": "10.1002/acs.4480090104",
+   "title": "Approximating linear functionals on unitary spaces in the presence of bounded data errors with applications to signal recovery",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/tac.1987.1104535",
+   "title": "Optimal sampling schedule for parameter estimation of linear models with unknown but bounded measurement errors",
+   "year": 1987
+  },
+  {
+   "doi": "10.1109/cdc.1989.70644",
+   "title": "Optimal inner bounds of feasible parameter set in linear estimation with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1920/wp.cem.2017.0917",
+   "title": "Optimal sup-norm rates and uniform inference on nonlinear functionals of nonparametric IV regression",
+   "year": 2017
+  },
+  {
+   "doi": "10.2139/ssrn.4549479",
+   "title": "Gridless Sparse Recovery Stap Algorithm with Array Amplitude-Phase Errors for Non-Uniform Linear Array",
+   "year": 2023
+  },
+  {
+   "doi": "10.1093/imaiai/iaad038",
+   "title": "Near-optimal estimation of linear functionals with log-concave observation errors",
+   "year": 2023
+  },
+  {
+   "doi": "10.3389/fcteg.2022.785795",
+   "title": "An Ellipsoidal Predictor–Corrector State Estimation Scheme for Linear Continuous-Time Systems With Bounded Parameters and Bounded Measurement Errors",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/s0005-1098(98)00212-x",
+   "title": "Optimal induced-norm and set membership state smoothing and filtering for linear systems with bounded disturbances",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/9.86953",
+   "title": "Optimal inner bounds of feasible parameter set in linear estimation with bounded noise",
+   "year": 1991
+  },
+  {
+   "doi": "10.20334/2022-024-m",
+   "title": "Investigation of the measurement errors formation in optical linear encoders",
+   "year": null
+  },
+  {
+   "doi": "10.1088/1361-6501/ab9f45",
+   "title": "Generalized cablibration of model errors for uniform linear arrays",
+   "year": 2020
+  },
+  {
+   "doi": "10.2172/7309204",
+   "title": "Effects of measurement errors on linear calibration equations",
+   "year": 1976
+  },
+  {
+   "doi": "10.3390/math14060974",
+   "title": "Optimal Designs for Multi-Group Linear Models with Measurement Errors",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/acc.1992.4792516",
+   "title": "A Comparison of Set Estimation Methods for Output Error Models with Bounded Errors",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/ssp.2011.5967725",
+   "title": "Robust wideband beamforming based on frequency invariance constraint with norm-bounded errors",
+   "year": 2011
+  }
+ ],
+ "date": "2026-12-13"
+}

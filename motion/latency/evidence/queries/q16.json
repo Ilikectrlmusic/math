@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+excitation+trajectory+robotic+manipulator+bounded+uncertainty+deterministic+parameter+identification+worst+case&rows=20",
+ "q": "optimal excitation trajectory robotic manipulator bounded uncertainty deterministic parameter identification worst case",
+ "records": [
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icma.2018.8484475",
+   "title": "Dynamic parameter identification of robot manipulators based on the optimal excitation trajectory",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s12046-019-1092-2",
+   "title": "Simultaneous estimation of parameter uncertainties and disturbance trajectory for robotic manipulator",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.conengprac.2026.107133",
+   "title": "Uncertainty quantification methods for optimal excitation design in parameter identification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/iciea65512.2025.11149228",
+   "title": "Time-optimal Trajectory Planning for Robotic Manipulator",
+   "year": 2025
+  },
+  {
+   "doi": "10.7753/ijsea1511.1008",
+   "title": "Time Optimal Trajectory Planning for a Robotic Manipulator Using an Improved Hippopotamus Optimization Algorithm",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/aiars57204.2022.00049",
+   "title": "Energy Optimal Trajectory Algorithm for a Robotic Manipulator",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/lra.2025.3558450/mm1",
+   "title": "BoundPlanner: A convex-set-based approach to bounded manipulator trajectory planning_supp1-3558450.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1109/robot.1988.12193",
+   "title": "Robust control of unconstrained maneuver and collision for a robot manipulator with bounded parameter uncertainty",
+   "year": null
+  },
+  {
+   "doi": "10.23919/chicc.2017.8027572",
+   "title": "Identification of distributed parameter system with recurrent trajectory via deterministic learning",
+   "year": 2017
+  },
+  {
+   "doi": "10.21236/ada259367",
+   "title": "Robust Controller Design: A Bounded-Input-Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/icra57147.2024.10610950",
+   "title": "Excitation Trajectory Optimization for Dynamic Parameter Identification Using Virtual Constraints in Hands-on Robotic System",
+   "year": 2024
+  },
+  {
+   "doi": "10.1115/detc98/mech-5994",
+   "title": "Combined Trajectory Planning and Parameter Identification of a Two-Link Rigid Manipulator",
+   "year": 1998
+  },
+  {
+   "doi": "10.1109/smc42975.2020.9282868",
+   "title": "Optimal Trajectory Planning for a Robotic Manipulator Palletizing Tasks",
+   "year": 2020
+  },
+  {
+   "doi": "10.7712/140123.10194.19076",
+   "title": "A METHODOLOGY TO CHARACTERIZE AN OPTIMAL ROBOTIC MANIPULATOR FOR SELECTIVE SPRAYING IN VINEYARDS",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/1097-4563(200102)18:2<55::aid-rob1005>3.0.co;2-o",
+   "title": "Robot dynamic calibration: Optimal excitation trajectories and experimental parameter estimation",
+   "year": 2001
+  },
+  {
+   "doi": "10.1109/ncc68160.2026.11478931",
+   "title": "RIS-Assisted SWIPT Under Bounded CSI Uncertainty: A Worst-Case Max-Min Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.21203/rs.3.rs-710806/v1",
+   "title": "Time-Optimal Trajectory Optimization of Serial Robotic Manipulator With Kinematic and Dynamic Limits Based On Improved Particle Swarm Optimization",
+   "year": 2021
+  },
+  {
+   "doi": "10.1515/jtam-2017-0016",
+   "title": "Finding the Optimal Parameters for Robotic Manipulator Applications of the Bounded Error Algorithm for Iterative Learning Control",
+   "year": 2017
+  },
+  {
+   "doi": "10.5772/45707",
+   "title": "A Piecewise Acceleration-Optimal and Smooth-Jerk Trajectory Planning Method for Robot Manipulator along a Predefined Path",
+   "year": 2011
+  }
+ ],
+ "date": "2026-12-13"
+}

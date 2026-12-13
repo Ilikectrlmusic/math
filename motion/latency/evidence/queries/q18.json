@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.title=safe+exploration+system+identification+deterministic+bounded+noise+robot+tracking+parameter+estimation+robust+excitation&rows=20",
+ "q": "safe exploration system identification deterministic bounded noise robot tracking parameter estimation robust excitation",
+ "records": [
+  {
+   "doi": "10.1109/cdc.1986.267535",
+   "title": "Robust nonlinear parameter estimation in the bounded noise case",
+   "year": 1986
+  },
+  {
+   "doi": "10.1109/78.827528",
+   "title": "Robust parameter estimation of a deterministic signal in impulsive noise",
+   "year": 2000
+  },
+  {
+   "doi": "10.1016/j.mechmachtheory.2026.106661",
+   "title": "Robot dynamic parameter identification with workspace-driven excitation and density-bounded moment constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc.1989.70371",
+   "title": "Robust adaptive tracking without parameter identification",
+   "year": null
+  },
+  {
+   "doi": "10.1049/ip-d.1988.0018",
+   "title": "Parameter-bounding identification algorithms for bounded-noise records",
+   "year": 1988
+  },
+  {
+   "doi": "10.1177/107754630000600505",
+   "title": "Noise-Robust Parameter Estimation of Linear Systems",
+   "year": 2000
+  },
+  {
+   "doi": "10.3103/s0027133017020030",
+   "title": "Noise parameter identification for video tracking systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/0005-1098(96)00040-4",
+   "title": "Bounded-error parameter estimation: Noise models and recursive algorithms",
+   "year": 1996
+  },
+  {
+   "doi": "10.1016/j.cja.2020.09.006",
+   "title": "Operational modal parameter identification with colored noise excitation",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.ins.2026.124259",
+   "title": "Robust bipartite consensus tracking of nonlinear multi-robot systems with external bounded disturbances and parameter uncertainties",
+   "year": 2027
+  },
+  {
+   "doi": "10.1088/1674-1056/adfefe",
+   "title": "Sequential noise-boosted M-estimation for robust parameter estimation under impulsive noise",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/sice.2006.314713",
+   "title": "Parameter Identification for Position-based Robot Hand Tracking",
+   "year": 2006
+  },
+  {
+   "doi": "10.1103/physreva.84.052119",
+   "title": "Frequency tracking and parameter estimation for robust quantum state estimation",
+   "year": 2011
+  },
+  {
+   "doi": "10.7498/aps.54.4610",
+   "title": "Bifurcation of safe basins in softening Duffing oscillator under bounded noise excitation",
+   "year": 2005
+  },
+  {
+   "doi": "10.21437/interspeech.2015-531",
+   "title": "Robust parameter estimation for audio declipping in noise",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)58403-7",
+   "title": "Optimal Robust System Identification: Bounded Stochastic Disturbances",
+   "year": 1996
+  },
+  {
+   "doi": "10.1002/9781118188248.ch6",
+   "title": "Deterministic Channel‐parameter Estimation",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.jsv.2007.11.046",
+   "title": "Erosion of safe basins in a nonlinear oscillator under bounded noise excitation",
+   "year": 2008
+  },
+  {
+   "doi": "10.1108/ir-07-2018-0145",
+   "title": "Robust trajectory tracking control for parameter perturbation power cable mobile operation robot system",
+   "year": 2018
+  },
+  {
+   "doi": "10.35470/2226-4116-2025-14-4-342-349",
+   "title": "Parameter estimation using compressed sensing under unknown-but-bounded noise",
+   "year": 2025
+  }
+ ],
+ "date": "2026-12-13"
+}

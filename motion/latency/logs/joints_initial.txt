@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/math/motion/latency/src/joints.py", line 126, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/math/motion/latency/src/joints.py", line 115, in main
+    d,tape=run(P,z,name)
+           ^^^^^^^^^^^^^
+  File "/workspace/math/motion/latency/src/joints.py", line 106, in run
+    assert np.all(err.max((0,1))<np.array(bounds['coordinate_upper']))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

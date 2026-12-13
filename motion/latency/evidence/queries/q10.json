@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=exact+optimal+experiment+design+bounded+error+linear+regression+extreme+points+minimax+optimal+inputs&rows=20",
+ "q": "exact optimal experiment design bounded error linear regression extreme points minimax optimal inputs",
+ "records": [
+  {
+   "doi": "10.1515/9783110351040-002",
+   "title": "2 Optimal experiment design for linear regression models – a primer",
+   "year": 2022
+  },
+  {
+   "doi": "10.1201/b10934-15",
+   "title": "Exact Optimal Designs and Sample Sizes in Model I of Regression Analysis",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "year": 2019
+  },
+  {
+   "doi": "10.52202/075280-0378",
+   "title": "Demographic Parity Constrained Minimax Optimal Regression under Linear Model",
+   "year": 2023
+  },
+  {
+   "doi": "10.1214/13-aos1141",
+   "title": "Nearly optimal minimax estimator for high-dimensional sparse linear regression",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-94-009-5912-5_3",
+   "title": "Approximate Theory for Linear Regression Design",
+   "year": 1980
+  },
+  {
+   "doi": "10.1007/978-0-8176-4757-5_1",
+   "title": "A General Introduction to Minimax (H∞-Optimal) Designs",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/978-0-8176-4757-5_9",
+   "title": "Appendix A: Conjugate Points and Existence of Value",
+   "year": 2008
+  },
+  {
+   "doi": "10.2307/2335699",
+   "title": "Optimal Regression Design for Control in Linear Regression",
+   "year": 1977
+  },
+  {
+   "doi": "10.58837/chula.the.2006.1181",
+   "title": "Optimal linear error-block codes",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.laa.2008.12.028",
+   "title": "Extreme points and optimal measures",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-3-030-03789-5_5",
+   "title": "Optimal Maneuvers with Bounded Inputs",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/springerreference_205728",
+   "title": "Optimal Regression Design",
+   "year": null
+  },
+  {
+   "doi": "10.1093/biomet/64.2.319",
+   "title": "Optimal regression design for control in linear regression",
+   "year": 1977
+  },
+  {
+   "doi": "10.1002/9781119422327.ch6",
+   "title": "Optimal Design for Linear Forms of the Parameters in a Chebyshev Regression",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)63531-6",
+   "title": "Optimal Design of Linear Regulators by Minimax Performance Index",
+   "year": 1981
+  },
+  {
+   "doi": "10.32614/cran.package.olr",
+   "title": "olr: Optimal Linear Regression",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/tac.1966.1098254",
+   "title": "An approximation technique for the optimal control of linear distributed parameter systems with bounded inputs",
+   "year": 1966
+  },
+  {
+   "doi": "10.1109/acc.1995.532778",
+   "title": "Optimal observer design for uncertain linear dynamical systems with unknown inputs",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.jspi.2008.03.013",
+   "title": "D-optimal minimax regression designs on discrete design space",
+   "year": 2008
+  }
+ ],
+ "date": "2026-12-13"
+}

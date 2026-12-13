@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=nonstochastic+common+information+multiple+agents+distributed+state+estimation+worst+case+zero+error&rows=20",
+ "q": "nonstochastic common information multiple agents distributed state estimation worst case zero error",
+ "records": [
+  {
+   "doi": "10.1109/itw44776.2019.8989045",
+   "title": "Zero-Error Capacity of Multiple Access Channels via Nonstochastic Information",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/isit57864.2024.10619374",
+   "title": "Worst-Case Per-User Error Bound for Asynchronous Unsourced Multiple Access",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/isit.2019.8849743",
+   "title": "State Estimation via Worst-Case Erasure and Symmetric Channels with Memory",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/tac.2013.2241491",
+   "title": "A Nonstochastic Information Theory for Communication and State Estimation",
+   "year": 2013
+  },
+  {
+   "doi": "10.3390/info9050108",
+   "title": "A Worst Case Performance Analysis of Approximated Zero Forcing Vectoring for DSL Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/isit54713.2023.10206553",
+   "title": "Zero-Error Distributed Function Compression",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/isit.2002.1023635",
+   "title": "On Witsenhausen's zero-error rate for multiple sources",
+   "year": null
+  },
+  {
+   "doi": "10.1109/temc.2012.2192444",
+   "title": "Worst Case Power Noise Estimation and Compensation Design for Zero Coupling with Multiple Switching I/Os",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/icist.2011.5765101",
+   "title": "Distributed state estimation for genetic regulatory networks with multiple sensors",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isit44484.2020.9174102",
+   "title": "Distributed State Estimation with Bounded Errors over Multiple Access Channels",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/itw46852.2021.9457672",
+   "title": "Zero-Error Sum Modulo Two with a Common Observation",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/itw55543.2023.10161660",
+   "title": "On the State Estimation Error of \"Beam-Pointing\" Channels: The Binary Case",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/isit.1994.394982",
+   "title": "On Massey's bound on the worst-case probability of undetected error",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icc.1988.13781",
+   "title": "Bounds on worst-case bit-error probability for asynchronous spread-spectrum multiple-access",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit.2008.4595078",
+   "title": "Zero-error capacity for finite state channels with feedback and channel state information",
+   "year": 2008
+  },
+  {
+   "doi": "10.3182/20090706-3-fr-2004.00059",
+   "title": "Distributed bounded-error state estimation",
+   "year": 2009
+  },
+  {
+   "doi": "10.2139/ssrn.4789494",
+   "title": "Differential Information-Based Distributed Coordinate Measurement System Common-Mode Error Mitigation Method",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ojcsys.2026.3737635/mm1",
+   "title": "Worst-Case Distance-Aware Error Bounds for Neural Networks_supp1-3737635.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2015.7402085",
+   "title": "Nonstochastic information concepts for estimation and control",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/cacre54574.2022.9834114",
+   "title": "Multi-Hypothesis Joint Detection and Estimation with Worst-Case Mean Square Error",
+   "year": 2022
+  }
+ ],
+ "date": "2026-12-13"
+}

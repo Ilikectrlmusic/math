@@ -1,0 +1,6 @@
+full coordinate DOP853 vs shifted RK4 34 max 1.1027759109528967e-15
+RK4 8 vs 32 {'risk': 2.2204682537108056e-11, 'vabs': 3.219646771412954e-15, 'v': 4.2010839251815923e-13, 'p': 7.443727796989602e-08, 'torque': 1.2789769243681803e-13, 'effort': 8.881784197001252e-16}
+same endpoint states 7.318364664277155e-19
+position peaks 8/32/64 0.0001187300667699 0.00011873006677 0.000118730066770004 max 32 to 64 increment 3.76014865945129e-16
+decimal replay vs extended precision 110 max scaled gap 1.7968656243480375e-06
+all archived inputs/traces/outputs finite, delay and masks checked

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=delay-dependent+communication+complexity+distributed+computing+information+transfer+message+delays+minimum+broadcast+cost&rows=20",
+ "q": "delay-dependent communication complexity distributed computing information transfer message delays minimum broadcast cost",
+ "records": [
+  {
+   "doi": "10.2495/icct20131142",
+   "title": "Delay-dependent robust stabilization for uncertain neutral systems with distributed delays",
+   "year": 2014
+  },
+  {
+   "doi": "10.2495/icct131142",
+   "title": "Delay-dependent robust stabilization for uncertain neutral systems with distributed delays",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-3-319-09620-9_11",
+   "title": "Distributed Approximation of Minimum Routing Cost Trees",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-3-319-09620-9_2",
+   "title": "Communication Complexity Lower Bounds in Distributed Message-Passing",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/bwcca.2010.77",
+   "title": "Reliable Message Broadcast Schemes in Distributed Agreement Protocols",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s004460100061",
+   "title": "Handling message semantics with Generic Broadcast protocols",
+   "year": 2002
+  },
+  {
+   "doi": "10.1016/j.jpdc.2004.08.007",
+   "title": "An efficient algorithm for constructing delay bounded minimum cost multicast trees",
+   "year": 2004
+  },
+  {
+   "doi": "10.1145/2933057.2933082",
+   "title": "Broadcast Extensions with Optimal Communication and Round Complexity",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-1-84800-040-7_12",
+   "title": "The Impact of Communication - Message Delays",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/mines.2009.143",
+   "title": "Delay-Dependent Robust Stability for Uncertain Neutral System with Discrete and Distributed Delays",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/pdcat.2012.69",
+   "title": "Efficient Approximation Algorithms for Computing k-Disjoint Minimum Cost Paths with Delay Constraint",
+   "year": 2012
+  },
+  {
+   "doi": "10.1145/2767386.2767425",
+   "title": "On Information Complexity in the Broadcast Model",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/dasc.2009.164",
+   "title": "Delay-Dependent Robust Global Asymptotic Stability for Stochastic Neural Networks with Discrete-Delay and Unbounded Distributed Delays",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-3-642-31104-8_10",
+   "title": "Distributed Multiple-Message Broadcast in Wireless Ad-Hoc Networks under the SINR Model",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2009.5394932",
+   "title": "Minimum energy per bit for Gaussian broadcast channels with common message and cooperating receivers",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cdc.2007.4434413",
+   "title": "Non-fragile delay-dependent guaranteed cost control for uncertain systems with both discrete and distributed delays",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/edoc.1997.628351",
+   "title": "Evaluation of a method for reliable message transfer communication in CORBA",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-84800-040-7_13",
+   "title": "Message Delays and DisCSP Search Algorithms",
+   "year": 2007
+  },
+  {
+   "doi": "10.1137/0219041",
+   "title": "Improving the Time Complexity of Message-Optimal Distributed Algorithms for Minimum-Weight Spanning Trees",
+   "year": 1990
+  },
+  {
+   "doi": "10.1109/pdgc.2014.7030782",
+   "title": "Message complexity of distributed algorithms revisited",
+   "year": 2014
+  }
+ ],
+ "date": "2026-12-13"
+}

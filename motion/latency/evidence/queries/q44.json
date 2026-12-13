@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=causal+coding+communication+constrained+control+zero+error+quantization+control+weighted+cost+trajectory+planning&rows=20",
+ "q": "causal coding communication constrained control zero error quantization control weighted cost trajectory planning",
+ "records": [
+  {
+   "doi": "10.1201/9780203490310-24",
+   "title": "Constrained Coding and Error-Control Coding",
+   "year": 2004
+  },
+  {
+   "doi": "10.1007/0-306-47315-1_8",
+   "title": "Error Control Coding",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2011.6120342",
+   "title": "Network coding: Is zero error always possible?",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/icpics70703.2026.11761276",
+   "title": "Trajectory-Constrained Weighted Flatness-Based Current Control for VSC-HVDC with Reference-Forcing Error Analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.14711/thesis-b1084116",
+   "title": "Wyner-ziv coding and error control for video communication",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cnsr.2005.22",
+   "title": "An Integrated Error Control and Constrained Sequence Code Based on Multimode Coding",
+   "year": null
+  },
+  {
+   "doi": "10.1201/9780203490310.ch21",
+   "title": "Constrained Coding and Error- Control Coding",
+   "year": 2004
+  },
+  {
+   "doi": "10.1002/9781394205509.part3",
+   "title": "Speed Trajectory Planning and Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tie.2026.3692851/mm1",
+   "title": "An Efficient Optimal Trajectory Planning and Control Framework for Quadruped Robot Jumping Through Constrained Obstacles_supp1-3692851.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-642-12743-4_9",
+   "title": "Error Control Coding",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/cca.1993.348349",
+   "title": "Optimal constrained multi-criteria trajectory planning for ship maneuvering and control",
+   "year": null
+  },
+  {
+   "doi": "10.2514/6.2005-6079",
+   "title": "Robust Constrained Receding Horizon Control for Trajectory Planning",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/978-1-4614-0364-7_8",
+   "title": "Error Control Coding",
+   "year": 2011
+  },
+  {
+   "doi": "10.1007/978-3-319-55615-4_8",
+   "title": "Error Control Coding",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.conengprac.2018.02.012",
+   "title": "Constrained trajectory planning and actuator design for electromagnetic heating systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/9780470740415.fmatter",
+   "title": "Front Matter",
+   "year": 2008
+  },
+  {
+   "doi": "10.23919/ecc.2019.8795823",
+   "title": "Using Uncertainty Data in Chance-Constrained Trajectory Planning",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/lcsys.2022.3186269",
+   "title": "Chance-Constrained Trajectory Planning With Multimodal Environmental Uncertainty",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3558533",
+   "title": "Robust Fuel Optimal Trajectory Planning and Feedback Control for Constrained Linear Systems Under State- and Control-Dependent Perturbations",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lcsys.2020.3047051",
+   "title": "Zero-Error Tracking for Autonomous Vehicles Through Epsilon-Trajectory Generation",
+   "year": 2021
+  }
+ ],
+ "date": "2026-12-13"
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+experiment+design+bounded+noise+identification+dynamic+models+set+membership+Chebyshev+radius&rows=20",
+ "q": "optimal experiment design bounded noise identification dynamic models set membership Chebyshev radius",
+ "records": [
+  {
+   "doi": "10.1109/acc.2007.4282953",
+   "title": "Experiment design in Nonlinear Set Membership identification",
+   "year": 2007
+  },
+  {
+   "doi": "10.1002/asjc.70274",
+   "title": "Ellipsoidal Set‐Membership Identification of Box–Jenkins Models Under Bounded Noise: A Data‐Driven Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.1080/0020717031000067439",
+   "title": "Optimal input design for set-membership identification of Hammerstein models",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/bfb0040992",
+   "title": "D-optimal designs",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040994",
+   "title": "Sampling rate design",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4757-9545-5_2",
+   "title": "Optimal Estimation Theory for Dynamic Systems with Set Membership Uncertainty: An Overview",
+   "year": 1996
+  },
+  {
+   "doi": "10.21236/ada265669",
+   "title": "Set-Membership Identification for Robust Control Design",
+   "year": 1993
+  },
+  {
+   "doi": "10.1007/bfb0040989",
+   "title": "Preliminaries",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040990",
+   "title": "Problem statement",
+   "year": null
+  },
+  {
+   "doi": "10.26636/jtit.2026.4.2735",
+   "title": "Data-driven Nonlinear System Identification Under Bounded Noise Using Kernel Learning-based Ellipsoidal Set-membership",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/bfb0040993",
+   "title": "Continuous-time systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040988",
+   "title": "Optimal Experiment Design for Dynamic System Identification",
+   "year": 1979
+  },
+  {
+   "doi": "10.1109/cdc.1996.573450",
+   "title": "On the choice of noise models and their bounds in set-membership identification",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040991",
+   "title": "A Tchebycheff system approach",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040995",
+   "title": "Conclusions and further research",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2001.945782",
+   "title": "Set-membership approach to experiment planning for parameter identification in static regression models",
+   "year": 2001
+  },
+  {
+   "doi": "10.1109/cdc.2003.1272394",
+   "title": "On optimal input design in conditional set membership identification",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)56698-7",
+   "title": "Optimal non minimal experiment design for static non linear systems with set-membership errors",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.apm.2016.02.014",
+   "title": "Optimal experiment design for identification of ARX models with constrained output in non-Gaussian noise",
+   "year": 2016
+  }
+ ],
+ "date": "2026-12-13"
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=joint+communication+delay+actuator+scheduling+asynchronous+wireless+control+lower+bounds+actuation&rows=20",
+ "q": "joint communication delay actuator scheduling asynchronous wireless control lower bounds actuation",
+ "records": [
+  {
+   "doi": "10.1109/cdc40024.2019.9029811",
+   "title": "A Separation Principle for Joint Sensor and Actuator Scheduling with Guaranteed Performance Bounds",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/twc.2015.2496596",
+   "title": "Node Scheduling Control Inspired by Epidemic Theory for Data Dissemination in Wireless Sensor-Actuator Networks With Delay Constraints",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/wicom.2009.5303317",
+   "title": "Scheduling Algorithm of Great Tolerance Wireless Communication Delay for Wireless Network Control System",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.automatica.2020.109054",
+   "title": "A separation theorem for joint sensor and actuator scheduling with guaranteed performance bounds",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/twc.2014.2339277",
+   "title": "Robust Joint Congestion Control and Scheduling for Time-Varying Multi-Hop Wireless Networks With Feedback Delay",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/twc.2016.2582822",
+   "title": "Joint Scheduling and Power Control for Delay Guarantees in Heterogeneous Cognitive Radios",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/vetecs.2011.5956645",
+   "title": "Joint Rate Control and Scheduling for Delay-Sensitive Traffic in Multihop Wireless Networks",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/allerton.2008.4797624",
+   "title": "Delay analysis for max weight opportunistic scheduling in wireless systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/wcnc61545.2025.10978712",
+   "title": "Simple Delay and Channel-Aware Scheduling Method in Round-Trip Wireless Communication for Feedback Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/infcom.2004.1357030",
+   "title": "On power efficient communication over multi-hop wireless networks: joint routing, scheduling and power control",
+   "year": null
+  },
+  {
+   "doi": "10.1109/infocom.2006.210",
+   "title": "Joint Asynchronous Congestion Control and Distributed Scheduling for Multi-Hop Wireless Networks",
+   "year": 2006
+  },
+  {
+   "doi": "10.14711/thesis-b1160594",
+   "title": "Delay-aware resource control in wireless communication systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cccm.2008.23",
+   "title": "Bounds on End-to-End Delay Jitter with Self-Similar Input Traffic in Ad Hoc Wireless Network",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/chicc.2014.6896663",
+   "title": "Event-driven real-time actuator scheduling strategy over wireless sensor and actuator networks",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/wcnc.2010.5506170",
+   "title": "Distributed Convergecast Scheduling for Reduced Interference in Wireless Sensor and Actuator Networks",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-981-15-4230-5_9",
+   "title": "Discrete-Time Network-Based Control Under Scheduling and Actuator Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/twc.2022.3213588",
+   "title": "Simple Bounds on Delay-Constrained Capacity and Delay-Violation Probability of Joint Queue and Channel-Aware Wireless Transmissions",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/glocom.2012.6503999",
+   "title": "Joint power control and scheduling for minimizing broadcast delay in Wireless Mesh Networks",
+   "year": 2012
+  },
+  {
+   "doi": "10.2514/6.2023-1451",
+   "title": "Adaptive Algorithm for Multirotor Attitude Control in the Presence of Actuation Delay and Unknown Actuator Efficiency",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cac.2017.8242924",
+   "title": "Sampled-data based reliable control for switched stochastic delay systems with actuator failures under asynchronous switching",
+   "year": 2017
+  }
+ ],
+ "date": "2026-12-13"
+}

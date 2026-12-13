@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=zero+error+capacity+networked+control+estimation+bounded+noise+channels+confusability+graph&rows=20",
+ "q": "zero error capacity networked control estimation bounded noise channels confusability graph",
+ "records": [
+  {
+   "doi": "10.1109/tac.2021.3120674",
+   "title": "Bounded Estimation Over Finite-State Channels: Relating Topological Entropy and Zero-Error Capacity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/tit.2022.3179029",
+   "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.1080/002071706000981775",
+   "title": "Shannon zero error capacity in the problems of state estimation and stabilization via noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.24425/acs.2019.131232",
+   "title": "State estimation of networked control systems over limited capacity and dropout channels",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2_5",
+   "title": "Zero-Error Capacity of Quantum Channels",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184404",
+   "title": "A mixed probabilistic/bounded-error approach to parameter estimation in the presence of amplitude bounded white noise",
+   "year": null
+  },
+  {
+   "doi": "10.70675/331a2327zf084z49bcz87deza19e8dec739f",
+   "title": "Networked control and estimation under restrictions on channel capacity",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-981-10-6250-6_10",
+   "title": "Error Bounded Sensing for Packet-Based Networked Control Systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/allerton.2012.6483445",
+   "title": "The zero-undetected-error capacity of discrete memoryless channels with feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/acc.1995.532079",
+   "title": "Bounded error parameter estimation: noise models, recursive algorithms and H/sub ∞/ optimality",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/isit44484.2020.9174382",
+   "title": "An Explicit Formula for the Zero-Error Feedback Capacity of a Class of Finite-State Additive Noise Channels",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582657",
+   "title": "Shannon Zero Error Capacity and the Problem of Almost Sure Observability over Noisy Communication Channels",
+   "year": null
+  },
+  {
+   "doi": "10.3390/info16070571",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/isit.2004.1365414",
+   "title": "The zero-error capacity of compound channels",
+   "year": null
+  },
+  {
+   "doi": "10.1063/1.4903123",
+   "title": "Polaractivation for classical zero-error capacity of qudit channels",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852296",
+   "title": "When is the zero-error capacity positive in the relay, multiple-access, broadcast and interference channels?",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/itw48936.2021.9611383",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-3-7091-2786-5_27",
+   "title": "On the Zero-Error Capacity of Multiple Access Channels",
+   "year": 1993
+  }
+ ],
+ "date": "2026-12-13"
+}

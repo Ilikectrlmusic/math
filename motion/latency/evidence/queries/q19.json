@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=cooperative+robot+manipulators+excitation+trajectories+distributed+parameter+identification+consensus+delayed+communication&rows=20",
+ "q": "cooperative robot manipulators excitation trajectories distributed parameter identification consensus delayed communication",
+ "records": [
+  {
+   "doi": "10.1109/icma.2018.8484475",
+   "title": "Dynamic parameter identification of robot manipulators based on the optimal excitation trajectory",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-3-319-15699-6_6",
+   "title": "Cooperative Topological Map Building Using Distributed Consensus",
+   "year": 2015
+  },
+  {
+   "doi": "10.1002/9781119216131.part1",
+   "title": "Distributed Consensus for Networked Communication Systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/robot.1997.619067",
+   "title": "On parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781119216131.ch3",
+   "title": "Average Consensus for Quantized Communication",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/icnc.2010.5582901",
+   "title": "Distributed parameter model and cooperative control of manipulators handling a flexible payload",
+   "year": 2010
+  },
+  {
+   "doi": "10.5772/6216",
+   "title": "Robot Control Using On-Line Modification of Reference Trajectories",
+   "year": 2008
+  },
+  {
+   "doi": "10.5220/0005060704750482",
+   "title": "Robot Dynamic Model Identification Through Excitation Trajectories Minimizing the Correlation Influence among Essential Parameters",
+   "year": 2014
+  },
+  {
+   "doi": "10.1002/9781119216131.ch2",
+   "title": "Distributed Consensus and Consensus Filters",
+   "year": 2017
+  },
+  {
+   "doi": "10.1017/s0263574717000224",
+   "title": "Experimental parameter identification of flexible joint robot manipulators",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/icra.2012.6225279",
+   "title": "Robot excitation trajectories for dynamic parameter estimation using optimized B-splines",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/icmlc.2005.1527091",
+   "title": "Distributed parameter singular perturbation model and cooperative control of flexible manipulators",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/70.238281",
+   "title": "A linear solution to the kinematic parameter identification of robot manipulators",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/robot.1991.132035",
+   "title": "A closed form solution to the kinematic parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2008.4797695",
+   "title": "Distributed sensor calibration and least-square parameter identification in WSNs using consensus algorithms",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/icsmc.2006.384627",
+   "title": "Neural Network Aided Dynamic Parameter Identification of Robot Manipulators",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/iecon.1994.397883",
+   "title": "A new approach to parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icit.1994.467186",
+   "title": "A new approach to parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1109/70.478440",
+   "title": "A note on \"a linear solution to the kinematic parameter identification of robot manipulators\"",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/978-1-84800-015-5_8",
+   "title": "Consensus-based Design Methodologies for Distributed Multivehicle Cooperative Control",
+   "year": 2008
+  }
+ ],
+ "date": "2026-12-13"
+}
