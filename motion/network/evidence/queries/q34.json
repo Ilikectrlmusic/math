@@ -1,0 +1,107 @@
+{
+ "query": "optimal estimation bounded error observation unknown but bounded parameter identification system continuous time",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+estimation+bounded+error+observation+unknown+but+bounded+parameter+identification+system+continuous+time&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Improved Image Compression Using Bounded-Error Parameter Estimation Concepts",
+   "doi": "10.1007/978-1-4757-9545-5_28",
+   "year": 1996
+  },
+  {
+   "title": "Nonlinear bounded-error state estimation of continuous-time systems",
+   "doi": "10.1016/s0005-1098(01)00284-9",
+   "year": 2002
+  },
+  {
+   "title": "Parameter estimation for non-linear continuous-time systems in a bounded error context",
+   "doi": "10.1109/cdc.2003.1272951",
+   "year": null
+  },
+  {
+   "title": "Robust Linear and Nonlinear Parameter Estimation in the Bounded-Error Context",
+   "doi": "10.1007/978-1-4615-9552-6_6",
+   "year": 1989
+  },
+  {
+   "title": "Guaranteed State and Parameter Estimation for Nonlinear Continuous-Time Systems with Bounded-Error Measurements",
+   "doi": "10.1021/ie0707725",
+   "year": 2007
+  },
+  {
+   "title": "Optimal Approximation of Feasible Parameter Set in Estimation with Unknown but Bounded Noise",
+   "doi": "10.1016/s1474-6670(17)52461-1",
+   "year": 1991
+  },
+  {
+   "title": "Fault detection and identification via bounded-error parameter estimation using distribution theory",
+   "doi": "10.1109/codit.2019.8820406",
+   "year": 2019
+  },
+  {
+   "title": "Parameter estimation enhanced by optimal input design in a bounded-error context",
+   "doi": "10.1016/j.ifacol.2017.08.862",
+   "year": 2017
+  },
+  {
+   "title": "Error Quantification",
+   "doi": "10.1201/9780429352850-5",
+   "year": 2019
+  },
+  {
+   "title": "A mixed probabilistic/bounded-error approach to parameter estimation in the presence of amplitude bounded white noise",
+   "doi": "10.1109/cdc.2002.1184404",
+   "year": null
+  },
+  {
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "year": 2018
+  },
+  {
+   "title": "Recursive Parameter Estimation For Time-varying Systems In Presence Of Unknown But Bounded Measurement Noise",
+   "doi": "10.1109/sicici.1992.637665",
+   "year": null
+  },
+  {
+   "title": "Robust nonlinear parameter estimation for bounded error models using Isomap",
+   "doi": "10.1109/icinfa.2015.7279778",
+   "year": 2015
+  },
+  {
+   "title": "Bounded-Error Parameter Estimation Using Integro-Differential Equations for Hindmarsh–Rose Model",
+   "doi": "10.3390/a15060179",
+   "year": 2022
+  },
+  {
+   "title": "Upper Error Bound Selection in Bounded Parameter Estimation",
+   "doi": "10.1016/s1474-6670(17)47893-1",
+   "year": 1994
+  },
+  {
+   "title": "Improvements in bounded error parameter estimation using distribution theory",
+   "doi": "10.23919/ecc.2018.8550607",
+   "year": 2018
+  },
+  {
+   "title": "Recursive state estimation: Unknown but bounded errors and system inputs",
+   "doi": "10.1109/sap.1967.272985",
+   "year": 1967
+  },
+  {
+   "title": "A Lower Error Bound and its Applications in Bounded Error Parameter Estimation",
+   "doi": "10.1016/s1474-6670(17)58300-7",
+   "year": 1996
+  },
+  {
+   "title": "Convergence of optimal sequential outer bounding sets in bounded error parameter estimation",
+   "doi": "10.1016/s0378-4754(99)00091-9",
+   "year": 1999
+  },
+  {
+   "title": "Optimal sampling schedule for parameter estimation of linear models with unknown but bounded measurement errors",
+   "doi": "10.1109/tac.1987.1104535",
+   "year": 1987
+  }
+ ]
+}

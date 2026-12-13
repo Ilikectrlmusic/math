@@ -1,0 +1,14 @@
+arc primal LPs 603 smallest numerical margin 8.355182998798227e-07
+arm 2 inertia vertex checks 5160
+root               1          2          3          4          5
+name
+123        14.548603  14.507560  14.513760  14.512952  14.532057
+132        15.745561  15.759545  15.745561  15.745561  15.745561
+213        14.653219  14.624526  14.645717  14.645419  14.657400
+231        18.102395  18.102395  18.102395  18.102395  18.102395
+312        16.820241  16.592865  16.801790  16.801066  16.830214
+321        16.694001  16.444607  16.663482  16.662772  16.680172
+original2        NaN  16.592865        NaN        NaN        NaN
+original4        NaN        NaN        NaN  16.801066        NaN
+rotated4         NaN        NaN        NaN  14.142266        NaN
+These finite LP tests are separate from the continuum proof.

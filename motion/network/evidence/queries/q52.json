@@ -1,0 +1,107 @@
+{
+ "query": "cooperative excitation joint parameter identification coordination robotic manipulators multi-agent communication consensus",
+ "url": "https://api.crossref.org/works?query.bibliographic=cooperative+excitation+joint+parameter+identification+coordination+robotic+manipulators+multi-agent+communication+consensus&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Consensus Q‐Learning for Multi‐agent Cooperative Planning",
+   "doi": "10.1002/9781119699057.ch3",
+   "year": 2020
+  },
+  {
+   "title": "Consensus of Second‐Order Multi‐agent Systems with Intermittent Communication",
+   "doi": "10.1002/9781119246213.ch8",
+   "year": 2016
+  },
+  {
+   "title": "Delay‐Induced Consensus and Quasi‐Consensus in Multi‐agent Systems",
+   "doi": "10.1002/9781119246213.ch11",
+   "year": 2016
+  },
+  {
+   "title": "Consensus in Multi‐agent Systems",
+   "doi": "10.1002/9781119246213.ch2",
+   "year": 2016
+  },
+  {
+   "title": "Event‐Triggered Communication and Control for Multi‐Agent Average Consensus",
+   "doi": "10.1002/9781119266235.ch7",
+   "year": 2017
+  },
+  {
+   "title": "Communication-Aware Multi-Agent Reinforcement Learning for Cooperative UAV Swarm Coordination in Bushfire Monitoring",
+   "doi": "10.2139/ssrn.7589171",
+   "year": 2026
+  },
+  {
+   "title": "Cooperative and Discontinuous Consensus-based Control for Multi-agent Systems",
+   "doi": "10.70675/c6c6de87zf39az4a56zb5cfz5525ba7f03be",
+   "year": null
+  },
+  {
+   "title": "Second‐Order Consensus in Multi‐agent Systems",
+   "doi": "10.1002/9781119246213.ch3",
+   "year": 2016
+  },
+  {
+   "title": "Higher‐Order Consensus in Multi‐agent Systems",
+   "doi": "10.1002/9781119246213.ch4",
+   "year": 2016
+  },
+  {
+   "title": "ROS-based Toolbox for Motor Parameter Identification of Robotic Manipulators",
+   "doi": "10.31224/osf.io/wq6bs",
+   "year": 2021
+  },
+  {
+   "title": "Global Consensus of Multi-Agent Systems with Lipschitz Nonlinear Dynamics",
+   "doi": "10.1201/b17571-9",
+   "year": 2017
+  },
+  {
+   "title": "Robust consensus control of multi-agent systems with disturbance rejection",
+   "doi": "10.1016/b978-0-12-820118-3.00019-3",
+   "year": 2020
+  },
+  {
+   "title": "Consensus Control of Linear Multi-Agent Systems: Continuous-Time Case",
+   "doi": "10.1201/b17571-2",
+   "year": 2017
+  },
+  {
+   "title": "Consensus Control of Linear Multi-Agent Systems: Discrete-Time Case",
+   "doi": "10.1201/b17571-3",
+   "year": 2017
+  },
+  {
+   "title": "Robust consensus control of multi-agent systems with input delay",
+   "doi": "10.1016/b978-0-12-820118-3.00018-1",
+   "year": 2020
+  },
+  {
+   "title": "Event-triggered distributed consensus in multi-agent cooperative control",
+   "doi": "10.32469/10355/107465",
+   "year": null
+  },
+  {
+   "title": "Coordination control of autonomous robotic multi-agent systems under constraints",
+   "doi": "10.70675/264e8430z6680z4d59zb528z0cdfec07dee6",
+   "year": null
+  },
+  {
+   "title": "H ∞ and H 2 Consensus Control of Linear Multi-Agent Systems",
+   "doi": "10.1201/b17571-4",
+   "year": 2017
+  },
+  {
+   "title": "Consensus Control of Linear Multi-Agent Systems Using Distributed Adaptive Protocols",
+   "doi": "10.1201/b17571-5",
+   "year": 2017
+  },
+  {
+   "title": "Distributed Robust Cooperative Control for Multi-Agent Systems with Matching Uncertainties",
+   "doi": "10.1201/b17571-8",
+   "year": 2017
+  }
+ ]
+}

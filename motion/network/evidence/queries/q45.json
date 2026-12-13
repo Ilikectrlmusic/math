@@ -1,0 +1,107 @@
+{
+ "query": "rotations optimal excitation robot parameter identification worst case minimax trajectory inertia",
+ "url": "https://api.crossref.org/works?query.bibliographic=rotations+optimal+excitation+robot+parameter+identification+worst+case+minimax+trajectory+inertia&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Dynamic parameter identification of robot manipulators based on the optimal excitation trajectory",
+   "doi": "10.1109/icma.2018.8484475",
+   "year": 2018
+  },
+  {
+   "title": "Robot dynamic model: freudenstein-based optimal trajectory and parameter identification",
+   "doi": "10.1080/23311916.2022.2046682",
+   "year": 2022
+  },
+  {
+   "title": "PSO-GA-based excitation trajectory optimization for robot dynamics parameter identification",
+   "doi": "10.1177/16878132261497939",
+   "year": 2026
+  },
+  {
+   "title": "Inertia Parameter Identification for a Free-Flying Space Robot",
+   "doi": "10.2514/6.2002-4568",
+   "year": 2002
+  },
+  {
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "doi": "10.1016/j.automatica.2004.11.027",
+   "year": 2005
+  },
+  {
+   "title": "An Excitation Trajectory for Dynamic Parameter Identification of Robot Using Logistic Function and Depth-First Search",
+   "doi": "10.1115/1.4068042",
+   "year": 2025
+  },
+  {
+   "title": "Inertia Parameter Identification for a Wheel legged Hydraulic Bipedal Robot: An Online Incremental Approach",
+   "doi": "10.2139/ssrn.6389503",
+   "year": 2026
+  },
+  {
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "doi": "10.1109/cdc.2002.1184567",
+   "year": null
+  },
+  {
+   "title": "Inertia parameter identification of robot arm based on BP neural network",
+   "doi": "10.1109/chicc.2014.6896083",
+   "year": 2014
+  },
+  {
+   "title": "Worst-Case Optimal Control of Linear Systems in the Presence of Parameter Perturbations",
+   "doi": "10.23919/acc.1993.4793328",
+   "year": 1993
+  },
+  {
+   "title": "Chapter 1. Introduction to Minimax",
+   "doi": "10.1515/9781400825110.1",
+   "year": 2009
+  },
+  {
+   "title": "Parameter Identification of Inertia Properties of Space Robot Based on Momentum Conservation",
+   "doi": "10.4028/www.scientific.net/amr.328-330.1916",
+   "year": 2011
+  },
+  {
+   "title": "Parameter Adaptive Sliding Mode Trajectory Tracking Strategy With Initial Value Identification For Swing In A Hydraulic Construction Robot",
+   "doi": "10.21203/rs.3.rs-779113/v1",
+   "year": 2021
+  },
+  {
+   "title": "Adaptive Pseudospectral approach-based Input Trajectory Optimization for Spacecraft Inertia Parameter Identification",
+   "doi": "10.1145/3727648.3727700",
+   "year": 2025
+  },
+  {
+   "title": "Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification",
+   "doi": "10.2139/ssrn.5018835",
+   "year": 2024
+  },
+  {
+   "title": "Identification of Correlated Device Model Parameter Values for Worst-Case Circuit Performance Analysis",
+   "doi": "10.1109/icvd.1992.658079",
+   "year": null
+  },
+  {
+   "title": "Dynamic Parameter Identification of Modular Robot with Flexible Joints",
+   "doi": "10.3724/sp.j.1218.2011.00440",
+   "year": 2011
+  },
+  {
+   "title": "Parameter Adaptive Sliding Mode Trajectory Tracking Strategy with Initial Value Identification for the Swing in a Hydraulic Construction Robot",
+   "doi": "10.21203/rs.3.rs-1172316/v1",
+   "year": 2022
+  },
+  {
+   "title": "Worst-case system identification in H∞: Error bounds and optimal models",
+   "doi": "10.1016/0967-0661(95)90133-7",
+   "year": 1995
+  },
+  {
+   "title": "Dynamic parameter identification and adaptive control with trajectory scaling for robot-environment interaction",
+   "doi": "10.1371/journal.pone.0287484",
+   "year": 2023
+  }
+ ]
+}

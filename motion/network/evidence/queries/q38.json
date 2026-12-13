@@ -1,0 +1,107 @@
+{
+ "query": "optimal sampling times continuous time systems parameter estimation bounded error measurements",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+sampling+times+continuous+time+systems+parameter+estimation+bounded+error+measurements&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Guaranteed State and Parameter Estimation for Nonlinear Continuous-Time Systems with Bounded-Error Measurements",
+   "doi": "10.1021/ie0707725",
+   "year": 2007
+  },
+  {
+   "title": "Parameter estimation for non-linear continuous-time systems in a bounded error context",
+   "doi": "10.1109/cdc.2003.1272951",
+   "year": null
+  },
+  {
+   "title": "Nonlinear bounded-error state estimation of continuous-time systems",
+   "doi": "10.1016/s0005-1098(01)00284-9",
+   "year": 2002
+  },
+  {
+   "title": "Error Quantification",
+   "doi": "10.1201/9780429352850-5",
+   "year": 2019
+  },
+  {
+   "title": "Fault-Detection via Parameter Estimation in Continuous-Time Systems with Random Sampling (Scarce Measurements)",
+   "doi": "10.1016/s1474-6670(17)45102-0",
+   "year": 1995
+  },
+  {
+   "title": "Novel adaptive estimation and control of continuous-time systems based on parameter estimation error",
+   "doi": "10.1109/chicc.2015.7260110",
+   "year": 2015
+  },
+  {
+   "title": "Instrumental-variable least-absolute-error algorithms for parameter estimation of continuous-time systems",
+   "doi": "10.23919/ecc.1999.7099355",
+   "year": 1999
+  },
+  {
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "year": 2018
+  },
+  {
+   "title": "Robust Parameter Estimation",
+   "doi": "10.1201/9780429352850-4",
+   "year": 2019
+  },
+  {
+   "title": "Some applications of bounded error parameter estimation in image compression",
+   "doi": "10.1109/iscas.1993.393844",
+   "year": null
+  },
+  {
+   "title": "Some applications of bounded error parameter estimation in image compression",
+   "doi": "10.1109/iscas.1993.692766",
+   "year": null
+  },
+  {
+   "title": "Optimal Control of Time-Delay Systems",
+   "doi": "10.1201/b13010-9",
+   "year": 2012
+  },
+  {
+   "title": "Markov Parameter Models",
+   "doi": "10.1201/9780429352850-2",
+   "year": 2019
+  },
+  {
+   "title": "Guaranteed linear and nonlinear parameter estimation from bounded-error data: A survey",
+   "doi": "10.1109/iscas.1993.393837",
+   "year": null
+  },
+  {
+   "title": "Guaranteed linear and nonlinear parameter estimation from bounded-error data: a survey",
+   "doi": "10.1109/iscas.1993.692759",
+   "year": null
+  },
+  {
+   "title": "Exact bounded-error continuous-time linear state estimator",
+   "doi": "10.1016/j.sysconle.2021.104951",
+   "year": 2021
+  },
+  {
+   "title": "Identification of Continuous-Time Systems",
+   "doi": "10.1201/9780429352850",
+   "year": 2019
+  },
+  {
+   "title": "Parameter estimation enhanced by optimal input design in a bounded-error context",
+   "doi": "10.1016/j.ifacol.2017.08.862",
+   "year": 2017
+  },
+  {
+   "title": "Optimal Control of Singular Systems",
+   "doi": "10.1201/b13010-8",
+   "year": 2012
+  },
+  {
+   "title": "Optimal Control of Nonlinear Systems",
+   "doi": "10.1201/b13010-10",
+   "year": 2012
+  }
+ ]
+}

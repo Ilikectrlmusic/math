@@ -1,0 +1,107 @@
+{
+ "query": "input design adaptive control set membership identification minimax error information radius ell infinity",
+ "url": "https://api.crossref.org/works?query.bibliographic=input+design+adaptive+control+set+membership+identification+minimax+error+information+radius+ell+infinity&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Set-membership identification for adaptive control: input design",
+   "doi": "10.1109/cdc.2003.1272424",
+   "year": null
+  },
+  {
+   "title": "Set-Membership Identification for Robust Control Design",
+   "doi": "10.21236/ada265669",
+   "year": 1993
+  },
+  {
+   "title": "Fault diagnosis based on set membership identification using output‐error models",
+   "doi": "10.1002/acs.2537",
+   "year": 2015
+  },
+  {
+   "title": "Optimal input design for set-membership identification of Hammerstein models",
+   "doi": "10.1080/0020717031000067439",
+   "year": 2003
+  },
+  {
+   "title": "On optimal input design in conditional set membership identification",
+   "doi": "10.1109/cdc.2003.1272394",
+   "year": null
+  },
+  {
+   "title": "Set-membership identification of linear systems with input backlash",
+   "doi": "10.1109/acc.2006.1656576",
+   "year": 2006
+  },
+  {
+   "title": "ADAPTIVE H∞ CONTROL USING COPRIME FACTORS AND SET-MEMBERSHIP IDENTIFICATION : THE NONLINEAR CASE",
+   "doi": "10.1016/b978-0-08-042371-5.50043-5",
+   "year": 1995
+  },
+  {
+   "title": "Adaptive performance/ robust control design using orthotopic set membership identification for low-dimensional systems",
+   "doi": "10.1002/(sici)1099-1115(199712)11:8<649::aid-acs459>3.0.co;2-g",
+   "year": 1997
+  },
+  {
+   "title": "Comments on model validation as set membership identification",
+   "doi": "10.1007/bfb0109856",
+   "year": null
+  },
+  {
+   "title": "Experiment design in Nonlinear Set Membership identification",
+   "doi": "10.1109/acc.2007.4282953",
+   "year": 2007
+  },
+  {
+   "title": "Adaptive Control of Nonlinear Systems Based on Adaptive Set-membership Identification and Fully Actuated Modeling",
+   "doi": "10.1109/ccdc65474.2025.11091193",
+   "year": 2025
+  },
+  {
+   "title": "Simultaneous input and parameter estimation with input observers and set‐membership parameter bounding: theory and an automotive application",
+   "doi": "10.1002/acs.899",
+   "year": 2006
+  },
+  {
+   "title": "Set-membership state observers design based on explicit characterizations of theestimation-error bounds",
+   "doi": "10.70675/4cf77838z6364z4daaz8e71z43a60640e56c",
+   "year": null
+  },
+  {
+   "title": "Adaptive Constrained Control of Uncertain ARMA&amp;amp;amp;#8212;Systems based on Set Membership Identification",
+   "doi": "10.1109/med.2006.236829",
+   "year": 2006
+  },
+  {
+   "title": "H-infinity set-membership observer design for discrete-time LPV systems",
+   "doi": "10.1080/00207179.2018.1554910",
+   "year": 2018
+  },
+  {
+   "title": "Input matching, error augmentation, self-tuning, and output error identification: Algorithmic similarities in discrete adaptive model following",
+   "doi": "10.1109/cdc.1979.270193",
+   "year": 1979
+  },
+  {
+   "title": "Sparse set membership identification of nonlinear functions and application to fault detection",
+   "doi": "10.1002/acs.2539",
+   "year": 2015
+  },
+  {
+   "title": "Adaptive learning-based model predictive control for uncertain interconnected systems: A set membership identification approach",
+   "doi": "10.1016/j.automatica.2024.111943",
+   "year": 2025
+  },
+  {
+   "title": "Suboptimal conditional estimators for restricted complexity set membership identification",
+   "doi": "10.1007/bfb0109864",
+   "year": null
+  },
+  {
+   "title": "Adaptive Constrained Control of Uncertain ARMA-Systems based on Set Membership Identification",
+   "doi": "10.1109/med.2006.328814",
+   "year": 2006
+  }
+ ]
+}

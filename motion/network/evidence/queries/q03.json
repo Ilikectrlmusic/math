@@ -1,0 +1,107 @@
+{
+ "query": "communication complexity distributed control information structure",
+ "url": "https://api.crossref.org/works?query.title=communication+complexity+distributed+control+information+structure&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Control Communication Complexity of Distributed Control Systems",
+   "doi": "10.1137/060664720",
+   "year": 2009
+  },
+  {
+   "title": "Control Communication Complexity of Distributed Actions",
+   "doi": "10.1109/tac.2012.2192357",
+   "year": 2012
+  },
+  {
+   "title": "Structure, Information and Communication Complexity",
+   "doi": "10.1515/9780773591158",
+   "year": 1995
+  },
+  {
+   "title": "Information and Communication Complexity of Networked Control Systems",
+   "doi": "10.1007/978-1-4471-5102-9_154-2",
+   "year": 2020
+  },
+  {
+   "title": "Information and Communication Complexity of Networked Control Systems",
+   "doi": "10.1007/978-1-4471-5102-9_154-1",
+   "year": 2014
+  },
+  {
+   "title": "Information and Communication Complexity of Networked Control Systems",
+   "doi": "10.1007/978-3-030-44184-5_154",
+   "year": 2021
+  },
+  {
+   "title": "Information and Communication Complexity of Networked Control Systems",
+   "doi": "10.1007/978-1-4471-5058-9_154",
+   "year": 2015
+  },
+  {
+   "title": "Communication and information complexity",
+   "doi": "10.4171/icm2022/208",
+   "year": 2023
+  },
+  {
+   "title": "Classical-communication cost in distributed quantum-information processing: A generalization of quantum-communication complexity",
+   "doi": "10.1103/physreva.62.012313",
+   "year": 2000
+  },
+  {
+   "title": "Communication complexity in distributed algebraic computation",
+   "doi": "10.1109/cdc.1989.70251",
+   "year": null
+  },
+  {
+   "title": "Distributed Agreement with Optimal Communication Complexity",
+   "doi": "10.1137/1.9781611973075.78",
+   "year": 2010
+  },
+  {
+   "title": "The Communication Complexity of Distributed Maximization",
+   "doi": "10.1007/978-981-96-1090-7_40",
+   "year": 2025
+  },
+  {
+   "title": "Communication Complexity of Distributed Unitary Synthesis",
+   "doi": "10.1109/tit.2026.3706532",
+   "year": 2026
+  },
+  {
+   "title": "Networked Distributed Predictive Control with Information Structure Constraints",
+   "doi": "10.1002/9781118921579.ch7",
+   "year": 2015
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1007/978-3-540-72951-8",
+   "year": 2007
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1007/978-3-031-09993-9",
+   "year": 2022
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1016/j.tcs.2020.01.030",
+   "year": 2020
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1007/978-3-030-79527-6",
+   "year": 2021
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1007/978-3-031-91736-3",
+   "year": 2025
+  },
+  {
+   "title": "Structural Information and Communication Complexity",
+   "doi": "10.1007/978-3-031-32733-9",
+   "year": 2023
+  }
+ ]
+}

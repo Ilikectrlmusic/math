@@ -1,0 +1,3 @@
+results/batch.csv exact equality except elapsed_batch
+results/summary.csv exact equality except elapsed_batch
+SHA-256 matches 176

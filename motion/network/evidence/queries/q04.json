@@ -1,0 +1,107 @@
+{
+ "query": "message complexity broadcast silence distributed computing synchronous",
+ "url": "https://api.crossref.org/works?query.bibliographic=message+complexity+broadcast+silence+distributed+computing+synchronous&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Handling message semantics with Generic Broadcast protocols",
+   "doi": "10.1007/s004460100061",
+   "year": 2002
+  },
+  {
+   "title": "Message complexity of distributed algorithms revisited",
+   "doi": "10.1109/pdgc.2014.7030782",
+   "year": 2014
+  },
+  {
+   "title": "Interval routing schemes allow broadcasting with linear message-complexity",
+   "doi": "10.1007/s004460100058",
+   "year": 2001
+  },
+  {
+   "title": "Message and time efficient consensus protocols for synchronous distributed systems",
+   "doi": "10.1016/j.jpdc.2007.08.008",
+   "year": 2008
+  },
+  {
+   "title": "The complexity of synchronous iterative Do-All with crashes",
+   "doi": "10.1007/s00446-003-0099-3",
+   "year": 2004
+  },
+  {
+   "title": "Message complexity of the tree quorum algorithm for distributed mutual exclusion",
+   "doi": "10.1109/icdcs.1994.302395",
+   "year": null
+  },
+  {
+   "title": "Fault-tolerant Agreement in Synchronous Message-passing Systems",
+   "doi": "10.1007/978-3-031-02001-8",
+   "year": 2010
+  },
+  {
+   "title": "Reliable Message Broadcast Schemes in Distributed Agreement Protocols",
+   "doi": "10.1109/bwcca.2010.77",
+   "year": 2010
+  },
+  {
+   "title": "Synchronous Model, Failure Models, and Agreement Problems",
+   "doi": "10.1007/978-3-031-02001-8_1",
+   "year": 2010
+  },
+  {
+   "title": "On Information Complexity in the Broadcast Model",
+   "doi": "10.1145/2767386.2767425",
+   "year": 2015
+  },
+  {
+   "title": "Trading Bit, Message, and Time Complexity of Distributed Algorithms",
+   "doi": "10.1007/978-3-642-24100-0_4",
+   "year": 2011
+  },
+  {
+   "title": "Message complexity versus space complexity in fault tolerant broadcast protocols",
+   "doi": "10.1002/net.3230190503",
+   "year": 1989
+  },
+  {
+   "title": "Broadcast Extensions with Optimal Communication and Round Complexity",
+   "doi": "10.1145/2933057.2933082",
+   "year": 2016
+  },
+  {
+   "title": "Byzantine Reliable Broadcast on Partially Connected Networks Under Message Adversaries",
+   "doi": "10.1109/2575-8411.2026.00058",
+   "year": 2026
+  },
+  {
+   "title": "On the complexity of buffer allocation in message passing systems",
+   "doi": "10.1016/j.jpdc.2004.10.009",
+   "year": 2005
+  },
+  {
+   "title": "Tight bounds on the message complexity of distributed tree verification",
+   "doi": "10.1007/s00446-025-00483-x",
+   "year": 2025
+  },
+  {
+   "title": "Message complexity of simple ring-based election algorithms-an empirical analysis",
+   "doi": "10.1109/icdcs.1989.37935",
+   "year": null
+  },
+  {
+   "title": "Corrigendum to “Message and time efficient consensus protocols for synchronous distributed systems” [J. Parallel Distrib. Comput. 68 (2008) 641–654]",
+   "doi": "10.1016/j.jpdc.2008.04.005",
+   "year": 2008
+  },
+  {
+   "title": "The wakeup problem in synchronous broadcast systems (extended abstract)",
+   "doi": "10.1145/343477.343529",
+   "year": 2000
+  },
+  {
+   "title": "Message-Passing Algorithms",
+   "doi": "10.1007/978-3-031-02005-6_5",
+   "year": 2011
+  }
+ ]
+}

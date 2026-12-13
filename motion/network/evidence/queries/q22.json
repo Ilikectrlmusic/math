@@ -1,0 +1,107 @@
+{
+ "query": "zero-error information theory silence event triggered control",
+ "url": "https://api.crossref.org/works?query.title=zero-error+information+theory+silence+event+triggered+control&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Zero-error information theory",
+   "doi": "10.1109/18.720537",
+   "year": 1998
+  },
+  {
+   "title": "Event‐Triggered Data‐Driven Error‐Tracking Learning Control: Theory and Experiments",
+   "doi": "10.1002/rnc.70182",
+   "year": 2025
+  },
+  {
+   "title": "Quantum Zero-Error Information Theory",
+   "doi": "10.1007/978-3-319-42794-2",
+   "year": 2016
+  },
+  {
+   "title": "Classical Zero-Error Information Theory",
+   "doi": "10.1007/978-3-319-42794-2_4",
+   "year": 2016
+  },
+  {
+   "title": "Zero-error problems in information theory",
+   "doi": "10.1109/itw.1989.761407",
+   "year": null
+  },
+  {
+   "title": "Dynamic event-triggered prescribed-time zero-error tracking control for non-strict feedback nonlinear systems",
+   "doi": "10.1007/s11071-024-10230-9",
+   "year": 2024
+  },
+  {
+   "title": "Event-Triggered Adaptive Control for Discrete-Time Zero-Sum Games",
+   "doi": "10.1109/ijcnn.2019.8852115",
+   "year": 2019
+  },
+  {
+   "title": "Information-Time Stability Analysis and Event-Triggered Control",
+   "doi": "10.1109/lcsys.2026.3718010",
+   "year": 2026
+  },
+  {
+   "title": "Exploiting Information for Decentralized Periodic Event-Triggered Control",
+   "doi": "10.1109/cdc42340.2020.9304456",
+   "year": 2020
+  },
+  {
+   "title": "Recent Developments in Quantum Zero-Error Information Theory",
+   "doi": "10.1007/978-3-319-42794-2_8",
+   "year": 2016
+  },
+  {
+   "title": "Event-Triggered Control",
+   "doi": "10.2307/j.ctv131btfx.9",
+   "year": 2021
+  },
+  {
+   "title": "Event-Triggered Control",
+   "doi": "10.1007/978-3-031-90127-0_15",
+   "year": 2025
+  },
+  {
+   "title": "On zero-order-hold based event-triggered feedback linearisation control",
+   "doi": "10.1080/00207721.2026.2680478",
+   "year": 2026
+  },
+  {
+   "title": "Event-Triggered Control",
+   "doi": "10.1007/978-3-030-90940-6_5",
+   "year": 2022
+  },
+  {
+   "title": "Fixed‐time event‐triggered controller of a state‐constrained nonlinear system: A zero‐error tracking control approach",
+   "doi": "10.1002/rnc.6850",
+   "year": 2023
+  },
+  {
+   "title": "Rollout event-triggered control: reconciling event- and time-triggered control",
+   "doi": "10.1515/auto-2021-0111",
+   "year": 2022
+  },
+  {
+   "title": "Event-Triggered and Self-Triggered Control",
+   "doi": "10.1007/978-1-4471-5058-9_97",
+   "year": 2015
+  },
+  {
+   "title": "Event-Triggered and Self-Triggered Control",
+   "doi": "10.1007/978-1-4471-5102-9_97-1",
+   "year": 2013
+  },
+  {
+   "title": "The Value of Timing Information in Event-Triggered Control",
+   "doi": "10.1109/tac.2019.2919107",
+   "year": 2020
+  },
+  {
+   "title": "Event-Triggered and Self-Triggered Control",
+   "doi": "10.1007/978-3-030-44184-5_97",
+   "year": 2021
+  }
+ ]
+}

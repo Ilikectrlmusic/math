@@ -1,0 +1,107 @@
+{
+ "query": "quantized control event-triggered systems timing information",
+ "url": "https://api.crossref.org/works?query.bibliographic=quantized+control+event-triggered+systems+timing+information&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Co-Design of Event-Triggered Control and Quantized Control for CPSs",
+   "doi": "10.1201/9781003260882-11",
+   "year": 2021
+  },
+  {
+   "title": "Dynamic Event-Triggered Quantized Control for Positive Markov Jump Systems Under DoS Attacks_supp1-3693759.pdf",
+   "doi": "10.1109/tsmc.2026.3693759/mm1",
+   "year": null
+  },
+  {
+   "title": "Event-Triggered Sliding Mode Control with Quantized State Measurements",
+   "doi": "10.1007/978-3-319-74219-9_6",
+   "year": 2018
+  },
+  {
+   "title": "Quantized control of distributed event-triggered networked control systems with hybrid wired–wireless networks communication constraints",
+   "doi": "10.1016/j.ins.2016.03.033",
+   "year": 2017
+  },
+  {
+   "title": "Event-Triggered Encrypted Quantized Control Strategy for Networked Control Systems",
+   "doi": "10.23919/ccc63176.2024.10661376",
+   "year": 2024
+  },
+  {
+   "title": "Event-Triggered Tracking Control of Networked and Quantized Control Systems",
+   "doi": "10.23919/ecc54610.2021.9654945",
+   "year": 2021
+  },
+  {
+   "title": "An Event-Triggered Adaptive Quantized Feedback Control for LTI Systems",
+   "doi": "10.23919/ecc64448.2024.10591246",
+   "year": 2024
+  },
+  {
+   "title": "Event-triggered output quantized control of discrete Markovian singular systems",
+   "doi": "10.1016/j.automatica.2021.109992",
+   "year": 2022
+  },
+  {
+   "title": "Adaptive Fuzzy Event-Triggered Quantized Control for Uncertain Nonlinear Systems",
+   "doi": "10.1109/fuzz69877.2026.11626374",
+   "year": 2026
+  },
+  {
+   "title": "Model-based event-triggered quantized control for linear discrete-time systems",
+   "doi": "10.1109/ccdc.2015.7162866",
+   "year": 2015
+  },
+  {
+   "title": "Quantized Periodic Event-triggered Control for LTI Systems with 1-bit Data Transmission",
+   "doi": "10.23919/ecc64448.2024.10591084",
+   "year": 2024
+  },
+  {
+   "title": "Traffic models of periodic event-triggered quantized control systems",
+   "doi": "10.1016/j.nahs.2023.101370",
+   "year": 2023
+  },
+  {
+   "title": "Multi-Event-Triggered Control with Reduced Packet Sizes for Quantized Discrete-Time Linear Systems",
+   "doi": "10.23919/acc60939.2024.10644514",
+   "year": 2024
+  },
+  {
+   "title": "Stabilization of Event-triggered Quantized Feedback Control Systems under Denial-of-Service Attacks",
+   "doi": "10.23919/ccc50068.2020.9189147",
+   "year": 2020
+  },
+  {
+   "title": "Event‐triggered quantized filtering of discrete descriptor hybrid systems with incomplete information",
+   "doi": "10.1002/asjc.3672",
+   "year": 2025
+  },
+  {
+   "title": "Stabilizing bit-rates in quantized event triggered control systems",
+   "doi": "10.1145/2185632.2185669",
+   "year": 2012
+  },
+  {
+   "title": "Event-Triggered Quantized Iterative Learning Control under Finite Quantization Levels",
+   "doi": "10.1109/ddcls71227.2026.11609981",
+   "year": 2026
+  },
+  {
+   "title": "Event-triggered quantized-data feedback control for linear systems",
+   "doi": "10.1109/isie.2013.6563838",
+   "year": 2013
+  },
+  {
+   "title": "Prediction-based event-triggered identification of quantized input FIR systems with quantized output observations",
+   "doi": "10.1007/s11432-018-9845-6",
+   "year": 2019
+  },
+  {
+   "title": "Data-driven Event-triggered Sliding-mode Control for Wind Turbine with Prescribed Performance and Quantized Information",
+   "doi": "10.1109/smc58881.2025.11343640",
+   "year": 2025
+  }
+ ]
+}

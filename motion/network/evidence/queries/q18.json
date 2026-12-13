@@ -1,0 +1,107 @@
+{
+ "query": "distributed online estimation intermittently communicating heterogeneous agents",
+ "url": "https://api.crossref.org/works?query.bibliographic=distributed+online+estimation+intermittently+communicating+heterogeneous+agents&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Communicating abstract data type values in heterogeneous distributed programs",
+   "doi": "10.1109/icdcs.1994.302453",
+   "year": null
+  },
+  {
+   "title": "Real-time anomaly detection with in-flight data : streaming anomaly detection with heterogeneous communicating agents",
+   "doi": "10.70675/367b38e4z9c5fz43e6z8ae5z93b131dc156c",
+   "year": null
+  },
+  {
+   "title": "Full order nonlinear distributed estimation in intermittently connected networks",
+   "doi": "10.1109/icassp.2013.6638883",
+   "year": 2013
+  },
+  {
+   "title": "Distributed Intrusion Detection for Computer Systems Using Communicating Agents",
+   "doi": "10.21236/ada458055",
+   "year": 2000
+  },
+  {
+   "title": "Reliability Analysis Of Cooperating And Communicating Distributed Mobile Agents",
+   "doi": "10.5580/1552",
+   "year": 2006
+  },
+  {
+   "title": "Estimation of an Adaptive Stock Market Model with Heterogeneous Agents",
+   "doi": "10.2139/ssrn.938693",
+   "year": 2006
+  },
+  {
+   "title": "A Threatmodel for Trust-based Systems Consisting of Open, Heterogeneous and Distributed Agents",
+   "doi": "10.5220/0005696801730180",
+   "year": 2016
+  },
+  {
+   "title": "International Asset Pricing with Heterogeneous Agents: Estimation and Inference",
+   "doi": "10.2139/ssrn.4503446",
+   "year": 2023
+  },
+  {
+   "title": "Distributed Framework for Reversible Merging of Heterogeneous Robot Maps",
+   "doi": "10.5220/0010342404220430",
+   "year": 2021
+  },
+  {
+   "title": "The space and motion of communicating agents",
+   "doi": "10.5860/choice.47-3212",
+   "year": 2010
+  },
+  {
+   "title": "Distributed State Estimation Using Intermittently Connected Robot Networks",
+   "doi": "10.1109/tro.2019.2897865",
+   "year": 2019
+  },
+  {
+   "title": "Remaining Delivery Time Estimation Based Routing for Intermittently Connected Mobile Networks",
+   "doi": "10.1109/icdcs.workshops.2008.90",
+   "year": 2008
+  },
+  {
+   "title": "Semantics of finite and infinite networks of concurrent communicating agents",
+   "doi": "10.1007/bf01786252",
+   "year": 1987
+  },
+  {
+   "title": "Ontology Solution for Communicating Heterogeneous Negotiation Agents in a Web-based Environment",
+   "doi": "10.1109/la-web.2006.22",
+   "year": 2006
+  },
+  {
+   "title": "Privacy Preserving Semi-Decentralized Mean Estimation over Intermittently-Connected Networks_supp1-3473939.pdf",
+   "doi": "10.1109/tsp.2024.3473939/mm1",
+   "year": null
+  },
+  {
+   "title": "Book Review: E-learning with Intelligent Agents [review of \"Designing Distributed Learning Environments with Intelligent Software Agents\" (Lin, F.O., ed.; 2004)]",
+   "doi": "10.1109/mdso.2008.6",
+   "year": 2008
+  },
+  {
+   "title": "A novel online functional testing methodology based on a fully distributed continuous monitoring approach applied to communicating systems",
+   "doi": "10.70675/6d16cacez8299z4337z89aez41281e004e0b",
+   "year": null
+  },
+  {
+   "title": "Agents and autonomous distributed systems",
+   "doi": "10.1109/isads.1999.838446",
+   "year": null
+  },
+  {
+   "title": "Mobile agents in a distributed heterogeneous database system",
+   "doi": "10.1109/empdp.2002.994247",
+   "year": null
+  },
+  {
+   "title": "Distributed Agents Researchers around the World, Unite!",
+   "doi": "10.1109/mdso.2005.56",
+   "year": 2005
+  }
+ ]
+}
