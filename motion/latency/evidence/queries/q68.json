@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=maximum+allowable+transmission+interval+sampled+data+safety+consensus+synchronous+asynchronous+actuator+delay&rows=20",
+ "q": "maximum allowable transmission interval sampled data safety consensus synchronous asynchronous actuator delay",
+ "records": [
+  {
+   "doi": "10.1002/rnc.3568",
+   "title": "Global output feedback sampled‐data stabilization for upper‐triangular nonlinear systems with improved maximum allowable transmission delay",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cac.2017.8242924",
+   "title": "Sampled-data based reliable control for switched stochastic delay systems with actuator failures under asynchronous switching",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10591120",
+   "title": "Discrete-time Prescribed Performance Control and Maximum Allowable Transmission Interval",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ifacol.2021.10.390",
+   "title": "A Simple Approach to Increase the Maximum Allowable Transmission Interval",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/jcc.2020.03.004",
+   "title": "Sampled-data consensus control of MUSV systems with channel fading and transmission delay",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/iraniancee.2016.7585389",
+   "title": "Explicit computation of maximum allowable sampling period for multi-rate sampled-data nonlinear systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-3-031-01956-2_13",
+   "title": "General Parametric Transfer Matrix Properties of the Synchronous Open-Loop Sampled-Data System with Delay",
+   "year": 2022
+  },
+  {
+   "doi": "10.3390/app7090875",
+   "title": "A Robust Asynchronous Sampled-Data Control Design for Nonlinear Systems with Actuator Failures",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/icma.2009.5246395",
+   "title": "Research on maximum allowable transfer interval of safety critical DCS with prescribed stability",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/vtc2021-fall52928.2021.9625215",
+   "title": "Improvements on the Maximum Allowable Transmission Interval in String Stable Estimator-Enhanced Cooperative Adaptive Cruise Control",
+   "year": 2021
+  },
+  {
+   "doi": "10.1080/00207721.2025.2515232",
+   "title": "Both positive and negative effects of input delays on the maximum allowable transfer interval for stability of aperiodic sampled-data systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ins.2019.08.078",
+   "title": "Non-fragile H∞ consensus tracking of nonlinear multi-agent systems with switching topologies and transmission delay via sampled-data control",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/rusautocon49822.2020.9208195",
+   "title": "Synchronous Sampled-Data Modal Control of a Linear Periodic Object with LTI Actuator",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/iscas.2015.7168780",
+   "title": "Asynchronous consensus of second-order multi-agent systems with aperiodic sampled-data",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.12.961",
+   "title": "Synchronization in networks of systems with synchronous/asynchronous sampled-data couplings",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/tmech.2021.3085975",
+   "title": "Distributed Sampled-Data Nonfragile Consensus Filtering Over Sensor Networks With Topology Switching and Transmission Delay",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2018.8619687",
+   "title": "A Generalized Hybrid Lyapunov Proof for Networked Control Systems: Improving the Maximum Allowable Transmission Interval",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.ins.2019.11.016",
+   "title": "Dynamic leader-following consensus for asynchronous sampled-data multi-agent systems under switching topology",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/s42835-026-02771-3",
+   "title": "Robust Retarded Sampled-Data Control Method of Multi-Agent Systems with Transmission Delay and Actuator Faults",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc.2014.7040066",
+   "title": "Stability analysis of asynchronous sampled-data systems with discrete-time constant input delay",
+   "year": 2014
+  }
+ ],
+ "date": "2026-12-13"
+}

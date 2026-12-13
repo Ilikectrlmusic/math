@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=worst+case+dual+control+active+learning+safety+bounded+uncertainty+sampled+switched+systems&rows=20",
+ "q": "worst case dual control active learning safety bounded uncertainty sampled switched systems",
+ "records": [
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781119782773.ch8",
+   "title": "Robot Control in Worst‐Case Uncertainty Using Reinforcement Learning",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/cdc.1990.203577",
+   "title": "Worst case analysis and design of sampled data control systems",
+   "year": 1990
+  },
+  {
+   "doi": "10.1109/acc.2012.6315304",
+   "title": "Stability and worst-case performance analysis of sampled-data control systems with input and output jitter",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/b978-0-12-012753-5.50011-9",
+   "title": "Robust Controller Design: A Bounded-Input, Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/cdc.1996.572736",
+   "title": "Worst-case analysis of asynchronous sampled-data systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.chaos.2021.111470",
+   "title": "Finite-time bounded sampled-data control of switched time-delay systems with sector bounded nonlinearity",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/acc.1992.4792161",
+   "title": "Worst Case Performance Analysis of Linear Systems with Jumps with Applications to Sampled-Data Systems",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/ddcls61622.2024.10606737",
+   "title": "Event-Triggered Sampled-Data Iterative Learning Control for Nonlinear Switched Multi-Agent Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/acc.2003.1238944",
+   "title": "Design of adaptive dual control systems with non-stochastic bounded uncertainty description",
+   "year": null
+  },
+  {
+   "doi": "10.1049/sbcs005e_ch6",
+   "title": "Active Switched Capacitor Sampled-Data Networks",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/j.sysconle.2004.05.004",
+   "title": "Optimal worst case estimation for LPV–FIR models with bounded errors",
+   "year": 2004
+  },
+  {
+   "doi": "10.1109/9.237646",
+   "title": "Worst-case analysis and design of sampled-data control systems",
+   "year": 1993
+  },
+  {
+   "doi": "10.1080/00207721.2020.1839142",
+   "title": "Continuous-time reinforcement learning for robust control under worst-case uncertainty",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/s0005-1098(96)00255-5",
+   "title": "Worst-case formulations of model predictive control for systems with bounded parameters",
+   "year": 1997
+  },
+  {
+   "doi": "10.23919/acc.1989.4790292",
+   "title": "Reduction of Conservatism in Worst Case Designs: Systems with Block Diagonal Uncertainty Structure",
+   "year": 1989
+  },
+  {
+   "doi": "10.1109/cac59555.2023.10451847",
+   "title": "Event-Triggered Sampled-Data Iterative Learning Control for Linear Time-Varying Switched Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.sysconle.2019.06.003",
+   "title": "Co-design of aperiodic sampled-data min-jumping rules for linear impulsive, switched impulsive and sampled-data systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/lcsys.2021.3087542",
+   "title": "Differentiator for Noisy Sampled Signals With Best Worst-Case Accuracy",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-3-030-71604-2_6",
+   "title": "Periodic Sampled-Data Control for Switched Linear Neutral Systems",
+   "year": 2021
+  }
+ ],
+ "date": "2026-12-13"
+}

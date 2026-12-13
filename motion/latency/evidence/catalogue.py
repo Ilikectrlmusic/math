@@ -44,7 +44,21 @@ FIR 最坏辨识样本复杂度线索
 非随机信息，定义 3.1 重叠连通和分划
 两阶段鲁棒规划的 K-adaptability
 零错误容量定义
-局部历史共享的公共信息协调器及其策略""".splitlines()
+局部历史共享的公共信息协调器及其策略
+非线性仿射控制的最大采样周期及近似最优控制
+补充视频的书目，摘要指向多 EL 固定时间一致性文章，非论文 DOI
+可设计最小通信间隔的线性 MAS 文献线索
+含扰动的周期检查、输入到状态稳定及事件间隔保证
+分布式平均一致性和可指定的最小事件间隔
+外界扰动和最小事件间隔的必要条件背景
+有界噪声最坏辨识线索
+以泊松过程刻画异步输入的采样系统最坏分析
+嵌套系统的极小极大动态团队，预印本问题 1、定理 4
+部分历史共享的极小极大控制与可行集合信息状态
+依赖决策的不确定集合与两阶段鲁棒规划
+最坏辨识输入设计，待补正文
+多速率非线性采样系统的稳定性充分界
+58.0 对应主文，EL 领导跟随事件触发与机械系统实验""".splitlines()
 assert len(remarks)==len(codes)
 def clean(x):return re.sub('<[^>]+>','',html.unescape(x))
 def build():
@@ -56,13 +70,13 @@ def build():
         authors=[' '.join(filter(None,[a.get('given'),a.get('family'),a.get('name')])) for a in m.get('author',[])]
         level='正文选读' if p('pdf').exists() else '摘要或节选' if p('abs').exists() else '书目'
         out.append(dict(id=key,doi=z['doi'],url='https://doi.org/'+quote(z['doi'],safe='/'),
-           title=clean(m.get('title',[''])[0]),authors=' | '.join(authors),venue=clean(m.get('container-title',[''])[0]),
+           title=clean(m.get('title',[''])[0]),authors=' | '.join(authors),venue=clean((m.get('container-title') or [''])[0]),
            year=m.get('published',{}).get('date-parts',[[None]])[0][0],level=level,
            pdf=p('url').read_text() if p('url').exists() else '',
            pdf_sha256=hashlib.sha256(p('pdf').read_bytes()).hexdigest() if p('pdf').exists() else '',
            relation=note))
     with (D/'catalog.csv').open('w') as f:
-        w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+        w=csv.DictWriter(f,fieldnames=list(out[0]),lineterminator='\n');w.writeheader();w.writerows(out)
     print(len(out),Counter(q['level'] for q in out))
     seen=[r['doi'] for f in (D/'queries').glob('*.json') for r in json.loads(f.read_text())['records']]
     print('records',len(seen),'unique',len(set(seen)))

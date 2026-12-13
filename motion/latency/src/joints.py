@@ -16,7 +16,7 @@ def solve2(A,y):
 def inv2(A):
     a,c=A[...,0,0],A[...,0,1];d,b=A[...,1,0],A[...,1,1]
     return np.stack([b,-c,-d,a],axis=-1).reshape(A.shape)/(a*b-c*d)[...,None,None]
-def dyn(X,P,u):
+def dyn(X,P,u,rho=rho):
     x,y,v,w=np.moveaxis(X,-1,0)
     a,b,c,f,g=np.moveaxis(P,-1,0)
     x=rho**2*x;y=rho**2*y

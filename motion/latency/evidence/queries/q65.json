@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=set+membership+control+invariant+sets+adaptive+MPC+bounded+unknown+gain+safe+input+design&rows=20",
+ "q": "set membership control invariant sets adaptive MPC bounded unknown gain safe input design",
+ "records": [
+  {
+   "doi": "10.1016/j.fss.2014.05.015",
+   "title": "Observer-based fuzzy adaptive control for multi-input multi-output nonlinear systems with a nonsymmetric control gain matrix and unknown control direction",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/cdc.2003.1272424",
+   "title": "Set-membership identification for adaptive control: input design",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lra.2025.3589151/mm1",
+   "title": "Learning Maximal Safe Sets Using Hypernetworks for MPC-based Local Trajectory Planning in Unknown Environments_supp1-3589151.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lra.2025.3589151/mm2",
+   "title": "Learning Maximal Safe Sets Using Hypernetworks for MPC-based Local Trajectory Planning in Unknown Environments_supp2-3589151.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.fss.2011.12.005",
+   "title": "On the design of observer-based fuzzy adaptive controller for nonlinear systems with unknown control gain sign",
+   "year": 2012
+  },
+  {
+   "doi": "10.23919/ccc52363.2021.9549551",
+   "title": "Quantized Set-membership Filtering for Automatic Guided Vehicles with Unknown-but-bounded Noises",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/ccc50068.2020.9189654",
+   "title": "Fault Detection and Isolation Based on Unknown Input Set-membership Observer",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.ifacol.2017.08.1043",
+   "title": "Set-membership observer design based on ellipsoidal invariant sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/acc63710.2025.11107618",
+   "title": "On the Sample Complexity of Set Membership Estimation for Linear Systems with Disturbances Bounded by Convex Sets",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/acc.2002.1024831",
+   "title": "Stability analysis of systems with bounded additive uncertainties based on invariant sets: Stability and feasibility of MPC",
+   "year": null
+  },
+  {
+   "doi": "10.1109/ccdc.2017.7978515",
+   "title": "Robust actuator fault estimation combining unknown input observer and invariant set approach",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/mmar.2010.5587230",
+   "title": "Adaptive control of Duffing oscillator with unknown input gain",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-981-95-2181-4_6",
+   "title": "Fuzzy-Logic-Systems-Based Decentralized Finite-Time Fault-Tolerant Adaptive Control with Input Saturation and Unknown Time Invariant Input Powers",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cac.2017.8243533",
+   "title": "Adaptive control for discrete-time nonlinear systems with non-sector nonlinearities and unknown input gain",
+   "year": 2017
+  },
+  {
+   "doi": "10.1201/9781315272610-11",
+   "title": "Robustness of MPC during constraint handling and invariant sets",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/ascc70886.2026.11702350",
+   "title": "On Reliable ADRC Design with Consistent Kalman Filter Under Unknown Control Input Gain",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/acs.899",
+   "title": "Simultaneous input and parameter estimation with input observers and set‐membership parameter bounding: theory and an automotive application",
+   "year": 2006
+  },
+  {
+   "doi": "10.1002/acs.2378",
+   "title": "Positive invariant set estimation of adaptive controller in the presence of input saturation",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.fss.2015.12.006",
+   "title": "Adaptive fuzzy output-feedback dynamic surface control of MIMO switched nonlinear systems with unknown gain signs",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/acc.2006.1655468",
+   "title": "A robust MPC design for hot rolling mills: a polyhedral invariant sets approach",
+   "year": 2006
+  }
+ ],
+ "date": "2026-12-13"
+}

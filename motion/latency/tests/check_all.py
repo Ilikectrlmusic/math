@@ -31,7 +31,7 @@ def scalar_replay(name,j,ix):
 
 def main():
     rows=[]
-    for group,ids in [('trial',[0,1,2,3,5,7,9,15,16,17,18]),('delay',[0,2,3,5,8,15])]:
+    for group,ids in [('trial',[0,1,2,3,5,7,9,15,16,17,18]),('delay',[0,2,3,5,8,15]),('full',[0,3,4,5])]:
         for j in ids:
             for seed in (0,27):
                 gap=replay(group,j,seed)
@@ -90,7 +90,7 @@ def main():
     print('decimal replay vs extended precision',len(vals),'max scaled gap',max(z[-1] for z in vals))
     assert max(z[-1] for z in vals)<1.e-4
     pd.DataFrame(vals,columns=['group','id','index','scaled_gap']).to_csv('results/decimal.csv',index=False)
-    for stem in ['trial','delay','arrival','scalar','grid']:
+    for stem in ['trial','delay','arrival','scalar','grid','full','ms','dwell']:
         for p in Path('results').glob(stem+'_??.npz'):
             with np.load(p,allow_pickle=False) as z:
                 for k in z:

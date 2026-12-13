@@ -62,7 +62,19 @@ questions=[
 'K adaptability in two-stage robust binary programming Hanasusanto',
 'zero error information theory channel Shannon capacity noisy graphs 1956',
 'decentralized stochastic control partial history sharing common information Nayyar',
-'worst case optimal experiment design for constrained linear systems Fagiano identification'
+'worst case optimal experiment design for constrained linear systems Fagiano identification',
+'maximal admissible sampling period uncertain gain robust sampled data state constraints',
+'minimum inter event time optimal event triggered consensus uncertain Euler Lagrange multi agent systems',
+'maximizing minimum inter execution time uncertain control safety periodic event triggered stabilization',
+'safe learning minimax adaptive control unknown input gain bounded disturbances worst case identification',
+'robust adaptive control scalar systems unknown input gain worst case minimax dual control',
+'worst case dual control active learning safety bounded uncertainty sampled switched systems',
+'worst case dynamic teams decentralized control sequential information nested minimax decentralized control',
+'two stage robust optimization decision dependent uncertainty nonanticipative observation decisions adaptive constraints',
+'set membership control invariant sets adaptive MPC bounded unknown gain safe input design',
+'safe system identification optimal input worst case bounded disturbances adaptive safety constraints',
+'minimax control uncertain system unknown control direction two step gain adaptive worst case',
+'maximum allowable transmission interval sampled data safety consensus synchronous asynchronous actuator delay'
 ]
 def one(item):
     n,q=item
