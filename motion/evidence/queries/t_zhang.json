@@ -1,0 +1,67 @@
+{
+ "query": "Consensus of Euler-Lagrange Multiagent Systems With Distributed Event-Triggered Communications",
+ "url": "https://api.crossref.org/works?query.title=Consensus+of+Euler-Lagrange+Multiagent+Systems+With+Distributed+Event-Triggered+Communications&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Consensus of Euler--Lagrange Multiagent Systems With Distributed Event-Triggered Communications",
+   "doi": "10.1109/tcyb.2026.3721396",
+   "year": 2026
+  },
+  {
+   "title": "Distributed consensus for multiple Euler-Lagrange systems: An event-triggered approach",
+   "doi": "10.1007/s11431-015-5987-9",
+   "year": 2015
+  },
+  {
+   "title": "Event-Triggered Consensus of Uncertain Euler–Lagrange Multiagent Systems Over Jointly Connected Digraphs",
+   "doi": "10.1109/tcyb.2023.3282703",
+   "year": 2024
+  },
+  {
+   "title": "Dynamic Event-Triggered Distributed Optimization Control for IoT-Enabled Euler–Lagrange Multiagent Systems",
+   "doi": "10.1109/jiot.2026.3733519",
+   "year": 2026
+  },
+  {
+   "title": "Distributed Dynamic Event-Triggered Control for Euler–Lagrange Multiagent Systems With Parametric Uncertainties",
+   "doi": "10.1109/tcyb.2021.3122339",
+   "year": 2023
+  },
+  {
+   "title": "Event-triggered fully distributed asymptotic consensus for leaderless multiple Euler-Lagrange systems",
+   "doi": "10.1016/j.jfranklin.2023.06.035",
+   "year": 2023
+  },
+  {
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "year": 2025
+  },
+  {
+   "title": "Distributed Optimal Consensus for Euler–Lagrange Systems Based on Event-Triggered Control",
+   "doi": "10.1109/tsmc.2019.2944857",
+   "year": 2021
+  },
+  {
+   "title": "Distributed Dynamic Event-triggered Consensus Control for Multiple Euler-Lagrange Systems under Digraphs",
+   "doi": "10.1016/j.ifacol.2022.05.041",
+   "year": 2022
+  },
+  {
+   "title": "Event-Triggered Consensus of Matrix-Weighted Multiple Euler-Lagrange Systems",
+   "doi": "10.1007/978-981-96-2224-5_11",
+   "year": 2025
+  },
+  {
+   "title": "Event-Triggered Consensus for Euler-Lagrange Systems with Communication Delay",
+   "doi": "10.1016/j.ifacol.2020.12.936",
+   "year": 2020
+  },
+  {
+   "title": "Distributed Event-Triggered Consensus Control for Networked Euler-Lagrange Systems Subject to External Disturbances",
+   "doi": "10.1109/yac57282.2022.10023679",
+   "year": 2022
+  }
+ ]
+}

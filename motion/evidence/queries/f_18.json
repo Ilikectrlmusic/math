@@ -1,0 +1,67 @@
+{
+ "query": "Optimal sequential experiment design bounded errors",
+ "url": "https://api.crossref.org/works?query.title=Optimal+sequential+experiment+design+bounded+errors&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.neucom.2010.04.004",
+   "title": "Sequential optimal experiment design for neural networks using multiple linearization",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-1-4419-9863-7_1284",
+   "title": "Optimal Experiment Design",
+   "year": 2013
+  },
+  {
+   "doi": "10.52202/085713-2176",
+   "title": "Reverse-Annealed Sequential Monte Carlo for Efficient Bayesian Optimal Experiment Design",
+   "year": 2025
+  },
+  {
+   "doi": "10.1088/0957-0233/9/6/003",
+   "title": "Optimal experiment design",
+   "year": 1998
+  },
+  {
+   "doi": "10.1109/cdc.1999.832847",
+   "title": "Optimal input design for Hammerstein (FIR) model identification with unknown but bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0378-4754(90)90013-9",
+   "title": "Experiment design for bounded-error models",
+   "year": 1990
+  },
+  {
+   "doi": "10.52202/079017-3877",
+   "title": "Targeted Sequential Indirect Experiment Design",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-1-349-06680-3_2",
+   "title": "Optimal experiment design in plasma protein metabolic studies: Sequential optimal sampling schedules for quantifying kinetics",
+   "year": 1984
+  },
+  {
+   "doi": "10.1007/978-1-4613-2793-6_2",
+   "title": "Optimal experiment design in plasma protein metabolic studies: Sequential, optimal sampling schedules for quantifying kinetics",
+   "year": 1984
+  },
+  {
+   "doi": "10.1007/978-3-642-59268-3_12",
+   "title": "Nonlinear-Optimal-Sequential Experiment Designs and Applications",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-1-4419-9863-7_1234",
+   "title": "Optimal Experiment Design, Bayesian",
+   "year": 2013
+  }
+ ]
+}

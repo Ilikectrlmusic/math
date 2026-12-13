@@ -1,0 +1,107 @@
+{
+ "query": "active identification bounded disturbances adaptive control excitation lower bounds trajectory tracking",
+ "url": "https://api.crossref.org/works?query.bibliographic=active+identification+bounded+disturbances+adaptive+control+excitation+lower+bounds+trajectory+tracking&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Enhanced trajectory tracking control with active lower bounded stiffness control for cable robot",
+   "doi": "10.1109/robot.2010.5509458",
+   "year": 2010
+  },
+  {
+   "title": "Distributed robust adaptive tracking control with lossy interconnection links and bounded disturbances",
+   "doi": "10.1109/acc.2009.5160312",
+   "year": 2009
+  },
+  {
+   "title": "Adaptive Sliding Mode Control for Trajectory Tracking of Quadrotor UAV under Input Saturation and Disturbances",
+   "doi": "10.20944/preprints202409.1088.v1",
+   "year": 2024
+  },
+  {
+   "title": "Adaptive Control of Systems Subjected to Bounded Disturbances",
+   "doi": "10.1007/978-1-4757-9545-5_24",
+   "year": 1996
+  },
+  {
+   "title": "Adaptive hidden mode tracking control with input constraints and bounded disturbances",
+   "doi": "10.1109/cdc.2016.7798435",
+   "year": 2016
+  },
+  {
+   "title": "Adaptive Control of Discrete-Time Systems Subjected to Bounded Disturbances with Unknown Bounds",
+   "doi": "10.1016/s1474-6670(17)42865-5",
+   "year": 1997
+  },
+  {
+   "title": "Adaptive tracking control of the quadrotor with state constraints and bounded disturbances",
+   "doi": "10.1109/ccdc55256.2022.10034299",
+   "year": 2022
+  },
+  {
+   "title": "Robust Adaptive Trajectory Tracking Control for Robot Manipulator With Friction Disturbances",
+   "doi": "10.1109/ccdc55256.2022.10033977",
+   "year": 2022
+  },
+  {
+   "title": "Data-driven adaptive trajectory tracking control of unmanned marine vehicles under disturbances and DoS attacks",
+   "doi": "10.22541/au.168370896.68918557/v1",
+   "year": 2023
+  },
+  {
+   "title": "Asymptotic adaptive tracking with input amplitude and rate constraints and bounded disturbances",
+   "doi": "10.1109/cdc.2014.7039554",
+   "year": 2014
+  },
+  {
+   "title": "Robust adaptive identification of slowly time-varying parameters with bounded disturbances",
+   "doi": "10.23919/ecc.1997.7082448",
+   "year": 1997
+  },
+  {
+   "title": "Adaptive observer-based sinusoid identification: Structured and bounded unstructured measurement disturbances",
+   "doi": "10.23919/ecc.2013.6669461",
+   "year": 2013
+  },
+  {
+   "title": "Adaptive Trajectory Tracking Control of Unmanned Aerial Vehicle with Slosh-Induced Uncertainties and External Disturbances",
+   "doi": "10.1109/ascc70886.2026.11702196",
+   "year": 2026
+  },
+  {
+   "title": "Adaptive Sliding Mode Control for Robust Trajectory Tracking of Quadrotor UAVs Under Disturbances and Uncertainties",
+   "doi": "10.3390/automation7040112",
+   "year": 2026
+  },
+  {
+   "title": "A Multi-Stage Optimized Adaptive Control Framework for Quadcopter Trajectory Tracking Under Wind Disturbances and Payload Variations",
+   "doi": "10.21203/rs.3.rs-9042352/v1",
+   "year": 2026
+  },
+  {
+   "title": "Trajectory Tracking Control for Quadrotors Using Adaptive Integral Terminal Sliding Mode under External Disturbances",
+   "doi": "10.20944/preprints202401.0614.v1",
+   "year": 2024
+  },
+  {
+   "title": "Stability robustness of adaptive systems requires only lower bounds on excitation",
+   "doi": "10.1109/cdc.1992.371419",
+   "year": null
+  },
+  {
+   "title": "Adaptive parameter identification and state estimation with partial state information and bounded disturbances",
+   "doi": "10.1109/cdc.2011.6160902",
+   "year": 2011
+  },
+  {
+   "title": "Forwarding-based trajectory tracking control for nonlinear systems with bounded unknown disturbances",
+   "doi": "10.1007/s12555-015-0083-2",
+   "year": 2016
+  },
+  {
+   "title": "Simple Adaptive Tracking Control of Systems with Bounded Nonlinear Disturbances",
+   "doi": "10.1016/s1474-6670(17)42958-2",
+   "year": 1997
+  }
+ ]
+}

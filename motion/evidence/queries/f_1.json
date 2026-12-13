@@ -1,0 +1,67 @@
+{
+ "query": "Optimal experiment design for system identification with limited switching",
+ "url": "https://api.crossref.org/works?query.title=Optimal+experiment+design+for+system+identification+with+limited+switching&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1016/j.automatica.2006.12.013",
+   "title": "Robust optimal experiment design for system identification",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/bfb0040988",
+   "title": "Optimal Experiment Design for Dynamic System Identification",
+   "year": 1979
+  },
+  {
+   "doi": "10.1016/0378-4754(81)90104-x",
+   "title": "Optimal experiment design for dynamic system identification",
+   "year": 1981
+  },
+  {
+   "doi": "10.1109/wcica.2002.1022073",
+   "title": "Optimal experiment design for wavelet-based system identification",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ifacol.2024.08.586",
+   "title": "Optimal experiment design for multivariable system identification using simultaneous excitation",
+   "year": 2024
+  },
+  {
+   "doi": "10.4310/cis.2011.v11.n3.a1",
+   "title": "Optimal experiment design for open and closed-loop system identification",
+   "year": 2011
+  },
+  {
+   "doi": "10.1080/00207170210159131",
+   "title": "Optimal experiment design for regression polynomial models identification",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/ecc.2015.7330853",
+   "title": "Optimal experiment design for driver steering dynamics identification",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.automatica.2020.109431",
+   "title": "Robust optimal identification experiment design for multisine excitation",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.273",
+   "title": "From Optimal Design of Experiment to Safe System Identification in Type 2 Diabetes",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cdc.1992.371794",
+   "title": "Optimal finite-sample experiment design in worst case l/sub 1/ system identification",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4419-9863-7_1284",
+   "title": "Optimal Experiment Design",
+   "year": 2013
+  }
+ ]
+}

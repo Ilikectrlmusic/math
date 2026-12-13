@@ -1,0 +1,107 @@
+{
+ "query": "optimal experiment design identification robotic manipulators trajectory constraints excitation motion",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+experiment+design+identification+robotic+manipulators+trajectory+constraints+excitation+motion&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Time-optimal control of multiple cooperating manipulators with trajectory and motion program constraints",
+   "doi": "10.1002/(sici)1097-4563(199604)13:4<229::aid-rob4>3.0.co;2-t",
+   "year": 1996
+  },
+  {
+   "title": "Optimal trajectory planning of manipulators subject to motion constraints",
+   "doi": "10.1109/.2005.1507384",
+   "year": null
+  },
+  {
+   "title": "Optimal trajectory planning of manipulators subject to motion constraints",
+   "doi": "10.1109/icar.2005.1507384",
+   "year": null
+  },
+  {
+   "title": "Using Statistical Linearization in Experiment Design for Identification of Robotic Manipulators",
+   "doi": "10.2139/ssrn.4671510",
+   "year": 2023
+  },
+  {
+   "title": "Dynamic parameter identification of robot manipulators based on the optimal excitation trajectory",
+   "doi": "10.1109/icma.2018.8484475",
+   "year": 2018
+  },
+  {
+   "title": "Trajectory Generation with Load Constraints for Robotic Manipulators",
+   "doi": "10.2514/6.2023-4664",
+   "year": 2023
+  },
+  {
+   "title": "Frequency Response Function identification for multivariable motion control: Optimal experiment design with element-wise constraints",
+   "doi": "10.1016/j.mechatronics.2020.102440",
+   "year": 2020
+  },
+  {
+   "title": "Time-optimal trajectory planning under end-effector orientation constraints with jerk-continuity for robotic manipulators",
+   "doi": "10.1088/2631-8695/ae29be",
+   "year": 2025
+  },
+  {
+   "title": "An Improved Optimal Trajectory Planning Method of Six-axis Robotic Manipulators along Prescribed Path Constraints",
+   "doi": "10.1109/icarce55724.2022.10046474",
+   "year": 2022
+  },
+  {
+   "title": "A convex relaxation for the time-optimal trajectory planning of robotic manipulators along predetermined geometric paths",
+   "doi": "10.1002/oca.2234",
+   "year": 2016
+  },
+  {
+   "title": "Optimal trajectory planning for robotic manipulators using Discrete Mechanics and Optimal Control",
+   "doi": "10.1109/cca.2014.6981358",
+   "year": 2014
+  },
+  {
+   "title": "Optimal Motion Planning for Robotic Manipulators",
+   "doi": "10.4028/www.scientific.net/amr.902.262",
+   "year": 2014
+  },
+  {
+   "title": "Time-optimal pointing control of robotic manipulators with state-variable inequality-constraints",
+   "doi": "10.2514/6.1991-788",
+   "year": 1991
+  },
+  {
+   "title": "Trajectory planning for mobile manipulators subject to control constraints",
+   "doi": "10.1109/romoco.2017.8003901",
+   "year": 2017
+  },
+  {
+   "title": "LQ-Based Trajectory Tracking of Robotic Manipulators With “Near” Dynamically Feasible Time-Optimal Trajectory",
+   "doi": "10.1115/isfa2012-7271",
+   "year": 2012
+  },
+  {
+   "title": "Trajectory planning of cooperative mobile manipulators subject to control constraints",
+   "doi": "10.1109/romoco.2017.8003902",
+   "year": 2017
+  },
+  {
+   "title": "MIMO identification with optimal experiment design for rigid robot manipulators",
+   "doi": "10.1109/aim.2007.4412552",
+   "year": 2007
+  },
+  {
+   "title": "Near Time-Optimal Flexible-Joint Trajectory Planning Algorithm for Robotic Manipulators",
+   "doi": "10.1109/ccta.2018.8511567",
+   "year": 2018
+  },
+  {
+   "title": "Using statistical linearization in experiment design for identification of robotic manipulators",
+   "doi": "10.1016/j.conengprac.2024.106008",
+   "year": 2024
+  },
+  {
+   "title": "Optimal Motion Planning of Robotic Manipulators Removing Mobile Objects Grasped in Motion",
+   "doi": "10.1023/a:1008144028248",
+   "year": 2000
+  }
+ ]
+}

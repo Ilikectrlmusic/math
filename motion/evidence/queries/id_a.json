@@ -1,0 +1,107 @@
+{
+ "query": "safe system identification minimax sample complexity constraints safe exploration",
+ "url": "https://api.crossref.org/works?query.bibliographic=safe+system+identification+minimax+sample+complexity+constraints+safe+exploration&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Minimax Wake-Vortex Safe-Separation under Partial Atmospheric Knowledge",
+   "doi": "10.2139/ssrn.7080459",
+   "year": 2026
+  },
+  {
+   "title": "Review for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v2/review1",
+   "year": 2025
+  },
+  {
+   "title": "Review for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v1/review3",
+   "year": 2025
+  },
+  {
+   "title": "Review for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v1/review1",
+   "year": 2025
+  },
+  {
+   "title": "Review for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v1/review2",
+   "year": 2025
+  },
+  {
+   "title": "Provably-Safe, Online System Identification",
+   "doi": "10.15607/rss.2025.xxi.121",
+   "year": 2025
+  },
+  {
+   "title": "Minimax Estimation in Regression under Sample Conformity Constraints",
+   "doi": "10.3390/math9101080",
+   "year": 2021
+  },
+  {
+   "title": "Safe Passage",
+   "doi": "10.17226/10218",
+   "year": 2001
+  },
+  {
+   "title": "A Safe and Fair Multi-Agent Decision Support System for ETF-Based Retirement Planning under Long-Horizon Constraints",
+   "doi": "10.2139/ssrn.7327502",
+   "year": 2026
+  },
+  {
+   "title": "Safe and Time-Efficient Exploration in Reinforcement Learning-Based Control of Vehicle Thermal System",
+   "doi": "10.36227/techrxiv.172114904.44789755/v2",
+   "year": 2024
+  },
+  {
+   "title": "Safe and Time-Efficient Exploration in Reinforcement Learning-Based Control of Vehicle Thermal System",
+   "doi": "10.36227/techrxiv.172114904.44789755/v1",
+   "year": 2024
+  },
+  {
+   "title": "Information-Aware Null-Space Safe Exploration under High-Order Control Barrier Function Constraints",
+   "doi": "10.1109/icus70319.2026.11800894",
+   "year": 2026
+  },
+  {
+   "title": "Decision letter for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v2/decision1",
+   "year": 2025
+  },
+  {
+   "title": "Decision letter for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v3/decision1",
+   "year": 2025
+  },
+  {
+   "title": "Decision letter for \"The 2D-drone swarm, a safe open-source sample transfer system for fully automated laboratories\"",
+   "doi": "10.1039/d5dd00342c/v1/decision1",
+   "year": 2025
+  },
+  {
+   "title": "",
+   "doi": "10.3030/101098992",
+   "year": null
+  },
+  {
+   "title": "Sample Complexity for Worst-Case System Identification Problems",
+   "doi": "10.23919/acc.1993.4792824",
+   "year": 1993
+  },
+  {
+   "title": "Directional Constraints for Efficient Exploration in Safe Reinforcement Learning",
+   "doi": "10.1109/iros61738.2026.11777037",
+   "year": 2026
+  },
+  {
+   "title": "No One Can Be Safe Until Everyone Is Safe",
+   "doi": "10.4324/9781003218807-17",
+   "year": 2022
+  },
+  {
+   "title": "Safe path planning and control constraints for autonomous goal seeking",
+   "doi": "10.1109/irds.2002.1041623",
+   "year": null
+  }
+ ]
+}

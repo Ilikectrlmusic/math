@@ -1,0 +1,17 @@
+results/holdout.npz 2752 array matches
+results/budget.npz 2880 array matches
+results/stress.npz 1008 array matches
+results/costs.npz 8 array matches
+results/replay.npz 4 array matches
+results/holdout.csv 320 rows matched excluding elapsed_main
+results/budget.csv 320 rows matched excluding elapsed_main
+results/stress.csv 112 rows matched excluding elapsed_main
+results/window.csv 15 rows matched excluding elapsed_main
+results/scaling.csv 216 rows matched excluding elapsed_main
+results/grid_difference.csv 16 rows matched excluding elapsed_main
+results/pairs.csv 7 rows matched excluding elapsed_main
+results/summary.csv 10 rows matched excluding elapsed_main
+results/centre.csv 561 rows matched excluding elapsed_main
+results/costs.json byte match
+results/first_hold.json byte match
+results/checks.json byte match

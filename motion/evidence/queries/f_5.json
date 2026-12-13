@@ -1,0 +1,67 @@
+{
+ "query": "Optimal experiments for identification of robots",
+ "url": "https://api.crossref.org/works?query.title=Optimal+experiments+for+identification+of+robots&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/romoco.2002.1177129",
+   "title": "Bayes parameter identification for optimal control of robots",
+   "year": null
+  },
+  {
+   "doi": "10.1109/robosoft.2018.8405366",
+   "title": "Optimal learning and surface identification for terrestrial soft robots",
+   "year": 2018
+  },
+  {
+   "doi": "10.3182/20110828-6-it-1002.02313",
+   "title": "Optimal Tracking and Identification of Paths for Industrial Robots",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/b978-0-444-63965-3.50055-6",
+   "title": "Design of Optimal Experiments for Dynamic MIMO Identification",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/robot.1996.503795",
+   "title": "Designing G-optimal experiments for robot dynamics identification",
+   "year": null
+  },
+  {
+   "doi": "10.7551/mitpress/8344.003.0031",
+   "title": "Proofs and Experiments in Scalable, Near-Optimal Search by Multiple Robots",
+   "year": 2009
+  },
+  {
+   "doi": "10.15607/rss.2008.iv.027",
+   "title": "Proofs and Experiments in Scalable, Near-Optimal Search by Multiple Robots",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/t-c.1974.224043",
+   "title": "Distinguishing Sets for Optimal State Identification in Checking Experiments",
+   "year": 1974
+  },
+  {
+   "doi": "10.1109/robot.2000.844079",
+   "title": "Towards dynamic target identification using optimal design of experiments",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s11370-020-00322-x",
+   "title": "Optimal configuration selection for stiffness identification of 7-Dof collaborative robots",
+   "year": 2020
+  },
+  {
+   "doi": "10.1017/s0263574706002712",
+   "title": "Fourier-based optimal excitation trajectories for the dynamic identification of robots",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.cherd.2015.10.048",
+   "title": "Optimal design of experiments for parameter identification in electrodialysis models",
+   "year": 2016
+  }
+ ]
+}

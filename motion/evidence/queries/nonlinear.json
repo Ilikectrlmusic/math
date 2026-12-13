@@ -1,0 +1,132 @@
+{
+ "query": "sampled data tracking nonlinear controlled systems piecewise constant controls asymptotic rate of convergence",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=sampled+data+tracking+nonlinear+controlled+systems+piecewise+constant+controls+asymptotic+rate+of+convergence&rows=25",
+ "records": [
+  {
+   "doi": "10.1142/9789812818515_0002",
+   "title": "Preliminary Theorems and Techniques for Analysis of Nonlinear Piecewise Constant Systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160917",
+   "title": "Asymptotic stability of piecewise affine systems with sampled-data piecewise linear controllers",
+   "year": 2011
+  },
+  {
+   "doi": "10.1137/1.9781611975901.ch7",
+   "title": "Chapter 7: Sampled-Data Piecewise Affine Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1142/9789812818515_0001",
+   "title": "Fundamentals of Conventional and Piecewise Constant Systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_0003",
+   "title": "Piecewise Constant Dynamical Systems and Their Behavior",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.nahs.2025.101651",
+   "title": "Constant reference tracking control for uncertain linear sampled-data systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.automatica.2012.08.028",
+   "title": "Asymptotic stability of sampled-data piecewise affine slab systems",
+   "year": 2012
+  },
+  {
+   "doi": "10.23919/acc45564.2020.9147808",
+   "title": "Sampled-Data Estimator for Nonlinear Systems with Arbitrarily Fast Rate of Convergence",
+   "year": 2020
+  },
+  {
+   "doi": "10.1142/6882",
+   "title": "Nonlinear Dynamics of Piecewise Constant Systems and Implementation of Piecewise Constant Arguments",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110361",
+   "title": "Sampled-data estimator for nonlinear systems with uncertainties and arbitrarily fast rate of convergence",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ecc.2003.7085070",
+   "title": "Tracking of piecewise constant references for constrained nonlinear systems",
+   "year": 2003
+  },
+  {
+   "doi": "10.1142/9789812818515_0005",
+   "title": "Numerical and Improved Semi-Analytical Approaches Implementing Piecewise Constant Arguments",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_0007",
+   "title": "Periodicity-Ratio and Its Application in Diagnosing Irregularities of Nonlinear Systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_fmatter",
+   "title": "FRONT MATTER",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_0004",
+   "title": "Analytical and Semi-Analytical Solution Development with Piecewise Constant Arguments",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_bmatter",
+   "title": "BACK MATTER",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9789812818515_0006",
+   "title": "Application of P-T Method on Multi-Degree-of-Freedom Nonlinear Dynamic Systems",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/acc.1997.609499",
+   "title": "Continuous-time asymptotic tracking and regulation for parameter-dependent multi-rate sampled-data systems",
+   "year": 1997
+  },
+  {
+   "doi": "10.1002/rnc.3364",
+   "title": "Sensor allocation with guaranteed exponential stability for linear multi-rate sampled-data systems",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.nahs.2021.101040",
+   "title": "Stability analysis and stabilization of LPV systems with jumps and (piecewise) differentiable parameters using continuous and sampled-data controllers",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-3-030-20572-0_6",
+   "title": "Exponentially Dichotomous Linear Systems of Differential Equations with Piecewise Constant Argument",
+   "year": 2019
+  },
+  {
+   "doi": "10.1137/1.9781611975901.ch8",
+   "title": "Chapter 8: Networked Piecewise Affine Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1137/1.9781611975901.ch3",
+   "title": "Chapter 3: Analysis of Piecewise Affine Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-3-030-20572-0_7",
+   "title": "Differential Equations with Functional Response on Piecewise Constant Argument",
+   "year": 2019
+  },
+  {
+   "doi": "10.1134/s106423072470062x",
+   "title": "Methods for Solving a Boundary Value Problem for Nonlinear Controlled Systems of Ordinary Differential Equations in the Class of Piecewise Constant Controls",
+   "year": 2024
+  }
+ ]
+}

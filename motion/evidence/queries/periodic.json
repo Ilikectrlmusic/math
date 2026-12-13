@@ -1,0 +1,132 @@
+{
+ "query": "output regulation intersample ripple suppression sampled data tracking periodic reference zero order hold",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=output+regulation+intersample+ripple+suppression+sampled+data+tracking+periodic+reference+zero+order+hold&rows=25",
+ "records": [
+  {
+   "doi": "10.1016/j.automatica.2012.03.004",
+   "title": "Generalized sampled-data hold functions with asymptotic zero-order hold behavior and polynomic reconstruction",
+   "year": 2012
+  },
+  {
+   "doi": "10.1080/00207170110075342",
+   "title": "Ripple-free robust output regulation and tracking for multirate sampled-data control",
+   "year": 2002
+  },
+  {
+   "doi": "10.1049/el:19690432",
+   "title": "First-order correction for zero-order hold distortion in sampled-data filters",
+   "year": 1969
+  },
+  {
+   "doi": "10.1016/s0005-1098(98)00041-7",
+   "title": "On the Localization of Intersample Ripples of Linear Systems Controlled by Generalized Sampled-Data Hold Functions",
+   "year": 1998
+  },
+  {
+   "doi": "10.23919/chicc.2019.8866425",
+   "title": "Ripple-Free Sampled-Data Output Regulation: Stability Analysis and Sampling Period Estimation",
+   "year": 2019
+  },
+  {
+   "doi": "10.1049/el:19700034",
+   "title": "Sampled-data precorrection for zero-order hold distortion",
+   "year": 1970
+  },
+  {
+   "doi": "10.1109/icips.1997.672876",
+   "title": "Zeros of sampled systems with fractional order hold implemented by zero order hold",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2008.4587178",
+   "title": "Reliable static output control for a class of uncertain systems via high-order sampled-data hold controller",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/ccdc.2009.5195059",
+   "title": "Output feedback fault-tolerant control for continuous-time LTI systems via high-order hold sampled-data controllers",
+   "year": 2009
+  },
+  {
+   "doi": "10.3390/machines10050386",
+   "title": "Stability of Zeros for Sampled-Data Models with Triangle Sample and Hold Implemented by Zero-Order Hold",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/9.241577",
+   "title": "Optimal periodic control implemented as a generalized sampled-data hold output feedback control",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/cdc.2015.7402996",
+   "title": "Unconstrained nonlinear MPC: Performance estimates for sampled-data systems with zero order hold",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/9780470544099.ch6",
+   "title": "Sampled Data, Intersample Error, and Interpolation",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.amc.2014.08.001",
+   "title": "Zero dynamics of sampled-data models for nonlinear multivariable systems in fractional-order hold case",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)31459-3",
+   "title": "Eigenvalue assignment for periodic continuous-time systems by sampled output periodic hold control",
+   "year": 2004
+  },
+  {
+   "doi": "10.1201/9781420037357.ch6",
+   "title": "Sampled data and recovery with intersample error",
+   "year": 2005
+  },
+  {
+   "doi": "10.23919/acc.1988.4789846",
+   "title": "Optimal Hold Functions for Sampled Data Regulation",
+   "year": 1988
+  },
+  {
+   "doi": "10.1002/rnc.70525",
+   "title": "Adaptive Zero‐Order‐Hold‐Based Event‐Triggered Reference Tracking Control for A Chain of Integrators Under Measurement Noise by Output Feedback: A Two‐Stage Control Strategy",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s10015-010-0852-1",
+   "title": "Sampled-data models for affine nonlinear systems using a fractional-order hold and their zero dynamics",
+   "year": 2010
+  },
+  {
+   "doi": "10.1201/9781315220543-6",
+   "title": "Sampled data and recovery with intersample error",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/9.508911",
+   "title": "Robust ripple-free regulation and tracking for parameter-dependent sampled-data systems",
+   "year": 1996
+  },
+  {
+   "doi": "10.1109/icamechs54019.2021.9661510",
+   "title": "Zeros of sampled systems with Backward Triangle Sample and Hold realized by Zero Order Hold",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/sice.2008.4654870",
+   "title": "Sampled-data output regulation for ships",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/acc.2003.1243492",
+   "title": "Probabilistic control of linear periodic systems using generalized sampled-data hold functions",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0005-1098(91)90018-w",
+   "title": "Optimal hold functions for sampled data regulation",
+   "year": 1991
+  }
+ ]
+}

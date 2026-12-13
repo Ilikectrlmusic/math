@@ -1,0 +1,67 @@
+{
+ "query": "On the optimal sampling period for control systems",
+ "url": "https://api.crossref.org/works?query.title=On+the+optimal+sampling+period+for+control+systems&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Optimal sampling period for model predictive control of building heating systems",
+   "doi": "10.1016/j.enbenv.2026.03.006",
+   "year": 2026
+  },
+  {
+   "title": "Optimal Control with Low Sensitivity to Sampling Period Uncertainty",
+   "doi": "10.1109/southeastcon52093.2024.10500245",
+   "year": 2024
+  },
+  {
+   "title": "Robust Variable Sampling Period Control for Networked Control Systems",
+   "doi": "10.1109/tie.2015.2410765",
+   "year": 2015
+  },
+  {
+   "title": "Stochastic optimal control based on variable-period sampling model for Networked Control Systems with random delays",
+   "doi": "10.1109/ccdc.2009.5195192",
+   "year": 2009
+  },
+  {
+   "title": "Period-Varying Sampling Scheme for Networked Control Systems",
+   "doi": "10.4028/www.scientific.net/amr.279.445",
+   "year": 2011
+  },
+  {
+   "title": "Relating Sampling Period and Control Delay in Distributed Control Systems",
+   "doi": "10.1109/eurcon.2005.1629914",
+   "year": 2005
+  },
+  {
+   "title": "Optimal control for systems with varying sampling rate",
+   "doi": "10.1109/acc.2002.1025245",
+   "year": 2002
+  },
+  {
+   "title": "The Optimal Sampling Pattern for Linear Control Systems",
+   "doi": "10.1109/tac.2013.2279913",
+   "year": 2014
+  },
+  {
+   "title": "Optimal Control Methods for On-Off Sampling Systems",
+   "doi": "10.1115/1.3657277",
+   "year": 1962
+  },
+  {
+   "title": "Critical Sampling Period for Sampled-data PI Control Systems",
+   "doi": "10.23919/ccc55666.2022.9902317",
+   "year": 2022
+  },
+  {
+   "title": "Sampling Period Sensitivity of the Output Feedback Control Systems",
+   "doi": "10.9746/sicetr1965.14.256",
+   "year": 1978
+  },
+  {
+   "title": "Sampling period scheduling of networked control systems with multiple-control loops",
+   "doi": "10.1016/j.matcom.2008.06.004",
+   "year": 2009
+  }
+ ]
+}

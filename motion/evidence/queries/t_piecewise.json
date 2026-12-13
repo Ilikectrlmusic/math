@@ -1,0 +1,67 @@
+{
+ "query": "optimal control sampling nonuniform sampling performance bound",
+ "url": "https://api.crossref.org/works?query.title=optimal+control+sampling+nonuniform+sampling+performance+bound&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Nonuniform Sampling",
+   "doi": "10.1007/978-3-642-16712-6_100675",
+   "year": 2013
+  },
+  {
+   "title": "Nonuniform Sampling",
+   "doi": "10.1007/978-1-4613-9757-1_4",
+   "year": 1993
+  },
+  {
+   "title": "Nonuniform Sampling",
+   "doi": "10.1007/978-1-4615-1229-5",
+   "year": 2001
+  },
+  {
+   "title": "Advert Nonuniform Sampling",
+   "doi": "10.1016/s0165-1684(01)00221-3",
+   "year": 2002
+  },
+  {
+   "title": "Active nonuniform sampling",
+   "doi": "10.1016/j.jmr.2026.108046",
+   "year": 2026
+  },
+  {
+   "title": "Announcement Nonuniform Sampling",
+   "doi": "10.1016/s0165-1684(02)00143-3",
+   "year": 2002
+  },
+  {
+   "title": "Announcement Nonuniform Sampling:",
+   "doi": "10.1016/s0165-1684(02)00278-5",
+   "year": 2002
+  },
+  {
+   "title": "Nonuniform sampling driver design for optimal ADC utilization",
+   "doi": "10.1109/iscas.2003.1205948",
+   "year": null
+  },
+  {
+   "title": "Dual-band signal reconstruction based on periodic nonuniform sampling at optimal sampling rate",
+   "doi": "10.1016/j.dsp.2021.103252",
+   "year": 2022
+  },
+  {
+   "title": "Optimal sampling functions in nonuniform sampling driver designs to overcome the Nyquist limit",
+   "doi": "10.1109/icassp.2003.1201667",
+   "year": null
+  },
+  {
+   "title": "Optimal sampling functions in nonuniform sampling driver designs to overcome the Nyquist limit",
+   "doi": "10.1109/icme.2003.1221691",
+   "year": 2003
+  },
+  {
+   "title": "Spectrum Reconstruction from Recurrent Nonuniform Sampling with Known Nonuniform Sampling Ratios",
+   "doi": "10.2316/p.2013.804-036",
+   "year": 2013
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+knots3 12 Best approximation by piecewise polynomials with variable knots and  10.1016/0021-9045(79)90128-x
+density 12 On High-Resolution Adaptive Sampling of Deterministic Signals 10.1007/s10851-019-00880-5
+knots2 12 Free-knot spline approximation of stochastic processes 10.1016/j.jco.2007.05.003
+measure 12 minimum mean-square error restoration 10.1007/springerreference_18974
+approx 12 UNIFORM ASYMPTOTIC APPROXIMATIONS 10.1017/cbo9780511616938.007
+nonuniform 12 Optimal real-time sampling rate assignment for wireless sensor netwo 10.1145/1149283.1149288
+optimal 12 The Optimal Sampling Pattern for Linear Control Systems 10.1109/tac.2013.2279913
+sampling 12 Optimal sampling period for model predictive control of building hea 10.1016/j.enbenv.2026.03.006
+zohreg 12 Ripple-Free Sampled-Data Output Regulation: Stability Analysis and S 10.23919/chicc.2019.8866425
+knots4 12 The Numerical Calculation of Odd-degree Polynomial Splines with Equi 10.1093/imamat/7.3.384
+controlnew 12 Event-Triggered Consensus for Multi-Agent Systems with Guaranteed Ro 10.1109/cdc40024.2019.9029313
+zhang 12 Consensus of Euler--Lagrange Multiagent Systems With Distributed Eve 10.1109/tcyb.2026.3721396
+calibration 12 Robot Dynamic Model Identification Through Excitation Trajectories M 10.5220/0005060704750482
+nonvanish 12 Event‐Triggered Tracking Control of Nonlinear Nonparametric Systems  10.1002/acs.70090
+observation 22
+piecewise 12 Nonuniform Sampling 10.1007/978-3-642-16712-6_100675
+idd 22
+asynch 12 Prescribed‐Time Output Consensus of Heterogeneous Multiagent Systems 10.1002/rnc.70092
+robust 12 Distributed Event-Triggered Consensus Control for Networked Euler-La 10.1109/yac57282.2022.10023679
+frequency 12 Optimal Sampling Methodologies for High-rate Structural Twinning 10.23919/fusion52260.2023.10224187
+816 689

@@ -1,0 +1,67 @@
+{
+ "query": "Maximum allowable sampling interval robust control uncertain nonlinear systems",
+ "url": "https://api.crossref.org/works?query.title=Maximum+allowable+sampling+interval+robust+control+uncertain+nonlinear+systems&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/cdc.1996.574508",
+   "title": "Robust control of uncertain nonlinear systems",
+   "year": null
+  },
+  {
+   "doi": "10.21236/ada298938",
+   "title": "Robust Control of Uncertain Nonlinear Systems.",
+   "year": 1995
+  },
+  {
+   "doi": "10.2307/j.ctvcm4hws.15",
+   "title": "Robust Control for Nonlinear Uncertain Systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/acc.2001.946319",
+   "title": "Robust control of nonlinear uncertain systems",
+   "year": 2001
+  },
+  {
+   "doi": "10.9790/0661-1805015357",
+   "title": "Robust control for nonlinear uncertain descriptor systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/s11424-007-9052-z",
+   "title": "Robust H ∞ Control for Uncertain Nonlinear Systems",
+   "year": 2007
+  },
+  {
+   "doi": "10.3182/20020721-6-es-1901.00992",
+   "title": "ROBUST ADAPTIVE CONTROL OF UNCERTAIN NONLINEAR SYSTEMS",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/cdc.1997.657077",
+   "title": "Adaptive robust control for uncertain nonlinear systems",
+   "year": null
+  },
+  {
+   "doi": "10.9746/sicetr1965.34.1813",
+   "title": "Adaptive Robust Control for Uncertain Nonlinear Systems",
+   "year": 1998
+  },
+  {
+   "doi": "10.1109/iecon.2004.1432250",
+   "title": "Evolutional robust control for nonlinear uncertain systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s0005-1098(02)00244-3",
+   "title": "Robust adaptive control for nonlinear uncertain systems",
+   "year": 2003
+  },
+  {
+   "doi": "10.1080/00207729508929160",
+   "title": "Adaptive robust control of nonlinear uncertain systems",
+   "year": 1995
+  }
+ ]
+}

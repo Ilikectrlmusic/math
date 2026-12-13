@@ -1,0 +1,132 @@
+{
+ "query": "control network sampled data optimal allocation sampling resources time varying tracking quality",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=control+network+sampled+data+optimal+allocation+sampling+resources+time+varying+tracking+quality&rows=25",
+ "records": [
+  {
+   "doi": "10.17918/00007131",
+   "title": "Sampled data control of time-varying systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0005-1098(92)90044-g",
+   "title": "Sampled-data H∞ optimal control of time-varying systems",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/lcsys.2026.3701040",
+   "title": "Time-Varying Robust Sampled-Data High-Order Control Barrier Functions With Variable Sampling",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/bfb0110396",
+   "title": "Sampled-data systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0005-1098(91)90131-k",
+   "title": "Linear time-varying H2-optimal control of sampled-data systems",
+   "year": 1991
+  },
+  {
+   "doi": "10.23919/ecc57647.2023.10178335",
+   "title": "Unknown input observers for sampled data systems with time-varying sampling",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/chicc.2016.7553856",
+   "title": "Practical sampled-data iterative learning control with varying sampling rates",
+   "year": 2016
+  },
+  {
+   "doi": "10.1002/rnc.1433",
+   "title": "Tracking control for sampled‐data systems with uncertain time‐varying sampling intervals and delays",
+   "year": 2009
+  },
+  {
+   "doi": "10.36227/techrxiv.19224669.v1",
+   "title": "Covariance Recovery for One-Bit Sampled Data With Time-Varying Sampling Thresholds— Part I: Stationary Signals",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ecc55457.2022.9838317",
+   "title": "Distributed Optimal Resource Allocation with Time-Varying Quadratic Cost Functions and Resources over Switching Agents",
+   "year": 2022
+  },
+  {
+   "doi": "10.36227/techrxiv.19224669",
+   "title": "Covariance Recovery for One-Bit Sampled Data With Time-Varying Sampling Thresholds— Part I: Stationary Signals",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-1-4471-3037-6_6",
+   "title": "Discrete-Time H2-Optimal Control",
+   "year": 1995
+  },
+  {
+   "doi": "10.36227/techrxiv.19224687.v1",
+   "title": "Covariance Recovery for One-Bit Sampled Data With Time-Varying Sampling Thresholds— Part II: Non-Stationary Signals",
+   "year": 2022
+  },
+  {
+   "doi": "10.36227/techrxiv.19224687",
+   "title": "Covariance Recovery for One-Bit Sampled Data With Time-Varying Sampling Thresholds— Part II: Non-Stationary Signals",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/bfb0110391",
+   "title": "Linear time varying systems and sampled-data systems",
+   "year": 2001
+  },
+  {
+   "doi": "10.1007/bfb0110394",
+   "title": "Discrete-time systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0110393",
+   "title": "Continuous-time systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2002.1023198",
+   "title": "On the exponential stability of nonlinear sampled-data systems with time-varying sampling periods",
+   "year": 2002
+  },
+  {
+   "doi": "10.1007/978-1-4471-3037-6_7",
+   "title": "Introduction to Discrete-Time H∞-Optimal Control",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/bfb0110392",
+   "title": "Introduction",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tac.1959.6429398",
+   "title": "The analysis of sampled-data control systems with a periodically time-varying sampling rate",
+   "year": 1959
+  },
+  {
+   "doi": "10.1016/j.neucom.2014.02.051",
+   "title": "Sampled-data state estimation for complex dynamical networks with time-varying delay and stochastic sampling",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/bfb0110397",
+   "title": "Further developments",
+   "year": null
+  },
+  {
+   "doi": "10.23919/chicc.2018.8483703",
+   "title": "Network-Based Finite-Time Output Tracking Control for Uncertain Switched Systems: A Sampled-Data Control Approach",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/bfb0110395",
+   "title": "Jump systems",
+   "year": null
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "query": "event triggered control networked robot manipulators zero-order hold position tracking actuators communication",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=event+triggered+control+networked+robot+manipulators+zero-order+hold+position+tracking+actuators+communication&rows=25&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "records": [
+  {
+   "doi": "10.1088/1361-6501/ad50f8",
+   "title": "Integral reinforcement learning-based event-triggered optimal tracking control for modular robot manipulators via non-zero-sum game",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/00207721.2026.2680478",
+   "title": "On zero-order-hold based event-triggered feedback linearisation control",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/rnc.70525",
+   "title": "Adaptive Zero‐Order‐Hold‐Based Event‐Triggered Reference Tracking Control for A Chain of Integrators Under Measurement Noise by Output Feedback: A Two‐Stage Control Strategy",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/s25051616",
+   "title": "Adaptive Super-Twisting Tracking for Uncertain Robot Manipulators Based on the Event-Triggered Algorithm",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/rnc.7999",
+   "title": "Zero‐Order‐Hold Based Event‐Triggered Control for a Class of Approximately Feedback Linearized Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s42835-026-02735-7",
+   "title": "Event-Triggered Fuzzy Sampled-Data Position/Force Impedance Control of Robot Manipulators",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.4778045",
+   "title": "Event-Triggered Control of Networked Robots for Cooperative Source-Seeking with Communication Delay",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/act15070369",
+   "title": "Observer-Based Event-Triggered Secure Control for Networked Nonlinear Systems Under Denial-of-Service Attacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tmech.2024.3483284",
+   "title": "Adaptive Event-Triggered Exponential Tracking Control of Parallel Robot Manipulators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/csis-iac70275.2026.11584984",
+   "title": "Zero-Sum Game-Based Event-Triggered Approximate Optimal Control for Modular Robot Manipulators",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ejcon.2025.101351",
+   "title": "Integral sliding mode smooth control for joint position tracking of position servo-actuated robot manipulators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s00034-026-03518-1",
+   "title": "RBFNN-Based Online Remote Dynamic Event-Triggered Adaptive Sliding Mode Tracking Control for Robot Manipulators",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.eswa.2024.124573",
+   "title": "Event-triggered learning-based robust tracking control for robotic manipulators with uncertain dynamics and non-zero equilibrium",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/act14110558",
+   "title": "Adaptive Dynamic Event-Triggered Sliding Mode Tracking Control of Pneumatic Vibration Isolation System",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icamechs59878.2023.10272748",
+   "title": "Robust Control Using Two Event-Triggered Mechanisms for Robot Manipulators",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/yac71005.2026.11615912",
+   "title": "Distributed Event-Triggered Consensus Tracking and Vibration Suppression for Networked Flexible Manipulators Under Multiple Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/iccas71419.2026.11813959",
+   "title": "Zero-order-hold triggered gain scheduling control for hovering control of a quadrotor",
+   "year": 2026
+  },
+  {
+   "doi": "10.1080/00207721.2024.2353184",
+   "title": "Event-triggered consensus tracking control of flexible manipulators with nonlinear time-varying fault-tolerant actuators and input constraint",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/yac66630.2025.11150263",
+   "title": "Event-triggered Model-Free Distributed tracking control for Networked Nonlinear multi-agent systems under communication delays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/ecj.12463",
+   "title": "Event‐Triggered Robust Control of Robot Manipulators",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/acs.3642",
+   "title": "Event‐triggered adaptive fuzzy optimal control of modular robot manipulators using zero‐sum differential game through value iteration",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/sym18121970",
+   "title": "Leader-Following Formation Control of Multiple Robotic Manipulators Under Symmetric Performance and Joint-Position Constraints with Disturbance Observation and Dynamic Event-Triggered Communication",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-44-331696-8.00013-6",
+   "title": "Nonfragile sliding mode control of fractional-order complex networked systems via combination event-triggered approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-3924063/v1",
+   "title": "Event-triggered Stochastic Finite-time Tracking Control of Robot Manipulator with Uncertain Disturbance Neural Network Estimation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tnse.2026.3729974",
+   "title": "Event-Triggered Robust Tracking Control of a Networked Commercial Aircraft System During Ascent Under Communication Constraints",
+   "year": 2026
+  }
+ ]
+}

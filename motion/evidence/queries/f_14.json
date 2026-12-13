@@ -1,0 +1,67 @@
+{
+ "query": "Information based complexity adaptive noisy information",
+ "url": "https://api.crossref.org/works?query.title=Information+based+complexity+adaptive+noisy+information&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1017/cbo9780511600814",
+   "title": "Noisy Information and Computational Complexity",
+   "year": 1996
+  },
+  {
+   "doi": "10.1007/978-3-642-41095-6_7",
+   "title": "Noisy Information: Optimality, Complexity, Tractability",
+   "year": 2013
+  },
+  {
+   "doi": "10.1126/science.243.4895.1142-a",
+   "title": "Information-Based Complexity",
+   "year": 1989
+  },
+  {
+   "doi": "10.1038/328029a0",
+   "title": "Information-based complexity",
+   "year": 1987
+  },
+  {
+   "doi": "10.1016/0378-4754(89)90072-4",
+   "title": "Information-based complexity",
+   "year": 1989
+  },
+  {
+   "doi": "10.1109/tnn.2004.826218",
+   "title": "Adaptive Stochastic Resonance in Noisy Neurons Based on Mutual Information",
+   "year": 2004
+  },
+  {
+   "doi": "10.1146/annurev.cs.01.060186.001535",
+   "title": "Information-Based Complexity",
+   "year": 1986
+  },
+  {
+   "doi": "10.1007/978-0-387-74759-0_281",
+   "title": "Information-based Complexity and Information-based Optimization",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/springerreference_72359",
+   "title": "Information-based Complexity and Information-based Optimization",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.7194330",
+   "title": "Complexity Condensation Through Adaptive Information Exchange",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ijcnn.2002.1007823",
+   "title": "Adaptive stochastic resonance for noisy threshold neurons based on mutual information",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.1994.410970",
+   "title": "Sample complexity of continuous binary search with noisy information",
+   "year": null
+  }
+ ]
+}

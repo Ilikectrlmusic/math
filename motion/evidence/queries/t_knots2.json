@@ -1,0 +1,67 @@
+{
+ "query": "Free knot spline approximation asymptotically optimal knots",
+ "url": "https://api.crossref.org/works?query.title=Free+knot+spline+approximation+asymptotically+optimal+knots&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Free-knot spline approximation of stochastic processes",
+   "doi": "10.1016/j.jco.2007.05.003",
+   "year": 2007
+  },
+  {
+   "title": "Chebyshev Approximation by Spline Functions with Free Knots",
+   "doi": "10.1093/imanum/12.1.95",
+   "year": 1992
+  },
+  {
+   "title": "Chebyshev approximation by spline functions with free knots",
+   "doi": "10.1007/bf01436085",
+   "year": 1971
+  },
+  {
+   "title": "Free-Knot Spline Approximation of Fractional Brownian Motion",
+   "doi": "10.1007/978-3-540-74496-2_10",
+   "year": 2008
+  },
+  {
+   "title": "Optimal distribution of knots for tensor-product spline approximation",
+   "doi": "10.1090/qam/1096229",
+   "year": 1991
+  },
+  {
+   "title": "The optimal free knot spline approximation of stochastic differential equations with additive noise",
+   "doi": "10.1016/j.cam.2013.09.034",
+   "year": 2014
+  },
+  {
+   "title": "Uniform Approximation by Chebyshev Spline Functions. II: Free Knots",
+   "doi": "10.1137/0705051",
+   "year": 1968
+  },
+  {
+   "title": "Data approximation by L1 spline fits with free knots",
+   "doi": "10.1016/j.cagd.2021.102064",
+   "year": 2022
+  },
+  {
+   "title": "Characterisation theorem for best polynomial spline approximation with free knots",
+   "doi": "10.1090/tran/6863",
+   "year": 2017
+  },
+  {
+   "title": "Algorithm for the Best Uniform Spline Approximation with Free Knots",
+   "doi": "10.1007/s10559-019-00152-5",
+   "year": 2019
+  },
+  {
+   "title": "Spline Curve Approximation and Design by Optimal Control Over the Knots",
+   "doi": "10.1007/978-3-7091-0587-0_5",
+   "year": 2004
+  },
+  {
+   "title": "An asymptotically optimal cubic spline",
+   "doi": "10.3103/s1066369x11040025",
+   "year": 2011
+  }
+ ]
+}

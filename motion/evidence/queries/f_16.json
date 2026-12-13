@@ -1,0 +1,67 @@
+{
+ "query": "Optimal input design for bounded error identification",
+ "url": "https://api.crossref.org/works?query.title=Optimal+input+design+for+bounded+error+identification&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1016/j.ifacol.2017.08.862",
+   "title": "Parameter estimation enhanced by optimal input design in a bounded-error context",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160809",
+   "title": "On optimal input signal design for identification of output error models",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc.1999.832847",
+   "title": "Optimal input design for Hammerstein (FIR) model identification with unknown but bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)52500-8",
+   "title": "Global Identification and Optimal Input Design",
+   "year": 1991
+  },
+  {
+   "doi": "10.3182/20120711-3-be-2027.00238",
+   "title": "Bounded-error identification of linear systems with input and output backlash",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cdc.2001.980827",
+   "title": "Optimal input design for NMR system identification",
+   "year": null
+  },
+  {
+   "doi": "10.1109/.2001.980827",
+   "title": "Optimal input design for NMR system identification",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)47916-x",
+   "title": "Optimal Input Design Based on Global Identification",
+   "year": 1994
+  },
+  {
+   "doi": "10.23919/ecc55457.2022.9838242",
+   "title": "Optimal Input Design for Sparse System Identification",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160211",
+   "title": "Output error identification for multi-input multi-output systems with bounded disturbances",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "year": 2019
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "query": "Ruimei Zhang Euler Lagrange distributed control consensus event triggered communication channel attacks",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=Ruimei+Zhang+Euler+Lagrange+distributed+control+consensus+event+triggered+communication+channel+attacks&rows=25&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-12",
+ "records": [
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-981-99-8170-0_3",
+   "title": "Fully Distributed Consensus Control with Event-Triggered Communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-981-99-8170-0_4",
+   "title": "Fully Distributed Event-Triggered Consensus with Discrete Communication and Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/math12070942",
+   "title": "Event-Triggered Consensus Control in Euler–Lagrange Systems Subject to Communication Delays and Intermittent Information Exchange",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tac.2025.3582531",
+   "title": "Event-Triggered Resilient Consensus of Networked Euler–Lagrange Systems Under Byzantine Attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tcyb.2022.3177443",
+   "title": "Leader-Following Consensus of Multiple Uncertain Euler–Lagrange Systems via Fully Distributed Event-Triggered Adaptive Fuzzy Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-97-3328-6_58",
+   "title": "Distributed Adaptive Consensus Control for Euler-Lagrange Systems with Unknown Parameters and Event-Triggered Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tcyb.2026.3721396",
+   "title": "Consensus of Euler--Lagrange Multiagent Systems With Distributed Event-Triggered Communications",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2026.3747556",
+   "title": "Adaptive Event-Triggered Consensus Tracking Control for Multiple Output-Constrained Euler–Lagrange Systems With Coarse Information",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.neucom.2026.133155",
+   "title": "Secure consensus of MASs under asynchronous DoS attacks by fully distributed edge-based dynamic event-triggered communication",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tmech.2024.3410299",
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.eswa.2026.132257",
+   "title": "Resilient leader-following consensus of Euler-Lagrange systems via independent event-triggered pinning impulsive control with open topology subject to double random DoS attacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11071-025-12100-4",
+   "title": "Distributed event-triggered secure consensus control of switched linear multi-agent systems subject to multi-channel DoS attacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/rnc.7786",
+   "title": "Robust Consensus Control for Multiple Euler–Lagrange Systems With External Disturbances Based on Event‐Triggered Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.6041604",
+   "title": "Adaptive secure self-triggered consensus for multiagent systems with distributed sequential communication channel attacks on directed graphs",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/iccre61448.2024.10589803",
+   "title": "Estimation-Based Consensus Control with Event-Triggered Communication for NCSs against False Data Injection Attacks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/fasta70174.2026.11548977",
+   "title": "Reinforcement Learning based Intermittent Event/Self-Triggered Optimal Consensus Control for Euler-Lagrange Systems with Input Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcyb.2021.3122339",
+   "title": "Distributed Dynamic Event-Triggered Control for Euler–Lagrange Multiagent Systems With Parametric Uncertainties",
+   "year": 2023
+  },
+  {
+   "doi": "10.1504/ijscip.2026.10078641",
+   "title": "Event-triggered control based on interval observer for Euler-Lagrange systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2023.06.035",
+   "title": "Event-triggered fully distributed asymptotic consensus for leaderless multiple Euler-Lagrange systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tcyb.2024.3454337",
+   "title": "Fully Event-Triggered Practical Leader–Following Consensus of Multiple Euler–Lagrange Systems Over Switching Networks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/asjc.70211",
+   "title": "Data‐Driven Fully Distributed Adaptive Event‐Triggered Consensus Control for Multi‐Agent Systems Under DoS Attacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1504/ijscip.2026.154739",
+   "title": "Event-triggered control based on interval observer for Euler-Lagrange systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/rnc.7258",
+   "title": "Resilient event‐triggered fault‐tolerant optimization for Euler–Lagrange plants with intermittent communication and asynchronous DoS attacks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s11071-025-11210-3",
+   "title": "Dynamic event-triggered output feedback predefined-time control against deception attacks for Euler-Lagrange systems",
+   "year": 2025
+  }
+ ]
+}

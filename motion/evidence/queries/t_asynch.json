@@ -1,0 +1,67 @@
+{
+ "query": "asynchronous sampling for output feedback consensus heterogeneous multiagent systems",
+ "url": "https://api.crossref.org/works?query.title=asynchronous+sampling+for+output+feedback+consensus+heterogeneous+multiagent+systems&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Prescribed‐Time Output Consensus of Heterogeneous Multiagent Systems: A Hybrid Sampling Strategy",
+   "doi": "10.1002/rnc.70092",
+   "year": 2025
+  },
+  {
+   "title": "Reset Control for Consensus of Multiagent Systems With Asynchronous Sampling",
+   "doi": "10.1109/tsmc.2019.2946212",
+   "year": 2021
+  },
+  {
+   "title": "Consensus in Asynchronous Multiagent Systems. I. Asynchronous Consensus Models",
+   "doi": "10.1134/s0005117919040015",
+   "year": 2019
+  },
+  {
+   "title": "$H_\\infty$  Consensus for Linear Heterogeneous Discrete-Time Multiagent Systems With Output Feedback Control",
+   "doi": "10.1109/tcyb.2018.2849361",
+   "year": 2019
+  },
+  {
+   "title": "Differentially Private Mean-Square Output Consensus for Heterogeneous Multiagent Systems: An Asynchronous Sampled-Data Interactions Scheme",
+   "doi": "10.1109/tifs.2025.3613051",
+   "year": 2025
+  },
+  {
+   "title": "Bipartite Fixed-Time Output Consensus of Heterogeneous Linear Multiagent Systems",
+   "doi": "10.1109/tcyb.2019.2936009",
+   "year": 2021
+  },
+  {
+   "title": "Asynchronous Quasi-Consensus of Heterogeneous Multiagent Systems With Nonuniform Input Delays",
+   "doi": "10.1109/tsmc.2018.2834823",
+   "year": 2019
+  },
+  {
+   "title": "Adaptive Prescribed-Time Bipartite Output Consensus for Heterogeneous Multiagent Systems",
+   "doi": "10.1109/tsmc.2024.3478374",
+   "year": 2025
+  },
+  {
+   "title": "Sampled-Data-Based Event-Triggered Output-Feedback Consensus for Uncertain Heterogeneous High-Order Multiagent Systems",
+   "doi": "10.1109/tsmc.2025.3573323",
+   "year": 2025
+  },
+  {
+   "title": "Distributed output-feedback leader-following consensus of nonlinear multiagent systems",
+   "doi": "10.1016/j.automatica.2025.112281",
+   "year": 2025
+  },
+  {
+   "title": "Output Feedback Control for Couple-Group Consensus of Multiagent Systems",
+   "doi": "10.1155/2014/239872",
+   "year": 2014
+  },
+  {
+   "title": "Consensus for Heterogeneous Multiagent Systems: Output Rate-Coded Secure Control",
+   "doi": "10.1109/tcyb.2024.3440005",
+   "year": 2024
+  }
+ ]
+}

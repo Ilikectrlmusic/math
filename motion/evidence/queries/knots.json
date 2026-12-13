@@ -1,0 +1,132 @@
+{
+ "query": "asymptotically optimal piecewise linear approximation functions free knots Chebyshev asymptotically exact error",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=asymptotically+optimal+piecewise+linear+approximation+functions+free+knots+Chebyshev+asymptotically+exact+error&rows=25",
+ "records": [
+  {
+   "doi": "10.1201/9781584889793-25",
+   "title": "Piecewise Chebyshev Approximation",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/bf02836832",
+   "title": "Asymptotically sharp error bounds for a quadrature rule for Cauchy principal value integrals based on piecewise linear interpolation",
+   "year": 1995
+  },
+  {
+   "doi": "10.1090/s0025-5718-03-01570-9",
+   "title": "Asymptotically exact a posteriori estimators for the pointwise gradient error on each element in irregular meshes. Part II: The piecewise linear case",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/bf01060160",
+   "title": "Asymptotically exact estimation of the error of weighted cubature formulas optimal in some classes of continuous functions",
+   "year": 1995
+  },
+  {
+   "doi": "10.1101/2023.10.25.563975",
+   "title": "Asymptotically exact fit for linear mixed model",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.apnum.2020.12.019",
+   "title": "Optimal superconvergence and asymptotically exact a posteriori error estimator for the local discontinuous Galerkin method for linear elliptic problems on Cartesian grids",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.jat.2024.106117",
+   "title": "Gaussian quadrature formulae are strongly asymptotically optimal for a class of infinitely differentiable functions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.apnum.2013.06.007",
+   "title": "Asymptotically exact discontinuous Galerkin error estimates for linear symmetric hyperbolic systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/bf01436085",
+   "title": "Chebyshev approximation by spline functions with free knots",
+   "year": 1971
+  },
+  {
+   "doi": "10.1109/lra.2025.3540627/mm1",
+   "title": "Asymptotically optimal path planning with an approximation of the omniscient set_supp1-3540627.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.15607/rss.2017.xiii.020",
+   "title": "Asymptotically Optimal Design of Piecewise Cylindrical Robots using Motion Planning",
+   "year": 2017
+  },
+  {
+   "doi": "10.15588/1607-3274-2021-3-6",
+   "title": "MODELING OF ASYMPTOTICALLY OPTIMAL PIECEWISE LINEAR INTERPOLATION OF PLANE PARAMETRIC CURVES",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/0021-9045(84)90006-6",
+   "title": "On the relationship between functions with the same optimal knots in spline and piecewise polynomial approximation",
+   "year": 1984
+  },
+  {
+   "doi": "10.1007/978-3-0348-9369-5_30",
+   "title": "A Remark on Asymptotically Optimal Approximation by Faber Series",
+   "year": 1981
+  },
+  {
+   "doi": "10.1016/j.apnum.2010.04.014",
+   "title": "Asymptotically exact a posteriori error estimates for a one-dimensional linear hyperbolic problem",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s10543-023-00976-w",
+   "title": "Asymptotically exact a posteriori error estimates for the BDM finite element approximation of mixed Laplace eigenvalue problems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-0348-7298-0_8",
+   "title": "Asymptotically Optimal Sampling Schemes for Periodic Functions II: The Multivariate Case",
+   "year": 1989
+  },
+  {
+   "doi": "10.1016/j.jco.2020.101496",
+   "title": "Strongly asymptotically optimal schemes for the strong approximation of stochastic differential equations with respect to the supremum error",
+   "year": 2020
+  },
+  {
+   "doi": "10.32614/cran.package.navaeci",
+   "title": "NAVAECI: Non-Asymptotically Valid and Asymptotically Exact (NAVAE) Confidence Intervals",
+   "year": 2026
+  },
+  {
+   "doi": "10.1093/imanum/12.1.95",
+   "title": "Chebyshev Approximation by Spline Functions with Free Knots",
+   "year": 1992
+  },
+  {
+   "doi": "10.1007/bf01059706",
+   "title": "Asymptotically best approximation of glasses of differentiable functions by linear positive operators",
+   "year": 1985
+  },
+  {
+   "doi": "10.1137/0705051",
+   "title": "Uniform Approximation by Chebyshev Spline Functions. II: Free Knots",
+   "year": 1968
+  },
+  {
+   "doi": "10.1016/j.laa.2005.03.019",
+   "title": "Stability of polytopes of matrices via affine parameter-dependent Lyapunov functions: Asymptotically exact LMI conditions",
+   "year": 2005
+  },
+  {
+   "doi": "10.1007/978-3-0348-5991-2_25",
+   "title": "Asymptotically Optimal Linear Approximation Processes and a Conjecture of Golomb",
+   "year": 1974
+  },
+  {
+   "doi": "10.1016/0022-247x(79)90104-5",
+   "title": "Trigonometric approximation with exponential error orders. II. Properties of asymptotically optimal processes: Impossibility of arbitrarily good error estimates",
+   "year": 1979
+  }
+ ]
+}

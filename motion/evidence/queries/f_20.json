@@ -1,0 +1,67 @@
+{
+ "query": "Adaptive estimation worst case bounded noise active sampling",
+ "url": "https://api.crossref.org/works?query.title=Adaptive+estimation+worst+case+bounded+noise+active+sampling&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/epeps70015.2026.11792866",
+   "title": "Simulation-Driven Adaptive Estimation of Worst-Case Power Noise",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.1997.611779",
+   "title": "Worst-case parameter estimation with bounded model uncertainties",
+   "year": 1997
+  },
+  {
+   "doi": "10.1080/00207177408932623",
+   "title": "Adaptive non-linear Bayesian estimation for bounded-noise systems†",
+   "year": 1974
+  },
+  {
+   "doi": "10.1109/imtc.1999.777024",
+   "title": "Model selection via worst-case criterion for nonlinear bounded-error estimation",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.sysconle.2004.05.004",
+   "title": "Optimal worst case estimation for LPV–FIR models with bounded errors",
+   "year": 2004
+  },
+  {
+   "doi": "10.1109/cdc.2001.914636",
+   "title": "Optimal worst case estimation for LPV-FIR models with bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1109/19.850410",
+   "title": "Model selection via worst-case criterion for nonlinear bounded-error estimation",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/cdc.1986.267535",
+   "title": "Robust nonlinear parameter estimation in the bounded noise case",
+   "year": 1986
+  },
+  {
+   "doi": "10.1080/00224065.2002.11980162",
+   "title": "An EWMA-based Bounded Adjustment Scheme with Adaptive Noise Variance Estimation",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/iscas.2006.1693542",
+   "title": "EM-based analytical model for estimation of worst-case crosstalk noise",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.1997.610757",
+   "title": "A fast iterative solution for worst-case parameter estimation with bounded model uncertainties",
+   "year": 1997
+  }
+ ]
+}

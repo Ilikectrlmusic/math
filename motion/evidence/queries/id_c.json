@@ -1,0 +1,107 @@
+{
+ "query": "minimax identification bounded error feedback control active experiment design",
+ "url": "https://api.crossref.org/works?query.bibliographic=minimax+identification+bounded+error+feedback+control+active+experiment+design&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Robustness to Outliers of Bounded-Error Estimators and Consequences on Experiment Design",
+   "doi": "10.1007/978-1-4757-9545-5_13",
+   "year": 1996
+  },
+  {
+   "title": "On bounded‐error identification of feedback systems",
+   "doi": "10.1002/acs.4480090106",
+   "year": 1995
+  },
+  {
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "year": 2019
+  },
+  {
+   "title": "Design of feedback control systems with a sector-bounded nonlinearity using Zakian's framework",
+   "doi": "10.58837/chula.the.2010.1791",
+   "year": null
+  },
+  {
+   "title": "System Identification Using Variable Step Size LMS with Bounded Error Feedback",
+   "doi": "10.1109/icecai72248.2026.11809238",
+   "year": 2026
+  },
+  {
+   "title": "Experiment design in a bounded-error context: Comparison with D-optimality",
+   "doi": "10.1016/0005-1098(89)90006-x",
+   "year": 1989
+  },
+  {
+   "title": "System Identification for Coprime Factor Plant Description with Bounded Error",
+   "doi": "10.23919/acc.1992.4792297",
+   "year": 1992
+  },
+  {
+   "title": "Optimized design of error sensors in active noise control window applying boundary control",
+   "doi": "10.32657/10356/161733",
+   "year": null
+  },
+  {
+   "title": "8.6 Design of robust multivariable controllers in presence of bounded uncertainties",
+   "doi": "10.1515/9783112715796-041",
+   "year": 1988
+  },
+  {
+   "title": "Minimax optimal control of uncertain quasi-integrable Hamiltonian systems with time-delayed bounded feedback",
+   "doi": "10.1016/j.probengmech.2010.01.007",
+   "year": 2010
+  },
+  {
+   "title": "On discrete time error sign identification algorithms with bounded noise",
+   "doi": "10.1109/cca.1992.269740",
+   "year": null
+  },
+  {
+   "title": "Feedback of Uncertainties on Experiment Design",
+   "doi": "10.1007/978-3-642-01384-3_10",
+   "year": 2009
+  },
+  {
+   "title": "Directional Active Noise Control with a Local Minimax Error Criterion",
+   "doi": "10.3390/app9194065",
+   "year": 2019
+  },
+  {
+   "title": "Robust identification and feedback design: An active noise control case study",
+   "doi": "10.1016/j.conengprac.2008.02.004",
+   "year": 2008
+  },
+  {
+   "title": "Minimax State Feedback Design with Norms on Initial Conditions, Disturbances, and Parameter Changes",
+   "doi": "10.23919/acc.1991.4791721",
+   "year": 1991
+  },
+  {
+   "title": "AN IDENTIFICATION ALGORITHM FOR FEEDBACK ACTIVE CONTROL",
+   "doi": "10.1142/9789812811707_0007",
+   "year": 2001
+  },
+  {
+   "title": "Adaptive design of robust feedback controllers for active noise control",
+   "doi": "10.1049/ic:19971325",
+   "year": 1997
+  },
+  {
+   "title": "Optimal Infinite-Horizon Multicriteria Feedback Control of Stationary Systems with Minimax Objectives and Bounded Disturbances",
+   "doi": "10.1023/a:1021766910302",
+   "year": 1999
+  },
+  {
+   "title": "Robustness to Outliers of Bounded-Error Estimators, Consequences on Experiment Design",
+   "doi": "10.1016/s1474-6670(17)52502-1",
+   "year": 1991
+  },
+  {
+   "title": "Experiment design for bounded-error models",
+   "doi": "10.1016/0378-4754(90)90013-9",
+   "year": 1990
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "query": "safe online dynamics identification uncertain Euler Lagrange robotic systems parameter estimation",
+ "url": "https://api.crossref.org/works?query.bibliographic=safe+online+dynamics+identification+uncertain+Euler+Lagrange+robotic+systems+parameter+estimation&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Leader–Follower Synchronization of Uncertain Euler–Lagrange Dynamics with Input Constraints",
+   "doi": "10.3390/aerospace7090127",
+   "year": 2020
+  },
+  {
+   "title": "Parameter convergence via a novel PI-like composite adaptive controller for uncertain Euler-Lagrange systems",
+   "doi": "10.1109/cdc.2016.7798439",
+   "year": 2016
+  },
+  {
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism_supp1-3410299.mp4",
+   "doi": "10.1109/tmech.2024.3410299/mm1",
+   "year": null
+  },
+  {
+   "title": "Resilient adaptive leader-following consensus of multiple uncertain Euler–Lagrange systems under disturbances and DoS attacks",
+   "doi": "10.1108/ria-01-2026-0053",
+   "year": 2026
+  },
+  {
+   "title": "Fault-Tolerant Cooperative Control of Multiple Uncertain Euler-Lagrange Systems with an Uncertain Leader",
+   "doi": "10.3390/electronics13112068",
+   "year": 2024
+  },
+  {
+   "title": "Observer-Based Robust Control for Uncertain Euler–Lagrange Systems with Input Delay",
+   "doi": "10.2514/1.g004902",
+   "year": 2020
+  },
+  {
+   "title": "Fixed-time synchronization of networked uncertain Euler–Lagrange systems",
+   "doi": "10.1016/j.automatica.2022.110571",
+   "year": 2022
+  },
+  {
+   "title": "Parameter Estimation and Adaptive Control of Euler-Lagrange Systems Using the Power Balance Equation Parameterization",
+   "doi": "10.1016/j.ifacol.2021.11.065",
+   "year": 2021
+  },
+  {
+   "title": "Event-Triggered Exponential Practical Tracking for Uncertain Euler-Lagrange Systems",
+   "doi": "10.23919/acc50511.2021.9483278",
+   "year": 2021
+  },
+  {
+   "title": "Towards structure-independent stabilization for uncertain underactuated Euler–Lagrange systems",
+   "doi": "10.1016/j.automatica.2019.108775",
+   "year": 2020
+  },
+  {
+   "title": "Event-Triggered Integral Sliding Mode Control for an Uncertain Euler–Lagrange System with Actuator Saturation",
+   "doi": "10.1007/978-981-16-1777-5_10",
+   "year": 2021
+  },
+  {
+   "title": "Flocking of networked uncertain Euler–Lagrange systems on directed graphs",
+   "doi": "10.1016/j.automatica.2013.05.029",
+   "year": 2013
+  },
+  {
+   "title": "Anti-windup Controller Design using Gravity Compensation with Parameter Estimation Error for Euler–Lagrange Systems with Actuator Saturation",
+   "doi": "10.3182/20100913-3-us-2015.00004",
+   "year": 2010
+  },
+  {
+   "title": "Tracking Continuous Non-Differentiable Trajectories in Euler-Lagrange Systems with Continuous Dynamics",
+   "doi": "10.2139/ssrn.5682696",
+   "year": 2025
+  },
+  {
+   "title": "Output feedback control of uncertain Euler–Lagrange systems by internal model",
+   "doi": "10.1016/j.automatica.2023.111189",
+   "year": 2023
+  },
+  {
+   "title": "Sampled-Data Semi-Global Practical Tracking for Uncertain Euler-Lagrange Systems",
+   "doi": "10.1109/cac57257.2022.10054911",
+   "year": 2022
+  },
+  {
+   "title": "Safe-by-design control for Euler–Lagrange systems",
+   "doi": "10.1016/j.automatica.2022.110620",
+   "year": 2022
+  },
+  {
+   "title": "Composite Adaptive Control of Uncertain Euler‐Lagrange Systems with Parameter Convergence without PE Condition",
+   "doi": "10.1002/asjc.1877",
+   "year": 2018
+  },
+  {
+   "title": "Constrained Optimization-Based Neuro-Adaptive Control (CoNAC) for Uncertain Euler-Lagrange Systems Under Weight and Input Constraints",
+   "doi": "10.36227/techrxiv.172954216.68720680/v1",
+   "year": 2024
+  },
+  {
+   "title": "Distributed Optimization for Uncertain Euler-Lagrange Systems with Inequality Constraints",
+   "doi": "10.1109/icus66297.2025.11294964",
+   "year": 2025
+  }
+ ]
+}

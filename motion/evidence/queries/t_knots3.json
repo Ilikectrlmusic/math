@@ -1,0 +1,67 @@
+{
+ "query": "Asymptotic behavior of best approximation by piecewise polynomials",
+ "url": "https://api.crossref.org/works?query.title=Asymptotic+behavior+of+best+approximation+by+piecewise+polynomials&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Best approximation by piecewise polynomials with variable knots and degrees",
+   "doi": "10.1016/0021-9045(79)90128-x",
+   "year": 1979
+  },
+  {
+   "title": "Behavior of polynomials of best Hp approximation",
+   "doi": "10.1016/0019-3577(95)98204-o",
+   "year": 1995
+  },
+  {
+   "title": "Behavior of polynomials of best uniform approximation",
+   "doi": "10.1090/s0002-9947-1989-0961628-3",
+   "year": 1989
+  },
+  {
+   "title": "Asymptotic Behavior of the Best Polynomial Approximation",
+   "doi": "10.1145/321088.321102",
+   "year": 1961
+  },
+  {
+   "title": "Best piecewise polynomial approximation",
+   "doi": "10.1007/bf00967102",
+   "year": 1975
+  },
+  {
+   "title": "Approximation with Asymptotic Polynomials",
+   "doi": "10.1007/978-3-540-46551-5_17",
+   "year": null
+  },
+  {
+   "title": "Best approximation by polynomials",
+   "doi": "10.1017/s0004972700037643",
+   "year": 2003
+  },
+  {
+   "title": "Best approximation by polynomials",
+   "doi": "10.1016/0021-9045(77)90118-6",
+   "year": 1977
+  },
+  {
+   "title": "Best Approximation by polynomials",
+   "doi": "10.1090/coll/020/05",
+   "year": 1935
+  },
+  {
+   "title": "Best piecewise monotone uniform approximation",
+   "doi": "10.1016/0021-9045(90)90128-d",
+   "year": 1990
+  },
+  {
+   "title": "Nonlinear Approximation from Differentiable Piecewise Polynomials",
+   "doi": "10.21236/ada640663",
+   "year": 2002
+  },
+  {
+   "title": "Nonlinear Approximation from Differentiable Piecewise Polynomials",
+   "doi": "10.1137/s0036141002409374",
+   "year": 2003
+  }
+ ]
+}

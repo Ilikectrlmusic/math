@@ -1,0 +1,67 @@
+{
+ "query": "Optimal sampling for linear control systems",
+ "url": "https://api.crossref.org/works?query.title=Optimal+sampling+for+linear+control+systems&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "The Optimal Sampling Pattern for Linear Control Systems",
+   "doi": "10.1109/tac.2013.2279913",
+   "year": 2014
+  },
+  {
+   "title": "Linear Optimal Control Systems",
+   "doi": "10.1115/1.3426828",
+   "year": 1974
+  },
+  {
+   "title": "Linear optimal control systems",
+   "doi": "10.1109/tac.1974.1100628",
+   "year": 1974
+  },
+  {
+   "title": "Optimal control (linear systems)",
+   "doi": "10.1036/1097-8542.473800",
+   "year": null
+  },
+  {
+   "title": "Optimal Synthesis of Linear Sampling Control Systems Using Generalized Performance Indexes",
+   "doi": "10.1115/1.4012899",
+   "year": 1958
+  },
+  {
+   "title": "Game-Theoretic Analysis of Optimal Control and Sampling for Linear Stochastic Systems",
+   "doi": "10.1109/allerton.2019.8919794",
+   "year": 2019
+  },
+  {
+   "title": "Linear Systems and Optimal Control",
+   "doi": "10.1007/978-3-642-61312-8",
+   "year": 1989
+  },
+  {
+   "title": "Optimal Control of Linear Systems",
+   "doi": "10.1142/9789812831651_0008",
+   "year": 1995
+  },
+  {
+   "title": "Data-Sampling Based Controllability Analysis and Optimal Control of Linear Multi-Agent Systems",
+   "doi": "10.1007/s11424-024-3295-9",
+   "year": 2024
+  },
+  {
+   "title": "Sampling and control of switched linear systems",
+   "doi": "10.1109/cdc.2002.1185067",
+   "year": null
+  },
+  {
+   "title": "Linear Optimal Control Systems Incorporating Observers",
+   "doi": "10.1201/9781315216348-4",
+   "year": 2018
+  },
+  {
+   "title": "Sampling and control of switched linear systems",
+   "doi": "10.1016/j.jfranklin.2004.07.002",
+   "year": 2004
+  }
+ ]
+}
