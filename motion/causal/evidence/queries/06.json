@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=double+exponential+error+decay+feedback+communication+control+decentralized+team+sequential+double+exponentially+consensus&rows=20",
+ "date": "2026-12-14",
+ "query": "double exponential error decay feedback communication control decentralized team sequential double exponentially consensus",
+ "records": [
+  {
+   "doi": "10.1016/s0019-9958(70)90159-2",
+   "title": "Exponential error bounds for discrete memoryless channels with sequential decision feedback",
+   "year": 1970
+  },
+  {
+   "doi": "10.1109/tsp.2025.3564416/mm1",
+   "title": "Differential error feedback for communication-efficient decentralized learning_supp1-3564416.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.automatica.2021.109593",
+   "title": "Cooperative control of double-integrator agents with heterogeneous control gains: Exponential consensus conditions and the heterogeneity-metric",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/ccc50068.2020.9188838",
+   "title": "Leader-Following Consensus for Double-Integrator Multi-Agent Systems via Sampled Output Feedback",
+   "year": 2020
+  },
+  {
+   "doi": "10.1364/cleo.1983.thh3",
+   "title": "Double exponential decay of photorefractive gratings in Bi12SiO20",
+   "year": 1983
+  },
+  {
+   "doi": "10.1002/stc.1552",
+   "title": "A double homotopy approach for decentralized H∞ control of civil structures",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/0030-4018(85)90092-6",
+   "title": "Double-exponential decay of flourescence from polarized atoms",
+   "year": 1985
+  },
+  {
+   "doi": "10.23919/ecc.2018.8550196",
+   "title": "On hyper-exponential output-feedback stabilization of a double integrator by using artificial delay",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/0165-6147(85)90185-3",
+   "title": "A program for double exponential decay",
+   "year": 1985
+  },
+  {
+   "doi": "10.2514/6.2019-1161",
+   "title": "Decentralized Consensus Control of Rigid Bodies Using Exponential Coordinates",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/wcica.2014.7053467",
+   "title": "Sampled position feedback consensus of multiple double integrators with jointly-connected topologies",
+   "year": 2014
+  },
+  {
+   "doi": "10.1093/imamci/dnx033",
+   "title": "Consensus-based rendezvous control of double integrators via binary relative positions and velocity feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.2172/1973461",
+   "title": "Neutrinoless Double-Beta Decay from Lattice QCD",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/a5040604",
+   "title": "Laplace–Fourier Transform of the Stretched Exponential Function: Analytic Error Bounds, Double Exponential Transform, and Open-Source Implementation “libkww”",
+   "year": 2012
+  },
+  {
+   "doi": "10.2172/1988488",
+   "title": "Neutrinoless Double-Beta Decay from Lattice QCD",
+   "year": 2023
+  },
+  {
+   "doi": "10.1036/1097-8542.901700",
+   "title": "Double-beta decay",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781118445112.stat08468",
+   "title": "Double and Higher‐Order Exponentially Weighted Moving Average Control Charts",
+   "year": 2024
+  },
+  {
+   "doi": "10.2135/cropsci2008.01.0056",
+   "title": "Double Exponential Model Describes Decay of Hybrid Bermudagrass Thatch",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/978-1-84800-015-5_4",
+   "title": "Consensus Algorithms for Double-integrator Dynamics",
+   "year": 2008
+  },
+  {
+   "doi": "10.1002/rnc.3361",
+   "title": "Robust consensus tracking of double-integrator dynamics by bounded distributed control",
+   "year": 2015
+  }
+ ]
+}

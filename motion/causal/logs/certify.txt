@@ -1,0 +1,23 @@
+bridge derivative: (q**4 - q**3 - 2*q - 1)/q
+substitute: (q**4 - q**3 + q**2 - 5*q + 1)/(2*q)
+substitute: (q - 1)*(2*q**3 + 3*q - 1)*(q**3 - q**2 - q - 1)/(2*(q + 1)**2*(q**2 + 1))
+bridge derivative: (q**5 - q**3 - 2*q**2 - 2*q - 1)/q
+substitute: (q**5 - 3*q**2 - 4*q + 1)/(2*q)
+substitute: q*(q - 1)*(2*q**6 - q**4 - 4*q**3 - 4*q**2 - 2*q + 1)/(2*(q + 1)**2*(q**2 + 1))
+last block identity OK
+template endpoint pairs checked: 724
+full exact comparison with explicit word 330
+    expansions  naive_gates  bits_num
+N
+1            0            1        10
+2            2            3        13
+3            6            7        18
+4            6           15        35
+5            7           31        53
+6           11           63       124
+7           11          127       219
+8           18          255       369
+9           14          511       915
+10          19         1023      1945
+11          20         2047      3373
+closed-path exact boxes and all first-responses certified: 540

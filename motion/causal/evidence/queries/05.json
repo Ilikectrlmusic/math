@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=multiagent+consensus+minimax+optimal+contraction+rate+robust+agreement+range+reduction+bounds+worst+case+common+signals&rows=20",
+ "date": "2026-12-14",
+ "query": "multiagent consensus minimax optimal contraction rate robust agreement range reduction bounds worst case common signals",
+ "records": [
+  {
+   "doi": "10.65109/nqbb2145",
+   "title": "Worst-case Bounds for Spending a Common Budget",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/cdc.1992.371684",
+   "title": "Worst-case system identification in l/sub 1/: error bounds, optimal models and model reduction",
+   "year": null
+  },
+  {
+   "doi": "10.1515/9781400825110.121",
+   "title": "Chapter 6 Minimax As A Robust Strategy For Discrete Rival Scenarios",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tsmc.2026.3746026/mm1",
+   "title": "Worst-Case Optimal -Rate Stability of KL Divergence Under Perturbations of Gaussian Distributions_supp1-3746026.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.automatica.2004.11.027",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184567",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0967-0661(95)90133-7",
+   "title": "Worst-case system identification in H∞: Error bounds and optimal models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/acc.2015.7172171",
+   "title": "Optimal worst-case dynamic average consensus",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/isit.1997.613004",
+   "title": "The optimal linear worst-case information rate",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc45564.2020.9147401",
+   "title": "Direct Synthesis of Iterative Algorithms With Bounds on Achievable Worst-Case Convergence Rate",
+   "year": 2020
+  },
+  {
+   "doi": "10.1145/3810900.3810910",
+   "title": "Dynamic Range Filtering Beyond Worst-Case Bounds",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.2289684",
+   "title": "Robust Worst-Case Optimal Investment",
+   "year": 2013
+  },
+  {
+   "doi": "10.2139/ssrn.4912552",
+   "title": "Nesterov Meets Optimism: Rate-Optimal Separable Minimax Optimization",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)48230-9",
+   "title": "Worst-Case System Identification in H ∞ : Error Bounds and Optimal Models",
+   "year": 1993
+  },
+  {
+   "doi": "10.1002/rnc.70745",
+   "title": "Inverse Reinforcement Learning for Optimal Consensus in Input‐Delay Multiagent Systems With Saturating Actuators",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/acc.1991.4791958",
+   "title": "Robust Optimal Control with a Worst Case Time Domain Performance Criterion",
+   "year": 1991
+  },
+  {
+   "doi": "10.1002/rnc.5093",
+   "title": "Data rate for output feedback consensus of uncertain nonlinear multiagent systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.23919/ecc.1999.7099434",
+   "title": "Worst-case optimal noncausal motion planning for residual vibration reduction",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/ojcsys.2026.3737635/mm1",
+   "title": "Worst-Case Distance-Aware Error Bounds for Neural Networks_supp1-3737635.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tii.2026.3727438/mm1",
+   "title": "Event-Based Optimal Consensus of Heterogeneous Multiagent Systems With Time Delays_supp1-3727438.pdf",
+   "year": null
+  }
+ ]
+}

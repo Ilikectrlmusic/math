@@ -1,0 +1,5 @@
+records 439 unique DOI 391
+focus Counter({'摘要': 12, '正文选读': 7, '仅书目': 5})
+same DOI as in earlier motion catalogs
+08.3 10.1109/tcyb.2026.3721396
+17.0 10.23919/chicc.2018.8482898

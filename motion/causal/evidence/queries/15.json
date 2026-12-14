@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=simultaneous+stabilization+and+identification+networked+nonlinear+Euler+Lagrange+multi+agent+synchronization+bounded+error+identification+safe+learning&rows=20",
+ "date": "2026-12-14",
+ "query": "simultaneous stabilization and identification networked nonlinear Euler Lagrange multi agent synchronization bounded error identification safe learning",
+ "records": [
+  {
+   "doi": "10.1115/1.4028687",
+   "title": "Cooperative Optimal Synchronization of Networked Uncertain Nonlinear Euler–Lagrange Heterogeneous Multi-Agent Systems With Switching Topologies",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.ins.2015.09.032",
+   "title": "Constrained distributed cooperative synchronization and reconfigurable control of heterogeneous networked Euler–Lagrange multi-agent systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1049/cp.2013.0014",
+   "title": "Constrained synchronization control of networked nonlinear euler-lagrange systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-030-39536-0_7",
+   "title": "Distributed Average Tracking for Networked Euler–Lagrange Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/tcyb.2021.3066639",
+   "title": "Optimal Bounded Ellipsoid Identification With Deterministic and Bounded Learning Gains: Design and Application to Euler–Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.3172",
+   "title": "Cooperative controller design for synchronization of networked uncertain Euler-Lagrange systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.robot.2023.104486",
+   "title": "Distributed safe formation maneuver control of Euler–Lagrange multi-agent systems in a partially unknown environment by safe reinforcement learning",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110571",
+   "title": "Fixed-time synchronization of networked uncertain Euler–Lagrange systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240353",
+   "title": "Leader-Follower Synchronization for Networked Euler-Lagrange Systems with Input Constraint: A Learning Approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2017.11.017",
+   "title": "Decentralized adaptive synchronization with bounded identification errors for discrete-time nonlinear multi-agent systems with unknown parameters and unknown high-frequency gains",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/978-1-4757-9545-5_21",
+   "title": "Robust Identification and Prediction for Nonlinear State-Space Models with Bounded Output Error",
+   "year": 1996
+  },
+  {
+   "doi": "10.1002/9781119189053.ch8",
+   "title": "Synchronization for Nonlinear Multi‐agent Systems by Adaptive Iterative Learning Control",
+   "year": 2017
+  },
+  {
+   "doi": "10.1002/9781119189053.ch10",
+   "title": "Synchronization for Networked Lagrangian Systems under Directed Graphs",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/docs55193.2022.9967735",
+   "title": "Cooperative Adaptive Identification and Force Control for Networked Euler-Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/acc.2010.5530541",
+   "title": "Passivity-based output synchronization of networked Euler-Lagrange systems subject to nonholonomic constraints",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/cca.2014.6981396",
+   "title": "Distributed robust synchronization tracking control of networked Euler-Lagrange systems via reference information estimation",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tcyb.2020.3031009",
+   "title": "Robust Synchronization Control of Switched Networked Euler–Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.31390/gradschool_theses.4203",
+   "title": "Distributed Stabilization of Nonlinear Multi-Agent Systems",
+   "year": null
+  },
+  {
+   "doi": "10.1002/rnc.3830",
+   "title": "Leader‐following consensus with connectivity preservation of uncertain Euler–Lagrange multi‐agent systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-1-84996-513-2_22",
+   "title": "Bounded Error Identification of Hammerstein Systems with Backlash",
+   "year": 2010
+  }
+ ]
+}

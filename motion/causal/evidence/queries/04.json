@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=multi+stage+robust+control+unknown+parameters+interval+reachability+explicit+solution+backward+viability+scalar&rows=20",
+ "date": "2026-12-14",
+ "query": "multi stage robust control unknown parameters interval reachability explicit solution backward viability scalar",
+ "records": [
+  {
+   "doi": "10.21236/ada461259",
+   "title": "Explicit Solution to a Robust Queueing Control Problem",
+   "year": 2001
+  },
+  {
+   "doi": "10.1002/acs.2540",
+   "title": "The robust adaptive control of chaotic systems with unknown parameters and external disturbance via a scalar input",
+   "year": 2015
+  },
+  {
+   "doi": "10.70675/58fedfc1z8a0cz47e3zb63fz4bbc89f3c59f",
+   "title": "Robust Interval Observer Design for Systems with Unknown Inputs : Applications to Fault-Tolerant Control",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc60939.2024.10644801",
+   "title": "Construction of Robust NCR for Input-Constrained Discrete Nonlinear Systems Using Backward Reachability",
+   "year": 2024
+  },
+  {
+   "doi": "10.18411/gdsn-25-12-2017-44",
+   "title": "Robust decentralized control with scalar output of multi-agent structurally uncertain plants with state delay",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/acc.2003.1240435",
+   "title": "A noncombinatorial necessary and sufficient 'vertex' solution for checking robust stability of polytopes of matrices induced by interval parameters",
+   "year": null
+  },
+  {
+   "doi": "10.23919/ecc.2001.7076033",
+   "title": "Robust model predictive control: Piecewise linear explicit solution",
+   "year": 2001
+  },
+  {
+   "doi": "10.1016/j.ejcon.2023.100878",
+   "title": "Robust data-driven predictive control of unknown nonlinear systems using reachability analysis",
+   "year": 2023
+  },
+  {
+   "doi": "10.20944/preprints202309.0002.v1",
+   "title": "Distributed Robust Formation Tracking Control for Quadrotor UAVs with Unknown Parameters and Uncertain Disturbances",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/ddcls52934.2021.9455550",
+   "title": "Robust Zonotopic-based Interval Fault Estimation for Multi-agent Systems with Unknown but Bounded Noise",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867853",
+   "title": "Set-Based Reachability and the Explicit Solution of Linear MPC using Hybrid Zonotopes",
+   "year": 2022
+  },
+  {
+   "doi": "10.52267/ijaser.2022.3307",
+   "title": "HIGH GAIN FEEDBACK ROBUST CONTROL FOR FLOCKING OF MULTI-AGENT SYSTEM WITH UNKNOWN PARAMETERS",
+   "year": 2022
+  },
+  {
+   "doi": "10.1080/00051144.2019.1570630",
+   "title": "High-frequency feedback robust control for flocking of multi-agent system with unknown parameters",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/med.2008.4602102",
+   "title": "Explicit robust multi-model predictive control",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/cdc51059.2022.9993217",
+   "title": "Comparative Analysis of Interval Reachability for Robust Implicit and Feedforward Neural Networks",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/acc.1988.4789839",
+   "title": "Robust stabilization of normalized coprime factors: an explicit H<sub>∞</sub> solution",
+   "year": 1988
+  },
+  {
+   "doi": "10.1061/40996(330)470",
+   "title": "Multi-Stage Inventory Control under Unknown Demand Distribution Function",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.conengprac.2025.106655",
+   "title": "Multi-agent interaction and enhanced safety in autonomous overtaking with backward reachability analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc.1995.480542",
+   "title": "Robust adaptive control problem for linear systems with unknown parameters",
+   "year": null
+  },
+  {
+   "doi": "10.1002/asjc.3694",
+   "title": "Interval estimation for discrete‐time linear systems based on unknown input observer and reachability analysis",
+   "year": 2025
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+('18.0', 'abstract length', 1114, [])
+('18.6', 'abstract length', 1105, [])
+('19.6', 'abstract length', 0, [])

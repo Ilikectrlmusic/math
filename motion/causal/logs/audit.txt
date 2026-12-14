@@ -1,0 +1,6 @@
+two-sided inverse identities, exact rationals: 576
+verified tapes 98 worlds 11252 DOP853 replays 24
+state_difference    2.371692e-19
+peak_difference     6.661338e-16
+dtype: float64
+hub runs 378 star passes 378 all-pairs passes 245

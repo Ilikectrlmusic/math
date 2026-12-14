@@ -1,0 +1,16 @@
+('00.0', 'abstract length', 1203, ['https://hal.science/hal-04097679/document', 'https://hal.science/hal-04097679v4/document', 'https://hal.science/hal-04097679v5/document'])
+('00.5', 'https://arxiv.org/pdf/2004.08490', 'pdf')
+('00.6', 'abstract length', 0, ['https://hal.science/hal-05667307v1/file/hal_Constraint_uncertainty_with_continuous_budgeted_uncertainty.pdf', 'https://hal.science/hal-05667307v1/f
+('03.2', 'https://link.springer.com/content/pdf/10.1007/s10107-023-02053-0.pdf', 'pdf')
+('05.7', 'abstract length', 606, [])
+('06.0', 'abstract length', 0, ['https://www.sciencedirect.com/science/article/pii/S0019995870901592/pdf', 'https://www.sciencedirect.com/science/article/pii/S0019995870901592/pdf'
+('08.1', 'abstract length', 663, [])
+('08.3', 'https://kclpure.kcl.ac.uk/ws/files/384840138/Consensus_of_Euler-Lagrange_Multi-Agent_Systems_With_Distributed_Event-Triggered_Communications_Accepted_Version_.pdf', 'pdf'
+('08.4', 'https://scholars.cityu.edu.hk/ws/files/187669701/162006704.pdf', 'pdf')
+('09.1', 'abstract length', 829, [])
+('10.13', 'https://arxiv.org/pdf/2511.22758', 'pdf')
+('10.14', 'https://arxiv.org/pdf/1912.03550', 'pdf')
+('11.13', 'abstract length', 1574, [])
+('12.7', 'abstract length', 0, ['http://www.optimization-online.org/DB_FILE/2010/12/2868.pdf'])
+('14.3', 'abstract length', 0, [])
+('15.0', 'abstract length', 982, [])
