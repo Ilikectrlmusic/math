@@ -1,0 +1,15 @@
+zero D1 silence
+zero D1 silence
+zero D2 even necessary
+zero D2 odd necessary
+zero D2 two roots
+zero D2 one root
+positive P3 two nearby leaves 1/5 6/25 q*(q**2 - 4*q + 1)/(2*(q + 1)*(q**2 + 1))
+positive P3 opposite pair 1/5 6/25 -q*(q**3 - q**2 + 3*q - 1)/((q + 1)*(q**2 + 1))
+positive P3 cross 1/5 6/25 -(3*q - 1)/(q + 1)
+positive P3 cap 1/5 6/25 -(11*q**3 + 13*q**2 + 35*q - 11)/(12*(q + 1)*(q**2 + 1))
+positive P3 ratio 1/5 6/25 -(q**2 + 2*q - 1)/(2*(q**2 + 1))
+positive P3 decreasing 1/5 6/25 (q - 1)*(q**3 - 3*q**2 - 3*q - 3)/((q + 1)**2*(q**2 + 1)**2)
+zero P3 wing
+zero D6 matching recurrence
+zero D6 separation

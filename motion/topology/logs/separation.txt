@@ -1,0 +1,2 @@
+108 D6 parameter sizes. Root exclusions: 1944
+D6 finite witness passes

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=control+barrier+synchronization+multi+robot+system+edge+constraints+robust+formation+Euler+Lagrange&rows=20",
+ "date": "2026-12-14",
+ "query": "control barrier synchronization multi robot system edge constraints robust formation Euler Lagrange",
+ "records": [
+  {
+   "doi": "10.1038/s41598-026-45010-5",
+   "title": "Barrier Lyapunov function-based robust adaptive neural network control with dynamically adjusted activation functions for Euler–Lagrange systems under position constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/acc45564.2020.9147367",
+   "title": "Correct-by-Design Control Barrier Functions for Euler-Lagrange Systems with Input Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.1002/9781394400218.ch06",
+   "title": "Safety‐critical Control of Euler–Lagrange Systems: Incorporating Barrier and Energy Functions",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cca.2014.6981396",
+   "title": "Distributed robust synchronization tracking control of networked Euler-Lagrange systems via reference information estimation",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9303891",
+   "title": "Safe Tracking Control of an Uncertain Euler-Lagrange System with Full-State Constraints using Barrier Functions",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/acc.2010.5530541",
+   "title": "Passivity-based output synchronization of networked Euler-Lagrange systems subject to nonholonomic constraints",
+   "year": 2010
+  },
+  {
+   "doi": "10.1002/rnc.3172",
+   "title": "Cooperative controller design for synchronization of networked uncertain Euler-Lagrange systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.06.053",
+   "title": "Robust Control Design for Euler-Lagrange Systems with Output Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/tcyb.2020.3031009",
+   "title": "Robust Synchronization Control of Switched Networked Euler–Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.4575",
+   "title": "Event‐based distributed robust synchronization control for multiple Euler‐Lagrange systems without relative velocity measurements",
+   "year": 2019
+  },
+  {
+   "doi": "10.3390/aerospace7090127",
+   "title": "Leader–Follower Synchronization of Uncertain Euler–Lagrange Dynamics with Input Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.21203/rs.3.rs-278000/v1",
+   "title": "Distributed Robust Tracking Control for Multiple Euler–lagrange Systems With Full-state Constraints and Input Saturation via Event-triggered Control",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/ccc63176.2024.10661920",
+   "title": "Robust Event-Triggered Collision-Avoidance Formation Control for Uncertain Euler-Lagrange Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/23307706.2025.2608802",
+   "title": "Robust adaptive formation compensation control of coupled Euler-Lagrange systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10241067",
+   "title": "Robust Collision-Avoidance Formation Control for Uncertain Euler-Lagrange Systems with Communication Delay",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/rnc.7677",
+   "title": "Adaptive Saturated Obstacle Avoidance Trajectory Tracking Control for Euler–Lagrange Systems With Velocity Constraints",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/rnc.6308",
+   "title": "Synchronization control for multiple Euler–Lagrange systems in leader–follower framework under switching and event‐based communications",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.ins.2015.09.032",
+   "title": "Constrained distributed cooperative synchronization and reconfigurable control of heterogeneous networked Euler–Lagrange multi-agent systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1155/2021/1277349",
+   "title": "Robust Tracking Control of the Euler–Lagrange System Based on Barrier Lyapunov Function and Self‐Structuring Neural Networks",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/fasta61401.2024.10595248",
+   "title": "Robust multi-mobile robot formation control: A fully actuated system control approach",
+   "year": 2024
+  }
+ ]
+}

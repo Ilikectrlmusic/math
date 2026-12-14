@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=minimax+team+decision+causal+graph+order+information+communication+coordination+bounded+uncertainty&rows=20",
+ "date": "2026-12-14",
+ "query": "minimax team decision causal graph order information communication coordination bounded uncertainty",
+ "records": [
+  {
+   "doi": "10.21203/rs.3.rs-9248451/v1",
+   "title": "Emergent Communication via Causal Temporal Graph Networks: A Novel Framework for Decentralized Multi-Robot Coordination Without Explicit Message Passing",
+   "year": 2026
+  },
+  {
+   "doi": "10.31235/osf.io/qt498",
+   "title": "Bounded Reasoning and Higher-Order Uncertainty",
+   "year": 2021
+  },
+  {
+   "doi": "10.2139/ssrn.2116626",
+   "title": "Bounded Reasoning and Higher-Order Uncertainty",
+   "year": 2012
+  },
+  {
+   "doi": "10.1002/9781119261438.ch3",
+   "title": "Coordination Practices in the Extreme Environment: Communication, Reflexivity and Socialization",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/acc.2007.4282858",
+   "title": "Minimax Team Decision Problems",
+   "year": 2007
+  },
+  {
+   "doi": "10.21236/ada592847",
+   "title": "Information Theoretic Causal Coordination",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/ispw.1991.637543",
+   "title": "Team Coordination: Information Sharing + Policies",
+   "year": null
+  },
+  {
+   "doi": "10.1109/glocom.2006.840",
+   "title": "WLC38-6: Minimax Linear Precoding for MISO Broadcast Channels with Bounded Uncertainty",
+   "year": 2006
+  },
+  {
+   "doi": "10.1021/acs.jpca.4c00569.s001",
+   "title": "Subgraph Isomorphic Decision Tree to Predict Radical Thermochemistry with Bounded Uncertainty Estimation",
+   "year": null
+  },
+  {
+   "doi": "10.62311/nesx/rb-4sep-978-81-17475-96-6",
+   "title": "Causal Graph Decision Intelligence System",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.2813291",
+   "title": "‘Nudging’ Risky Decision-Making: The Causal Influence of Information Order",
+   "year": 2016
+  },
+  {
+   "doi": "10.70675/02a59bcfz95b8z490cz85dbz51284b7c84f8",
+   "title": "Nonlocality and self-testing graph states with bounded communication",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781119261438.ch2",
+   "title": "Team Coordination: What the Theory of Organizations has to Say",
+   "year": 2015
+  },
+  {
+   "doi": "10.2139/ssrn.3446877",
+   "title": "Information Order in Monotone Decision Problems Under Uncertainty",
+   "year": 2019
+  },
+  {
+   "doi": "10.1155/sec/2116169",
+   "title": "Risk‐Bounded Temporal Graph Decision Learning for DDoS Mitigation in Software‐Defined Internet of Things Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1177/1555343411399073",
+   "title": "Team Size, Team Role, Communication Modality, and Team Coordination in the Distributed Operation of Multiple Heterogeneous Unmanned Vehicles",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/indiancc.2019.8715636",
+   "title": "Approximate Closed-loop minimax MPC for Climate Control in Buildings in Presence of Additive Bounded Uncertainty",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-3-540-68437-4_4",
+   "title": "Subjective Information in Decision Making and Communication",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.7171278",
+   "title": "The Marketing Context Graph: A Governed Substrate for Causal Marketing Measurement and Auditable Decision Provenance Causal Inference as a Governed Layer on a Bitemporal Context Graph",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/9781119261438",
+   "title": "Team Coordination in Extreme Environments",
+   "year": 2015
+  }
+ ]
+}
