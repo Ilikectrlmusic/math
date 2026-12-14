@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=information+propagation+limitations+decentralized+control+communication+delay+locality+lower+bounds+consensus&rows=20",
+ "date": "2026-12-14",
+ "query": "information propagation limitations decentralized control communication delay locality lower bounds consensus",
+ "records": [
+  {
+   "doi": "10.1109/allerton.2016.7852351",
+   "title": "Polynomial optimization methods for determining lower bounds on decentralized assignability",
+   "year": 2016
+  },
+  {
+   "doi": "10.31274/etd-180810-2948",
+   "title": "Fundamental limitations on communication channels with noisy feedback: information flow, capacity and bounds",
+   "year": null
+  },
+  {
+   "doi": "10.2514/1.g001396",
+   "title": "Decentralized Consensus Control of a Rigid-Body Spacecraft Formation with Communication Delay",
+   "year": 2016
+  },
+  {
+   "doi": "10.1002/asjc.1476",
+   "title": "<i>L</i>‐Step Reachability and Observability of Networked Control Systems with Bandwidth Limitations: Feasible Lower Bounds on Communication Periods",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/isit.2008.4594937",
+   "title": "Information propagation speed in Delay Tolerant Networks: Analytic upper bounds",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/icct62929.2024.10874939",
+   "title": "Delay Analysis of All-Optical Network with Decentralized Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/s0019-9958(70)90234-2",
+   "title": "Counterexamples and bounds for graphs solvable with finite delay",
+   "year": 1970
+  },
+  {
+   "doi": "10.52202/085713-5786",
+   "title": "Regret Lower Bounds for Decentralized Multi-Agent Stochastic Shortest Path Problems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tit.2016.2646342",
+   "title": "Information-Theoretic Lower Bounds on Bayes Risk in Decentralized Estimation",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/0967-0661(93)90051-r",
+   "title": "032 Lower information bounds for an adaptive control problem",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/s0019-9958(77)90433-8",
+   "title": "An alternate proof of the composite lower bounds",
+   "year": 1977
+  },
+  {
+   "doi": "10.1109/icicip.2011.6008354",
+   "title": "Controlled consensus of multi-agent systems with communication time delay",
+   "year": 2011
+  },
+  {
+   "doi": "10.23919/chicc.2019.8865141",
+   "title": "Decentralized Event-triggered Communication for Consensus of Uncertain Multi-agent Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.62891/245865bd",
+   "title": "TimeChain: A Protocol for Decentralized Time Consensus A Novel Blockchain Architecture Based on Verifiable Delay Functions for Establishing Trustless Temporal Ordering",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ccdc.2017.7978760",
+   "title": "Weighted consensus of multi-agent systems with communication delay and self-delay",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cdc.2018.8618930",
+   "title": "Lower Bounds on the Maximum Delay Margin by Analytic Interpolation",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/s0019-9958(82)90382-5",
+   "title": "Circuit-size lower bounds and non-reducibility to sparse sets",
+   "year": 1982
+  },
+  {
+   "doi": "10.1016/0890-5401(87)90037-x",
+   "title": "Lower bounds on communication complexity",
+   "year": 1987
+  },
+  {
+   "doi": "10.1016/0020-0190(95)00147-5",
+   "title": "Lower bounds for two call control problems",
+   "year": 1995
+  },
+  {
+   "doi": "10.1016/s0019-9958(76)90378-8",
+   "title": "Lower bounds on the complexity of 0–1-valued recursive functions",
+   "year": 1976
+  }
+ ]
+}

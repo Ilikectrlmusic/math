@@ -1,0 +1,22 @@
+../latency/src/longer.py: OK
+../latency/src/joints.py: OK
+../latency/tests/positive.py: OK
+../latency/tests/phase.py: OK
+../latency/tests/relay.py: OK
+Running tests/certificate
+Running tests/corners
+Running tests/teams
+Running tests/windows
+Running src/analysis
+Running src/run_all
+Running src/noise
+Running src/guard
+Running tests/replay
+Running src/figures
+Finished
+
+real	2m9.409s
+user	2m0.601s
+sys	0m4.512s
+Files results/team_adaptive.csv and /tmp/rt.tDBj/roundtrip/results/team_adaptive.csv differ
+Files results/team_adaptive.npz and /tmp/rt.tDBj/roundtrip/results/team_adaptive.npz differ

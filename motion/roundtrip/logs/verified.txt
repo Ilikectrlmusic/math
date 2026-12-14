@@ -1,0 +1,21 @@
+../latency/src/longer.py: OK
+../latency/src/joints.py: OK
+../latency/tests/positive.py: OK
+../latency/tests/phase.py: OK
+../latency/tests/relay.py: OK
+Running tests/certificate
+Running tests/corners
+Running tests/teams
+Running tests/windows
+Running src/analysis
+Running src/run_all
+Running src/noise
+Running src/guard
+Running tests/replay
+Running src/figures
+Finished
+
+real	2m8.544s
+user	1m58.720s
+sys	0m5.167s
+Identical results and figures

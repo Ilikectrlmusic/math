@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=fundamental+limits+information+structure+delayed+sharing+control+teams+worst+case+networked+control+minimax+actuator+performance&rows=20",
+ "date": "2026-12-14",
+ "query": "fundamental limits information structure delayed sharing control teams worst case networked control minimax actuator performance",
+ "records": [
+  {
+   "doi": "10.1007/bfb0043627",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043621",
+   "title": "Optimal Control with a Worst-Case Performance Criterion and Applications",
+   "year": 1990
+  },
+  {
+   "doi": "10.1007/bfb0043623",
+   "title": "Linear control problems and an existence theorem",
+   "year": null
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10590947",
+   "title": "Minimax Performance Limits for Multiple-Model Estimation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184567",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043624",
+   "title": "Optimal disturbance rejection and performance robustness in linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2012.6314725",
+   "title": "Performance limits with preview information and actuator rate constraints",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/bfb0043628",
+   "title": "Model reduction with a finite-interval H ∞ criterion",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043625",
+   "title": "Necessary conditions for optimal disturbance rejection in linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/chilecon66915.2025.11476711",
+   "title": "Signal-to-Noise Ratio Fundamental Limits for Cascade Networked Control Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/bfb0043626",
+   "title": "Synthesis of finite-interval H ∞ controllers by state space methods",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043622",
+   "title": "Necessary conditions for optimality in problems with nonstandard cost functionals",
+   "year": null
+  },
+  {
+   "doi": "10.1007/11533382_16",
+   "title": "Performance Evaluation for Model-Based Networked Control Systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2016.7799348",
+   "title": "On stochastic dynamic games with delayed sharing information structure",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/9.668832",
+   "title": "Solution to the inverse problem of minimax control and worst case disturbance for linear continuous-time systems",
+   "year": 1998
+  },
+  {
+   "doi": "10.1016/j.automatica.2004.11.027",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": 2005
+  },
+  {
+   "doi": "10.23919/acc.2017.7963468",
+   "title": "Decentralized minimax control problems with partial history sharing",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cdc.1990.204063",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": 1990
+  },
+  {
+   "doi": "10.2316/journal.201.2014.4.201-2469",
+   "title": "PERFORMANCE IMPROVEMENT OF MINIMAX OPTIMIZED PI CONTROLLER-BASED DC DRIVE SYSTEM WITH ACTUATOR SATURATION",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/acc.1991.4791958",
+   "title": "Robust Optimal Control with a Worst Case Time Domain Performance Criterion",
+   "year": 1991
+  }
+ ]
+}

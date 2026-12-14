@@ -1,0 +1,2 @@
+exact 64 vertices 3600
+unequal gains 60 max gap 1.7763568394002505e-15

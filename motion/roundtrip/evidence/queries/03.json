@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=nonstochastic+control+delayed+sharing+asymmetric+delays+worst+case+information+structure&rows=20",
+ "date": "2026-12-14",
+ "query": "nonstochastic control delayed sharing asymmetric delays worst case information structure",
+ "records": [
+  {
+   "doi": "10.23919/ccc64809.2025.11178769",
+   "title": "Optimal Decentralized Control for Markov Jump Linear Systems with Asymmetric One-Step Delayed Information Sharing",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tcns.2016.2641802",
+   "title": "Optimal Decentralized Control With Asymmetric One-Step Delayed Information Sharing",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/bfb0043627",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2016.7799348",
+   "title": "On stochastic dynamic games with delayed sharing information structure",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/allerton.2008.4797620",
+   "title": "Worst-case asymmetric distributed source coding",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.istruc.2024.106394",
+   "title": "Delayed non‐fragile robust control of civil structure considering structural uncertainties, actuator faults, and control force time delays",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc.2015.7402085",
+   "title": "Nonstochastic information concepts for estimation and control",
+   "year": 2015
+  },
+  {
+   "doi": "10.58837/chula.the.2013.1368",
+   "title": "Worst-case performance analysis and controller synthesis for lur’e systems with time delays and parametric uncertainties",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0043621",
+   "title": "Optimal Control with a Worst-Case Performance Criterion and Applications",
+   "year": 1990
+  },
+  {
+   "doi": "10.1007/978-3-319-32372-5_14",
+   "title": "Synthesis of Distributed Control Laws for Multi-agent Systems Using Delayed Relative Information with LQR Performance",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/iaeac.2015.7428569",
+   "title": "Acceleration feedback control for teleoperation systems with asymmetric time-varying delays",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/tac.1976.1101273",
+   "title": "Decentralized stochastic control with delayed sharing information pattern",
+   "year": 1976
+  },
+  {
+   "doi": "10.1137/1.9781611972856.ch15",
+   "title": "Chapter 15: State-Dependent Delays That Depend on Delayed States",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/isit63088.2025.11195391",
+   "title": "Dynamic Programming and Information States for Decentralized Stochastic Control with Delayed Sharing Patterns",
+   "year": 2025
+  },
+  {
+   "doi": "10.52202/075280-0959",
+   "title": "Optimal Rates for Bandit Nonstochastic Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/bfb0043623",
+   "title": "Linear control problems and an existence theorem",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.3982516",
+   "title": "Delays in Patent Licensing under Asymmetric Information",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/acc.2010.5531478",
+   "title": "A structural result for delayed sharing information structures",
+   "year": 2010
+  },
+  {
+   "doi": "10.1002/9781394461851.ch11",
+   "title": "Decentralized\n                    <scp>LQG</scp>\n                    Control with\n                    <i>d</i>\n                    ‐Step Delayed Information Sharing Pattern",
+   "year": 2026
+  },
+  {
+   "doi": "10.18127/j20700814-202106-06",
+   "title": "Rapid analysis of electromagnetic compatibility of complex on-board radio systems by using experimentally improvable worst-case and conditionally worst-case models of unwanted \"Transmitter-to-Receiver\" couplings",
+   "year": 2021
+  }
+ ]
+}

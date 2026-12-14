@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=decentralized+minimax+teams+dynamic+programming+nonstochastic+information+state+partially+nested+uncertain+disturbances&rows=20",
+ "date": "2026-12-14",
+ "query": "decentralized minimax teams dynamic programming nonstochastic information state partially nested uncertain disturbances",
+ "records": [
+  {
+   "doi": "10.1016/j.ifacol.2019.12.134",
+   "title": "Decentralized Stochastic Control in Partially Nested Information Structures",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867460",
+   "title": "On Decentralized Minimax Control with Nested Subsystems",
+   "year": 2022
+  },
+  {
+   "doi": "10.22541/au.167024880.08267779/v1",
+   "title": "Event-Triggered Adaptive Dynamic Programming of Nonlinear System with Asymmetric Input Constraints and Uncertain Disturbances",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/11664550_13",
+   "title": "An Approximate Dynamic Programming Approach to Decentralized Control of Stochastic Systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-031-54071-4_5",
+   "title": "Control Policy Topologies and Dynamic Programming Methods in Decentralized Stochastic Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/e25121570",
+   "title": "Neural Adaptive H∞ Sliding-Mode Control for Uncertain Nonlinear Systems with Disturbances Using Adaptive Dynamic Programming",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119132677.ch2",
+   "title": "Adaptive Dynamic Programming for Uncertain Linear Systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9029695",
+   "title": "A New Result on Robust Adaptive Dynamic Programming for Uncertain Partially Linear Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/itoec69754.2026.11732742",
+   "title": "Dynamic-Observer-Based Control for Uncertain Vehicle Systems with Disturbances",
+   "year": 2026
+  },
+  {
+   "doi": "10.1093/imamci/dny022",
+   "title": "Finite-time robust decentralized control for uncertain singular large-scale systems with exogenous disturbances",
+   "year": 2018
+  },
+  {
+   "doi": "10.23919/ecc65951.2025.11187112",
+   "title": "Pathwise Information States and Dynamic Programming Equations for Decentralized Stochastic Optimal Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/isit63088.2025.11195391",
+   "title": "Dynamic Programming and Information States for Decentralized Stochastic Control with Delayed Sharing Patterns",
+   "year": 2025
+  },
+  {
+   "doi": "10.1201/9781003067702-17",
+   "title": "Frequency Domain Design for Maximizing Tolerance to Disturbances in Uncertain Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cdc.1997.652478",
+   "title": "Finite horizon minimax optimal control of stochastic partially observed time varying uncertain systems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2012.6315282",
+   "title": "Dynamic programming solutions for decentralized state-feedback LQG problems with communication delays",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/tac.2021.3121228",
+   "title": "Decentralized Learning for Optimality in Stochastic Dynamic Teams and Games With Local Control and Global State Information",
+   "year": 2022
+  },
+  {
+   "doi": "10.1115/1.4001275",
+   "title": "Minimax State/Residual-Energy Constrained Shapers for Flexible Structures: Linear Programming Approach",
+   "year": 2010
+  },
+  {
+   "doi": "10.18411/gdsn-25-12-2017-44",
+   "title": "Robust decentralized control with scalar output of multi-agent structurally uncertain plants with state delay",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/tac.2022.3215940",
+   "title": "On the Sample Complexity of Decentralized Linear Quadratic Regulator With Partially Nested Information Structure",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/bf02575922",
+   "title": "Linear programming with uncertain objective function: Minimax solution for relative loss",
+   "year": 1979
+  }
+ ]
+}

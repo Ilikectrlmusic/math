@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=distributed+control+multi+agent+time+delays+consensus+uncertain+Euler+Lagrange+adaptive+torque+saturation+minimum+time&rows=20",
+ "date": "2026-12-14",
+ "query": "distributed control multi agent time delays consensus uncertain Euler Lagrange adaptive torque saturation minimum time",
+ "records": [
+  {
+   "doi": "10.1109/tmech.2024.3410299/mm1",
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism_supp1-3410299.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.23919/chicc.2018.8482898",
+   "title": "Leader-Following Consensus of Uncertain Euler-Lagrange Multi-Agent Systems with Communication Delays",
+   "year": 2018
+  },
+  {
+   "doi": "10.1201/9781003394372-6",
+   "title": "Adaptive Finite-Time Consensus for Uncertain Nonlinear Mechanical Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1088/1402-4896/ae59c5",
+   "title": "Adaptive neural network control to achieve bipartite consensus in multiple uncertain Euler–Lagrange systems with time-varying delays",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.automatica.2024.111531",
+   "title": "Fully distributed adaptive control for output consensus of uncertain discrete-time linear multi-agent systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/chicc.2014.6896775",
+   "title": "Consensus with connectivity preservation of uncertain Euler-lagrange multi-agent systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1201/9781003394372-5",
+   "title": "Hierarchical Decomposition-Based Distributed Adaptive Consensus Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1201/9781003394372-4",
+   "title": "Auxiliary Filters-Based Distributed Adaptive Consensus Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/access.2020.3030805",
+   "title": "Robust Adaptive Finite-Time Tracking Control for Uncertain Euler-Lagrange Systems With Input Saturation",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/icc61519.2023.10441853",
+   "title": "Attitude Consensus of Multi-Agent Uncertain Rigid Bodies in Presence of Disturbances and Time-Delays",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cdc.2014.7039852",
+   "title": "Leader-following consensus with connectivity preservation of uncertain Euler-lagrange multi-agent systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/access.2019.2893261",
+   "title": "Distributed Coordinated Tracking Control for Multiple Uncertain Euler–Lagrange Systems With Time-Varying Communication Delays",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/acs.70148",
+   "title": "Distributed Adaptive Fixed‐Time Dynamic Memory Event‐Triggered Consensus of Switched Nonlinear Multi‐Agent Systems With State and Input Delays",
+   "year": 2026
+  },
+  {
+   "doi": "10.1201/9781003394372",
+   "title": "Distributed Adaptive Consensus Control of Uncertain Multi-Agent Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1155/2022/9914940",
+   "title": "Adaptive Fuzzy‐Sliding Consensus Control for Euler–Lagrange Systems with Time‐Varying Delays",
+   "year": 2022
+  },
+  {
+   "doi": "10.1201/9781003394372-9",
+   "title": "Distributed Event-Triggered Adaptive Output Feedback Control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1201/9781003394372-8",
+   "title": "Distributed Event-Triggered Adaptive Control: Leaderless Case",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s11071-025-11444-1",
+   "title": "Fully distributed robust adaptive fixed-time consensus for uncertain time-varying multi-agent systems with/without unknown control directions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1155/2021/5594053",
+   "title": "Distributed Adaptive Coordinated Control of Multiple Euler–Lagrange Systems considering Output Constraints and Time Delays",
+   "year": 2021
+  }
+ ]
+}
