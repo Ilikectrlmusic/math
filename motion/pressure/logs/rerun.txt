@@ -1,0 +1,31 @@
+../latency/src/joints.py: OK
+../latency/src/longer.py: OK
+../latency/notes/theorem.md: OK
+../latency/notes/lift.md: OK
+../latency/notes/upper.md: OK
+../latency/notes/two-holds.md: OK
+../latency/notes/communication.md: OK
+../causal/notes/game.md: OK
+../causal/notes/star.md: OK
+../causal/notes/plant.md: OK
+../topology/notes/model.md: OK
+../topology/notes/depth.md: OK
+../topology/notes/rounds.md: OK
+../topology/notes/pilots.md: OK
+2026-12-14T12:53:12+00:00 tests/symbols
+2026-12-14T12:53:14+00:00 tests/rounds
+2026-12-14T12:53:21+00:00 src/optimum
+2026-12-14T12:53:44+00:00 src/certify
+2026-12-14T12:53:44+00:00 src/find_seven
+2026-12-14T12:54:04+00:00 tests/seven
+2026-12-14T12:54:06+00:00 tests/grid
+2026-12-14T12:54:10+00:00 src/bench
+2026-12-14T12:54:28+00:00 tests/audit
+2026-12-14T12:54:39+00:00 src/figures
+Archive integrity OK
+2026-12-14T12:54:44+00:00 Complete
+
+real	1m32.326s
+user	1m30.288s
+sys	0m1.884s
+matched files 212

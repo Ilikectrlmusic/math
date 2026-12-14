@@ -1,0 +1,210 @@
+Status before clean rerun, 2026-12-14 at 12:51 UTC
+j000.npz valid 3ecc3c201c2e1020d9be4a6a59946c35f975b80d581c1d248762341476923a07
+j001.npz valid 92a17fd94fb0922e304e9f8cd7f32402f519171dbc1c8bd5b80977ba5442bed8
+j002.npz valid 0fbdec289281027d5aa9aa273d4fb2fedd126cd820a2f899b70862109ca85c7e
+j003.npz valid f4ba35f3e7edf7798d0d07cdea6e403001bdb876fd2e13b02ebe8158b553736a
+j004.npz valid fcdb538377aac0de0aa0796a3addced9dd803a3fd7ab92e39ebfc26127508b45
+j005.npz valid 9ac208d598f3539faca3f707907dc68c0c46e2d16ca7ceea6999f52c37df09c5
+j006.npz valid 6751b9b75da6dbb4f9df3b71b603f5ff950eb9611747050ceb1ab92e60e475a1
+j007.npz valid bbcfcd948c62ab0d061d813190eae5dccb0e68cd1abc541817a868cc9313e0c5
+j008.npz valid fda0eaab17ea501ff19bbed7d309f526ce979bf74c6a7b806afb9fe619014b97
+j009.npz invalid File is not a zip file
+j010.npz invalid File is not a zip file
+j011.npz invalid File is not a zip file
+j012.npz invalid File is not a zip file
+j013.npz invalid File is not a zip file
+j014.npz invalid File is not a zip file
+j015.npz invalid File is not a zip file
+j016.npz invalid File is not a zip file
+j017.npz invalid File is not a zip file
+j018.npz invalid File is not a zip file
+j019.npz invalid File is not a zip file
+j020.npz invalid File is not a zip file
+j021.npz invalid File is not a zip file
+j022.npz invalid File is not a zip file
+j023.npz invalid File is not a zip file
+j024.npz invalid File is not a zip file
+j025.npz invalid File is not a zip file
+j026.npz invalid File is not a zip file
+j027.npz invalid File is not a zip file
+j028.npz invalid File is not a zip file
+j029.npz invalid File is not a zip file
+j030.npz invalid File is not a zip file
+j031.npz invalid File is not a zip file
+j032.npz invalid File is not a zip file
+j033.npz invalid File is not a zip file
+j034.npz invalid File is not a zip file
+j035.npz invalid File is not a zip file
+j036.npz invalid File is not a zip file
+j037.npz invalid File is not a zip file
+j038.npz invalid File is not a zip file
+j039.npz invalid File is not a zip file
+j040.npz invalid File is not a zip file
+j041.npz invalid File is not a zip file
+j042.npz invalid File is not a zip file
+j043.npz invalid File is not a zip file
+j044.npz invalid File is not a zip file
+j045.npz invalid File is not a zip file
+j046.npz invalid File is not a zip file
+j047.npz invalid File is not a zip file
+j048.npz invalid File is not a zip file
+j049.npz invalid File is not a zip file
+j050.npz invalid File is not a zip file
+j051.npz invalid File is not a zip file
+j052.npz invalid File is not a zip file
+j053.npz invalid File is not a zip file
+j054.npz invalid File is not a zip file
+j055.npz invalid File is not a zip file
+j056.npz invalid File is not a zip file
+j057.npz invalid File is not a zip file
+j058.npz invalid File is not a zip file
+j059.npz invalid File is not a zip file
+j060.npz invalid File is not a zip file
+j061.npz invalid File is not a zip file
+j062.npz invalid File is not a zip file
+j063.npz invalid File is not a zip file
+j064.npz invalid File is not a zip file
+j065.npz invalid File is not a zip file
+j066.npz invalid File is not a zip file
+j067.npz invalid File is not a zip file
+j068.npz invalid File is not a zip file
+j069.npz invalid File is not a zip file
+j070.npz invalid File is not a zip file
+j071.npz invalid File is not a zip file
+j072.npz invalid File is not a zip file
+j073.npz invalid File is not a zip file
+j074.npz invalid File is not a zip file
+j075.npz invalid File is not a zip file
+j076.npz invalid File is not a zip file
+j077.npz invalid File is not a zip file
+j078.npz invalid File is not a zip file
+j079.npz invalid File is not a zip file
+j080.npz invalid File is not a zip file
+j081.npz invalid File is not a zip file
+j082.npz invalid File is not a zip file
+j083.npz invalid File is not a zip file
+j084.npz invalid File is not a zip file
+j085.npz invalid File is not a zip file
+j086.npz invalid File is not a zip file
+j087.npz invalid File is not a zip file
+j088.npz invalid File is not a zip file
+j089.npz invalid File is not a zip file
+j090.npz invalid File is not a zip file
+j091.npz invalid File is not a zip file
+j092.npz invalid File is not a zip file
+j093.npz invalid File is not a zip file
+j094.npz invalid File is not a zip file
+j095.npz invalid File is not a zip file
+j096.npz invalid File is not a zip file
+j097.npz invalid File is not a zip file
+j098.npz invalid File is not a zip file
+j099.npz invalid File is not a zip file
+j100.npz invalid File is not a zip file
+j101.npz invalid File is not a zip file
+j102.npz invalid File is not a zip file
+j103.npz invalid File is not a zip file
+j104.npz invalid File is not a zip file
+j105.npz invalid File is not a zip file
+j106.npz invalid File is not a zip file
+j107.npz invalid File is not a zip file
+j108.npz invalid File is not a zip file
+j109.npz invalid File is not a zip file
+j110.npz invalid File is not a zip file
+j111.npz invalid File is not a zip file
+j112.npz invalid File is not a zip file
+j113.npz invalid File is not a zip file
+j114.npz invalid File is not a zip file
+j115.npz invalid File is not a zip file
+j116.npz invalid File is not a zip file
+j117.npz invalid File is not a zip file
+j118.npz invalid File is not a zip file
+j119.npz invalid File is not a zip file
+j120.npz invalid File is not a zip file
+j121.npz invalid File is not a zip file
+j122.npz invalid File is not a zip file
+j123.npz invalid File is not a zip file
+j124.npz invalid File is not a zip file
+j125.npz invalid File is not a zip file
+j126.npz invalid File is not a zip file
+j127.npz invalid File is not a zip file
+j128.npz invalid File is not a zip file
+j129.npz invalid File is not a zip file
+j130.npz invalid File is not a zip file
+j131.npz invalid File is not a zip file
+j132.npz invalid File is not a zip file
+j133.npz invalid File is not a zip file
+j134.npz invalid File is not a zip file
+j135.npz invalid File is not a zip file
+j136.npz invalid File is not a zip file
+j137.npz invalid File is not a zip file
+j138.npz invalid File is not a zip file
+j139.npz invalid File is not a zip file
+j140.npz invalid File is not a zip file
+j141.npz invalid File is not a zip file
+j142.npz invalid File is not a zip file
+j143.npz invalid File is not a zip file
+j144.npz invalid File is not a zip file
+j145.npz invalid File is not a zip file
+j146.npz invalid File is not a zip file
+j147.npz invalid File is not a zip file
+j148.npz invalid File is not a zip file
+j149.npz invalid File is not a zip file
+j150.npz invalid File is not a zip file
+j151.npz invalid File is not a zip file
+j152.npz invalid File is not a zip file
+j153.npz invalid File is not a zip file
+j154.npz invalid File is not a zip file
+j155.npz invalid File is not a zip file
+j156.npz invalid File is not a zip file
+j157.npz invalid File is not a zip file
+j158.npz invalid File is not a zip file
+j159.npz invalid File is not a zip file
+j160.npz invalid File is not a zip file
+j161.npz invalid File is not a zip file
+j162.npz invalid File is not a zip file
+j163.npz invalid File is not a zip file
+j164.npz invalid File is not a zip file
+j165.npz invalid File is not a zip file
+j166.npz invalid File is not a zip file
+j167.npz invalid File is not a zip file
+j168.npz invalid File is not a zip file
+j169.npz invalid File is not a zip file
+j170.npz invalid File is not a zip file
+j171.npz invalid File is not a zip file
+j172.npz invalid File is not a zip file
+j173.npz invalid File is not a zip file
+j174.npz invalid File is not a zip file
+j175.npz invalid File is not a zip file
+j176.npz invalid File is not a zip file
+j177.npz invalid File is not a zip file
+j178.npz invalid File is not a zip file
+j179.npz invalid File is not a zip file
+j180.npz invalid File is not a zip file
+j181.npz invalid File is not a zip file
+j182.npz invalid File is not a zip file
+j183.npz invalid File is not a zip file
+j184.npz invalid File is not a zip file
+j185.npz invalid File is not a zip file
+j186.npz invalid File is not a zip file
+j187.npz invalid File is not a zip file
+j188.npz invalid File is not a zip file
+j189.npz invalid File is not a zip file
+j190.npz invalid File is not a zip file
+j191.npz invalid File is not a zip file
+j192.npz invalid File is not a zip file
+j193.npz valid 3f21651462540ca6d765a1852918bfa4ef09ad0e26c9a251e528e06a6a382ad9
+j194.npz valid 4a0b11eed98167ed42a390627963c30c65b72d87a6a50d657a4c6581ec910d23
+results/bounds.csv: OK
+results/byjob.csv: OK
+results/grid_exact.csv: OK
+results/paired_tests.csv: OK
+results/replay.csv: OK
+results/scenes.csv: OK
+results/seven.csv: OK
+results/steps.csv: OK
+results/summary.csv: OK
+results/candidates.json: OK
+results/jobs.json: OK
+results/raw.csv.gz: OK
+results/seven.json.gz: OK
+initial valid tapes also identical 11

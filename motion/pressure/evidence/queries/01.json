@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=one+bit+information+communication+constraints+quantized+feedback+worst+case+uncertain+nonlinear+control&rows=20",
+ "date": "2026-12-14",
+ "query": "one bit information communication constraints quantized feedback worst case uncertain nonlinear control",
+ "records": [
+  {
+   "doi": "10.1002/rnc.3569",
+   "title": "Adaptive output feedback control for a class of nonlinear uncertain systems with quantized input signal",
+   "year": 2016
+  },
+  {
+   "doi": "10.1002/rnc.6351",
+   "title": "Distributed containment control of networked uncertain MIMO pure‐feedback nonlinear systems via quantized state feedback and communication",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.4087",
+   "title": "Robust adaptive quantized DSC of uncertain pure‐feedback nonlinear systems with time‐varying output and state constraints",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s11071-020-05484-y",
+   "title": "Quantized feedback adaptive command filtered backstepping control for a class of uncertain nonlinear strict-feedback systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/access.2022.3165567",
+   "title": "Adaptive Neural Control of Uncertain MIMO Nonlinear Pure-Feedback Systems via Quantized State Feedback",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.1466",
+   "title": "Quantized feedback control for linear uncertain systems",
+   "year": 2009
+  },
+  {
+   "doi": "10.5755/j01.itc.47.3.18451",
+   "title": "Robust Quantized H∞ ILC Design for Uncertain Systems with Communication Constraints",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.isatra.2025.01.040",
+   "title": "Adaptive output feedback control for uncertain nonlinear systems with quantized input and output",
+   "year": 2025
+  },
+  {
+   "doi": "10.3390/math8091603",
+   "title": "Quantized-Feedback-Based Adaptive Event-Triggered Control of a Class of Uncertain Nonlinear Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/s11071-025-11475-8",
+   "title": "Adaptive quantized prescribed performance control for uncertain nonlinear systems with full error constraints under event-triggered scheme",
+   "year": 2025
+  },
+  {
+   "doi": "10.5755/j01.itc.41.3.1064",
+   "title": "Quantized Feedback Control Over Packet Dropout Communication Channels",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/access.2019.2929267",
+   "title": "Formation Tracking for Nonlinear Uncertain Multi-Agent Systems via Adaptive Output Feedback Quantized Control",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/rnc.2883",
+   "title": "Quantized output feedback stabilization of uncertain systems with input nonlinearities via sliding mode control",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/icinis.2010.60",
+   "title": "Stabilization of Quantized Feedback Control Systems with Communication Constraints",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/icia69307.2026.11780063",
+   "title": "Global Output Feedback Dynamic Quantized Control for Nonlinear Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/rnc.3669",
+   "title": "Robust adaptive output feedback control for uncertain nonlinear systems with quantized input",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/ccdc55256.2022.10034061",
+   "title": "Output-feedback finite-time control for uncertain quantized nonlinear systems based on fuzzy approximation",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/lsp.2024.3492702/mm2",
+   "title": "Linear and Nonlinear MMSE Estimation in One-Bit Quantized Systems under a Gaussian Mixture Prior_supp3-3492702.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lsp.2024.3492702/mm3",
+   "title": "Linear and Nonlinear MMSE Estimation in One-Bit Quantized Systems under a Gaussian Mixture Prior_supp1-3492702.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lsp.2024.3492702/mm1",
+   "title": "Linear and Nonlinear MMSE Estimation in One-Bit Quantized Systems under a Gaussian Mixture Prior_supp1-3492702.pdf",
+   "year": null
+  }
+ ]
+}
