@@ -1,0 +1,7 @@
+seed 20261214 scenarios 448 runs 5376 seconds 7.75
+seed 112358 scenarios 896 runs 10752 seconds 15.8
+seed 314159 scenarios 1344 runs 16128 seconds 23.36
+seed 8675309 scenarios 1792 runs 21504 seconds 31.88
+seed 491147 scenarios 2240 runs 26880 seconds 39.43
+seed 1000003 scenarios 2688 runs 32256 seconds 47.53
+final scenarios 2688 runs 32256

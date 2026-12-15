@@ -26,10 +26,14 @@ def sweep(word, w, deficits, extra, bound, order=None, store=True):
     assert len(order)==len(deficits)==n
     q=1/(1+w*w); r=(w-1)/(w*w+w-1); B=1/(w-1)
     F=[(q, extra-q*d) if letter=='H' else (1/r, (B/r)*d+extra) for letter,d in zip(word,deficits)]
+    return project(F,order,[(-bound,bound)]*n,store)
+def project(F,order,boxes,store=True):
+    n=len(F)
+    assert len(order)==len(boxes)==n
     # Active edges in a linked list. leftward[i] maps i to left[i].
     left=list(range(-1,n-1));right=list(range(1,n+1));right[-1]=-1
     leftward=F.copy();rightward=F.copy()
-    low=[-bound]*n; high=[bound]*n
+    low=[p[0] for p in boxes]; high=[p[1] for p in boxes]
     rows=[]
     for i in sorted(range(n),key=lambda u:order[u]):
         if low[i]>high[i]:
