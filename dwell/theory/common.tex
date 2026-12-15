@@ -6,7 +6,7 @@
  \kappa=\exp[-2A_q A_r/(A_q+A_r)]=q^\eta=r^{2-\eta}.
 \]
 \begin{theorem}\label{thm:common}
-共同试探的最优零时延改善在强弱两种服务下均为 $\Theta_L(\kappa^d)$。最大有益隔离长度在强服务下为 $\Theta_L(\kappa^d)$。弱服务的有益逐边时延比上确界在 $\Omega_L(\kappa^d/(d+1))$ 与 $O_L(\kappa^d)$ 之间，故 $d$ 次根极限也为 $\kappa$。
+共同试探的最优零时延改善在强弱两种服务下均为 $\Theta_L(\kappa^d)$。最大有益隔离长度在强服务下为 $\Theta_L(\kappa^d)$。弱服务的有益逐边时延比上确界在 $3<L\le5$ 时为 $\Theta_L(q^d)$，在 $L>5$ 时为 $\Theta_L(\kappa^d/d)$。
 \end{theorem}
 若 $3<L\le5$，$q=r=\kappa$。若 $L>5$，$q<\kappa<r$。因此后一范围内，共同首输入和全网强服务的最大零时延改善，除以自由首输入和逐边一位的最大改善，为 $\Theta_L((\kappa/r)^d)\to0$。换成前者的最大有益隔离长度与后者的最大有益逐边交付时延，结论相同。比较的是相对静默的改善量。两种总峰值均趋于 $S$。分界来自第二个凹二次函数的最坏斜率从边界移到内部。
 
@@ -57,4 +57,92 @@
 \]
 根或收到 0 取小端 $Y_-+4v_j$，收到 1 取 $Y_-+4(e_{j-1}+\vartheta\beta)$。用固定激励替换及同一阈值 $X$。响应在 $[Y_-+4v_j,Y_++4e_j]$，低目标另有上界 $Y_++4(v_{j-1}-\vartheta\beta)$（非根），故时刻 2 的边差至多 $S-4\vartheta\beta$，时刻一至多 $S-2\beta$。
 
-逐边服务取 $\omega=\vartheta\beta/[1000L(d+1)]$，$s_j=2j\omega$，故 $\tau\le\omega$ 可行。强服务取 $\tau\le\vartheta\beta/(1000L)$，全体先等隔离结束，再按 $s_j=\tau+2j\omega$ 执行，隔离后即时交付。两服务都有 $20s_j<\vartheta\beta$，按第~\ref{sec:achieve} 节实现，$G\le S-3\vartheta\beta$。共同试探弱服务的 $d+1$ 因子尚未消除。\hfill$\square$
+逐边服务取 $\omega=\vartheta\beta/[1000L(d+1)]$，$s_j=2j\omega$，故 $\tau\le\omega$ 可行。强服务取 $\tau\le\vartheta\beta/(1000L)$，全体先等隔离结束，再按 $s_j=\tau+2j\omega$ 执行，隔离后即时交付。两服务都有 $20s_j<\vartheta\beta$，按第~\ref{sec:achieve} 节实现，$G\le S-3\vartheta\beta$。这已证明零时延改善与强服务结论。下面说明弱服务的因子何时不可去除。
+
+\subsection{必须先收后试再发的观测}\label{sec:relay}
+设 $z=Z-\beta$ 为共同试探，$\beta>0$，$G=S-\gamma<S$。用 $x$ 表示响应小端减 $Y_-$，用 $y$ 表示大端减 $Y_+$。正试探行在 $\beta=Z$ 时也适用。式~\eqref{eq:lines} 在此写作
+\begin{equation}
+ {\rm H}:\quad y\ge qx-4q\beta,\qquad
+ {\rm L}:\quad x\le ry-4B\beta. \label{eq:anchorrelay}
+\end{equation}
+
+\begin{lemma}\label{lem:relay}
+每条边只发一次、无时间旁路、下行无回传。若在任一固定上游历史下父节点取 L 观测，其保留增益上的全部响应不能由同一个子节点动作族安全接续。子节点取 L 观测时，也不能在收到父消息之前锁定第一条有效改写。这对任意单个消息的字母表均成立。
+\end{lemma}
+\begin{proof}
+若父端这一整段响应 $[Y_-+x,Y_++y]$ 共用一种子策略，子端每个响应都要落在 $[Y_-+y+\gamma,Y_++x-\gamma]$。对子节点分别取 H 和 L 观测，得
+\begin{equation}
+ x\ge qy-4q\beta+(1+q)\gamma,\qquad
+ y\le rx-4B\beta-(1+r)\gamma .\label{eq:childrelay}
+\end{equation}
+第一式与父 L 给 $(r-q)y\ge4(B-q)\beta+(1+q)\gamma>0$。第二式与父 L 给 $(1-r^2)y<0$，矛盾。
+
+反之，若子 L 未收到消息便锁定，在父端所有历史的下、上确界上定义 $x,y$。由于没有其他入口，子 L 须满足式~\eqref{eq:childrelay} 第二式。父端两种观测的极值均在总范围中，故式~\eqref{eq:anchorrelay} 两式同时成立。于是 $(r-q)x\ge4(B-q)\beta+(1+r)\gamma>0$，又 $(1-r^2)x<0$，矛盾。若直到时刻 2 仍未收到消息，则对时刻 2 没有有效作用的情形也按锁定零增量处理。
+\end{proof}
+引理的第一部分只要求整段响应可以用同一种子策略覆盖，并不要求原协议真发送同一个字。第二部分使用父边唯一一次发送这一条件。多次流式发送能先告知标签，再透露增益，不能直接套用。
+
+\begin{theorem}\label{thm:commonbudget}
+令 $b_d=1$（$3<L\le5$）或 $b_d=d$（$L>5$）。在共同首输入、中心为根的单向一位服务上，充分大直径时，保证 $G\le S-\gamma$ 的联合预算在仅依赖于 $L$ 的常数因子内为
+\begin{equation}
+                       \gamma+\rho+b_d(\tau+\nu)=O_L(\kappa^d).
+ \label{eq:commonbudget}
+\end{equation}
+即小于足够小的常数倍为充分，超过足够大的常数倍不可行。必要性允许任意根及每边一个任意精度的消息，只要求峰值。充分性同时满足第~\ref{sec:robust} 节终端误差指标。
+\end{theorem}
+
+\paragraph{下界的时序}
+小质量比的必要性由定理~\ref{thm:noise} 直接得到。以下 $L>5$。恒定残差归一化和偏心切口已给出 $\gamma+\rho=O_L(\kappa^d)$。另取残差为零、每条边恰好延迟 $\tau$，保持首段精确读数。各台自首次有效改写起，在
+\[
+                   \mu=\nu/(200L+3)
+\]
+时间内继续给出首段线性延拓，之后恢复精确。真实加速度绝对值至多 $200L+1$，首斜率绝对值小于 3，且真实加速度与首斜率之差为 $k(U-u)$，绝对值小于 $200L+2$。故历史合法。各台在此期间无法从其他节点得到自身增益。
+
+把直径路径的两端中离根较远者作 H 臂外端。其余按偏心切口设置，全路径之外的点取 L。树根到切口 L 侧第一个点至少有 $d-h$ 条边，且这一路均为 L。对任一 L 至 L 边，引理迫使父消息在自身首次有效改写后至少 $\mu$ 发送，否则针对一个固定上游历史它仍不含本机保留增益的信息。子端最早在收到后改写。故切口 L 侧前 $m$ 点的首次有效改写均不早于
+\[
+              1+(d-h-m)(\mu+\tau).
+\]
+若某次必须传递的信息在 2 前不可用，引理已排除可行性。其余情形按第~\ref{sec:delay} 节将这连续 $m$ 点间内部边的检验时刻改到 $2+\min\{s_0,(d-h-m)(\mu+\tau)\}$。偏心切口标准阈值仍趋于 $Y_-$，故
+\[
+ \gamma+c_1\min\{s_0,(d-h-m)(\mu+\tau)\}\le c_2\kappa^d
+\]
+对某些 $c_1,c_2>0$ 成立。由于 $\eta<1$，有 $d-h-m=\Theta_L(d)$。这一步不能用全网即时共享先验斜率替代单向服务。
+
+\paragraph{大质量比的实现}
+沿用两段偏移构造。对每个比较响应，式~\eqref{eq:quadratic} 所用偏移的绝对值至多 $S/64$，故报 0 时父响应可高至 $X+S/8$，报 1 时可低至 $X-S/8$，仍有 $S-4\vartheta\beta$ 的理想边差界。用第~\ref{sec:robust} 节的两个测量窗，快估计误差实际至多
+\[
+            (2+10LD_0)(\rho+\nu)+2\nu/\omega .
+\]
+取 $\rho+\nu\le\vartheta\beta/(4H)$、快误差界不超过 $S/8$。同样的逐段积分给所需终端量与 $G\le S-2\vartheta\beta$。由 $\omega=\vartheta\beta/[1000L(d+1)]$ 即足够。
+
+\paragraph{小质量比如何省去额外的深度因子}
+此时 $q=r=\kappa$。若所有点在第一段末都盲目等待前驱，接近首段最坏速度的两点会继续拉开。下面只让端点附近、已几乎得知增益的观测提前转向。其他观测按层等待，第二段余量按层线性增加。
+
+沿用 $R,K',C',K'',C'',t_*$，取
+\[
+ M_s=2C''/(1-q)^2,\quad N_s=(C'+1)/(1-q)^2,\quad
+ \beta=b_s q^d,\qquad z=Z-\beta,\qquad m_j=(j+1)\beta.
+\]
+$b_s>0$ 只依赖 $L$，下文给足够小的条件。设
+\begin{align*}
+ v_0&=0,\qquad e_0=C'\beta,\\
+ v_j&=(v_{j-1}-C'\beta-m_j)/q,\qquad
+ e_j=R e_{j-1}+K''e_{j-1}^2+C''m_j .
+\end{align*}
+则 $|v_j|\le N_s\beta q^{-j}$，$e_j\le M_s\beta q^{-j}$。前者用 $\sum_{j\ge0}(j+1)q^j=(1-q)^{-2}$。后者除以 $\beta R^j$ 后线性项总和至多 $M_s/2$，二次项由归纳上界至多 $K'' M_s^2 b_s/[R(R-1)]$。取 $b_s$ 使此量不超过 $M_s/2$，又有 $b_s\le Z/2$、$(M_s+N_s+2)b_s\le t_*/2$。于是 $m_j<1$，
+\[
+ f(v_0)\le e_0,\qquad f(v_j)\le v_{j-1}-m_j,\qquad
+ f(e_{j-1}+m_j)\le e_j.
+\]
+最后一式用 $(a+b)^2\le2a^2+2b^2$。正常观测用低目标 $Y_-+4v_j$ 或高目标 $Y_-+4(e_{j-1}+m_j)$，阈值仍为 $X$。与上段相同，允许 $S/8$ 的判决重叠。时刻 2 的理想边差至多 $S-4m_j$。
+
+写 $a_- =qu-1,\ a_+=u+1,\ u=2z/(1-q)$。有 $a_-<X<a_+$，且 $2a_-<X-1,\ 2a_+>X+1$，在 $u=u_*$ 时用 $X=(1+q)u_*$ 即得，缩小 $b_s$ 后仍成立。固定 $\epsilon>0$ 足够小。若比较斜率 $\hat\alpha$ 在 $[a_-,a_-+\epsilon]$ 或 $[a_+-\epsilon,a_+]$，在时刻一立即施加增量
+\[
+              \Delta=(X-2\hat\alpha)/k_e,\qquad
+              k_e=q\ \text{或}\ 1
+\]
+分别对应低端或高端。比较增益与 $k_e$ 的差至多 $\epsilon/u$。故 $1/4\le|\Delta|\le10L$，比较响应 $y^\circ$ 与 $X$ 之差至多 $10L\epsilon/u$。取 $\epsilon$ 使此值小于 $S/16$ 及 $X$ 到两个端点的最小距离的一半。此响应落在所有层的低高公共安全区，足以满足两类消息下的边差界。该点不等父消息，在原定发送时刻可直接报 0。这里的提前改写仅由本机观测决定，不向别台透露时间。
+
+其他点取 $\omega=\beta/(1000L)$、$s_j=2j\omega$，仍在 $1+s_j$ 改写，按时发送。再缩小 $b_s$ 使 $s_d\le\min\{1/2,\epsilon/4\}$，可行性由 $d q^d$ 一致有界得到。在 $[1,1+s_d]$，所有比较速度均处于 $[a_-,a_+]$。提前点由端点速度朝内部 $y^\circ$ 线性移动。正常点改写前速度移动不超过 $3s_d<\epsilon$。对已经改写的正常点，在本边最后一个首改写完成前，还需考虑其第二段斜率，可进一步取 $s_d\le\epsilon/10$，因斜率 $y^\circ-\hat\alpha$ 的绝对值小于 7，期间总移动不超过 $7s_d$。因而这一段边差至多 $S-2\beta$。在 $[1+s_d,2]$ 各点均线性运动。时刻 2 起与无等待理想轨迹比较，两端时间偏差至多 $20s_j\le m_j$，理想轨迹从时刻 2 的边差线性回零，故安全。
+
+最后令 $\tau\le\omega$，$\rho+\nu\le\beta/(4H)$，并令快误差界不超过 $S/8$。逐段投影误差至多 $H(\rho+\nu)$，提前点也用满一单位保持再重估，故真实边差至多 $S-\beta$，终端指标满足要求。上述有限组严格不等式可按先选 $b_s$ 上界、再选统一 $\epsilon$、最后减小 $b_s$ 的顺序完成，常数均不依赖深度。这证明定理~\ref{thm:commonbudget} 及定理~\ref{thm:common}。\hfill$\square$
+
