@@ -1,0 +1,1 @@
+Preliminary monolithic sympy.cancel expansion stopped after >90 CPU s and >500 MB RSS. Switched to staged exact identities.
