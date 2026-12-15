@@ -1,0 +1,85 @@
+\section{模型、信息与静默值}\label{sec:model}
+\subsection{一次短时标定}
+取至少有两个顶点的有限树 $T$，直径 $D$ 按边计，半径 $d=\lceil D/2\rceil$。固定 $L>3$，$q=1/L$。在保持下限为一的单位下，设备 $i$ 满足
+\begin{equation}
+ m_i\ddot Q_i+m_i\xi_i=U_i,\qquad k_i=1/m_i\in[q,1],\quad |\xi_i|\le1.
+ \label{eq:model}
+\end{equation}
+各参数独立、固定、未知。初始位置与速度为零，只有精确本机位置与速度，没有机械耦合或参数旁路。控制器确定、适定且因果，同一时刻的操作有限、有序。时刻 $0$ 写首输入，各次写入间至少保持一单位，$|U_i|\le200L$。任务是在 $[0,4]$ 内各自辨识 $k_i,\xi_i$ 并恢复静止且能维持，位置终值自由。令 $V_i=\dot Q_i$，考察所有参数与合法交付历史下的最坏峰值
+\[
+ G=\sup\ \max_{ij\in E(T)}\ \sup_{0\le t\le4}|V_i(t)-V_j(t)|.
+\]
+无量纲时间一对应物理保持下限 $h$，加速度以负载上界为单位，速度和位置单位相应为 $h,h^2$。任务限定在静止对齐后的标定窗内。
+
+静默基准在 $[0,2)$ 完全没有跨机信息，允许事先联合设计。弱服务在指定根的树上只沿父子方向发消息，每边一位，发送时刻约定，交付时长至多 $\tau$，先收后写，不编码时刻。强服务提供全网实数交互和免费首斜率，除一次已知隔离外即时交付。隔离期 $[1,1+\tau)$ 不可得知别台因时刻一及以后动作而新暴露的信息，包括确认、调度或忙闲行为。期满可立即交付积压信息。记两者最优峰值下确界为 $G_{\rm near},G_{\rm all}$，后者可模拟前者。必要界也适用于容许这一隔离历史或跨机统一固定时延 $\tau$ 的信息服务。时延为零时仍须因果，不能在尚未施加输入前读取其效果。
+
+\subsection{常数和两段表示}
+定义
+\begin{align}
+ w&=\sqrt{L-1},\quad B=\begin{cases}1,& L\le5,\\1/(w-1),&L>5,\end{cases}
+ & r&=\frac{q}{q+(1-q)B},\nonumber\\
+ Z&=\begin{cases}(1-3q)/(3-q),&L\le5,\\(w-1)^2/(w^2+2w-1),&L>5,\end{cases}
+ & S&=2+2Z,\qquad u_*=\frac{2Z}{1-q},\nonumber\\
+ Y_-&=2+2qu_*-\frac{S}{1-q},\qquad Y_+=Y_-+S,
+ & X&=Y_-+S/2,\qquad C=X/(2Z).\label{eq:const}
+\end{align}
+代入有 $q\le r\le1/3,\ 0<Z<1,\ 0<u_*<2,\ -2<Y_-<0<Y_+<2$。$C=(1+q)/(1-q)$（$L\le5$），否则为 $(2w-1)(w^2-2)/[w^2(w-1)^2]$。
+
+记 $u_i$ 为首输入，$z_i=(1-q)|u_i|/2$，$c_i=(1+q)u_i$。首斜率 $\alpha_i=k_i u_i-\xi_i$ 的完整范围是以 $c_i/2$ 为中心、半径 $1+z_i$ 的区间。若 $G<S$，则
+\begin{equation}
+  2+z_i+z_j+|c_i-c_j|/2\le G,\qquad z_i\le G/2-1<Z . \label{eq:first}
+\end{equation}
+第二式用 $|c_i-c_j|/2\ge|z_i-z_j|$。记 $d_i=1-z_i/Z\in(0,1]$。相邻异号必有 $d_i+d_j>1+q$。
+
+给定 $\alpha_i$，可保留条件增益集合 $[q,1]\cap\{k:|ku_i-\alpha_i|\le1\}$ 中的任一闭区间 $[\ell,u']$。令 $p=\ell/u'$，$b_i=2\alpha_i$。时刻 2 前至多有一次对该时刻速度有效的改写。若改写时刻为 $s\in[1,2)$，增量为 $\Delta$，则响应为 $b_i+k_i(2-s)\Delta$。未改写时取零增量。小端为 $y$ 时大端为
+\begin{equation}
+ h_i(y)=b_i+\max\{p(y-b_i),(y-b_i)/p\}. \label{eq:pair}
+\end{equation}
+在时刻一用 $(y-b_i)/u'$（$y\le b_i$）或 $(y-b_i)/\ell$（$y>b_i$）为增量即可实现。相同公式适用于任意非负作用时长。
+
+在本机首次有效改写锁定前，完整局部轨迹只揭示首斜率。可以先给全体斜率，在每台锁定时才选一次对应增益，再令 $\xi_i=k_i u_i-\alpha_i$。因果性保证最后得到一组可从头重放的固定合法参数。对手不能在同一历史中为同一台在两个时刻换用不同增益。以下必要界可免费揭示已经锁定者的增益。
+
+\subsection{两条直线与静默下界}
+在保留区间 $I$ 上选择高型观测 $\alpha_i=1+\min_{k\in I}ku_i$ 或低型观测 $\alpha_i=-1+\max_{k\in I}ku_i$。全区间都可实现，因为 $|u_i|(1-q)<2$。以 $x=(y-Y_-)/(4Z)$，$g=(S-G)/(4Z)$ 归一化。定义 $P_i(v)=a_i v+h_i^0,\ J_i(v)=b_i'v+\ell_i^0$，具体参数见表~\ref{tab:lines}。由式~\eqref{eq:pair} 的相应一支
+\begin{equation}
+ \frac{h_i(y)-G-Y_-}{4Z}\ge F_i(x)+g,\quad
+ F_i^{\rm H}(x)=-P_i(-x),\quad F_i^{\rm L}(x)=-J_i^{-1}(-x).
+ \label{eq:lines}
+\end{equation}
+\begin{table}[htbp]\centering\small
+\caption{保留区间及相应收缩。首输入为零可任选一行。}\label{tab:lines}
+\begin{tabular}{ccccc}\toprule
+首输入 & H 区间 & $(a_i,h_i^0)$ & L 区间 & $(b_i',\ell_i^0)$\\\midrule
+正 & $[q,1]$ & $(q,qd_i)$ & $[q,q/r]$ & $(r,Bd_i)$\\
+负 & $[q,q/r]$ & $(r,(1-r)C-Bd_i)$ & $[q,1]$ & $(q,(1-q)C-qd_i)$\\\bottomrule
+\end{tabular}
+\end{table}
+两截距可分别用 $[S-(1-p)(b_i-Y_-)]/(4Z)$ 和 $[(1-p)(Y_--b_i)-pS]/(4Z)$ 核对。在 $0\le v\le C$ 上
+\begin{equation}
+ 0\le P_i(v)\le J_i(v)\le C,\quad J_i(v)-P_i(v)\ge(B-q)d_i.\label{eq:order}
+\end{equation}
+正号时差为 $(r-q)v+(B-q)d_i$，负号时将 $v$ 换成 $C-v$。不变性用 $(1-r)C\ge B$ 及 $(1-q)C\ge q$。前一差在 $w>2$ 时等于 $(w^3-w^2-2w+1)/[(w-1)^2(w^2+w-1)]>0$。另有 $B/q>3$，大质量比时为 $(w-1)+2+2/(w-1)$。
+
+在静默策略下，令 $x$ 为同一台两种观测小端中的较小者的归一坐标。若两个大端均低于 $Y_-+4Zx+S$，由单调性有 $F_i^{\rm H}(x)<x,\ F_i^{\rm L}(x)<x$。这要求 $-x$ 同时小于 $P_i$ 不动点而又大于 $J_i$ 不动点，与式~\eqref{eq:order} 矛盾。故每台可达跨度至少为 $S$。相邻两台可独立取反向极端，至少一个方向差值不小于 $S$。在同一固定上游历史下，上述单机跨度结论也有效。
+
+\subsection{连续标签的精确包络}
+对正试探 $u=2z/(1-q)$，取条件区间的完整端点比 $p$。有 $b\le2+4pz/(1-q)$ 及 $b\ge-2+4qz/[(1-q)p]$。代入式~\eqref{eq:pair}，在小端给定时最坏大端为
+\begin{equation}
+\begin{aligned}
+ \mathcal H(z,y)&=\max\left\{\max_{q\le p\le1}A_z(y,p),\ \max_{1\le v\le1/q}B_z(y,v)\right\},\quad D_q=\frac{q}{1-q},\\
+ A_z(y,p)&=py+(1-p)(2+4pz/(1-q)),\quad B_z(y,v)=vy+(1-v)(-2+4D_q zv).
+\end{aligned}\label{eq:env}
+\end{equation}
+两个极值可分别用保留 $[p,1]$ 的高型和 $[q,qv]$ 的低型观测达到。$z=0$ 时取完整增益区间仍得到相同最大值。包络关于 $(z,y)$ 联合凸，关于 $y$ 严格递增，斜率在 $[q,1/q]$。对 $0\le z\le Z$，静默两直线论证给出 $\mathcal H(z,y)\ge y+S$，端点 $z=Z$ 由连续性得到。
+
+在 $z=Z,y=Y_-$，两个凹二次式分别于 $p=q,v=1/r$ 取 $Y_+$。前者在 $q$ 的导数为 $4Z-S/(1-q)<0$，后者在 $1/r$ 的导数为 $Y_-+2+4D_q Z-8D_q Z/r$，在 $w>2$ 为零，其余情形非负且 $1/r$ 为右端点。设
+\[
+ \chi=[S/(1-q)-4Z]/8,\quad E=D_q(2/r-1),\quad K_0=1/(2D_q Z).
+\]
+当 $z=Z-\beta,\ 0\le\beta\le Z/2,\ |v_0|\le\chi$ 时，第一式仍在 $q$ 取最大值。第二式围绕 $1/r$ 展开，基准一阶项乘 $v-1/r$ 非正，新增一次系数为 $4(v_0+E\beta)$，二次系数为 $-4D_q z$。配方得
+\begin{equation}
+ \mathcal H(z,Y_-+4v_0)\le Y_++4\max\{q(v_0-\beta),\ (v_0+B\beta)/r+K_0(v_0+E\beta)^2\}. \label{eq:quadratic}
+\end{equation}
+
+\paragraph{固定激励与静默可达性}
+指定小端后，若按式~\eqref{eq:pair} 求得的增量 $\Delta_0$ 满足 $|\Delta_0|<1/4$，换为 $\Delta=1/4$。各响应只向上移动，且不超过原目标小端加 $1/2$。因包络宽度至少为 $S$，不会越过包络。静默取 $z=Z$、小端 $Y_-$，首段及第二段末边差均不超过 $S$，折点间线性插值。用第二段割线与第一段斜率的差除以 $\Delta$ 得 $k$，再得 $\xi=ku-\alpha$。在 2 施加 $(\xi-V(2))/k$ 刹停，时刻 3 后施加 $\xi/k$。输入在限幅内，静默最小值恰为 $S$。

@@ -1,0 +1,82 @@
+\section{任意有限字母表的精确值}\label{sec:alphabet}
+本节取严格单向、零交付时延的根树，高度暂记 $d$（根为树中心时等于半径）。每条边在约定时刻从父到子提供一个 $M$ 元符号，可观测的缺发也占一个符号。不许用发送时刻、忙闲、调度或其他路径传递额外信息，父节点不获子孙信息。$M=\infty$ 时允许任意精度和次数的下行消息。与强服务不同，这里不免费公开他人的首斜率。记最坏峰值的下确界为 $G_M(d)$。先导可任意正负、逐台不同，不预设编码方式。
+
+\subsection{公式}
+记 $S_0=8(1-q)/(3-q)$，$\Omega=(3-q)/(1+q)$，$F_j=(q^{-j}-1)/(1-q)$。设
+\[
+ H_{2k}=\frac{1-q^k}{1-q},\qquad H_{2k+1}=H_{2k}+\frac{q^k}{1+q},\qquad H_\infty=\frac{1}{1-q}.
+\]
+对 $2\le M\le\infty$，写
+\begin{equation}
+ R_M=(1+q)H_M,\quad
+ \Phi_{d,M}=\frac{R_M+1+2F_{d-1}}{R_M-1},\quad
+ G^\circ_M(d)=\max\left\{2,\ S_0\frac{\Omega\Phi_{d,M}}{1+\Omega\Phi_{d,M}}\right\}.\label{eq:alpha}
+\end{equation}
+\begin{theorem}\label{thm:alphabet}
+对所有 $L>3$，$G_M(d)\ge G^\circ_M(d)$。若 $(G^\circ_M(d)-2)/2\le q/(1+2q)$，等号成立，由共同首输入和逐层量化达到任意指定的正精度。特别地，$3<L\le5$ 时对所有 $d,M$ 成立，且 $S_0=S$。此外 $G_1(d)=S$。若 $M=2$，$\Phi_{d,2}=1+2F_d$。若 $M=\infty$，$\Phi_{d,\infty}=q^{-d}$。固定 $3<L\le5$ 时
+\[
+  \lim_{d\to\infty}\frac{S-G_2(d)}{S-G_\infty(d)}=(1-q)/2 .
+\]
+\end{theorem}
+
+\subsection{宽度递推}
+在根至最深叶的路径上，反设 $2\le G<G^\circ_M(d)$，则 $G<S_0\le S$。定义
+\[
+ A_*=(1-q)(4-G),\quad W=\frac{2 A_*}{1+q},\quad T_0=(1+q)G-A_*.
+\]
+有 $W-G=\Omega(S_0-G)>0,\ T_0<A_*$。记 $A_i=(1-q)(2-2z_i)\ge A_*$。对每台取保留完整 $[q,1]$ 的高、低首斜率。对应基速 $2\alpha_i=c_i\pm A_i/(1-q)$。若可达速度区间为 $[x,y]$，式~\eqref{eq:pair} 给出
+\begin{equation}
+ {\rm H}:\ y\ge c_i+A_i+q(x-c_i),\qquad
+ {\rm L}:\ x\le c_i-A_i+q(y-c_i). \label{eq:HL}
+\end{equation}
+给定祖先历史，两标签区间并集的跨度至少为 $2 A_i/(1+q)\ge W$，将并集两端代入上式相减即可。允许控制器按标签选不同时间，但给定标签及祖先历史后，速度仍是本机未知 $k$ 的仿射函数，故每个标签的区间内各值都可实现。
+
+记层 $j$ 在时刻 2 的速度下、上确界为 $l_j,u'_j$，跨度 $w_j=u'_j-l_j$。暂不要求可达集为区间。令父速度趋近下确界时取子 H，趋近上确界时取子 L，得
+\begin{align}
+ l_j&\le L_j^*=c_j+(l_{j-1}+G-c_j-A_j)/q,\nonumber\\
+ u'_j&\ge U_j^*=c_j+(u'_{j-1}-G-c_j+A_j)/q,\nonumber\\
+ q w_j&\ge w_{j-1}+2(A_*-G),\qquad w_0\ge W.\label{eq:w}
+\end{align}
+这一步利用父轨迹与子参数独立。定义
+\[
+ s_0=W/2,\qquad s_j=(s_{j-1}+A_*-G)/q=W/2+(W-G)F_j.
+\]
+则 $w_j\ge2s_j$。又有 $w_j\le w_{j-1}+2G$，故每个非叶层都有
+\begin{equation}
+                w_j\le 2T_0/(1-q),\qquad T_0>0. \label{eq:realcap}
+\end{equation}
+于是无限精度也要求 $s_{d-1}\le T_0 H_\infty$。
+
+\subsection{每个符号能覆盖多大范围}
+令 $[a,b]$ 是送出某符号的父速度集合的闭凸包，坐标以子节点 $c_j$ 为原点。即使符号来自不同上游历史，子节点也必须对它们全部安全。子速度须在 $[b-G,a+G]$ 中，分别代入式~\eqref{eq:HL} 得
+\begin{equation}
+                 q b-a\le T_0,\qquad b-q a\le T_0. \label{eq:cover}
+\end{equation}
+每组宽度至多 $2T_0/(1+q)=2G-W<W$。若长度 $w$ 的连续区间被 $M$ 组覆盖，则 $w/2\le T_0 H_M$。确实，截断各组并按从左到右分割为至多 $M$ 段，各段仍满足式~\eqref{eq:cover}。必要时重复端点。将分割点 $x_i$ 替换成 $(x_i-x_{M-i})/2$，因约束线性且镜像对称，保持可行性及总长度。对称分割在偶数段时从零起步向右，每步 $x_{i+1}\le q x_i+T_0$。奇数段时中心段半宽至多 $T_0/(1+q)$，再按同一递推。各步取等号给出的分割还满足另一条约束。缩小到任意较短的中心对称区间仍可用。
+
+\subsection{不连续编码也须满足覆盖界}
+\paragraph{深度至少二}
+对最后一条边的父节点 $j=d-1\ge1$，用式~\eqref{eq:w} 的两条祖先历史，分别使该点 H 小端 $x$ 不高于 $L_j^*+o(1)$，L 大端 $y$ 不低于 $U_j^*-o(1)$。于是 $y-x\ge2s_j-o(1)>0$。H 大端至少为 $c_j+A_j+q(x-c_j)$，L 小端至多为 $c_j-A_j+q(y-c_j)$。它们相交，因为
+\[
+ q(y-x)\le q w_j\le 2q T_0/(1-q)<2A_*\le2A_j .
+\]
+用到了 $T_0<A_*$ 和 $q<1/2$。因此可达集含长度至少 $2s_j-o(1)$ 的连续区间。覆盖界给 $s_{d-1}\le T_0 H_M$。这里没有用全体可达集的凸包代替真实集合。
+
+\paragraph{深度一，$M\ge3$}
+反设 $s_0>T_0 H_M$。由 $H_M\ge H_3=(1+2q)/(1+q)$，$T_0<A_* /(1+2q)$，故 $w_0<2A_*$，用 $(1+2q)(1-q)>1$。记根 H 小端为 $x$，L 大端为 $y$。若 $x>y$，H 大端减 L 小端至少为 $2A_0+q(x-y)$，矛盾。故 $x\le y$，由上一段交叠不等式两段相交，宽度至少为 $W=2s_0$，与覆盖界矛盾。
+
+\paragraph{深度一，$M=2$}
+若 $s_0>T_0$，则 $w_0\ge W>2T_0$。两个符号组闭包不能相交，否则并集为区间。左组含下确界，右组含上确界。在子中心坐标用式~\eqref{eq:cover}，左组右端至多为 $(l_0-c_1+T_0)/q$，右组左端至少为 $(u'_0-c_1-T_0)/q$。空档 $\delta$ 至少为 $(w_0-2T_0)/q$。根的 H、L 两段各自连续，不能跨过空档，也不能落在同一组，因为其并集宽度至少为 $W$。若 H 在右、L 在左，式~\eqref{eq:HL} 给 $w_0\ge2A_0+q\delta\ge2A_*+w_0-2T_0$，与 $T_0<A_*$ 矛盾。相反次序则给 $q w_0\ge2A_*+\delta$，与式~\eqref{eq:realcap} 矛盾。
+
+综上恒有 $s_{d-1}\le T_0 H_M$。代入 $W$ 整理为 $G(R_M-1)\ge(W-G)(R_M+1+2F_{d-1})$，得到下界。
+
+\subsection{匹配构造}
+令 $G=G^\circ_M(d)$，$z=(G-2)/2,\ u=2z/(1-q),\ c=(1+q)u$，假设 $z\le q/(1+2q)$。则
+\begin{equation}
+ \mathcal H(z,c+t)=c+\max\{A_*+qt,\ (t+A_*)/q\}. \label{eq:sharp}
+\end{equation}
+两直线交于 $t=-s_0$。式~\eqref{eq:env} 的两个凹二次函数在此处对 $p=q,v=1/q$ 的导数分别为 $6z-2-s_0<0$ 和 $2-s_0-6z\ge0$。故在交点处最大值均由保留完整增益区间的标签取得。交点左侧第一条斜率最小，右侧第二条斜率最大，故式~\eqref{eq:sharp} 在全轴成立。若 $3<L\le5$，$Z=(1-3q)/(3-q)\le q/(1+2q)$，条件自动成立。
+
+根选小端 $c-s_0$。父已保证 $[c-s_{j-1},c+s_{j-1}]$ 时，$s_{j-1}\le T_0 H_M$。有限 $M$ 用前述匹配分割，发送所在段编号。无限精度时可取以实际速度为端点的单点段。给定相对 $c$ 的段 $[a,b]$，子节点选小端 $c+\max\{-s_j,b-G\}$。大端至多为 $c+\min\{s_j,a+G\}$。具体地，对 $-s_j$ 分支，大端为 $c-s_{j-1}+G\le c+s_j$。对 $b-G$ 分支用式~\eqref{eq:cover} 控制到 $a+G$，再由 $b\le s_{j-1}$ 控制到 $s_j$。因此每一边均安全。大端包络和小端距离至少为 $W\ge G\ge2$，可用固定激励替换。
+
+由 $s_{d-1}\le T_0/(1-q),s_d\le s_{d-1}+G$ 和 $G\le S_0<8/3$ 得 $|c|+s_d<8$。让各层在任意小的正总等待内依次改写、读取割线、计算理想响应并发送。若某点延迟 $\sigma$，在 $1+\sigma$ 改写，$2+\sigma$ 的速度恰为理想响应加 $\sigma\alpha$，随后以实际速度制动一单位并维持，所有力矩均在 $200L$ 内。各段斜率统一有界，故峰值偏差随总等待趋零，得到物理下确界。比值极限由式~\eqref{eq:alpha} 直接相除。
