@@ -1,0 +1,56 @@
+{
+  "cases": [
+    [
+      4,
+      2,
+      "path"
+    ],
+    [
+      5,
+      2,
+      "binary"
+    ],
+    [
+      10,
+      3,
+      "path"
+    ],
+    [
+      17,
+      5,
+      "comb"
+    ],
+    [
+      65,
+      3,
+      "path"
+    ]
+  ],
+  "modes": [
+    "uniform",
+    "corners"
+  ],
+  "seed0": 412700,
+  "repeats": 256,
+  "methods": [
+    "local",
+    "silent",
+    "common_bit",
+    "free_bit",
+    "common_real",
+    "free_real",
+    "flat",
+    "drop"
+  ],
+  "extensions": [
+    "silent_energy",
+    "free_energy",
+    "silent_center",
+    "free_center",
+    "silent_constrained",
+    "free_constrained"
+  ],
+  "bootstrap": 4000,
+  "bootstrap_seed": 618,
+  "sign_tol": 1e-10
+}

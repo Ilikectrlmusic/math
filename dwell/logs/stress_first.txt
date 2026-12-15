@@ -1,0 +1,21 @@
+0 4 2 path uniform 9216 runs 2.1s
+0 4 2 path corners 18432 runs 4.8s
+1 5 1 star uniform 27648 runs 7.5s
+1 5 1 star corners 36864 runs 9.7s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./experiments/stress.py", line 110, in <module>
+    run(p.parse_args())
+  File "./experiments/stress.py", line 77, in run
+    summary,_=simulate(pol,tree,par,e)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./src/plant.py", line 229, in simulate
+    y=simulate_node(policy,j,leaf,None if p<0 else traces[p],params[i],e)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./src/plant.py", line 174, in simulate_node
+    delta,base=policy.act(level,a,received,leaf,pad=e.padding,s=s)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./src/policy.py", line 115, in act
+    raise ArithmeticError((target,stop,ul,uh,delta,self.name))
+ArithmeticError: (-0.7134043759247488, 1.940271447561459, 0.1, 1.0, -0.16868728299226177, 'free_energy')

@@ -1,0 +1,26 @@
+0 4 2 path uniform 9216 runs 2.0s
+0 4 2 path corners 18432 runs 4.1s
+1 5 1 star uniform 27648 runs 6.3s
+1 5 1 star corners 36864 runs 9.0s
+2 10 3 binary uniform 46080 runs 13.8s
+2 10 3 binary corners 55296 runs 17.7s
+3 17 4 path uniform 64512 runs 20.8s
+3 17 4 path corners 73728 runs 23.6s
+                   above_S  late  bit_error  identification_k_max  terminal_max
+scenario                                                                       
+both                     0     0          0          5.125238e-05  5.854163e-04
+clean                    0     0          0          9.992007e-16  8.820635e-15
+drop                   229     0          0          9.992007e-16  8.820635e-15
+flip                   286     0          0          8.881784e-16  5.384582e-15
+independent_clock      119  1399          0          8.881784e-16  9.276954e-15
+large_noise            116     0        525          1.200000e-02  1.863092e-01
+large_residual         120     0          1          8.000000e-02  1.352211e+00
+late100                298     0          0          9.992007e-16  1.365418e-14
+late4                  140     0          0          9.992007e-16  9.081276e-15
+no_padding              40     0         64          4.000000e-01  2.599082e+00
+one_window             312     0        525          9.411765e-01  3.113056e+01
+quantized               59     0          0          6.389142e-03  2.577509e-02
+residual                 0     0          0          4.316346e-05  7.449096e-04
+sensor                   0     0          0          5.934131e-05  7.662041e-04
+unbraked                 0     0          0          9.992007e-16  2.722075e+00
+certified runs checked 8192 excesses 0

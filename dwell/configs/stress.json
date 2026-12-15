@@ -1,0 +1,66 @@
+{
+  "cases": [
+    [
+      4,
+      2,
+      "path"
+    ],
+    [
+      5,
+      1,
+      "star"
+    ],
+    [
+      10,
+      3,
+      "binary"
+    ],
+    [
+      17,
+      4,
+      "path"
+    ]
+  ],
+  "modes": [
+    "uniform",
+    "corners"
+  ],
+  "seed0": 20261215,
+  "repeats": 64,
+  "methods": [
+    "silent",
+    "common_bit",
+    "free_bit",
+    "free_center",
+    "free_energy",
+    "free_real"
+  ],
+  "scenarios": [
+    "clean",
+    "late4",
+    "late100",
+    "drop",
+    "flip",
+    "quantized",
+    "sensor",
+    "residual",
+    "both",
+    "large_noise",
+    "large_residual",
+    "one_window",
+    "unbraked",
+    "no_padding",
+    "independent_clock"
+  ],
+  "noise_levels": [
+    0,
+    1e-12,
+    1e-10,
+    1e-8,
+    0.000001,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ]
+}
