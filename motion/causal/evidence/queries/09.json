@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=finite+time+synchronization+multi+robot+identification+safe+exploration+guaranteed+parameter+error+consensus+bounded+uncertainty+Euler+Lagrange&rows=20",
+ "date": "2026-12-14",
+ "query": "finite time synchronization multi robot identification safe exploration guaranteed parameter error consensus bounded uncertainty Euler Lagrange",
+ "records": [
+  {
+   "doi": "10.1109/cac48633.2019.8996492",
+   "title": "Finite-Time Consensus Tracking Control for Euler-Lagrange Groups",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/icemi46757.2019.9101463",
+   "title": "Finite-time consensus of Multi Euler-Lagrange systems with input saturation",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/chicc.2017.8028695",
+   "title": "Finite-time tracking consensus for Networked Euler-Lagrange Systems with uncertainties",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/tcyb.2019.2914403",
+   "title": "Connectivity-Preserving Synchronization of Time-Delay Euler–Lagrange Networks With Bounded Actuation",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.amc.2022.127367",
+   "title": "Robust finite-time consensus control for Euler–Lagrange multi-agent systems subject to switching topologies and uncertainties",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/smc63593.2026.11788381",
+   "title": "Nonlinear Terminal Sliding Mode Based Adaptive Leader-Follower Finite-time Consensus Protocol for Euler-Lagrange Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/chicc.2018.8483559",
+   "title": "Distributed Finite-time Error Constrained Tracking Control for Multiple Euler-Lagrange Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tmech.2024.3410299/mm1",
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism_supp1-3410299.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cce53527.2021.9633110",
+   "title": "An Input Error Method for Parameter Identification of a Class of Euler-Lagrange Systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110571",
+   "title": "Fixed-time synchronization of networked uncertain Euler–Lagrange systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.1482",
+   "title": "Adaptive Control of Euler-Lagrange Systems under Time-varying State Constraints without a Priori Bounded Uncertainty",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cdc.2017.8264436",
+   "title": "Inner approximation of parameter uncertainty intervals in bounded error identification",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/cdc.2018.8619210",
+   "title": "Leaderless and Leader-Follower Consensus of Euler-Lagrange Agents: Finite-Time Convergence Without Velocity Measurements",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/iscas.1993.393837",
+   "title": "Guaranteed linear and nonlinear parameter estimation from bounded-error data: A survey",
+   "year": null
+  },
+  {
+   "doi": "10.1109/iscas.1993.692759",
+   "title": "Guaranteed linear and nonlinear parameter estimation from bounded-error data: a survey",
+   "year": null
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1993628/v1",
+   "title": "Finite-Time Containment Control for Multiple Euler-Lagrange Systems Based on Disturbance Observer: A Discrete-Time Case",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/s00034-023-02464-6",
+   "title": "Finite-Time and Fixed-Time Consensus Tracking of Multiple Euler–Lagrange Systems via Hierarchical Control Approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.22541/au.168499086.69554621/v1",
+   "title": "Fixed-time Event-Based Consensus Tracking for Networked Euler-Lagrange Systems with Limited-time State Constraint.",
+   "year": 2023
+  },
+  {
+   "doi": "10.1021/ie0707725",
+   "title": "Guaranteed State and Parameter Estimation for Nonlinear Continuous-Time Systems with Bounded-Error Measurements",
+   "year": 2007
+  },
+  {
+   "doi": "10.23919/ccc52363.2021.9549629",
+   "title": "Robust Finite-Time Passivity and Synchronization of Coupled Complex-Valued Memristive Neural Networks with Parameter Uncertainty",
+   "year": 2021
+  }
+ ]
+}

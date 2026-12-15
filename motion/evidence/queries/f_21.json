@@ -1,0 +1,67 @@
+{
+ "query": "Geometric methods adaptive optimal identification ellipsoids identification",
+ "url": "https://api.crossref.org/works?query.title=Geometric+methods+adaptive+optimal+identification+ellipsoids+identification&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1007/978-3-662-03295-4_1",
+   "title": "Geometric Methods for State Space Identification",
+   "year": 1996
+  },
+  {
+   "doi": "10.2514/6.2017-1548",
+   "title": "Parameter Identification through Adaptive Optimal Estimation",
+   "year": 2017
+  },
+  {
+   "doi": "10.5687/iscie.13.1",
+   "title": "Asymptotically Optimal RLS Adaptive Identification Algorithms",
+   "year": 2000
+  },
+  {
+   "doi": "10.1016/j.ijtst.2023.12.003",
+   "title": "Identification of optimal locations of adaptive traffic signal control using heuristic methods",
+   "year": 2024
+  },
+  {
+   "doi": "10.21236/ada405569",
+   "title": "Optimal Target Identification via Adaptive Radar Transmission",
+   "year": 2000
+  },
+  {
+   "doi": "10.2322/tstj.7.pc_55",
+   "title": "Optimal Self-identification of Adaptive Structures with Variable Geometric Parameters Using Particle Swarm Optimization Method",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-3-540-77684-0_2",
+   "title": "Random Geometric Identification",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.1995.531392",
+   "title": "Adaptive methods for identification of hysteretic structures",
+   "year": null
+  },
+  {
+   "doi": "10.3182/20060329-3-au-2901.00150",
+   "title": "SUBSPACE IDENTIFICATION METHODS APPLIED TO ADAPTIVE OPTICS",
+   "year": 2006
+  },
+  {
+   "doi": "10.70675/be288c9dz2edfz40bcz80aez5719089683e9",
+   "title": "Geometric calibration and dynamic identification methods for anthropomorphic robots.",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2003.1272523",
+   "title": "An optimal algorithm for the parameter identification of MIMO linear systems using bounding ellipsoids",
+   "year": null
+  },
+  {
+   "doi": "10.1134/s1063779610010028",
+   "title": "Geometric correlation methods for the identification of graphical objects",
+   "year": 2010
+  }
+ ]
+}

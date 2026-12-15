@@ -1,0 +1,67 @@
+{
+ "query": "Optimal sampling of signals for minimum mean square error",
+ "url": "https://api.crossref.org/works?query.title=Optimal+sampling+of+signals+for+minimum+mean+square+error&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "minimum mean-square error restoration",
+   "doi": "10.1007/springerreference_18974",
+   "year": null
+  },
+  {
+   "title": "minimum mean-square error filtering",
+   "doi": "10.1007/1-4020-0613-6_11569",
+   "year": 2000
+  },
+  {
+   "title": "minimum mean-square error restoration",
+   "doi": "10.1007/1-4020-0613-6_11570",
+   "year": 2000
+  },
+  {
+   "title": "Minimum mean square error estimation",
+   "doi": "10.21136/am.1979.103818",
+   "year": 1979
+  },
+  {
+   "title": "minimum mean-square error filtering",
+   "doi": "10.1007/springerreference_18973",
+   "year": null
+  },
+  {
+   "title": "Minimum mean-square error quadrature",
+   "doi": "10.1080/00949659308811504",
+   "year": 1993
+  },
+  {
+   "title": "Minimum Mean-Square Error Estimation",
+   "doi": "10.1007/978-981-99-8063-5_9",
+   "year": 2024
+  },
+  {
+   "title": "Asymptotically optimal scalable coding for minimum weighted mean square error",
+   "doi": "10.1109/dcc.2001.917135",
+   "year": null
+  },
+  {
+   "title": "Minimum mean square error filters for binary phase shift keyed signals",
+   "doi": "10.1109/milcom.2003.1290070",
+   "year": null
+  },
+  {
+   "title": "Minimum mean square error vector precoding",
+   "doi": "10.1002/ett.1192",
+   "year": 2007
+  },
+  {
+   "title": "MINIMUM MEAN SQUARE ERROR UNBIASED ESTIMATION",
+   "doi": "10.1111/j.1467-842x.1974.tb00921.x",
+   "year": 1974
+  },
+  {
+   "title": "Minimum Mean Square Error Vector Precoding",
+   "doi": "10.1109/pimrc.2005.1651408",
+   "year": null
+  }
+ ]
+}

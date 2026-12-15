@@ -1,0 +1,107 @@
+{
+ "query": "optimal design parameter estimation nonlinear bounded error identification worst case experiment design",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+design+parameter+estimation+nonlinear+bounded+error+identification+worst+case+experiment+design&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "year": 2019
+  },
+  {
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "year": 2018
+  },
+  {
+   "title": "Optimal experiment design for bottom friction parameter estimation",
+   "doi": "10.31223/x5cg79",
+   "year": 2021
+  },
+  {
+   "title": "Parameter estimation enhanced by optimal input design in a bounded-error context",
+   "doi": "10.1016/j.ifacol.2017.08.862",
+   "year": 2017
+  },
+  {
+   "title": "Robust Linear and Nonlinear Parameter Estimation in the Bounded-Error Context",
+   "doi": "10.1007/978-1-4615-9552-6_6",
+   "year": 1989
+  },
+  {
+   "title": "Robust Controller Design: A Bounded-Input-Bounded-Output Worst-Case Approach",
+   "doi": "10.21236/ada259367",
+   "year": 1992
+  },
+  {
+   "title": "Optimal finite-sample experiment design in worst case l/sub 1/ system identification",
+   "doi": "10.1109/cdc.1992.371794",
+   "year": null
+  },
+  {
+   "title": "Model-Based Optimal Experiment Design for Nonlinear Parameter Estimation Using Exact Confidence Regions",
+   "doi": "10.1016/j.ifacol.2017.08.2567",
+   "year": 2017
+  },
+  {
+   "title": "Optimal experiment design in nonlinear parameter estimation with exact confidence regions",
+   "doi": "10.1016/j.jprocont.2019.01.004",
+   "year": 2019
+  },
+  {
+   "title": "2 Optimal experiment design for linear regression models – a primer",
+   "doi": "10.1515/9783110351040-002",
+   "year": 2022
+  },
+  {
+   "title": "Robustness to Outliers of Bounded-Error Estimators and Consequences on Experiment Design",
+   "doi": "10.1007/978-1-4757-9545-5_13",
+   "year": 1996
+  },
+  {
+   "title": "Robust nonlinear parameter estimation for bounded error models using Isomap",
+   "doi": "10.1109/icinfa.2015.7279778",
+   "year": 2015
+  },
+  {
+   "title": "Optimal Experimental Design and Estimation when Potential Outcomes are Bounded",
+   "doi": "10.3386/w35629",
+   "year": 2026
+  },
+  {
+   "title": "Improved Image Compression Using Bounded-Error Parameter Estimation Concepts",
+   "doi": "10.1007/978-1-4757-9545-5_28",
+   "year": 1996
+  },
+  {
+   "title": "Optimal Experimental Design and Estimation when Potential Outcomes are Bounded",
+   "doi": "10.2139/ssrn.7316217",
+   "year": 2026
+  },
+  {
+   "title": "Identification of Correlated Device Model Parameter Values for Worst-Case Circuit Performance Analysis",
+   "doi": "10.1109/icvd.1992.658079",
+   "year": null
+  },
+  {
+   "title": "Model selection via worst-case criterion for nonlinear bounded-error estimation",
+   "doi": "10.1109/imtc.1999.777024",
+   "year": null
+  },
+  {
+   "title": "Design of Worst-Case-Optimal Spaced Seeds",
+   "doi": "10.1101/2023.11.20.567826",
+   "year": 2023
+  },
+  {
+   "title": "On the optimal worst-case experiment design for constrained linear systems",
+   "doi": "10.1016/j.automatica.2014.10.058",
+   "year": 2014
+  },
+  {
+   "title": "Robustness of the Iterative Optimal Experiment Design Scheme for Parameter Estimation: Identification of Microbial Heat Resistance Parameters",
+   "doi": "10.1016/s1474-6670(17)34191-5",
+   "year": 2001
+  }
+ ]
+}

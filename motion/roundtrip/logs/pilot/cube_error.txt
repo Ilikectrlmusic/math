@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/math/motion/roundtrip/tests/cube.py", line 76, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/math/motion/roundtrip/tests/cube.py", line 55, in main
+    assert obj>=c-1.e-7,(l,r,m,n,hetero,obj,c,a)
+           ^^^^^^^^^^^^
+AssertionError: (0.1111111111111111, np.float64(0.1860345609260859), 1, 2, False, 1.2654193711731851, np.float64(1.280376907770781), None)

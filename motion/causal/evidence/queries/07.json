@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+speed+limit+consensus+approximate+agreement+contraction+lower+bounds+number+agents+worst+case&rows=20",
+ "date": "2026-12-14",
+ "query": "optimal speed limit consensus approximate agreement contraction lower bounds number agents worst case",
+ "records": [
+  {
+   "doi": "10.1109/focs.2018.00045",
+   "title": "Near-Optimal Communication Lower Bounds for Approximate Nash Equilibria",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/0967-0661(95)90133-7",
+   "title": "Worst-case system identification in H∞: Error bounds and optimal models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/acc.2015.7172171",
+   "title": "Optimal worst-case dynamic average consensus",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/0012-365x(78)90097-3",
+   "title": "Lower bounds on the worst-case complexity of some oracle algorithms",
+   "year": 1978
+  },
+  {
+   "doi": "10.1137/15m1048045",
+   "title": "Improved Average-Case Lower Bounds for De Morgan Formula Size: Matching Worst-Case Lower Bound",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)48230-9",
+   "title": "Worst-Case System Identification in H ∞ : Error Bounds and Optimal Models",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/focs.2008.35",
+   "title": "On Basing Lower-Bounds for Learning on Worst-Case Assumptions",
+   "year": 2008
+  },
+  {
+   "doi": "10.1137/0209008",
+   "title": "Worst Case Exponential Lower Bounds for Input Resolution with Paramodulation",
+   "year": 1980
+  },
+  {
+   "doi": "10.2139/ssrn.2357514",
+   "title": "Worst-Case Optimal Investment with a Random Number of Crashes",
+   "year": 2013
+  },
+  {
+   "doi": "10.1137/19m1242069",
+   "title": "Near-Optimal Communication Lower Bounds for Approximate Nash Equilibria",
+   "year": 2021
+  },
+  {
+   "doi": "10.1137/24m1634163",
+   "title": "How Sharp Are Error Bounds? –Lower Bounds on Quadrature Worst-Case Errors for Analytic Functions–",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ojcsys.2026.3737635/mm1",
+   "title": "Worst-Case Distance-Aware Error Bounds for Neural Networks_supp1-3737635.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.disopt.2006.06.001",
+   "title": "Packing into the smallest square: Worst-case analysis of lower bounds",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/icassp.1985.1168175",
+   "title": "Lower bounds on the worst case probability of large error for two channel time delay estimation",
+   "year": null
+  },
+  {
+   "doi": "10.1109/pccc.1994.504129",
+   "title": "Worst-Case Schedule Bounds and Performance Evaluation of a Near-Optimal Algorithm for Scheduling of",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s0304-3975(02)00535-2",
+   "title": "Towards optimal lower bounds for clique and chromatic number",
+   "year": 2003
+  },
+  {
+   "doi": "10.1109/cdc.1992.371684",
+   "title": "Worst-case system identification in l/sub 1/: error bounds, optimal models and model reduction",
+   "year": null
+  },
+  {
+   "doi": "10.17323/1609-4514-2001-1-4-539-550",
+   "title": "Lower Bounds for the Number of Orbital Topological Types of Planar Polynomial Vector Fields ``Modulo Limit Cycles''",
+   "year": 2001
+  },
+  {
+   "doi": "10.23919/acc.1991.4791991",
+   "title": "Worst Case System Identification in l&lt;inf&gt;1&lt;/inf&gt;: Optimal Algorithms and Error Bounds",
+   "year": 1991
+  },
+  {
+   "doi": "10.53846/goediss-7224",
+   "title": "Empirical Optimal Transport on Discrete Spaces: Limit Theorems, Distributional Bounds and Applications",
+   "year": null
+  }
+ ]
+}

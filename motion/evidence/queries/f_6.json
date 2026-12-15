@@ -1,0 +1,67 @@
+{
+ "query": "Adaptive experiment design safe parameter estimation system identification",
+ "url": "https://api.crossref.org/works?query.title=Adaptive+experiment+design+safe+parameter+estimation+system+identification&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1103/physrevapplied.18.054001",
+   "title": "Simplified Algorithms for Adaptive Experiment Design in Parameter Estimation",
+   "year": 2022
+  },
+  {
+   "doi": "10.2514/6.2017-1548",
+   "title": "Parameter Identification through Adaptive Optimal Estimation",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/0016-0032(75)90193-3",
+   "title": "Identification and system parameter Estimation",
+   "year": 1975
+  },
+  {
+   "doi": "10.1109/lsp.2025.3639512",
+   "title": "Adaptive Experiment Design for Nonlinear System Identification With Operational Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1017/9781108774918.011",
+   "title": "Experiment: Parameter Estimation",
+   "year": 2023
+  },
+  {
+   "doi": "10.1080/00207179.2016.1276631",
+   "title": "Nonlinear adaptive control system design with asymptotically stable parameter estimation error",
+   "year": 2017
+  },
+  {
+   "doi": "10.31223/x5cg79",
+   "title": "Optimal experiment design for bottom friction parameter estimation",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/s0017-9310(99)00378-6",
+   "title": "Uncertainties in parameter estimation: the optimal experiment design",
+   "year": 2000
+  },
+  {
+   "doi": "10.1007/978-3-642-39805-6_13",
+   "title": "Experiment Design for Parameter Estimation in Sensing Models",
+   "year": 2013
+  },
+  {
+   "doi": "10.21236/ada028510",
+   "title": "Adaptive Estimation and Parameter Identification Using Multiple Model Estimation Algorithm",
+   "year": 1976
+  },
+  {
+   "doi": "10.1007/bf02747553",
+   "title": "Inverse modelling for parameter estimation and experiment design",
+   "year": 1999
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)65526-5",
+   "title": "Design of a Parameter Identification Algorithm for Adaptive Aircraft Control System",
+   "year": 1979
+  }
+ ]
+}

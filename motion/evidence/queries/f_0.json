@@ -1,0 +1,67 @@
+{
+ "query": "Safe learning of dynamics from short trajectories",
+ "url": "https://api.crossref.org/works?query.title=Safe+learning+of+dynamics+from+short+trajectories&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1103/physrevapplied.19.064029",
+   "title": "Learning Trajectories from Spin-Wave Dynamics",
+   "year": 2023
+  },
+  {
+   "doi": "10.1103/physreve.78.066217",
+   "title": "Reconstruction of a system’s dynamics from short trajectories",
+   "year": 2008
+  },
+  {
+   "doi": "10.1007/s00214-021-02740-1",
+   "title": "Extracting vibrational anharmonicities from short driven molecular dynamics trajectories",
+   "year": 2021
+  },
+  {
+   "doi": "10.1609/aaai.v40i24.39061",
+   "title": "SafeMIL: Learning Offline Safe Imitation Policy from Non-Preferred Trajectories",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.68679",
+   "title": "Learning developmental mode dynamics from single-cell trajectories",
+   "year": 2021
+  },
+  {
+   "doi": "10.1021/acs.jctc.6c01448.s002",
+   "title": "Reconstructing Finite-Temperature Velocity Autocorrelation Functions from Short Molecular Dynamics Trajectories",
+   "year": null
+  },
+  {
+   "doi": "10.1021/acs.jctc.6c01448.s001",
+   "title": "Reconstructing Finite-Temperature Velocity Autocorrelation Functions from Short Molecular Dynamics Trajectories",
+   "year": null
+  },
+  {
+   "doi": "10.1088/1742-6596/3224/6/062043",
+   "title": "Learning Degradation Dynamics from Incomplete Trajectories and Failure Statistics",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9304193",
+   "title": "Learning Interaction Dynamics from Particle Trajectories and Density Evolution",
+   "year": 2020
+  },
+  {
+   "doi": "10.1021/acs.jctc.6c01448",
+   "title": "Reconstructing\nFinite-Temperature Velocity Autocorrelation\nFunctions from Short Molecular Dynamics Trajectories",
+   "year": 2026
+  },
+  {
+   "doi": "10.1145/3279996.3280035",
+   "title": "Temporal dynamics of MOOC learning trajectories",
+   "year": 2018
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867533",
+   "title": "Learning the Dynamics of Autonomous Linear Systems From Multiple Trajectories",
+   "year": 2022
+  }
+ ]
+}

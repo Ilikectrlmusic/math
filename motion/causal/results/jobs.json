@@ -1,0 +1,1570 @@
+[
+ [
+  "main",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "own",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "own",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "missing",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "above",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 1.0001,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "fine",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 16,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "own",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "own",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "missing",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "nominal",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "above",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 1.0001,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "fine",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 16,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "own",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "own",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "missing",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "above",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 1.0001,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "fine",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 16,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "own",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "own",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "missing",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "above",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 1.0001,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "fine",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 16,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "main",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "own",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "local",
+   "seed": 730531,
+   "ratio": "own",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "missing",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "above",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 1.0001,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "fine",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 16,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730532,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730532,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730532,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730533,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730533,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730533,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730534,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730534,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730534,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730535,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730535,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730535,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730536,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "local",
+   "seed": 730536,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "repeat",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nominal",
+   "seed": 730536,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 8,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 12,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 16,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 20,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 32,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-16,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.002,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 8,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 12,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 16,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 20,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 32,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-16,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.002,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 8,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 12,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 16,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 20,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "bits",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 32,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-16,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "noise",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.002,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "economy",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "nearest",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 3,
+   "L": 4.75,
+   "source": "economy",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 5,
+   "L": 4,
+   "source": "economy",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "economy",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730532,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730532,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730533,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730533,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730534,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730534,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730535,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730535,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "nearest",
+   "seed": 730536,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "effort",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "economy",
+   "seed": 730536,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-18,
+   "gamma": 2e-07,
+   "scale": 0.999991,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.9995,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 3,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.0001,
+   "scale": 0.993,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.9995,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 4,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.0001,
+   "scale": 0.993,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-14,
+   "gamma": 2e-05,
+   "scale": 0.9995,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ],
+ [
+  "margin",
+  {
+   "N": 6,
+   "L": 4,
+   "source": "ordered",
+   "seed": 730531,
+   "ratio": "shared",
+   "bits": 26,
+   "noise": 1e-12,
+   "gamma": 0.0001,
+   "scale": 0.993,
+   "sub": 4,
+   "kick": 4e-06
+  }
+ ]
+]

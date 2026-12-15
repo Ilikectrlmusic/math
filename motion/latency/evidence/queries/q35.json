@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=distributed+parameter+identification+actuator+constraints+communication+limited+control+optimal+excitation+experiment+design&rows=20",
+ "q": "distributed parameter identification actuator constraints communication limited control optimal excitation experiment design",
+ "records": [
+  {
+   "doi": "10.1109/tac.1983.1103309",
+   "title": "Optimal experiment design for identification of linear distributed-parameter systems: Frequency domain approach",
+   "year": 1983
+  },
+  {
+   "doi": "10.23919/acc45564.2020.9147660",
+   "title": "Optimal Communication Topology and Static Output Feedback of Networked Collocated Actuator/Sensor Pairs in Distributed Parameter Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.21236/ada254947",
+   "title": "Optimal Design and Control of Distributed Parameter Systems.",
+   "year": 1991
+  },
+  {
+   "doi": "10.1016/j.conengprac.2026.107133",
+   "title": "Uncertainty quantification methods for optimal excitation design in parameter identification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc.1987.272706",
+   "title": "Optimal sensor and actuator locations in distributed parameter systems",
+   "year": 1987
+  },
+  {
+   "doi": "10.1115/detc1995-0575",
+   "title": "Active Mode Localization in Distributed Parameter Systems With Consideration of Limited Actuator Placement",
+   "year": 1995
+  },
+  {
+   "doi": "10.1201/9780203026786.ch2",
+   "title": "Key ideas of identification and experimental design",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/0967-0661(96)00169-4",
+   "title": "Practical issues in distributed parameter estimation: Gradient computation and optimal experiment design",
+   "year": 1996
+  },
+  {
+   "doi": "10.23919/ecc65951.2025.11187154",
+   "title": "Optimal Actuator Locations for Distributed Parameter Systems involving Space-fractional Operators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1201/9780203026786-8",
+   "title": "Measurement strategies with alternative design objectives",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/b978-0-08-022018-5.50025-2",
+   "title": "DESIGN OF DISTRIBUTED-PARAMETER OPTIMAL CONTROLLERS AND FILTERS VIA WALSH-GALERKIN EXPANSIONS",
+   "year": 1978
+  },
+  {
+   "doi": "10.1109/cdc.2016.7798872",
+   "title": "D-optimal spatio-temporal sampling design for identification of distributed parameter systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1201/9780203026786-5",
+   "title": "Key ideas of identiﬁcation and experimental design",
+   "year": 2004
+  },
+  {
+   "doi": "10.1201/9780203026786.ch5",
+   "title": "Measurement strategies with alternative design objectives",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/b978-0-08-029361-5.50020-3",
+   "title": "OPTIMAL SATURATING CONTROL OF DISTRIBUTED PARAMETER SYSTEMS",
+   "year": 1983
+  },
+  {
+   "doi": "10.1016/j.mechatronics.2020.102440",
+   "title": "Frequency Response Function identification for multivariable motion control: Optimal experiment design with element-wise constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.1137/1.9781611970616.ch2",
+   "title": "2. Problems of Optimal Control for Linear Distributed Parameter Systems",
+   "year": 1972
+  },
+  {
+   "doi": "10.70675/5867499bz28b8z4bcdza675z5c7ae28cfeef",
+   "title": "Analysis &amp; design of control for distributed embedded systems under communication constraints",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040992",
+   "title": "D-optimal designs",
+   "year": null
+  },
+  {
+   "doi": "10.1016/b978-0-08-037022-4.50059-4",
+   "title": "RELAXATION AND OPTIMAL CONTROL OF NONLINEAR DISTRIBUTED PARAMETER SYSTEMS",
+   "year": 1990
+  }
+ ],
+ "date": "2026-12-13"
+}

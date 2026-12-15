@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=decentralized+stochastic+control+partial+history+sharing+common+information+Nayyar&rows=20",
+ "q": "decentralized stochastic control partial history sharing common information Nayyar",
+ "records": [
+  {
+   "doi": "10.1109/tac.2013.2239000",
+   "title": "Decentralized Stochastic Control with Partial History Sharing: A Common Information Approach",
+   "year": 2013
+  },
+  {
+   "doi": "10.23919/acc.2017.7963468",
+   "title": "Decentralized minimax control problems with partial history sharing",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/acc.2015.7172192",
+   "title": "Reinforcement learning in decentralized stochastic control systems with partial history sharing",
+   "year": 2015
+  },
+  {
+   "doi": "10.23919/acc.2019.8814803",
+   "title": "Online Planning for Decentralized Stochastic Control with Partial History Sharing",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-3-319-02150-8_4",
+   "title": "The Common-Information Approach to Decentralized Stochastic Control",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tac.2015.2398884",
+   "title": "Sufficient Statistics for Linear Control Strategies in Decentralized Systems With Partial History Sharing",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/acc.2014.6858820",
+   "title": "Optimal decentralized control in unidirectional one-step delayed sharing pattern with partial output feedback",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/acc.2009.5159854",
+   "title": "Stochastic nestedness and the belief sharing information pattern in decentralized control",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tcns.2016.2641802",
+   "title": "Optimal Decentralized Control With Asymmetric One-Step Delayed Information Sharing",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/asjc.3168",
+   "title": "Team optimal decentralized estimation by multiple agents with partial history sharing information structure",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tac.1976.1101273",
+   "title": "Decentralized stochastic control with delayed sharing information pattern",
+   "year": 1976
+  },
+  {
+   "doi": "10.1109/isit63088.2025.11195391",
+   "title": "Dynamic Programming and Information States for Decentralized Stochastic Control with Delayed Sharing Patterns",
+   "year": 2025
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867399",
+   "title": "Common Information Belief based Dynamic Programs for Stochastic Zero-sum Games with Competing Teams",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.1988.194495",
+   "title": "Stochastic control of a processor sharing queue with partial state information",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2013.6736548",
+   "title": "Optimal decentralized control in unidirectional one-step delayed sharing pattern",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/tac.1979.1102080",
+   "title": "Corrections and extensions to \"Decentralized stochastic control with delayed sharing information pattern\"",
+   "year": 1979
+  },
+  {
+   "doi": "10.1109/cdc56724.2024.10886221",
+   "title": "Optimality of Decentralized Symmetric Policies for Stochastic Teams with Mean-Field Information Sharing",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.6890341",
+   "title": "A Stochastic Screening Framework for Proportional Revenue-Sharing Contracts under Partial Distributional Information",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tac.2013.2283743",
+   "title": "Common Information Based Markov Perfect Equilibria for Stochastic Games With Asymmetric Information: Finite Games",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/cdc49753.2023.10384231",
+   "title": "Optimal Symmetric Strategies in Multi-Agent Systems with Decentralized Information",
+   "year": 2023
+  }
+ ],
+ "date": "2026-12-13"
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=adjustable+robust+optimization+endogenous+uncertainty+multistage+adaptive+order+decision+dependent+information&rows=20",
+ "date": "2026-12-14",
+ "query": "adjustable robust optimization endogenous uncertainty multistage adaptive order decision dependent information",
+ "records": [
+  {
+   "doi": "10.1515/9781400831050.355",
+   "title": "Chapter Fourteen. Robust Adjustable Multistage Optimization",
+   "year": 2009
+  },
+  {
+   "doi": "10.3390/math14152793",
+   "title": "An Adjustable Robust Approach for ESG-Aware Portfolio Optimization Under Decision-Dependent Return Uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/aic.70222",
+   "title": "Design for flexibility: An adjustable robust optimization approach with decision‐dependent uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/math11183883",
+   "title": "Multistage Adaptive Robust Binary Optimization: Uncertainty Set Lifting versus Partitioning through Breakpoints Optimization",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/aic.17047",
+   "title": "A unified framework for adjustable robust optimization with endogenous uncertainty",
+   "year": 2020
+  },
+  {
+   "doi": "10.5802/ojmo.33",
+   "title": "Combinatorial Robust Optimization with Decision-Dependent Information Discovery and Polyhedral Uncertainty",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/acc.2019.8815358",
+   "title": "Chemical Process Scheduling under Disjunctive Uncertainty Using Data-Driven Multistage Adaptive Robust Optimization",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/aic.17333",
+   "title": "Multistage adaptive stochastic mixed integer optimization under endogenous and exogenous uncertainty",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.ejor.2021.01.048",
+   "title": "Multistage robust mixed-integer optimization under endogenous uncertainty",
+   "year": 2021
+  },
+  {
+   "doi": "10.1049/enc2.70010",
+   "title": "Adjustable robust optimization with decision‐dependent uncertainty for power system problems: A review",
+   "year": 2025
+  },
+  {
+   "doi": "10.1287/ijoc.2016.0696",
+   "title": "Multistage Adjustable Robust Mixed-Integer Optimization via Iterative Splitting of the Uncertainty Set",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.2018.8618900",
+   "title": "A Transformation-Proximal Bundle Algorithm for Solving Multistage Adaptive Robust Optimization Problems",
+   "year": 2018
+  },
+  {
+   "doi": "10.21203/rs.3.rs-10216617/v1",
+   "title": "Robust Fake Information Detection via Semantics-Preserving Adversarial Training and Uncertainty-Aware Adaptive Decision",
+   "year": 2026
+  },
+  {
+   "doi": "10.22541/au.168897258.86850191/v1",
+   "title": "A Multistage Distributionally Robust Optimization Approach for Generation Dispatch with Demand Response under Endogenous and Exogenous Uncertainties",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/b978-0-443-15274-0.50138-4",
+   "title": "A Global Optimization Algorithm for the Solution of Mixed-Integer Quadratic Adjustable Robust Optimization Problems under Endogenous Uncertainty",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/aic.15792",
+   "title": "A data‐driven multistage adaptive robust optimization framework for planning and scheduling under uncertainty",
+   "year": 2017
+  },
+  {
+   "doi": "10.21203/rs.3.rs-428382/v1",
+   "title": "Adjustable Robust Optimization for Multi-Period Water Allocation in Droughts under Uncertainty",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-3-030-29908-8_36",
+   "title": "Mastering Uncertainty: Towards Robust Multistage Optimization with Decision Dependent Uncertainty",
+   "year": 2019
+  },
+  {
+   "doi": "10.2139/ssrn.2665046",
+   "title": "When are Static and Adjustable Robust Optimization with Constraint-Wise Uncertainty Equivalent?",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.compchemeng.2018.01.006",
+   "title": "Robust optimization for decision-making under endogenous uncertainty",
+   "year": 2018
+  }
+ ]
+}

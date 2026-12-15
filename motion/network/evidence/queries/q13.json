@@ -1,0 +1,107 @@
+{
+ "query": "decentralized adaptive control lower bounds communication nonlinear systems",
+ "url": "https://api.crossref.org/works?query.bibliographic=decentralized+adaptive+control+lower+bounds+communication+nonlinear+systems&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Decentralized adaptive control for nonlinear interconnected systems with applications to real-time robot control.",
+   "doi": "10.1349/ddlp.3386",
+   "year": null
+  },
+  {
+   "title": "DECENTRALIZED ADAPTIVE CONTROL OF NONLINEAR INTERCONNECTED SYSTEMS",
+   "doi": "10.2316/j.2021.201-0104",
+   "year": 2021
+  },
+  {
+   "title": "On a new adaptive sliding mode control for MIMO nonlinear systems with uncertainties of unknown bounds",
+   "doi": "10.1002/rnc.3608",
+   "year": 2016
+  },
+  {
+   "title": "Information lower bounds for discrete nonlinear adaptive control problem: Nonparametric uncertainty",
+   "doi": "10.23919/ecc.1997.7081909",
+   "year": 1997
+  },
+  {
+   "title": "Adaptive Asymptotic Consensus Tracking Control for Nonlinear Multiagent Systems with Lower Communication Requirements",
+   "doi": "10.1109/ascc70886.2026.11702335",
+   "year": 2026
+  },
+  {
+   "title": "LOWER INFORMATION BOUNDS FOR AN ADAPTIVE CONTROL PROBLEM",
+   "doi": "10.1016/b978-0-08-041717-2.50037-9",
+   "year": 1993
+  },
+  {
+   "title": "Polynomial optimization methods for determining lower bounds on decentralized assignability",
+   "doi": "10.1109/allerton.2016.7852351",
+   "year": 2016
+  },
+  {
+   "title": "Decentralized Adaptive Output-feedback Control of Large-scale Time-delay Nonlinear Systems",
+   "doi": "10.1109/chicc.2006.280915",
+   "year": 2006
+  },
+  {
+   "title": "Decentralized Systems",
+   "doi": "10.1002/0471221139.ch14",
+   "year": 2002
+  },
+  {
+   "title": "Adaptive decentralized control for switched nonlinear large-scale systems with quantized input signal",
+   "doi": "10.1016/j.nahs.2019.100817",
+   "year": 2020
+  },
+  {
+   "title": "Observer‐based nonlinear feedback decentralized neural adaptive dynamic surface control for large‐scale nonlinear systems",
+   "doi": "10.1002/acs.2794",
+   "year": 2017
+  },
+  {
+   "title": "Decentralized simple adaptive control of nonlinear systems",
+   "doi": "10.1002/acs.2446",
+   "year": 2013
+  },
+  {
+   "title": "ADAPTIVE FUZZY CONTROL OF A CLASS OF DECENTRALIZED NONLINEAR SYSTEMS AND UNKNOWN DYNAMICS",
+   "doi": "10.2316/journal.201.2007.1.201-1637",
+   "year": 2007
+  },
+  {
+   "title": "Decentralized Adaptive Control for Interconnected Time-Delay Systems",
+   "doi": "10.1007/978-981-10-5131-9_4",
+   "year": 2017
+  },
+  {
+   "title": "Decentralized Adaptive Control for A Class of Nonlinear Time-Varying Interconnected Systems",
+   "doi": "10.23919/acc.1991.4791511",
+   "year": 1991
+  },
+  {
+   "title": "Decentralized adaptive control for a class of large scale nonlinear systems using wavelet networks",
+   "doi": "10.1109/iccsn.2011.6014763",
+   "year": 2011
+  },
+  {
+   "title": "Decentralized robust adaptive control of uncertain nonlinear interconnected large-scale systems",
+   "doi": "10.1109/ccdc.2008.4598179",
+   "year": 2008
+  },
+  {
+   "title": "Decentralized robust adaptive control of uncertain nonlinear systems using dual high gain",
+   "doi": "10.1109/chicc.2008.4605851",
+   "year": 2008
+  },
+  {
+   "title": "Decentralized adaptive output feedback control of large scale interconnected nonlinear systems",
+   "doi": "10.1109/acc.1995.529777",
+   "year": null
+  },
+  {
+   "title": "Adaptive control of a class of decentralized nonlinear systems",
+   "doi": "10.1109/cdc.1995.480244",
+   "year": null
+  }
+ ]
+}

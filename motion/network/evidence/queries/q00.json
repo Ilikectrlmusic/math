@@ -1,0 +1,107 @@
+{
+ "query": "communication complexity distributed control consensus message lower bounds",
+ "url": "https://api.crossref.org/works?query.bibliographic=communication+complexity+distributed+control+consensus+message+lower+bounds&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Communication Complexity Lower Bounds in Distributed Message-Passing",
+   "doi": "10.1007/978-3-319-09620-9_2",
+   "year": 2014
+  },
+  {
+   "title": "Lower Bounds On Communication Complexity In Distributed Computer Networks",
+   "doi": "10.1109/sfcs.1984.715907",
+   "year": null
+  },
+  {
+   "title": "Lower Bounds in Communication Complexity",
+   "doi": "10.1561/9781601982599",
+   "year": 2007
+  },
+  {
+   "title": "More Boolean Circuit Lower Bounds",
+   "doi": "10.1017/cbo9780511574948.012",
+   "year": 1996
+  },
+  {
+   "title": "Lower bounds on communication complexity in distributed computer networks",
+   "doi": "10.1145/31846.32978",
+   "year": 1987
+  },
+  {
+   "title": "Message Lower Bounds via Efficient Network Synchronization",
+   "doi": "10.1007/978-3-319-48314-6_6",
+   "year": 2016
+  },
+  {
+   "title": "Monotone Depth Lower Bounds",
+   "doi": "10.7551/mitpress/1948.003.0008",
+   "year": 1989
+  },
+  {
+   "title": "Communication complexity lower bounds by polynomials",
+   "doi": "10.1109/ccc.2001.933879",
+   "year": null
+  },
+  {
+   "title": "Communication Complexity of Consensus in Anonymous Message Passing Systems",
+   "doi": "10.1007/978-3-642-25873-2_14",
+   "year": 2011
+  },
+  {
+   "title": "Lower bounds for asynchronous consensus",
+   "doi": "10.1007/s00446-006-0155-x",
+   "year": 2006
+  },
+  {
+   "title": "A generalized distributed accelerated gradient method for distributed model predictive control with iteration complexity bounds",
+   "doi": "10.1109/acc.2013.6579858",
+   "year": 2013
+  },
+  {
+   "title": "Property Testing Lower Bounds via Communication Complexity",
+   "doi": "10.1109/ccc.2011.31",
+   "year": 2011
+  },
+  {
+   "title": "Lower Bounds on Quantum Multiparty Communication Complexity",
+   "doi": "10.1109/ccc.2009.24",
+   "year": 2009
+  },
+  {
+   "title": "Tight bounds on the message complexity of distributed tree verification",
+   "doi": "10.1007/s00446-025-00483-x",
+   "year": 2025
+  },
+  {
+   "title": "Lower bounds for quantum communication complexity",
+   "doi": "10.1109/sfcs.2001.959903",
+   "year": 2001
+  },
+  {
+   "title": "Lower Bounds on the Randomized Communication Complexity of Read-Once Functions",
+   "doi": "10.1109/ccc.2009.32",
+   "year": 2009
+  },
+  {
+   "title": "Communication complexity towards lower bounds on circuit depth",
+   "doi": "10.1007/s00037-001-8195-x",
+   "year": 2001
+  },
+  {
+   "title": "Hadamard tensors and lower bounds on multiparty communication complexity",
+   "doi": "10.1007/s00037-012-0052-6",
+   "year": 2012
+  },
+  {
+   "title": "Property Testing Lower Bounds via Communication Complexity",
+   "doi": "10.1007/s00037-012-0040-x",
+   "year": 2012
+  },
+  {
+   "title": "Lower bounds for quantum-inspired classical algorithms via communication complexity",
+   "doi": "10.22331/q-2025-01-14-1593",
+   "year": 2025
+  }
+ ]
+}

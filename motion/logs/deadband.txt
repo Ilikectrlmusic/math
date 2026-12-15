@@ -1,0 +1,7 @@
+deadband 0 True 0.9088419680977208 0.1396444708855731
+deadband 20 True 0.8922271386907373 0.13220700824671072
+deadband 40 True 0.8932441520071273 0.14207936075104624
+                                                                 n  passed  pilot      maxv      maxp      task    pilotv     error       packets
+eps      noise        qratio scheme policy margin style   cuts                                                                                   
+0.000001 1.000000e-09 1.0    staged 7      0.1    uniform 6     24      24     24  0.908842  0.151656  0.615244  0.275148  0.000230  30145.166667
+         1.000000e-08 1.0    staged 7      0.1    uniform 6     24      23     24  1.006483  0.536267  0.615782  0.278122  0.002444  30231.291667

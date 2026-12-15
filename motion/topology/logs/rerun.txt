@@ -1,0 +1,29 @@
+../latency/src/joints.py: OK
+../latency/src/longer.py: OK
+../latency/notes/theorem.md: OK
+../latency/notes/lift.md: OK
+../latency/notes/upper.md: OK
+../latency/notes/two-holds.md: OK
+../causal/notes/game.md: OK
+../causal/notes/star.md: OK
+../causal/notes/plant.md: OK
+../causal/notes/delay.md: OK
+../roundtrip/notes/teams.md: OK
+../roundtrip/notes/return.md: OK
+src/plant.py: OK
+src/policy.py: OK
+src/messages.py: OK
+notes/validation.md: OK
+Running tests/symbols
+Running tests/depth
+Running tests/continuous
+Running tests/paths
+Running tests/messages
+Running tests/separation
+Running src/bench
+Running src/validate
+Running tests/audit
+Running src/figures
+Complete
+two-batch obstructions 36 size 170
+Matched byte-for-byte at all 151 results and 4 figure files. D7 supplementary script run separately.

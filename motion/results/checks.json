@@ -1,0 +1,15 @@
+{
+  "det": "-g**2*cos(x)*cos(y)*cos(x + y)",
+  "volume": {
+    "bodies": 80,
+    "max_bound_ratio": 1.0000000000000016,
+    "max_skew": 5.551115123125783e-17
+  },
+  "pilot_replay": {
+    "seed": 814000,
+    "max_abs_boundary": 7.470830594782929e-19,
+    "vel_peak_ratio": 0.1920819342016529,
+    "vel_from_RK4": 0.1920819342016551,
+    "min_step": 6.999999999999997e-08
+  }
+}

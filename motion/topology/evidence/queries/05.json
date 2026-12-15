@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=scalability+robustness+performance+fundamental+limitations+consensus+path+graphs+string+stability+integrator+networks&rows=20",
+ "date": "2026-12-14",
+ "query": "scalability robustness performance fundamental limitations consensus path graphs string stability integrator networks",
+ "records": [
+  {
+   "doi": "10.3030/679774",
+   "title": "",
+   "year": null
+  },
+  {
+   "doi": "10.5220/0013517800004619",
+   "title": "Hybrid Consensus Model for Blockchain Networks: Integrating Raft and PBFT for Enhanced Scalability and Performance",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tac.2020.3035731",
+   "title": "Structural Robustness to Noise in Consensus Networks: Impact of Degrees and Distances, Fundamental Limits, and Extremal Graphs",
+   "year": 2021
+  },
+  {
+   "doi": "10.18122/td/1444/boisestate",
+   "title": "Performance, Scalability, and Robustness in Distributed File Tree Copy",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.2017.7963651",
+   "title": "Robustness of distributive double-integrator consensus to loss of graph connectivity",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/tac.2025.3530855",
+   "title": "Robustness and Scalability of Consensus Networks: The Role of Memory Information",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cdc.2017.8264162",
+   "title": "Consensus of heterogeneous multiple integrator agents on directed graphs",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-1-4757-3594-9_7",
+   "title": "Scalability of Optical Networks: Crosstalk Limitations",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/9780470545478.ch32",
+   "title": "Signal Flow Graphs for Path Enumeration and Deflection Routing Analysis in Multihop Networks",
+   "year": 2009
+  },
+  {
+   "doi": "10.1017/cbo9781139058599.011",
+   "title": "Network physical density limitations",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/secon.2012.6275819",
+   "title": "On scalability and robustness limitations of real and asymptotic confidence bounds in social sensing",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/med54222.2022.9837161",
+   "title": "Role of Agent Update Cycle in Stability and Robustness of Second-Order Consensus Networks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/s11128-026-05312-z",
+   "title": "Practical limitations on robustness and scalability of quantum Internet",
+   "year": 2026
+  },
+  {
+   "doi": "10.1137/1.9781611978148.ch10",
+   "title": "Chapter 10: Double integrator agents with PR control: Consensus on undirected graphs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-99-8170-0_3",
+   "title": "Fully Distributed Consensus Control with Event-Triggered Communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1137/1.9781611978148.ch9",
+   "title": "Chapter 9: Single integrator agents with PR control: Consensus on directed graphs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/00207179.2020.1800101",
+   "title": "Stability and robustness of edge-agreement-based consensus protocols for undirected proximity graphs",
+   "year": 2020
+  },
+  {
+   "doi": "10.83842/blockchainconsca",
+   "title": "Blockchain Consensus and Scalability",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2009.5160648",
+   "title": "Consensus in leaderless networks of high-order-integrator agents",
+   "year": 2009
+  },
+  {
+   "doi": "10.1137/1.9781611978148.ch8",
+   "title": "Chapter 8: Single integrator agents with Proportional Retarded (PR) control: Consensus on undirected graphs",
+   "year": 2024
+  }
+ ]
+}

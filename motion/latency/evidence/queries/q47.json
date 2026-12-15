@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=delayed+quantized+information+optimal+inputs+system+identification+multiple+agents+zero-error+decentralized+experiment+design&rows=20",
+ "q": "delayed quantized information optimal inputs system identification multiple agents zero-error decentralized experiment design",
+ "records": [
+  {
+   "doi": "10.1007/bfb0040992",
+   "title": "D-optimal designs",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040994",
+   "title": "Sampling rate design",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040989",
+   "title": "Preliminaries",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040991",
+   "title": "A Tchebycheff system approach",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040990",
+   "title": "Problem statement",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040993",
+   "title": "Continuous-time systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040988",
+   "title": "Optimal Experiment Design for Dynamic System Identification",
+   "year": 1979
+  },
+  {
+   "doi": "10.1007/bfb0040995",
+   "title": "Conclusions and further research",
+   "year": null
+  },
+  {
+   "doi": "10.2139/ssrn.2147040",
+   "title": "Optimal Dynamic Portfolio Choice with Multiple Decentralized Agents",
+   "year": 2012
+  },
+  {
+   "doi": "10.7554/elife.110030.1.sa0",
+   "title": "Joint Public Review: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.110030.3.sa1",
+   "title": "Joint Public Review: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.110030.2.sa1",
+   "title": "Joint Public Review: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.110030.3.sa0",
+   "title": "eLife Assessment: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.110030.1.sa1",
+   "title": "eLife Assessment: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.7554/elife.110030.2.sa2",
+   "title": "eLife Assessment: Designing optimal perturbation inputs for system identification in neuroscience",
+   "year": 2026
+  },
+  {
+   "doi": "10.1093/imamci/dnw031",
+   "title": "Zero-error convergence of iterative learning control using quantized error information",
+   "year": 2016
+  },
+  {
+   "doi": "10.1002/oca.2986",
+   "title": "Team optimal decentralized estimation by multiple agents with asymmetric information",
+   "year": 2023
+  },
+  {
+   "doi": "10.4310/cis.2011.v11.n3.a1",
+   "title": "Optimal experiment design for open and closed-loop system identification",
+   "year": 2011
+  },
+  {
+   "doi": "10.1007/978-0-85729-290-2_5",
+   "title": "Decentralized Quantized Control",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.automatica.2016.02.026",
+   "title": "Information matrix and D-optimal design with Gaussian inputs for Wiener model identification",
+   "year": 2016
+  }
+ ],
+ "date": "2026-12-13"
+}

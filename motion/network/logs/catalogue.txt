@@ -1,0 +1,2 @@
+selected 40 Counter({'摘要或摘要节选': 22, '书目': 9, '公开版本正文选读': 8, '接收稿模型、定理及实验重点核读': 1})
+queries, records, distinct DOIs 50 1000 882

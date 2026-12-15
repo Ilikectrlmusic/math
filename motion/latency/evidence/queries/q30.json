@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.title=zero+error+feedback+capacity+stabilization+bounded+disturbances+data+rate+worst+case+control&rows=20",
+ "q": "zero error feedback capacity stabilization bounded disturbances data rate worst case control",
+ "records": [
+  {
+   "doi": "10.1109/tit.2022.3179029",
+   "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.11591/telkomnika.v10i6.1214",
+   "title": "Nonlinear Systems Feedback Linearization Optimal Zero-State-Error Control Under Disturbances Compensation",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.20906/cba2024/4418",
+   "title": "Control-rate Constrained Output Feedback Design for LPV Systems subject to Bounded Disturbances",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tac.2017.2767822",
+   "title": "Feedback Stabilization of Switched Linear Systems With Unknown Disturbances Under Data-Rate Constraints",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/isit.2007.4557493",
+   "title": "Capacity and Zero-Error Capacity of the Chemical Channel with Feedback",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/cscmp45713.2019.8976604",
+   "title": "Invariance to Unmatched Bounded Disturbances in Inverted Pendulum Stabilization Control",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/tit.2017.2719581",
+   "title": "The Zero-Error Feedback Capacity of State-Dependent Channels",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tit.2009.2034779",
+   "title": "Zero-Rate Feedback Can Achieve the Empirical Capacity",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/imtc.1999.777024",
+   "title": "Model selection via worst-case criterion for nonlinear bounded-error estimation",
+   "year": null
+  },
+  {
+   "doi": "10.1109/18.79925",
+   "title": "Feedback codes with uniformly bounded codeword lengths and zero-error capacities",
+   "year": 1991
+  },
+  {
+   "doi": "10.1093/imamci/dny016",
+   "title": "Feedback stabilization for unbounded bilinear systems using bounded control",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/19.850410",
+   "title": "Model selection via worst-case criterion for nonlinear bounded-error estimation",
+   "year": 2000
+  },
+  {
+   "doi": "10.1134/s0081543810010153",
+   "title": "Discontinuous feedback in nonlinear control: Stabilization under persistent disturbances",
+   "year": 2010
+  },
+  {
+   "doi": "10.23919/ecc.2009.7075050",
+   "title": "Output feedback sliding mode control of systems with bounded disturbances",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/isit.2000.866327",
+   "title": "The binary multiplying channel without feedback: new rate pairs in the zero-error capacity region",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.jai.2023.06.001",
+   "title": "Error reachable set based stabilization of switched linear systems with bounded peak disturbances",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.2514/1.50352",
+   "title": "Attitude Stabilization with Unknown Bounded Delay in Feedback Control Implementation",
+   "year": 2011
+  },
+  {
+   "doi": "10.1002/rnc.3138",
+   "title": "Self‐triggered state‐feedback control of linear plants under bounded disturbances",
+   "year": 2014
+  }
+ ],
+ "date": "2026-12-13"
+}

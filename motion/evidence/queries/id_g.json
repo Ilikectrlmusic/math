@@ -1,0 +1,107 @@
+{
+ "query": "constrained identification synchronized robot manipulators cooperative parameter estimation excitation",
+ "url": "https://api.crossref.org/works?query.bibliographic=constrained+identification+synchronized+robot+manipulators+cooperative+parameter+estimation+excitation&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Dynamic parameter identification of robot manipulators based on the optimal excitation trajectory",
+   "doi": "10.1109/icma.2018.8484475",
+   "year": 2018
+  },
+  {
+   "title": "On the Exact Parameter Estimation for Robot Manipulators Without Persistence of Excitation",
+   "doi": "10.1109/tac.2023.3269359",
+   "year": 2024
+  },
+  {
+   "title": "On parameter identification of robot manipulators",
+   "doi": "10.1109/robot.1997.619067",
+   "year": null
+  },
+  {
+   "title": "On the exact parameter estimation of robot manipulators with a predefined minimal amount of excitation",
+   "doi": "10.1002/rnc.7106",
+   "year": 2023
+  },
+  {
+   "title": "Kalman filter based constrained adaptive model predictive visual servoing control of continuum robot manipulators for non-cooperative target tracking",
+   "doi": "10.2139/ssrn.5736549",
+   "year": 2025
+  },
+  {
+   "title": "Cooperative constrained parameter estimation by ADMM-RLS",
+   "doi": "10.1016/j.automatica.2020.109175",
+   "year": 2020
+  },
+  {
+   "title": "On-line Parameter Estimation For Robot Manipulators",
+   "doi": "10.1109/icsmc.1988.754312",
+   "year": null
+  },
+  {
+   "title": "Experimental parameter identification of flexible joint robot manipulators",
+   "doi": "10.1017/s0263574717000224",
+   "year": 2017
+  },
+  {
+   "title": "A linear solution to the kinematic parameter identification of robot manipulators",
+   "doi": "10.1109/70.238281",
+   "year": 1993
+  },
+  {
+   "title": "A closed form solution to the kinematic parameter identification of robot manipulators",
+   "doi": "10.1109/robot.1991.132035",
+   "year": null
+  },
+  {
+   "title": "Neuro Control for Robot Manipulators",
+   "doi": "10.1142/9789812811295_0008",
+   "year": 2001
+  },
+  {
+   "title": "On Parameter Estimation And Adaptive Control Of Space Based Robot Manipulators",
+   "doi": "10.1109/sicici.1992.637681",
+   "year": null
+  },
+  {
+   "title": "Neural Network Aided Dynamic Parameter Identification of Robot Manipulators",
+   "doi": "10.1109/icsmc.2006.384627",
+   "year": 2006
+  },
+  {
+   "title": "A new approach to parameter identification of robot manipulators",
+   "doi": "10.1109/iecon.1994.397883",
+   "year": null
+  },
+  {
+   "title": "A new approach to parameter identification of robot manipulators",
+   "doi": "10.1109/icit.1994.467186",
+   "year": null
+  },
+  {
+   "title": "Robust control of robot manipulators with an adaptive fuzzy unmodelled parameter estimation law",
+   "doi": "10.1017/s0263574721001685",
+   "year": 2021
+  },
+  {
+   "title": "Terminal-link parameter estimation of robotic manipulators",
+   "doi": "10.1109/56.20432",
+   "year": 1988
+  },
+  {
+   "title": "Lyapunov-Based Adaptive Control for Constrained Kinematic Tracking of Robot Manipulators under Parameter Uncertainty",
+   "doi": "10.1109/codit70676.2026.11630809",
+   "year": 2026
+  },
+  {
+   "title": "A note on \"a linear solution to the kinematic parameter identification of robot manipulators\"",
+   "doi": "10.1109/70.478440",
+   "year": 1995
+  },
+  {
+   "title": "Identification and control of low-cost robot manipulators",
+   "doi": "10.70675/63fd8bcbz0c7az4968zbed4ze47ccf62417e",
+   "year": null
+  }
+ ]
+}

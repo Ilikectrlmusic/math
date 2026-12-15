@@ -1,0 +1,11 @@
+('ortho', 'abstract length', 0, [])
+('multi', 'abstract length', 2207, ['https://www.sciencedirect.com/science/article/am/pii/S0005109820306336', 'https://hal.science/hal-02363067v1/document', 'https://www.sciencedirect.com/sc
+('setexp', 'abstract length', 766, [])
+('calibrate', 'abstract length', 869, [])
+('workspace', 'abstract length', 0, [])
+('noise', 'https://arxiv.org/pdf/2503.16817', 'pdf')
+('asym', 'abstract length', 0, ['https://dspace.mit.edu/bitstream/1721.1/3278/1/P-2128-26981422.pdf', 'https://dspace.mit.edu/bitstream/1721.1/3278/1/P-2128-26981422.pdf'])
+('least', 'abstract length', 0, ['https://deepblue.lib.umich.edu/bitstream/2027.42/30503/1/0000132.pdf', 'https://deepblue.lib.umich.edu/bitstream/2027.42/30503/1/0000132.pdf'])
+('fir', 'abstract length', 0, [])
+('smi', 'abstract length', 606, [])
+('hammer', 'abstract length', 840, ['https://iris.unito.it/bitstream/2318/120237/1/International_Journal_Control_2003.pdf'])

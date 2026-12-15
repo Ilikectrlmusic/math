@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=minimum+inter+event+times+feedback+delays+dwell+time+robust+event+triggered+control+uncertain+actuators&rows=20",
+ "date": "2026-12-14",
+ "query": "minimum inter event times feedback delays dwell time robust event triggered control uncertain actuators",
+ "records": [
+  {
+   "doi": "10.23919/ccc52363.2021.9549994",
+   "title": "A new periodic event-triggered control scheme with guaranteed minimum inter-event times",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3576667",
+   "title": "Distributed Optimization for MASs Subject to Disturbances: An Event-Triggered Derivative Feedback Approach With Minimum Inter-Event Time",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cdc.2013.6761059",
+   "title": "On minimum inter-event times in event-triggered control",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9029313",
+   "title": "Event-Triggered Consensus for Multi-Agent Systems with Guaranteed Robust Positive Minimum Inter-Event Times",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/acc.2019.8815227",
+   "title": "Distributed Dynamic Event-Triggered Coordination with a Designable Minimum Inter-Event Time",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.automatica.2021.109837",
+   "title": "Design of distributed adaptive event-triggered consensus control strategies with positive minimum inter-event times",
+   "year": 2021
+  },
+  {
+   "doi": "10.1002/rnc.5155",
+   "title": "Dwell‐time‐based event‐triggered adaptive control for switched strict‐feedback nonlinear systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1002/rnc.7287",
+   "title": "Adaptive event‐triggered output‐feedback control for <i>p</i>‐normal stochastic nonlinear systems with uncertain output function and time‐varying delays",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9030089",
+   "title": "Distributed Dynamic Event-Triggered Algorithms with Positive Minimum Inter-Event Times on Weight-Balanced Digraphs",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/rnc.6241",
+   "title": "Distributed observer based event‐triggered affine formation maneuver control for underactuated surface vessels with positive minimum inter‐event times",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179661",
+   "title": "Distributed Consensus Optimization with a Designable Minimum Inter-Event Time Event-Triggered Strategy",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.4390631",
+   "title": "Event-Triggered Model-Parameter-Free Trajectory Tracking Control Autonomous Underwater Vehicles with Positive Minimum Inter-Event Time Guarantees",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icca69928.2026.11618231",
+   "title": "Dynamic Event-Triggered Observer for LTI Systems with Positive Minimum Inter-Event Times",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.7488616",
+   "title": "Dynamic Event-Triggered Fixed-Time Neural Output-Feedback Control for Uncertain Nonlinear Systems with Unknown Hysteresis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ceege66246.2025.11182449",
+   "title": "Distributed Event-Triggered Voltage Control with Guaranteed Minimum Inter-Event Times in Microgrid",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/rnc.70757",
+   "title": "Event‐Triggered Feedback Control for Uncertain Switched Systems With Feedback Dropouts",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.automatica.2018.04.042",
+   "title": "Periodic event-triggered robust output feedback control for nonlinear uncertain systems with time-varying disturbance",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312528",
+   "title": "Dynamic Event-Triggered Attitude Consensus of Multiple Rigid Bodies with Positive Minimum Inter-Event Times",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ins.2025.122099",
+   "title": "Dynamic event-triggered cooperative critic-only control for heterogeneous MASs with uniformly positive minimum inter-event times",
+   "year": 2025
+  },
+  {
+   "doi": "10.1201/9781003229698-3",
+   "title": "Robust Event-triggered Control of Discrete-time Linear Systems",
+   "year": 2022
+  }
+ ]
+}

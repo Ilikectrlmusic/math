@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=adaptive+robust+optimization+variable+order+decisions+preference+elicitation+decision+dependent+information+sequential+probes&rows=20",
+ "date": "2026-12-14",
+ "query": "adaptive robust optimization variable order decisions preference elicitation decision dependent information sequential probes",
+ "records": [
+  {
+   "doi": "10.1287/opre.2023.0247",
+   "title": "Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall",
+   "year": 2026
+  },
+  {
+   "doi": "10.1093/acprof:oso/9780199856800.003.0041",
+   "title": "Computational Decision Support Regret-Based Models for Optimization and Preference Elicitation",
+   "year": 2013
+  },
+  {
+   "doi": "10.1287/deca.2013.0269",
+   "title": "<b>From the Editors</b>—Group Decisions, Preference Elicitation, Experienced Utility, Survival Probabilities, and Portfolio Value of Information",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/0-387-23175-7_3",
+   "title": "Online Preference Elicitation",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781119815068.ch1",
+   "title": "Sequential Decision Problems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.amc.2011.03.151",
+   "title": "Central Force Optimization with variable initial probes and adaptive decision space",
+   "year": 2011
+  },
+  {
+   "doi": "10.1007/978-3-319-07179-4_22",
+   "title": "Preference Elicitation for Group Decisions",
+   "year": 2014
+  },
+  {
+   "doi": "10.1002/9781119815068.ch9",
+   "title": "Modeling Sequential Decision Problems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-3-642-04820-3_1",
+   "title": "Interactive Robust Multiobjective Optimization Driven by Decision Rule Preference Model",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/j.asoc.2026.115682",
+   "title": "Active preference learning for spatially dependent multi-attribute decision-making: An uncertainty–balance based preference elicitation approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.6249652",
+   "title": "Distributionally Robust Optimization with Decision-Dependent Wasserstein Ambiguity",
+   "year": 2026
+  },
+  {
+   "doi": "10.5802/ojmo.33",
+   "title": "Combinatorial Robust Optimization with Decision-Dependent Information Discovery and Polyhedral Uncertainty",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/mcda.70019",
+   "title": "Bayesian Preference Elicitation for Decision Support in Multi‐Objective Optimization",
+   "year": 2025
+  },
+  {
+   "doi": "10.2139/ssrn.5246853",
+   "title": "Risk-Aware Policy Iteration in Markov Decision Processes: Integrating Expected and Rank-Dependent Utilities for Robust Sequential Decision-Making",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/9781119815068.ch8",
+   "title": "State‐dependent Problems",
+   "year": 2022
+  },
+  {
+   "doi": "10.24963/ijcai.2017/637",
+   "title": "Adaptive Elicitation of Preferences under Uncertainty in Sequential Decision Making Problems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.inffus.2024.102926",
+   "title": "Constructive preference elicitation for multi-criteria decision analysis using an estimate-then-select strategy",
+   "year": 2025
+  },
+  {
+   "doi": "10.70675/65136883zf198z49c5z81aez7860d2e9fadc",
+   "title": "Agent-based Group Decision Making for Ordinal Classification : Preference Elicitation and Negociation-aggregation",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s10107-026-02346-0",
+   "title": "Distributionally robust optimization with decision-dependent information discovery",
+   "year": 2026
+  },
+  {
+   "doi": "10.1080/02331934.2019.1655738",
+   "title": "Distributionally robust optimization for sequential decision-making",
+   "year": 2019
+  }
+ ]
+}

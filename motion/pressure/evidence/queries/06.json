@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=star+topology+one+bit+communication+minimax+networked+control+consensus+broadcast+limits+decentralized+teams&rows=20",
+ "date": "2026-12-14",
+ "query": "star topology one bit communication minimax networked control consensus broadcast limits decentralized teams",
+ "records": [
+  {
+   "doi": "10.1109/ccdc58219.2023.10327076",
+   "title": "Consensus issues for networked wave equations with directed communication topology",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s10626-013-0169-z",
+   "title": "Stabilizing bit-rates in networked control systems with decentralized event-triggered communication",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9303798",
+   "title": "Distributed Task-Space Consensus Control of Networked Euler-Lagrange Systems Under Faulty Actuator and Switching Communication Topology",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3407630",
+   "title": "Sparse Topology Estimation for Consensus Network Systems via Minimax Concave Penalty",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/00207179.2012.682262",
+   "title": "Consensus problem of networked multi-agent systems with constant communication delay: stochastic switching topology case",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.topol.2005.06.020",
+   "title": "Minimax theorems for limits of parametrized functions having at most one local minimum lying in a certain set",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/allerton63246.2024.10735328",
+   "title": "Communication-efficient and Decentralized Federated Minimax Optimization",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119216131.part1",
+   "title": "Distributed Consensus for Networked Communication Systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/acc.2009.5160054",
+   "title": "Consensus in networked multi-agent systems via sampled control: Switching topology case",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/acc.2009.5160053",
+   "title": "Consensus in networked multi-agent systems via sampled control: Fixed topology case",
+   "year": 2009
+  },
+  {
+   "doi": "10.1524/auto.2013.1036",
+   "title": "Bayes’sche Consensus-Regelung in dezentralen vernetzten Systemen / Bayesian Consensus Control in Decentralized Networked Systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ejcon.2019.06.008",
+   "title": "Decentralized local-global connectivity maintenance for networked robotic teams",
+   "year": 2020
+  },
+  {
+   "doi": "10.70675/bf617b44z43eaz4310zb1bdz5f5779d80456",
+   "title": "Communication-efficient decentralized learning for intelligent networked systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4614-7085-4_9",
+   "title": "Stabilization of Decentralized Systems Over Communication Channels",
+   "year": 2013
+  },
+  {
+   "doi": "10.23919/acc60939.2024.10644521",
+   "title": "Large Decentralized Continuous-Time Convex Stochastic Teams and Their Mean-Field Limits",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/acc.2010.5531452",
+   "title": "Quasi-decentralized networked process control using an adaptive communication policy",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/med59994.2023.10185719",
+   "title": "Decentralized and Compositional Interconnection Topology Synthesis for Linear Networked Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/chicc.2015.7259742",
+   "title": "Group consensus in uncertain networked Euler-Lagrange systems with acyclic interaction topology",
+   "year": 2015
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179801",
+   "title": "Attitude Consensus Control of Multi-Spacecraft Under the Directed Communication Topology",
+   "year": 2025
+  },
+  {
+   "doi": "10.18178/ijfcc.2019.8.4.553",
+   "title": "Faults Estimation and Decentralized Control for a Networked Control System with Specified Faulty Actuators",
+   "year": 2019
+  }
+ ]
+}

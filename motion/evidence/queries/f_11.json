@@ -1,0 +1,67 @@
+{
+ "query": "Sample complexity lower bounds system identification adversarial noise",
+ "url": "https://api.crossref.org/works?query.title=Sample+complexity+lower+bounds+system+identification+adversarial+noise&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/cdc40024.2019.9029303",
+   "title": "Sample Complexity Lower Bounds for Linear System Identification",
+   "year": 2019
+  },
+  {
+   "doi": "10.1017/cbo9780511624216.006",
+   "title": "General Lower Bounds on Sample Complexity",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3514995",
+   "title": "Sample Complexity Bounds for Linear System Identification From a Finite Set",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/cbo9780511626371.007",
+   "title": "Complexity Lower Bounds",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/spcom50965.2020.9179594",
+   "title": "Sample Complexity Lower Bounds for Compressive Sensing with Generative Models",
+   "year": 2020
+  },
+  {
+   "doi": "10.1145/276698.276745",
+   "title": "Randomized complexity lower bounds",
+   "year": 1998
+  },
+  {
+   "doi": "10.1016/s0304-3975(97)00102-3",
+   "title": "Sample size lower bounds in PAC learning by algorithmic complexity theory",
+   "year": 1998
+  },
+  {
+   "doi": "10.32614/cran.package.scr",
+   "title": "scR: Empirical Sample Complexity Bounds",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-642-27645-3_6",
+   "title": "Sample Complexity Bounds of Exploration",
+   "year": 2012
+  },
+  {
+   "doi": "10.1145/800057.808668",
+   "title": "Lower bounds on communication complexity",
+   "year": 1984
+  },
+  {
+   "doi": "10.1007/978-3-642-60322-8_10",
+   "title": "Lower Bounds via Kolmogorov Complexity",
+   "year": 1998
+  },
+  {
+   "doi": "10.1007/bfb0015764",
+   "title": "Lower bounds by kolmogorov-complexity",
+   "year": null
+  }
+ ]
+}

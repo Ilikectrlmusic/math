@@ -1,0 +1,67 @@
+{
+ "query": "Optimal sampling rate assignment for real-time control systems",
+ "url": "https://api.crossref.org/works?query.title=Optimal+sampling+rate+assignment+for+real-time+control+systems&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Optimal real-time sampling rate assignment for wireless sensor networks",
+   "doi": "10.1145/1149283.1149288",
+   "year": 2006
+  },
+  {
+   "title": "Lazy Schema: An Optimal Sampling Frequency Assignment for Real-Time Sensor Systems",
+   "doi": "10.1109/msn.2011.41",
+   "year": 2011
+  },
+  {
+   "title": "Optimal Sampling Rate Assignment with Dynamic Route Selection for Real-Time Wireless Sensor Networks",
+   "doi": "10.1109/rtss.2008.22",
+   "year": 2008
+  },
+  {
+   "title": "Rate assignment for embedded reactive real-time systems",
+   "doi": "10.1109/eurmic.1998.711806",
+   "year": null
+  },
+  {
+   "title": "Optimal QoS sampling frequency assignment for real-time wireless sensor networks",
+   "doi": "10.1109/real.2003.1253277",
+   "year": 2003
+  },
+  {
+   "title": "Optimal control for systems with varying sampling rate",
+   "doi": "10.1109/acc.2002.1025245",
+   "year": 2002
+  },
+  {
+   "title": "Optimal two-level speed assignment for real-time systems",
+   "doi": "10.1504/ijes.2009.027935",
+   "year": 2009
+  },
+  {
+   "title": "Optimal On-line Sampling Period Assignment for Real-Time Control Tasks Based on Plant State Information",
+   "doi": "10.1109/cdc.2005.1582866",
+   "year": null
+  },
+  {
+   "title": "OPTIMAL REAL-TIME CONTROL OF TIME-DELAY SYSTEMS",
+   "doi": "10.3182/20060710-3-it-4901.00016",
+   "year": 2006
+  },
+  {
+   "title": "Optimal Sampling Rate and Quantization for Networked Control Systems",
+   "doi": "10.1109/isie.2019.8781450",
+   "year": 2019
+  },
+  {
+   "title": "Sampling rate selection for real-time de-noising systems",
+   "doi": "10.1109/mwscas.2008.4616952",
+   "year": 2008
+  },
+  {
+   "title": "Optimal priority assignment for real-time systems: a coevolution-based approach",
+   "doi": "10.1007/s10664-022-10170-1",
+   "year": 2022
+  }
+ ]
+}

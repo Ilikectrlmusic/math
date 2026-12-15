@@ -1,0 +1,11 @@
+root 1 hand 1 angle 148.30867 vertex score 14.146837 local minima 16.3192,14.7710,16.6070,14.1468
+root 2 hand 1 angle 147.36256 vertex score 14.175436 local minima 16.1787,14.7602,16.3647,14.1754
+root 3 hand 1 angle 148.33679 vertex score 14.142392 local minima 16.3061,14.7710,16.6070,14.1424
+root 4 hand 1 angle 148.33758 vertex score 14.142266 local minima 16.3056,14.7710,16.6070,14.1423
+root 5 hand 1 angle 148.30607 vertex score 14.14725 local minima 16.3264,14.7710,16.6070,14.1472
+root 1 hand -1 angle 18.77395 vertex score 14.461956 local minima 14.4620,15.4723,16.3948,14.5888,16.6745,16.8711
+root 2 hand -1 angle 19.08867 vertex score 14.423386 local minima 14.4234,15.3997,16.2584,16.3229,14.5335,16.4218,16.8711
+root 3 hand -1 angle 18.88608 vertex score 14.448201 local minima 14.4482,15.4467,16.3792,14.5871,16.6745,16.8711
+root 4 hand -1 angle 18.88868 vertex score 14.447882 local minima 14.4479,15.4461,16.3788,14.5870,16.6745,16.8711
+root 5 hand -1 angle 18.82759 vertex score 14.455374 local minima 14.4554,15.4607,16.4052,14.5898,16.6745,16.8711
+candidate 4 1 -0.283559887609 fixed weights [0.308, -0.579, 0.738, 0.024, -0.0065]

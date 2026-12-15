@@ -1,0 +1,67 @@
+{
+ "query": "high resolution sampling of deterministic signals",
+ "url": "https://api.crossref.org/works?query.title=high+resolution+sampling+of+deterministic+signals&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "On High-Resolution Adaptive Sampling of Deterministic Signals",
+   "doi": "10.1007/s10851-019-00880-5",
+   "year": 2019
+  },
+  {
+   "title": "Sampling of Deterministic Signals and Systems",
+   "doi": "10.1109/tsp.2011.2107903",
+   "year": 2011
+  },
+  {
+   "title": "Vector sampling expansion: deterministic and stochastic signals",
+   "doi": "10.1109/icassp.1997.599341",
+   "year": null
+  },
+  {
+   "title": "On generalized sampling expansions for deterministic signals",
+   "doi": "10.1109/tcs.1981.1084951",
+   "year": 1981
+  },
+  {
+   "title": "Nanoscale Sampling of Optical Signals: Application to High-Resolution Spectroscopy",
+   "doi": "10.1007/978-3-031-14752-4_28",
+   "year": 2023
+  },
+  {
+   "title": "Fundamental Limitations on the Resolution of Deterministic Signals",
+   "doi": "10.1109/tsp.2008.929654",
+   "year": 2008
+  },
+  {
+   "title": "Deterministic Sampling for Quantification of Modeling Uncertainty of Signals",
+   "doi": "10.5772/52193",
+   "year": 2013
+  },
+  {
+   "title": "High-resolution optical sampling",
+   "doi": "10.1109/leos.2009.5343082",
+   "year": 2009
+  },
+  {
+   "title": "Random sampling of deterministic signals: statistical analysis of Fourier transform estimates",
+   "doi": "10.1109/tsp.2006.872587",
+   "year": 2006
+  },
+  {
+   "title": "Resolution of Closely Spaced Deterministic Signals with Given Success Rate",
+   "doi": "10.1109/isit.2007.4557481",
+   "year": 2007
+  },
+  {
+   "title": "High resolution temperature monitoring in a borehole, detection of the deterministic signals in noisy environment",
+   "doi": "10.1007/s11200-008-0029-8",
+   "year": 2008
+  },
+  {
+   "title": "High resolution optical waveform sampling",
+   "doi": "10.1109/leoswt.2009.4771720",
+   "year": 2009
+  }
+ ]
+}

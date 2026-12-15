@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=parameter+identification+Euler+Lagrange+synchronization+concurrent+learning+constrained+robot+manipulators+interval+uncertainty&rows=20",
+ "date": "2026-12-14",
+ "query": "parameter identification Euler Lagrange synchronization concurrent learning constrained robot manipulators interval uncertainty",
+ "records": [
+  {
+   "doi": "10.2316/journal.201.2009.1.201-2086",
+   "title": "ADAPTIVE TRAJECTORY TRACKING CONTROL FOR EULER-LAGRANGE SYSTEMS WITH APPLICATION TO ROBOT MANIPULATORS",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/codit70676.2026.11630809",
+   "title": "Lyapunov-Based Adaptive Control for Constrained Kinematic Tracking of Robot Manipulators under Parameter Uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.5772/9326",
+   "title": "Concurrent Engineering of Robot Manipulators",
+   "year": 2010
+  },
+  {
+   "doi": "10.1049/cp.2013.0014",
+   "title": "Constrained synchronization control of networked nonlinear euler-lagrange systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ins.2015.09.032",
+   "title": "Constrained distributed cooperative synchronization and reconfigurable control of heterogeneous networked Euler–Lagrange multi-agent systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/access.2020.3012196",
+   "title": "Deep Learning Aided Dynamic Parameter Identification of 6-DOF Robot Manipulators",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/s0005-1098(02)00060-2",
+   "title": "On trajectory and force tracking control of constrained mobile manipulators with parameter uncertainty",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/robot.1997.619067",
+   "title": "On parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icit48603.2022.10002826",
+   "title": "Interval observer design for Euler-Lagrange system with application to biped robot system",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ecc.1997.7082281",
+   "title": "Learning force/motion control for constrained robot manipulators",
+   "year": 1997
+  },
+  {
+   "doi": "10.1063/1.1814717",
+   "title": "Fractional Euler-Lagrange Equations for Constrained Systems",
+   "year": 2004
+  },
+  {
+   "doi": "10.1088/2632-2153/ae8d7d",
+   "title": "Physics-constrained neural networks for direct parameter identification under model-form uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240353",
+   "title": "Leader-Follower Synchronization for Networked Euler-Lagrange Systems with Input Constraint: A Learning Approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.1017/s0263574717000224",
+   "title": "Experimental parameter identification of flexible joint robot manipulators",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110571",
+   "title": "Fixed-time synchronization of networked uncertain Euler–Lagrange systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/acc60939.2024.10644154",
+   "title": "Concurrent Learning and Lyapunov-Based Updates of Deep Neural Networks for Euler-Lagrange Dynamic Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/70.238281",
+   "title": "A linear solution to the kinematic parameter identification of robot manipulators",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/robot.1991.132035",
+   "title": "A closed form solution to the kinematic parameter identification of robot manipulators",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tac.2016.2602326",
+   "title": "Leader-Follower Synchronization of Euler-Lagrange Systems With Time-Varying Leader Trajectory and Constrained Discrete-Time Communication",
+   "year": 2017
+  },
+  {
+   "doi": "10.3390/aerospace7090127",
+   "title": "Leader–Follower Synchronization of Uncertain Euler–Lagrange Dynamics with Input Constraints",
+   "year": 2020
+  }
+ ]
+}

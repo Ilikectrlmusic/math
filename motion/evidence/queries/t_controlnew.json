@@ -1,0 +1,67 @@
+{
+ "query": "event-triggered tracking control systems with guaranteed positive minimum inter-event time",
+ "url": "https://api.crossref.org/works?query.title=event-triggered+tracking+control+systems+with+guaranteed+positive+minimum+inter-event+time&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Event-Triggered Consensus for Multi-Agent Systems with Guaranteed Robust Positive Minimum Inter-Event Times",
+   "doi": "10.1109/cdc40024.2019.9029313",
+   "year": 2019
+  },
+  {
+   "title": "Distributed Event-Triggered Voltage Control with Guaranteed Minimum Inter-Event Times in Microgrid",
+   "doi": "10.1109/ceege66246.2025.11182449",
+   "year": 2025
+  },
+  {
+   "title": "A new periodic event-triggered control scheme with guaranteed minimum inter-event times",
+   "doi": "10.23919/ccc52363.2021.9549994",
+   "year": 2021
+  },
+  {
+   "title": "Event-Triggered Model-Parameter-Free Trajectory Tracking Control Autonomous Underwater Vehicles with Positive Minimum Inter-Event Time Guarantees",
+   "doi": "10.2139/ssrn.4390631",
+   "year": 2023
+  },
+  {
+   "title": "Dynamic event-triggered trajectory tracking control for underactuated marine surface vessels with positive minimum inter-event time guarantees",
+   "doi": "10.1016/j.oceaneng.2022.112344",
+   "year": 2022
+  },
+  {
+   "title": "On minimum inter-event times in event-triggered control",
+   "doi": "10.1109/cdc.2013.6761059",
+   "year": 2013
+  },
+  {
+   "title": "Dynamic Event-Triggered Observer for LTI Systems with Positive Minimum Inter-Event Times",
+   "doi": "10.1109/icca69928.2026.11618231",
+   "year": 2026
+  },
+  {
+   "title": "Distributed Dynamic Event-Triggered Consensus Control for Multiagent Systems With Guaranteed Performance and Positive Inter-Event Times\n                    <i/>\n                    <sub/>",
+   "doi": "10.1109/tase.2022.3231845",
+   "year": 2024
+  },
+  {
+   "title": "Distributed dynamic event-triggered algorithm with positive minimum inter-event time for convex optimisation problem",
+   "doi": "10.1080/00207179.2020.1854866",
+   "year": 2020
+  },
+  {
+   "title": "Design of distributed adaptive event-triggered consensus control strategies with positive minimum inter-event times",
+   "doi": "10.1016/j.automatica.2021.109837",
+   "year": 2021
+  },
+  {
+   "title": "Event-Triggered Adaptive Consensus Tracking Control of Uncertain Nonlinear Multi-agent Systems with Uniformly Positive Inter-Event Times",
+   "doi": "10.1007/978-981-97-3340-8_14",
+   "year": 2024
+  },
+  {
+   "title": "Dynamic Event-Triggered Consensus Control for Input Constrained Multi-Agent Systems with a Designable Minimum Inter-Event Time",
+   "doi": "10.1109/jas.2023.123582",
+   "year": 2024
+  }
+ ]
+}

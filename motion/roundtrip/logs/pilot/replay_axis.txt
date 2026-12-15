@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/math/motion/roundtrip/tests/replay.py", line 64, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/math/motion/roundtrip/tests/replay.py", line 40, in main
+    err,peak=replay(j,ids)
+             ^^^^^^^^^^^^^
+  File "/workspace/math/motion/roundtrip/tests/replay.py", line 29, in replay
+    peak=np.maximum(peak,np.ptp(X[...,2:],axis=2).max((0,3))/1.e-5)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/_methods.py", line 43, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy.exceptions.AxisError: axis 3 is out of bounds for array of dimension 3

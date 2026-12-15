@@ -1,0 +1,107 @@
+{
+ "query": "identifiability of inertial parameters robot manipulators excitation trajectories without acceleration measurements",
+ "url": "https://api.crossref.org/works?query.bibliographic=identifiability+of+inertial+parameters+robot+manipulators+excitation+trajectories+without+acceleration+measurements&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Utilizing Impulsive Inputs for Identification of Robot Inertial Parameters without Acceleration Information",
+   "doi": "10.31390/lsucontrol.26.24",
+   "year": 2026
+  },
+  {
+   "title": "Active Inertial Self-Calibration Beyond Identifiability: Task-Compatible Excitation and Terminal Feasibility",
+   "doi": "10.2139/ssrn.7507404",
+   "year": 2026
+  },
+  {
+   "title": "ADAPTIVE TRAJECTORY TRACKING FOR FLEXIBLE JOINT MANIPULATORS WITHOUT JOINT ACCELERATION MEASUREMENT",
+   "doi": "10.1016/b978-0-08-041276-4.50067-4",
+   "year": 1992
+  },
+  {
+   "title": "Gentle Robotic Handling Using Acceleration Compensation",
+   "doi": "10.5772/6199",
+   "year": 2008
+  },
+  {
+   "title": "Robot Control Using On-Line Modification of Reference Trajectories",
+   "doi": "10.5772/6216",
+   "year": 2008
+  },
+  {
+   "title": "Exciting Trajectories for Robot Inertial Parameters Identification",
+   "doi": "10.1016/s1474-6670(17)50696-5",
+   "year": 1992
+  },
+  {
+   "title": "Robot Dynamic Model Identification Through Excitation Trajectories Minimizing the Correlation Influence among Essential Parameters",
+   "doi": "10.5220/0005060704750482",
+   "year": 2014
+  },
+  {
+   "title": "A force/position regulator for robot manipulators without velocity measurements",
+   "doi": "10.1109/robot.1996.506549",
+   "year": null
+  },
+  {
+   "title": "Adaptive Control of Electrically-Driven Robot Manipulators Without Velocity/Current Measurements",
+   "doi": "10.1115/imece2014-37791",
+   "year": 2014
+  },
+  {
+   "title": "Control method of robot manipulators by inertia identifier without using acceleration signal",
+   "doi": "10.1109/aim.1997.652967",
+   "year": null
+  },
+  {
+   "title": "Global asymptotic adaptive tracking of robot manipulators without velocity measurements",
+   "doi": "10.1109/wcica.2010.5555172",
+   "year": 2010
+  },
+  {
+   "title": "Noncertainty equivalent adaptive control of robot manipulators without velocity measurements",
+   "doi": "10.1080/01691864.2014.899163",
+   "year": 2014
+  },
+  {
+   "title": "Position/force control of robot manipulators without velocity/force measurements",
+   "doi": "10.1109/robot.1996.506548",
+   "year": null
+  },
+  {
+   "title": "Robust trajectory tracking control for robot manipulators without velocity measurements",
+   "doi": "10.1109/stab.2018.8408385",
+   "year": 2018
+  },
+  {
+   "title": "Position tracking control for robot manipulators driven by induction motors without flux measurements",
+   "doi": "10.1109/70.499824",
+   "year": 1996
+  },
+  {
+   "title": "Adaptive position/force control of robot manipulators without velocity measurements",
+   "doi": "10.1109/robot.1995.525395",
+   "year": null
+  },
+  {
+   "title": "Optimization of the inertial and acceleration characteristics of manipulators",
+   "doi": "10.1109/robot.1996.509150",
+   "year": null
+  },
+  {
+   "title": "Adaptive and robust control of a robot manipulator without acceleration measurements",
+   "doi": "10.1109/cdc.1989.70655",
+   "year": null
+  },
+  {
+   "title": "A simple nonlinear PID control for global finite-time regulation of robot manipulators without velocity measurements",
+   "doi": "10.1109/robot.2010.5509163",
+   "year": 2010
+  },
+  {
+   "title": "Range-Visual-Inertial Odometry: Scale Observability Without Excitation",
+   "doi": "10.1109/lra.2021.3058918",
+   "year": 2021
+  }
+ ]
+}

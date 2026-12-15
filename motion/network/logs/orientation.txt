@@ -1,0 +1,11 @@
+root 1 hand 1 proved above 176779/12500 arcs 22 depth 8
+root 1 hand -1 proved above 176779/12500 arcs 15 depth 5
+root 2 hand 1 proved above 176779/12500 arcs 16 depth 5
+root 2 hand -1 proved above 176779/12500 arcs 15 depth 5
+root 3 hand 1 proved above 176779/12500 arcs 28 depth 13
+root 3 hand -1 proved above 176779/12500 arcs 15 depth 5
+root 4 hand 1 proved above 2828453/200000 arcs 38 depth 23
+root 4 hand -1 proved above 176779/12500 arcs 15 depth 5
+root 5 hand 1 proved above 176779/12500 arcs 22 depth 8
+root 5 hand -1 proved above 176779/12500 arcs 15 depth 5
+{'inertia_upper': [[9.8164917923, 8.7904607078, 10.1610088388], [12.5772386142, 14.1422658778, 14.1422658779], [9.7082383086, 9.6097782259, 10.2140376495], [9.0128749159, 8.9141749117, 9.4812159463], [7.0211852643, 8.5229794009, 8.7815383825]], 'corner_lower': [14.1422658777, 14.1422658778], 'gravity_upper': [8.4909788, 8.7696804], 't': '-283559887609/1000000000000', 'lower': '2828453/200000', 'upper': '7071133/500000', 'rivals_above': '176779/12500'}

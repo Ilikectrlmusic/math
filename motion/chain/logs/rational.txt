@@ -1,0 +1,1 @@
+1496 exactly verified of 32768 other words covered by majority

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=robust+adaptive+control+unknown+gain+minimax+scalar+system+identification+set+membership+communication+bit+complexity+control+bounds&rows=20",
+ "date": "2026-12-14",
+ "query": "robust adaptive control unknown gain minimax scalar system identification set membership communication bit complexity control bounds",
+ "records": [
+  {
+   "doi": "10.1109/cdc.2009.5399506",
+   "title": "Set-membership identification based adaptive robust control of systems with unknown parameter bounds",
+   "year": 2009
+  },
+  {
+   "doi": "10.21236/ada265669",
+   "title": "Set-Membership Identification for Robust Control Design",
+   "year": 1993
+  },
+  {
+   "doi": "10.5772/36096",
+   "title": "A Robust State Feedback Adaptive Controller with Improved Transient Tracking Error Bounds for Plants with Unknown Varying Control Gain",
+   "year": 2012
+  },
+  {
+   "doi": "10.1007/978-3-030-19882-4_9",
+   "title": "Adaptive T–S Fuzzy Control with Unknown Membership Functions",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/rnc.3608",
+   "title": "On a new adaptive sliding mode control for MIMO nonlinear systems with uncertainties of unknown bounds",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/isic.2006.285583",
+   "title": "Robust Adaptive Neural Control of SISO Nonlinear Systems with Unknown Dead-Zone and Completely Unknown Control Gain",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3514995",
+   "title": "Sample Complexity Bounds for Linear System Identification From a Finite Set",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/math13060976",
+   "title": "Enhanced Sliding Variable-Based Robust Adaptive Control for Canonical Nonlinear System with Unknown Dynamic and Control Gain",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/(sici)1099-1115(199712)11:8<649::aid-acs459>3.0.co;2-g",
+   "title": "Adaptive performance/ robust control design using orthotopic set membership identification for low-dimensional systems",
+   "year": 1997
+  },
+  {
+   "doi": "10.1109/cacsd-cca-isic.2006.4776629",
+   "title": "Robust adaptive neural control of SISO nonlinear systems with unknown dead-zone and completely unknown control gain",
+   "year": 2006
+  },
+  {
+   "doi": "10.1002/acs.1242",
+   "title": "Identification for passive robust fault detection using zonotope‐based set‐membership approaches",
+   "year": 2011
+  },
+  {
+   "doi": "10.1002/acs.2487",
+   "title": "Adaptive robust boundary control of shaft vibrations under perturbations with unknown upper bounds",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/9.827376",
+   "title": "Error bounds for conditional algorithms in restricted complexity set membership identification",
+   "year": 2000
+  },
+  {
+   "doi": "10.1109/9.256378",
+   "title": "A robust adaptive performance enhancement controller using set membership identification",
+   "year": 1992
+  },
+  {
+   "doi": "10.1002/acs.2540",
+   "title": "The robust adaptive control of chaotic systems with unknown parameters and external disturbance via a scalar input",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/bfb0109864",
+   "title": "Suboptimal conditional estimators for restricted complexity set membership identification",
+   "year": null
+  },
+  {
+   "doi": "10.1002/acs.1218",
+   "title": "Improved parameter bounds for set‐membership EIV problems",
+   "year": 2010
+  },
+  {
+   "doi": "10.23919/ecc.1997.7082312",
+   "title": "Robust performance bounds for scalar output of linear system with structured uncertainty",
+   "year": 1997
+  },
+  {
+   "doi": "10.1109/cdc.1996.577230",
+   "title": "Adaptive robust control by set membership estimation and switching: stability and performance analysis",
+   "year": null
+  },
+  {
+   "doi": "10.1109/ccdc.2010.5498169",
+   "title": "Asymptotic stability of time delay systems with unknown uncertainty bounds using adaptive robust control",
+   "year": 2010
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+3 7 HHHLLLL 36 missed 0 left
+3 8 HHHHLLLL 36 missed 0 left
+4 7 HHHLLLL 36 missed 0 left
+4 8 HHHHLLLL 36 missed 0 left
+8 7 HHHLLLL 36 missed 0 left
+8 8 HHHHLLLL 36 missed 0 left

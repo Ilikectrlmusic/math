@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=A+nonstochastic+information+theory+for+communication+and+state+estimation+Nair&rows=20",
+ "q": "A nonstochastic information theory for communication and state estimation Nair",
+ "records": [
+  {
+   "doi": "10.1109/tac.2013.2241491",
+   "title": "A Nonstochastic Information Theory for Communication and State Estimation",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/cdc.2015.7402085",
+   "title": "Nonstochastic information concepts for estimation and control",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/cdc.2012.6425874",
+   "title": "A nonstochastic information theory for feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/itw44776.2019.8989045",
+   "title": "Zero-Error Capacity of Multiple Access Channels via Nonstochastic Information",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/icca.2011.6138072",
+   "title": "A non-stochastic information theory for communication and state estimation over erroneous channels",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.ifacol.2018.12.046",
+   "title": "Estimation and Control over a Nonstochastic Binary Erasure Channel",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/isit44484.2020.9174102",
+   "title": "Distributed State Estimation with Bounded Errors over Multiple Access Channels",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/b978-0-44-336354-2.00009-5",
+   "title": "Electromagnetic information: a signal-space, nonstochastic approach",
+   "year": 2027
+  },
+  {
+   "doi": "10.1109/isit.2019.8849743",
+   "title": "State Estimation via Worst-Case Erasure and Symmetric Channels with Memory",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/iccci54379.2022.9740938",
+   "title": "Channel State Information Estimation using Golden Ratio Principle in Downlink of Land Mobile Satellite System",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/isit.2006.262135",
+   "title": "Optimal implicit channel estimation for finite state Markov communication channels",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/cdc.1997.650751",
+   "title": "State estimation via a capacity-limited communication channel",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_6",
+   "title": "An Analog of Shannon Information Theory: State Estimation and Stabilization of Linear Noiseless Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_7",
+   "title": "An Analog of Shannon Information Theory: State Estimation and Stabilization of Linear Noisy Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tac.2025.3543563",
+   "title": "When Shannon Meets Nonstochastic Information: Communication and Estimation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tit.1972.1054759",
+   "title": "Review of 'The State-Variable Approach to Continuous Estimation, with Applications to Analog Communication Theory' (Snyder, D. L.; 1969)",
+   "year": 1972
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_8",
+   "title": "An Analog of Shannon Information Theory: Stable in Probability Control and State Estimation of Linear Noisy Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1017/9781139049276.002",
+   "title": "A primer on information theory and MMSE estimation",
+   "year": 2018
+  },
+  {
+   "doi": "10.1515/9783112314227-022",
+   "title": "Some Estimates For Nonstochastic Sequences",
+   "year": 1987
+  },
+  {
+   "doi": "10.1109/iciiecs.2017.8275884",
+   "title": "AHRS based body orientation estimation for real time fall detection",
+   "year": 2017
+  }
+ ],
+ "date": "2026-12-13"
+}

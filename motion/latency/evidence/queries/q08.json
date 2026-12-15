@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=joint+identification+control+minimum+actuator+switches+system+identification+bounded+noise+cost&rows=20",
+ "q": "joint identification control minimum actuator switches system identification bounded noise cost",
+ "records": [
+  {
+   "doi": "10.1016/b978-0-85709-466-7.50016-3",
+   "title": "Appendix B: Actuator dynamics system identification",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3580036",
+   "title": "System Identification Under Bounded Noise: Optimal Rates Beyond Least Squares",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cca.1992.269740",
+   "title": "On discrete time error sign identification algorithms with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.3397/1/376644",
+   "title": "The identification of minimum-weight sound packages",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/acc.2016.7525032",
+   "title": "MIMO linear systems identification in the presence of bounded noise",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/cdc.2013.6760661",
+   "title": "Recursive identification for Hammerstein systems with bounded noise",
+   "year": 2013
+  },
+  {
+   "doi": "10.20944/preprints202312.0504.v1",
+   "title": "Dynamic System Identification via Randomized Stochastic Optimization Under Unknown-but-Bounded Noise",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/9.905703",
+   "title": "Sequential identification and control for bounded-noise ARX systems",
+   "year": 2001
+  },
+  {
+   "doi": "10.1016/j.sysconle.2024.105941",
+   "title": "Joint identification of system parameter and noise parameters in quantized systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.2316/p.2015.826-044",
+   "title": "Weighted-Minimum Cost Reliability Ratio Path Problem",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/cdc.1995.480602",
+   "title": "Minimum MSE based regularization for system identification in the presence of input and output noise",
+   "year": null
+  },
+  {
+   "doi": "10.1504/ijmic.2019.103967",
+   "title": "Identification scheme for switched linear systems in presence of bounded noise",
+   "year": 2019
+  },
+  {
+   "doi": "10.5220/0009148106070614",
+   "title": "Deep Learning for Posture Control Nonlinear Model System and Noise Identification",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/0005-1098(93)90017-n",
+   "title": "The least squares algorithm, parametric system identification and bounded noise",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/0005-1098(82)90110-8",
+   "title": "On the value of information in system identification—Bounded noise case",
+   "year": 1982
+  },
+  {
+   "doi": "10.1109/icpst.2008.4745381",
+   "title": "Displacement Control of Piezoelectric Actuator using the PID Controller and System Identification Method",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/s0967-0661(97)84363-8",
+   "title": "Noise source and transmission path identification via state-space system identification",
+   "year": 1997
+  },
+  {
+   "doi": "10.1109/acc.1995.532080",
+   "title": "Identification in the presence of bounded low-correlated noise",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2016.7798841",
+   "title": "Bounded error identification exploiting a-priori information on noise whiteness and noise/output correlation",
+   "year": 2016
+  }
+ ],
+ "date": "2026-12-13"
+}

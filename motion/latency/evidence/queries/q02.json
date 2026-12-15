@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=event+based+control+network+delay+communication+cost+lower+bound+information+timing&rows=20",
+ "q": "event based control network delay communication cost lower bound information timing",
+ "records": [
+  {
+   "doi": "10.1109/itnec56291.2023.10082431",
+   "title": "Computer Communication Network Delay and Traffic Distribution Based on Neural Network Technology",
+   "year": 2023
+  },
+  {
+   "doi": "10.1049/iet-cta.2019.0151",
+   "title": "Event‐based network consensus with antagonistic interactions and communication delay",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/red.2016.7779349",
+   "title": "Lower bound for average delay in transactions processing systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/isit.2003.1228446",
+   "title": "A tight lower bound on the classical communication cost of entanglement dilution",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/s0019-9958(83)80035-7",
+   "title": "An n3/2 lower bound on the monotone network complexity of the Boolean convolution",
+   "year": 1983
+  },
+  {
+   "doi": "10.1109/icoin.2016.7427107",
+   "title": "Infrastructure-based delay tolerant network communication",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/wodes.2016.7497852",
+   "title": "Delay bound of inference-based decentralized diagnosis in discrete event systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/tit.2003.822597",
+   "title": "A Tight Lower Bound on the Classical Communication Cost of Entanglement Dilution",
+   "year": 2004
+  },
+  {
+   "doi": "10.1080/00207179.2020.1793000",
+   "title": "Localisation-based distributed control of timed discrete-event systems with communication delay",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852367",
+   "title": "The value of timing information in event-triggered control: The scalar case",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/ebccsp.2015.7300660",
+   "title": "Event-based consensus in directed network topologies with linear dynamic agents",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/icicn51133.2020.9205062",
+   "title": "Research on Routing Control with Delay Constraint Based on Contact Plan for Integrated Satellite Terrestrial Network",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/nbis.2013.33",
+   "title": "Delay Tolerant Network with Directional Antenna Control for Disaster Information System",
+   "year": 2013
+  },
+  {
+   "doi": "10.2139/ssrn.6958708",
+   "title": "The Bond-Bit Ratio: A Thermodynamic Lower Bound on the Energetic Cost of Information Relative to Matter",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/wcsn.2014.17",
+   "title": "Time-Delay Estimation Based on Fractional Lower Order Statistics",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tnse.2023.3336363",
+   "title": "Event-Based Bipartite Containment Control for Multi-Agent Networks Subject to Communication Delay",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/s0020-0190(00)00121-6",
+   "title": "A network-flow-based lower bound for the minimum weighted integer coloring problem",
+   "year": 2000
+  },
+  {
+   "doi": "10.1007/978-1-4419-7393-1_3",
+   "title": "Distributed Optimal Delay Robustness and Network Throughput Tradeoff in Control-Communication Networks",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/wodes.2002.1167664",
+   "title": "Decentralized control of discrete event systems with bounded or unbounded delay communication",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ins.2019.03.058",
+   "title": "Event-triggered state estimation for networked control systems with lossy network communication",
+   "year": 2019
+  }
+ ],
+ "date": "2026-12-13"
+}

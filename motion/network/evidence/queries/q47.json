@@ -1,0 +1,107 @@
+{
+ "query": "bounded error identification optimal inputs sensitivity functions nonlinear parameters minimax experiment design",
+ "url": "https://api.crossref.org/works?query.bibliographic=bounded+error+identification+optimal+inputs+sensitivity+functions+nonlinear+parameters+minimax+experiment+design&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "year": 2019
+  },
+  {
+   "title": "Robustness to Outliers of Bounded-Error Estimators and Consequences on Experiment Design",
+   "doi": "10.1007/978-1-4757-9545-5_13",
+   "year": 1996
+  },
+  {
+   "title": "Sensitivity Analysis of Nonlinear Programming Problems via Minimax Functions",
+   "doi": "10.1201/9781003072119-17",
+   "year": 2020
+  },
+  {
+   "title": "An algorithm for bounded-error identification of nonlinear systems based on DC functions",
+   "doi": "10.1016/j.automatica.2007.05.026",
+   "year": 2008
+  },
+  {
+   "title": "Optimal experiment design for identification compartmental model parameters of therapeutic processes",
+   "doi": "10.1109/imtc.1995.515142",
+   "year": null
+  },
+  {
+   "title": "Optimal input design for parameter estimation in a bounded-error context for nonlinear dynamical systems",
+   "doi": "10.1016/j.automatica.2018.03.003",
+   "year": 2018
+  },
+  {
+   "title": "Robust Identification and Prediction for Nonlinear State-Space Models with Bounded Output Error",
+   "doi": "10.1007/978-1-4757-9545-5_21",
+   "year": 1996
+  },
+  {
+   "title": "Physics-Informed Optimal Experiment Design of Calendar Aging Tests and Sensitivity Analysis for SEI Parameters Estimation in Lithium-ion Batteries",
+   "doi": "10.1149/osf.io/vx2su",
+   "year": 2023
+  },
+  {
+   "title": "Use of Sensitivity Analysis and Optimal Experiment Design for Estimating Mechanical Parameters in Respiratory System Models",
+   "doi": "10.1016/s1474-6670(17)57598-9",
+   "year": 1988
+  },
+  {
+   "title": "Adaptive Experiment Design for Nonlinear System Identification with Operational Constraints_supp1-3639512.pdf",
+   "doi": "10.1109/lsp.2025.3639512/mm1",
+   "year": null
+  },
+  {
+   "title": "Experiment design in a bounded-error context: Comparison with D-optimality",
+   "doi": "10.1016/0005-1098(89)90006-x",
+   "year": 1989
+  },
+  {
+   "title": "D-optimal designs",
+   "doi": "10.1007/bfb0040992",
+   "year": null
+  },
+  {
+   "title": "Construction of Minimax-Tests for Bounded Families of Distribution- Functions",
+   "doi": "10.1007/978-3-642-46893-3_14",
+   "year": 1987
+  },
+  {
+   "title": "Robust Linear and Nonlinear Parameter Estimation in the Bounded-Error Context",
+   "doi": "10.1007/978-1-4615-9552-6_6",
+   "year": 1989
+  },
+  {
+   "title": "Co-design of nonlinear control systems with bounded control inputs",
+   "doi": "10.1109/wcica.2014.7053213",
+   "year": 2014
+  },
+  {
+   "title": "MINIMAX AND T-MINIMAX ESTIMATION FOR FUNCTIONS OF THE BOUNDED PARAMETER OF A SCALE PARAMETER FAMILY UNDER “Lp-LOSS“",
+   "doi": "10.1524/strm.1992.10.12.45",
+   "year": 1992
+  },
+  {
+   "title": "A General Introduction to Minimax (H∞-Optimal) Designs",
+   "doi": "10.1007/978-0-8176-4757-5_1",
+   "year": 2008
+  },
+  {
+   "title": "Sampling rate design",
+   "doi": "10.1007/bfb0040994",
+   "year": null
+  },
+  {
+   "title": "Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification",
+   "doi": "10.2139/ssrn.5018835",
+   "year": 2024
+  },
+  {
+   "title": "Optimal Control Strategies for Wheeled Mobile Robot With Bounded Inputs",
+   "doi": "10.1115/esda2010-24076",
+   "year": 2010
+  }
+ ]
+}

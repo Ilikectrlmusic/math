@@ -1,0 +1,132 @@
+{
+ "query": "minimum number of switches piecewise constant controls optimal tracking approximation trajectory",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=minimum+number+of+switches+piecewise+constant+controls+optimal+tracking+approximation+trajectory&rows=25",
+ "records": [
+  {
+   "doi": "10.20944/preprints202405.2074.v1",
+   "title": "Optimal Piecewise Polynomial Approximation for Minimum Computing Cost by Using Constrained Least Squares",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-0348-9244-5_6",
+   "title": "Optimal Approximation by Piecewise Constant Functions",
+   "year": 1996
+  },
+  {
+   "doi": "10.1137/1030092",
+   "title": "Optimal Grouping, Spacing, Stratification, and Piecewise Constant Approximation",
+   "year": 1988
+  },
+  {
+   "doi": "10.3390/s24123991",
+   "title": "Optimal Piecewise Polynomial Approximation for Minimum Computing Cost by Using Constrained Least Squares",
+   "year": 2024
+  },
+  {
+   "doi": "10.1121/1.2026039",
+   "title": "Piecewise constant optimal controls and minimal acoustic transmission",
+   "year": 1988
+  },
+  {
+   "doi": "10.1109/cdc.1995.478982",
+   "title": "Second-order method for optimal control problems with state constraints and piecewise-constant controls",
+   "year": null
+  },
+  {
+   "doi": "10.32920/ryerson.14647320.v1",
+   "title": "Piecewise Constant Modeling and Tracking of Systematic Risk in Financial Market",
+   "year": 2021
+  },
+  {
+   "doi": "10.32920/ryerson.14647320",
+   "title": "Piecewise Constant Modeling and Tracking of Systematic Risk in Financial Market",
+   "year": 2021
+  },
+  {
+   "doi": "10.1093/bioinformatics/btu131",
+   "title": "Piecewise-constant and low-rank approximation for identification of recurrent copy number variations",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/ipemc-ecceasia48364.2020.9367989",
+   "title": "Piecewise Linear Approximation Minimum Current Trajectory for Dual Active Full-bridge Bidirectional DC-DC Converter",
+   "year": 2020
+  },
+  {
+   "doi": "10.55463/issn.1674-2974.50.2.7",
+   "title": "A Hybrid GWO-MPO-Based Maximum Power Point Tracking for Photovoltaic System for a New MLI with Minimum Number of Switches",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ecc.2019.8796105",
+   "title": "Generalization of Piecewise Constant Approximation in the L<sub>∞</sub>/L<sub>2</sub> Optimal Control of Sampled-Data Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.ejor.2023.11.017",
+   "title": "Piecewise linear approximation with minimum number of linear segments and minimum error: A fast approach to tighten and warm start the hierarchical mixed integer formulation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/bfb0035495",
+   "title": "Optimal, piecewise constant control with bounded number of discontinuities",
+   "year": 1994
+  },
+  {
+   "doi": "10.1007/978-3-319-46574-6_4",
+   "title": "Analytical Approximations for Optimal Trajectory Tracking",
+   "year": 2016
+  },
+  {
+   "doi": "10.34759/trd-2021-121-19",
+   "title": "Optimization of continuous systems in class of piecewise constant controls",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/0021-9045(75)90084-2",
+   "title": "Piecewise polynomial approximation on optimal meshes",
+   "year": 1975
+  },
+  {
+   "doi": "10.1515/form.1995.7.607",
+   "title": "Reachability of Interior States by Piecewise Constant Controls",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/oceans58557.2025.11104341",
+   "title": "Piecewise Constant Approximation of Tsunami Source",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/bf03185103",
+   "title": "A global optimal sliding-mode control for the minimum time trajectory tracking with bounded inputs",
+   "year": 2001
+  },
+  {
+   "doi": "10.1080/00207179.2016.1157900",
+   "title": "Multi-objective optimal trajectory design and tracking with non-periodic tracking-transition switching for non-minimum phase linear systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.2514/6.2015-1075",
+   "title": "Dynamic Programming Trajectory Optimization by Piecewise Linear Approximation",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/mrrs.2011.6053618",
+   "title": "Calculation of reflection coefficient of complicated inhomogeneous layers using piecewise constant and piecewise linear approximation",
+   "year": 2011
+  },
+  {
+   "doi": "10.1515/9783110554632-006",
+   "title": "6. Adaptive Importance Sampling Method Based on Piecewise Constant Approximation",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/icit.2015.7125153",
+   "title": "Trajectory generation with piecewise constant acceleration and tracking control of a quadcopter",
+   "year": 2015
+  }
+ ]
+}

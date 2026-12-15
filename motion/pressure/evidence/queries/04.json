@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=event+triggered+Euler+Lagrange+consensus+communication+one+bit+broadcast+quantization+unknown+parameters+robot+network&rows=20",
+ "date": "2026-12-14",
+ "query": "event triggered Euler Lagrange consensus communication one bit broadcast quantization unknown parameters robot network",
+ "records": [
+  {
+   "doi": "10.1109/smc.2018.00454",
+   "title": "Leaderless Consensus for Multiple Euler-Lagrange Systems with Event-Triggered Communication",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tmech.2024.3410299/mm1",
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism_supp1-3410299.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.12.936",
+   "title": "Event-Triggered Consensus for Euler-Lagrange Systems with Communication Delay",
+   "year": 2020
+  },
+  {
+   "doi": "10.3390/math12070942",
+   "title": "Event-Triggered Consensus Control in Euler–Lagrange Systems Subject to Communication Delays and Intermittent Information Exchange",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-97-3328-6_58",
+   "title": "Distributed Adaptive Consensus Control for Euler-Lagrange Systems with Unknown Parameters and Event-Triggered Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2021.08.033",
+   "title": "Neural-network-based consensus of multiple Euler-Lagrange systems with an event-triggered mechanism",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9902874",
+   "title": "Event-Triggered Control of Multiple Euler‒Lagrange Systems with Communication Time-Delays",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/access.2026.3747556",
+   "title": "Adaptive Event-Triggered Consensus Tracking Control for Multiple Output-Constrained Euler–Lagrange Systems With Coarse Information",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ifacol.2022.05.041",
+   "title": "Distributed Dynamic Event-triggered Consensus Control for Multiple Euler-Lagrange Systems under Digraphs",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/icca51439.2020.9264314",
+   "title": "Group Consensus for Euler-Lagrange Multi-Agent Systems with Dynamic Event-Triggered Control",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/tsmc.2023.3277703",
+   "title": "Event-Triggered Consensus of Multiple Uncertain Euler–Lagrange Systems With Limited Communication Range",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tcyb.2023.3282703",
+   "title": "Event-Triggered Consensus of Uncertain Euler–Lagrange Multiagent Systems Over Jointly Connected Digraphs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/fasta70174.2026.11548977",
+   "title": "Reinforcement Learning based Intermittent Event/Self-Triggered Optimal Consensus Control for Euler-Lagrange Systems with Input Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ccdc52312.2021.9602714",
+   "title": "Dynamic average consensus algorithm for networked euler-lagrange systems with continuous-time distributed event-triggered control",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/s11431-015-5987-9",
+   "title": "Distributed consensus for multiple Euler-Lagrange systems: An event-triggered approach",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/tcyb.2024.3454337",
+   "title": "Fully Event-Triggered Practical Leader–Following Consensus of Multiple Euler–Lagrange Systems Over Switching Networks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/rnc.7786",
+   "title": "Robust Consensus Control for Multiple Euler–Lagrange Systems With External Disturbances Based on Event‐Triggered Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tnse.2020.3036604",
+   "title": "Model-Free Event-Triggered Optimal Consensus Control of Multiple Euler-Lagrange Systems via Reinforcement Learning",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/tnse.2019.2900264",
+   "title": "Twisting-Based Finite-Time Consensus for Euler–Lagrange Systems With an Event-Triggered Strategy",
+   "year": 2020
+  }
+ ]
+}

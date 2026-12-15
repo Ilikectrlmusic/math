@@ -1,0 +1,107 @@
+{
+ "query": "communication lower bounds distributed system identification adaptive control joint excitation multi agent",
+ "url": "https://api.crossref.org/works?query.bibliographic=communication+lower+bounds+distributed+system+identification+adaptive+control+joint+excitation+multi+agent&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Distributed Adaptive Control of Multi‐agent Systems",
+   "doi": "10.1002/9781119246213.ch9",
+   "year": 2016
+  },
+  {
+   "title": "Distributed cooperative adaptive state estimation and system identification for multi‐agent systems",
+   "doi": "10.1049/iet-cta.2018.6113",
+   "year": 2019
+  },
+  {
+   "title": "Adaptive Control for Distributed Leader-Following Consensus of Multi-Agent Systems",
+   "doi": "10.18130/v33m4z",
+   "year": null
+  },
+  {
+   "title": "Adaptive Fault-tolerant Control of Microgrids Based on Distributed Cooperative Control of Multi-agent System",
+   "doi": "10.1109/cac51589.2020.9327739",
+   "year": 2020
+  },
+  {
+   "title": "Distributed Adaptive Iterative Learning Control for Nonlinear Multi‐agent Systems with State Constraints",
+   "doi": "10.1002/9781119189053.ch9",
+   "year": 2017
+  },
+  {
+   "title": "Distributed Containment Control of Multi-Agent Systems via Adaptive Intermittent Communication",
+   "doi": "10.1109/fasta70174.2026.11548941",
+   "year": 2026
+  },
+  {
+   "title": "Distributed Event-Triggered Adaptive Output Feedback Control",
+   "doi": "10.1201/9781003394372-9",
+   "year": 2024
+  },
+  {
+   "title": "Hierarchical Decomposition-Based Distributed Adaptive Consensus Control",
+   "doi": "10.1201/9781003394372-5",
+   "year": 2024
+  },
+  {
+   "title": "Auxiliary Filters-Based Distributed Adaptive Consensus Control",
+   "doi": "10.1201/9781003394372-4",
+   "year": 2024
+  },
+  {
+   "title": "Distributed Event-Triggered Adaptive Control: Leaderless Case",
+   "doi": "10.1201/9781003394372-8",
+   "year": 2024
+  },
+  {
+   "title": "Stability robustness of adaptive systems requires only lower bounds on excitation",
+   "doi": "10.1109/cdc.1992.371419",
+   "year": null
+  },
+  {
+   "title": "Distributed Event-Triggered Adaptive Control: Leader-Following Case",
+   "doi": "10.1201/9781003394372-7",
+   "year": 2024
+  },
+  {
+   "title": "Distributed Adaptive Consensus Tracking Control for Multi-Agent System With Communication Constraints",
+   "doi": "10.1109/tpds.2020.3048383",
+   "year": 2021
+  },
+  {
+   "title": "Distributed Adaptive Formation Control of Nonholonomic Mobile Robots",
+   "doi": "10.1201/9781003394372-10",
+   "year": 2024
+  },
+  {
+   "title": "Distributed Joint Fault Estimation for Multi-Agent Systems via Dynamic Event-Triggered Communication",
+   "doi": "10.1109/lcsys.2024.3405390",
+   "year": 2024
+  },
+  {
+   "title": "Consensus Control of Linear Multi-Agent Systems Using Distributed Adaptive Protocols",
+   "doi": "10.1201/b17571-5",
+   "year": 2017
+  },
+  {
+   "title": "An Adaptive Multi-Agent Approach for Distributed Alarm Correlation and Fault Identification",
+   "doi": "10.2316/p.2010.676-072",
+   "year": 2010
+  },
+  {
+   "title": "Consensus of Second‐Order Multi‐agent Systems with Intermittent Communication",
+   "doi": "10.1002/9781119246213.ch8",
+   "year": 2016
+  },
+  {
+   "title": "Distributed Adaptive State Feedback Control with Linearly Parametric Reference",
+   "doi": "10.1201/9781003394372-3",
+   "year": 2024
+  },
+  {
+   "title": "Distributed adaptive output feedback control of uncertain multi-agent systems with actuator faults and communication delays",
+   "doi": "10.1109/ccdc.2016.7530946",
+   "year": 2016
+  }
+ ]
+}

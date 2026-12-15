@@ -1,0 +1,107 @@
+{
+ "query": "event-triggered communication coordination lower bound communication consensus",
+ "url": "https://api.crossref.org/works?query.title=event-triggered+communication+coordination+lower+bound+communication+consensus&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Precise Dynamic Consensus under Event-Triggered Communication",
+   "doi": "10.3390/machines11020128",
+   "year": 2023
+  },
+  {
+   "title": "Fully Distributed Consensus Control with Event-Triggered Communication",
+   "doi": "10.1007/978-981-99-8170-0_3",
+   "year": 2023
+  },
+  {
+   "title": "Dynamic average consensus with distributed event-triggered communication",
+   "doi": "10.1109/cdc.2014.7039494",
+   "year": 2014
+  },
+  {
+   "title": "Novel dynamic event-triggered coordination for scaled consensus without continuous communication or controller update",
+   "doi": "10.1007/s11432-020-3046-8",
+   "year": 2021
+  },
+  {
+   "title": "Consensus-based primal-dual method with event-triggered communication",
+   "doi": "10.1080/00207179.2025.2537855",
+   "year": 2025
+  },
+  {
+   "title": "Adaptive dynamic average consensus with dynamic event-triggered communication",
+   "doi": "10.1080/23307706.2025.2589378",
+   "year": 2026
+  },
+  {
+   "title": "Distributed Edge Event-Triggered Consensus Protocol with Communication Buffer",
+   "doi": "10.1007/978-981-19-5654-6_5",
+   "year": 2022
+  },
+  {
+   "title": "Event-triggered Approximate Byzantine Consensus with Multi-hop Communication",
+   "doi": "10.1109/cdc51059.2022.9993067",
+   "year": 2022
+  },
+  {
+   "title": "Event-Triggered Approximate Byzantine Consensus With Multi-Hop Communication",
+   "doi": "10.1109/tsp.2023.3266975",
+   "year": 2023
+  },
+  {
+   "title": "Leader-following consensus of multiagent systems with event-triggered communication",
+   "doi": "10.1109/icinfa.2015.7279285",
+   "year": 2015
+  },
+  {
+   "title": "Consensus-Based Labeled Multi-Bernoulli Filter With Event-Triggered Communication",
+   "doi": "10.1109/tsp.2022.3154227",
+   "year": 2022
+  },
+  {
+   "title": "Consensus-Based Distributed Event-Triggered Communication Control for AC Microgrids",
+   "doi": "10.1109/ecce.2018.8557449",
+   "year": 2018
+  },
+  {
+   "title": "Distributed Robust Dynamic Average Consensus with Dynamic Event-Triggered Communication",
+   "doi": "10.1109/cdc.2018.8619021",
+   "year": 2018
+  },
+  {
+   "title": "Event‐Triggered Communication and Control for Multi‐Agent Average Consensus",
+   "doi": "10.1002/9781119266235.ch7",
+   "year": 2017
+  },
+  {
+   "title": "Consensus-Based Distributed Particle Swarm Optimization with Event-Triggered Communication",
+   "doi": "10.1587/transfun.e101.a.338",
+   "year": 2018
+  },
+  {
+   "title": "Distributed Dynamic Event-Triggered Communication Mechanisms for Dynamic Average Consensus",
+   "doi": "10.1109/cdc49753.2023.10384293",
+   "year": 2023
+  },
+  {
+   "title": "Fully Distributed Event-Triggered Consensus with Discrete Communication and Control",
+   "doi": "10.1007/978-981-99-8170-0_4",
+   "year": 2023
+  },
+  {
+   "title": "Event‐triggered consensus of nonlinear multiagent systems with quantized communication",
+   "doi": "10.1002/asjc.3830",
+   "year": 2025
+  },
+  {
+   "title": "Event-Triggered Consensus for Euler-Lagrange Systems with Communication Delay",
+   "doi": "10.1016/j.ifacol.2020.12.936",
+   "year": 2020
+  },
+  {
+   "title": "Distributed Average Consensus under Quantized Communication via Event-Triggered Mass Splitting",
+   "doi": "10.1016/j.ifacol.2020.12.972",
+   "year": 2020
+  }
+ ]
+}

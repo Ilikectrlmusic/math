@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=distributed+tree+dynamic+programming+interval+constraint+propagation+message+passing+robust+optimization&rows=20",
+ "date": "2026-12-14",
+ "query": "distributed tree dynamic programming interval constraint propagation message passing robust optimization",
+ "records": [
+  {
+   "doi": "10.1007/978-1-4612-1830-2_11",
+   "title": "Message Passing and Distributed Programming",
+   "year": 1997
+  },
+  {
+   "doi": "10.1007/978-1-4614-4881-5_4",
+   "title": "Message-Passing Services",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/ipdps.2003.1213253",
+   "title": "SMP-aware message passing programming",
+   "year": null
+  },
+  {
+   "doi": "10.1109/apdc.1997.574019",
+   "title": "Towards abstraction of message passing programming",
+   "year": null
+  },
+  {
+   "doi": "10.7551/mitpress/7056.003.0013",
+   "title": "10 - Beyond Message Passing",
+   "year": 1999
+  },
+  {
+   "doi": "10.1007/978-3-662-70929-0_11",
+   "title": "Message Passing",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-3-662-70929-0_13",
+   "title": "Netwide Message Passing",
+   "year": 2025
+  },
+  {
+   "doi": "10.7551/mitpress/7056.003.0008",
+   "title": "5 - Advanced Message Passing in MPI",
+   "year": 1999
+  },
+  {
+   "doi": "10.1007/978-3-540-36510-5_22",
+   "title": "Robust Efficient Basis of Interval Multiple Criteria and Multiple Constraint Level Linear Programming",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/978-3-319-04280-0_6",
+   "title": "Interval Linear Programming Techniques in Constraint Programming and Global Optimization",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/9780470544419.ch3",
+   "title": "Message Passing",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s10922-013-9275-3",
+   "title": "Dynamic Tree Switching for Distributed Message-Passing Applications",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-642-85983-0_6",
+   "title": "Interval Computations as Propagation of Constraints",
+   "year": 1994
+  },
+  {
+   "doi": "10.1007/978-3-658-29782-4_11",
+   "title": "Message Passing",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/shpcc.1992.232683",
+   "title": "Programming distributed memory parallel computers without explicit message passing",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.jpdc.2013.03.017",
+   "title": "Virtual Tree: A robust architecture for interval valid queries in dynamic distributed systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-658-29782-4_13",
+   "title": "Netwide Message Passing",
+   "year": 2021
+  },
+  {
+   "doi": "10.54254/2753-8818/2026.32934",
+   "title": "Belief Propagation Algorithm Based on Perturbed Message Passing for Solving Constraint Satisfaction Problems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/clustr.2009.5289176",
+   "title": "Integrating software distributed shared memory and message passing programming",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-3-0348-8534-8_21",
+   "title": "The MPI Message Passing Interface Standard",
+   "year": 1994
+  }
+ ]
+}

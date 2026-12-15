@@ -1,0 +1,132 @@
+{
+ "query": "optimal sampling rate tracking control nonlinear systems high resolution sampling asymptotic error",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+sampling+rate+tracking+control+nonlinear+systems+high+resolution+sampling+asymptotic+error&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/cdc.2018.8619070",
+   "title": "Event-based Near Optimal Sampling and Tracking Control of Nonlinear Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/s0167-6911(98)00101-7",
+   "title": "Adaptive high-gain λ-tracking with variable sampling rate",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/sampta64769.2025.11133571",
+   "title": "Selecting Optimal Sampling Rate for Stable Super-Resolution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/00207728008967087",
+   "title": "Asymptotic properties of linear multivariable discrete-time tracking systems incorporating fast-sampling error-actuated controllers",
+   "year": 1980
+  },
+  {
+   "doi": "10.1016/j.measurement.2020.108175",
+   "title": "High sampling rate or high resolution in a sub-Nyquist sampling system",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cdc.2013.6760632",
+   "title": "The role of asymptotic sampling zero dynamics in the sampled-data control of continuous nonlinear systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/acc.2013.6580589",
+   "title": "Uniform global asymptotic stability for nonlinear systems under input delays and sampling of the controls",
+   "year": 2013
+  },
+  {
+   "doi": "10.70675/e234edb7z01e8z4040zb8a0z13f4a946cd18",
+   "title": "Contribution to the control of nonlinear systems under aperiodic sampling",
+   "year": null
+  },
+  {
+   "doi": "10.1109/idc.2007.374529",
+   "title": "Control Method for High-Accuracy Fine Steering Mirror Based on Slow Sampling Rate of Tracking Sensor Signal",
+   "year": 2007
+  },
+  {
+   "doi": "10.1080/00207721.2023.2301513",
+   "title": "High bandwidth control of slow sampling rate nonlinear systems using alternating predictive GPIOs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/isie.2019.8781450",
+   "title": "Optimal Sampling Rate and Quantization for Networked Control Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/rnc.3587",
+   "title": "Event-triggered optimal tracking control of nonlinear systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/acc.2002.1025245",
+   "title": "Optimal control for systems with varying sampling rate",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/ccdc.2009.5191845",
+   "title": "Systems identification of Hammerstein nonlinear systems for dual-rate sampling and output signal quantized",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cdc56724.2024.10886189",
+   "title": "Stochastic Optimal Control for Nonlinear Systems based on Sampling &amp; Deep Learning",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-1-4471-5562-1_5",
+   "title": "Asymptotic Sampling Zeros",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/isqed.2008.4479796",
+   "title": "Sampling Error Estimation in High-Speed Sampling Systems Introduced by the Presence of Phase Noise in the Sampling Clock",
+   "year": 2008
+  },
+  {
+   "doi": "10.1109/iccss53909.2021.9721972",
+   "title": "Optimal sampling control of nonlinear systems based on adaptive dynamic programming",
+   "year": 2021
+  },
+  {
+   "doi": "10.1017/cbo9780511762321.009",
+   "title": "Nonlinear sampling",
+   "year": 2014
+  },
+  {
+   "doi": "10.1093/imamci/7.1.13",
+   "title": "Fast Sampling and Stability of Nonlinear Sampled-Data Systems: Part 2. Sampling Rate Estimations",
+   "year": 1990
+  },
+  {
+   "doi": "10.1109/icmc.2014.7231546",
+   "title": "Sampling rate scheduling and optimal control co-design for networked control systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-1-4471-5562-1_14",
+   "title": "Asymptotic Sampling Zeros for Linear Stochastic Systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1002/essoar.10503723.1",
+   "title": "Sampling Error in Aircraft Flux Measurements Based on a High-Resolution Large Eddy Simulation of the Marine Boundary Layer",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.neunet.2019.02.008",
+   "title": "Optimization of sampling intervals for tracking control of nonlinear systems: A game theoretic approach",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/bfb0040994",
+   "title": "Sampling rate design",
+   "year": null
+  }
+ ]
+}

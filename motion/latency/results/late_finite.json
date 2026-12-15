@@ -1,0 +1,9 @@
+{
+  "free_lower": 11.307790995,
+  "explicit_upper": 11.377571206,
+  "sign_lower": 11.390701735,
+  "separation": 0.01313053,
+  "ratio": 1.006170986,
+  "loss": 0.000503,
+  "motion_error": 3.0501e-05
+}

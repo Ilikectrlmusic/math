@@ -1,0 +1,132 @@
+{
+ "query": "optimal sampling discrete time control mechanical systems optimal time grid high resolution quantization",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+sampling+discrete+time+control+mechanical+systems+optimal+time+grid+high+resolution+quantization&rows=25",
+ "records": [
+  {
+   "doi": "10.1007/978-1-4612-5737-0_2",
+   "title": "Optimal Control of Linear Discrete-Time Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.1007/978-1-4612-5737-0_5",
+   "title": "Optimal Control of Linear Stochastic Discrete-Time Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.1201/9781315214429-5",
+   "title": "Discrete-Time Optimal Control Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/9781118122631.ch2",
+   "title": "OPTIMAL CONTROL OF DISCRETE‐TIME SYSTEMS",
+   "year": 2012
+  },
+  {
+   "doi": "10.1002/oca.3301",
+   "title": "Optimal Control and Quantization for Discrete‐Time Stochastic Systems With Input Delay",
+   "year": 2025
+  },
+  {
+   "doi": "10.32657/10356/69560",
+   "title": "Time optimal supervisory control of discrete event systems",
+   "year": null
+  },
+  {
+   "doi": "10.1002/oca.2237",
+   "title": "Optimal control for discrete-time singular stochastic systems with input delay",
+   "year": 2016
+  },
+  {
+   "doi": "10.32657/10356/137191",
+   "title": "Discrete time optimal control and its applications in power systems",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4612-5737-0_3",
+   "title": "Observers for Linear Discrete-Time Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.1007/978-1-4471-3037-6_6",
+   "title": "Discrete-Time H2-Optimal Control",
+   "year": 1995
+  },
+  {
+   "doi": "10.1201/9780203907900.ch3",
+   "title": "Discrete-Time Linear Optimal Control Systems",
+   "year": 2001
+  },
+  {
+   "doi": "10.70675/43d0f3b9zdcdbz4f53z820azb4efcc1072c4",
+   "title": "Near-optimal control of discrete-time nonlinear systems with stability guarantees",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4612-5737-0_4",
+   "title": "Filters for Linear Stochastic Discrete-Time Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.1201/b14779-6",
+   "title": "Neural Inverse Optimal Control",
+   "year": 2017
+  },
+  {
+   "doi": "10.1515/9783111290157-008",
+   "title": "8 Discrete-time optimal control",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-0348-8497-6_9",
+   "title": "Time Optimal Control of Mechanical Systems",
+   "year": 1994
+  },
+  {
+   "doi": "10.1201/9780203746721-9",
+   "title": "Linear Discrete-Time Optimal Control",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-1-4471-3037-6_7",
+   "title": "Introduction to Discrete-Time H∞-Optimal Control",
+   "year": 1995
+  },
+  {
+   "doi": "10.1002/oca.4660150204",
+   "title": "Discrete time optimal control of linear time‐delay systems",
+   "year": 1994
+  },
+  {
+   "doi": "10.5220/0005562902750280",
+   "title": "A New Inverse Optimal Control Method for Discrete-time Systems",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/ccdc.2014.6852609",
+   "title": "Optimal control of linear discrete-time systems with quantization effects",
+   "year": 2014
+  },
+  {
+   "doi": "10.1201/b14779-3",
+   "title": "Inverse Optimal Control: A Passivity Approach",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-1-4612-5737-0",
+   "title": "Optimal Control Methods for Linear Discrete-Time Economic Systems",
+   "year": 1982
+  },
+  {
+   "doi": "10.31224/6051",
+   "title": "Infinite Horizon Discrete-Time Optimal Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/acc.1995.529270",
+   "title": "Near-time-optimal neural control of discrete-time systems",
+   "year": null
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=consensus+scalability+platoons+asymmetric+information+spread+disturbance+propagation+unidirectional+communication+network&rows=20",
+ "date": "2026-12-14",
+ "query": "consensus scalability platoons asymmetric information spread disturbance propagation unidirectional communication network",
+ "records": [
+  {
+   "doi": "10.1016/j.automatica.2024.111665",
+   "title": "On disturbance propagation in vehicular platoons with different communication ranges",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tssa.2014.7065910",
+   "title": "Leader-following consensus in vehicle platoons with an inter-vehicle communication network",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/acc60939.2024.10644505",
+   "title": "Disturbance Propagation in Vehicle Platoons: Symmetric Bidirectional Interconnections",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/iceic49074.2020.9051279",
+   "title": "Byzantine Fault Tolerance Based Multi-Block Consensus Algorithm for Throughput Scalability",
+   "year": 2020
+  },
+  {
+   "doi": "10.1049/pbte012e_ch5",
+   "title": "Propagation medium",
+   "year": 1985
+  },
+  {
+   "doi": "10.83842/blockchainconsca",
+   "title": "Blockchain Consensus and Scalability",
+   "year": null
+  },
+  {
+   "doi": "10.1109/mnet.2002.1020230",
+   "title": "Scalability in communication networks",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/acc.2007.4283022",
+   "title": "Scalability in heterogeneous vehicle platoons",
+   "year": 2007
+  },
+  {
+   "doi": "10.1145/3721146.3721965",
+   "title": "Analysis of Information Propagation in Ethereum Network Using Combined Graph Attention Network and Reinforcement Learning to Optimize Network Efficiency and Scalability",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.conengprac.2023.105690",
+   "title": "Constrained distributed consensus control of homogeneous vehicle platoons with bidirectional communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1117/12.2628421",
+   "title": "The analysis on the direct sequence spread spectrum communication system",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.ins.2026.124363",
+   "title": "A fully distributed stipulated-time control approach for attitude consensus of spacecraft platoons",
+   "year": 2027
+  },
+  {
+   "doi": "10.1109/med59994.2023.10185754",
+   "title": "Distributed Consensus Control of Homogeneous Vehicle Platoons With Bidirectional Communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icctit64404.2024.10928394",
+   "title": "A Method for Cross-Network Service Forwarding Based on Unidirectional Network Isolation Devices",
+   "year": 2024
+  },
+  {
+   "doi": "10.3724/sp.j.1146.2012.00341",
+   "title": "The Application of Network Coding in Asymmetric Cooperative Diversity Communication",
+   "year": 2013
+  },
+  {
+   "doi": "10.21203/rs.3.rs-3863598/v2",
+   "title": "WITHDRAWN: NCABS: A Novel Consensus Algorithm for Blockchain Network Scalability",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-3863598/v1",
+   "title": "WITHDRAWN: NCABS: A Novel Consensus Algorithm for Blockchain Network Scalability",
+   "year": 2024
+  },
+  {
+   "doi": "10.21236/ada454931",
+   "title": "Scalability, Accountability and Instant Information Access for Network-Centric Warfare",
+   "year": 2006
+  },
+  {
+   "doi": "10.3390/vehicles8040082",
+   "title": "Distributed Hierarchical MPC for Consensus and Stability of Vehicle Platoons with Mixed Communication Topologies",
+   "year": 2026
+  },
+  {
+   "doi": "10.83842/blockchain_consensus_scalabi",
+   "title": "African Journal of Blockchain Consensus and Scalability",
+   "year": null
+  }
+ ]
+}

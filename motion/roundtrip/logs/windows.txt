@@ -1,0 +1,10 @@
+ordering counterexample [1.97777778 1.97777778] lower bound 2.0
+L, outbound, fastest 9 [58 58 59 60 62] 58
+L, outbound, fastest 9 [41 60 62 67 69] 41
+L, outbound, fastest 4 [44 56 63 77] 44
+L, outbound, fastest 30 [24 31 45 52 58 62 65] 24
+windows 2048 minimum slack 0.08451429297262791 singles pending
+0    1350
+1     695
+2       3
+Name: count, dtype: int64

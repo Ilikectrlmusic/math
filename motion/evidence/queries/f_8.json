@@ -1,0 +1,67 @@
+{
+ "query": "Sample complexity of safe linear system identification",
+ "url": "https://api.crossref.org/works?query.title=Sample+complexity+of+safe+linear+system+identification&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/cdc40024.2019.9029303",
+   "title": "Sample Complexity Lower Bounds for Linear System Identification",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3514995",
+   "title": "Sample Complexity Bounds for Linear System Identification From a Finite Set",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/acc.1993.4792824",
+   "title": "Sample Complexity for Worst-Case System Identification Problems",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/tcns.2021.3089141",
+   "title": "Sample Complexity of Block-Sparse System Identification Problem",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)41660-0",
+   "title": "Remarks on the Sample Complexity for Linear Control Systems Identification",
+   "year": 2001
+  },
+  {
+   "doi": "10.1016/0167-6911(93)90057-d",
+   "title": "The sample complexity of worst-case identification of FIR linear systems",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/cdc.1993.325566",
+   "title": "The sample complexity of worst-case identification of FIR linear systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/0167-6911(96)80520-2",
+   "title": "Sample complexity of worst-case H∞-identification",
+   "year": 1996
+  },
+  {
+   "doi": "10.1109/tsp.2018.2858213",
+   "title": "Efficient Multidimensional Diracs Estimation With Linear Sample Complexity",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tcns.2026.3691227",
+   "title": "Finite-Sample System Identification of Linear Systems Under Random Packet Loss",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/sice59929.2023.10354137",
+   "title": "Finite-time Sample Complexity Analysis of Least Square Identifying Stochastic Switched Linear System",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/9780471683179.ch7",
+   "title": "Linear System Identification",
+   "year": 2010
+  }
+ ]
+}

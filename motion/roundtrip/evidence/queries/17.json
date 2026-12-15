@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=asynchronous+approximate+agreement+contraction+diameter+consensus+lower+bounds+rounds+dynamic+networks&rows=20",
+ "date": "2026-12-14",
+ "query": "asynchronous approximate agreement contraction diameter consensus lower bounds rounds dynamic networks",
+ "records": [
+  {
+   "doi": "10.1007/s00446-006-0155-x",
+   "title": "Lower bounds for asynchronous consensus",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/acc.2015.7170960",
+   "title": "Approximate byzantine consensus in faulty asynchronous networks",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/3-540-37795-6_4",
+   "title": "Lower Bounds for Asynchronous Consensus",
+   "year": 2003
+  },
+  {
+   "doi": "10.1007/s00446-025-00480-0",
+   "title": "A speedup theorem for asynchronous computation with applications to consensus and approximate agreement",
+   "year": 2025
+  },
+  {
+   "doi": "10.1145/3519270.3538422",
+   "title": "A Speedup Theorem for Asynchronous Computation with Applications to Consensus and Approximate Agreement",
+   "year": 2022
+  },
+  {
+   "doi": "10.1145/3382734.3405724",
+   "title": "Asynchronous Byzantine Approximate Consensus in Directed Networks",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/0012-365x(93)90160-u",
+   "title": "Diameter lower bounds for Waring graphs and multiloop networks",
+   "year": 1993
+  },
+  {
+   "doi": "10.1007/978-3-031-80460-1_7",
+   "title": "Lower Bound on the Number of Rounds for Deterministic Consensus Protocols",
+   "year": 2025
+  },
+  {
+   "doi": "10.1006/inco.1994.1094",
+   "title": "Asynchronous Approximate Agreement",
+   "year": 1994
+  },
+  {
+   "doi": "10.23919/acc53348.2022.9867187",
+   "title": "Asynchronous Approximate Byzantine Consensus via Multi-hop Communication",
+   "year": 2022
+  },
+  {
+   "doi": "10.1103/physreva.111.062411",
+   "title": "Lower bounds on the number of rounds of the quantum approximate optimization algorithm required for guaranteed approximation ratios",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/springerreference_57672",
+   "title": "Fully Dynamic Connectivity: Upper and Lower Bounds, 2000; Thorup",
+   "year": null
+  },
+  {
+   "doi": "10.1145/93385.93431",
+   "title": "Agreement is harder than consensus: set consensus problems in totally asynchronous systems",
+   "year": 1990
+  },
+  {
+   "doi": "10.1145/41840.41846",
+   "title": "Asynchronous approximate agreement",
+   "year": 1987
+  },
+  {
+   "doi": "10.1109/dsn58291.2024.00051",
+   "title": "Delphi: Efficient Asynchronous Approximate Agreement for Distributed Oracles",
+   "year": 2024
+  },
+  {
+   "doi": "10.1021/acs.macromol.6c02149.s001",
+   "title": "CONTRACTION UPON BOND CLEAVAGE IN DYNAMIC POLYMER NETWORKS",
+   "year": null
+  },
+  {
+   "doi": "10.1109/sfcs.1989.63505",
+   "title": "Upper and lower bounds for routing schemes in dynamic networks",
+   "year": 1989
+  },
+  {
+   "doi": "10.1016/j.automatica.2024.111908",
+   "title": "Asynchronous approximate Byzantine consensus: A multi-hop relay method and tight graph conditions",
+   "year": 2025
+  },
+  {
+   "doi": "10.3233/fi-2018-1737",
+   "title": "Maximum Flows in Planar Dynamic Networks with Lower Bounds",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/net.21758",
+   "title": "Bounds on the fault‐diameter of graphs",
+   "year": 2017
+  }
+ ]
+}

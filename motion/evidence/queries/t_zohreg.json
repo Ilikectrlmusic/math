@@ -1,0 +1,67 @@
+{
+ "query": "sampled data regulation intersample ripple free output regulation",
+ "url": "https://api.crossref.org/works?query.title=sampled+data+regulation+intersample+ripple+free+output+regulation&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "Ripple-Free Sampled-Data Output Regulation: Stability Analysis and Sampling Period Estimation",
+   "doi": "10.23919/chicc.2019.8866425",
+   "year": 2019
+  },
+  {
+   "title": "Ripple-free robust output regulation and tracking for multirate sampled-data control",
+   "doi": "10.1080/00207170110075342",
+   "year": 2002
+  },
+  {
+   "title": "Sampled-data output regulation for ships",
+   "doi": "10.1109/sice.2008.4654870",
+   "year": 2008
+  },
+  {
+   "title": "Robust ripple-free regulation and tracking for parameter-dependent sampled-data systems",
+   "doi": "10.1109/9.508911",
+   "year": 1996
+  },
+  {
+   "title": "Hybrid nonlinear ripple‐free sampled‐data robust regulation with application to UAVs",
+   "doi": "10.1049/cth2.12649",
+   "year": 2024
+  },
+  {
+   "title": "Output Regulation of Linear Aperiodic Sampled-Data Systems",
+   "doi": "10.23919/acc53348.2022.9867775",
+   "year": 2022
+  },
+  {
+   "title": "Output regulation of linear systems via sampled-data control",
+   "doi": "10.1016/j.automatica.2019.108684",
+   "year": 2020
+  },
+  {
+   "title": "Sampled-data output feedback regulation of magnetic levitation system",
+   "doi": "10.1109/isie.2013.6563789",
+   "year": 2013
+  },
+  {
+   "title": "Intersample ripple‐free multirate optimal controller design",
+   "doi": "10.1002/rnc.2916",
+   "year": 2012
+  },
+  {
+   "title": "Sampled Data, Intersample Error, and Interpolation",
+   "doi": "10.1109/9780470544099.ch6",
+   "year": 2009
+  },
+  {
+   "title": "Synchronized output regulation of heterogenous networks with sampled-data communications",
+   "doi": "10.1109/chicc.2014.6896831",
+   "year": 2014
+  },
+  {
+   "title": "Output Regulation of Switched Stochastic Systems with Sampled-Data Control",
+   "doi": "10.1155/2023/9549909",
+   "year": 2023
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "query": "safety constraints adaptive control learning rate identification safe linear dynamical systems",
+ "url": "https://api.crossref.org/works?query.bibliographic=safety+constraints+adaptive+control+learning+rate+identification+safe+linear+dynamical+systems&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Identification and Adaptive Control of Linear Stochastic Systems",
+   "doi": "10.1007/978-1-4757-1895-9_6",
+   "year": 1986
+  },
+  {
+   "title": "An Adaptive Learning Rate Based Novel Recurrent Neural Network Modeling and Control of Complex Non‐Linear Dynamical Systems",
+   "doi": "10.1002/acs.4022",
+   "year": 2025
+  },
+  {
+   "title": "Learning Linear Dynamical Systems Under Convex Constraints",
+   "doi": "10.2139/ssrn.4741431",
+   "year": 2024
+  },
+  {
+   "title": "Meta-Learning for Adaptive Identification of Non-Linear Dynamical Systems",
+   "doi": "10.1109/.2005.1467061",
+   "year": 2005
+  },
+  {
+   "title": "Stabilization, estimation and control of linear dynamical systems with positivity and symmetry constraints",
+   "doi": "10.17760/d20290456",
+   "year": null
+  },
+  {
+   "title": "Learning-Based Adaptive Control for Stochastic Linear Systems With Input Constraints",
+   "doi": "10.1109/lcsys.2022.3232692",
+   "year": 2023
+  },
+  {
+   "title": "MULTILEVEL CONTROLLER FOR LINEAR INTERCONNECTED DYNAMICAL SYSTEMS WITH CONSTRAINTS",
+   "doi": "10.2316/journal.201.2008.1.201-1846",
+   "year": 2008
+  },
+  {
+   "title": "Time-optimal control of linear dynamical systems with simultaneous amplitude and fuel constraints on the input",
+   "doi": "10.17918/00005963",
+   "year": null
+  },
+  {
+   "title": "Click-through Rate Prognostication Using Non Linear Machine Learning Model with Concept Learning",
+   "doi": "10.5373/jardcs/v12sp1/20201129",
+   "year": 2020
+  },
+  {
+   "title": "Safe Non-Stochastic Control of Linear Dynamical Systems",
+   "doi": "10.1109/cdc49753.2023.10383726",
+   "year": 2023
+  },
+  {
+   "title": "Adaptive Control with Recursive Identification for Stochastic Linear Systems",
+   "doi": "10.1016/b978-0-12-012726-9.50011-x",
+   "year": 1987
+  },
+  {
+   "title": "Explicit Safety Filters for Linear Systems: Dynamical Properties and Robustness Margins",
+   "doi": "10.31390/lsucontrol.26.50",
+   "year": 2026
+  },
+  {
+   "title": "Safe Control of Second-Order Systems With Linear Positional Constraints",
+   "doi": "10.1109/lcsys.2025.3580776",
+   "year": 2025
+  },
+  {
+   "title": "CHAPTER 10: LINEAR SYSTEM IDENTIFICATION",
+   "doi": "10.1137/1.9781611974263.ch10",
+   "year": 2015
+  },
+  {
+   "title": "CHAPTER 7: LINEAR SYSTEMS: ESTIMATION AND CONTROL",
+   "doi": "10.1137/1.9781611974263.ch7",
+   "year": 2015
+  },
+  {
+   "title": "Norm Optimal Iterative Learning Identification for Linear Time-Varying Systems",
+   "doi": "10.1115/dscc2012-movic2012-8589",
+   "year": 2012
+  },
+  {
+   "title": "Non-linear Dynamical Systems",
+   "doi": "10.1201/9781003404811-9",
+   "year": 2023
+  },
+  {
+   "title": "Linear Control Theory",
+   "doi": "10.1017/9781108380690.009",
+   "year": 2019
+  },
+  {
+   "title": "Linear Control Theory",
+   "doi": "10.1017/9781009089517.012",
+   "year": 2022
+  },
+  {
+   "title": "Learning in Unknown Linear Dynamical Systems",
+   "doi": "10.1017/9781009499705.013",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=robust+optimal+worst+case+network+control+minimax+consensus+star+pairwise+edge+constraints+disagreement+diameter+team+decentralized&rows=20",
+ "date": "2026-12-14",
+ "query": "robust optimal worst case network control minimax consensus star pairwise edge constraints disagreement diameter team decentralized",
+ "records": [
+  {
+   "doi": "10.1007/978-1-4614-5073-3_3",
+   "title": "Semi-decentralized Optimal Consensus Strategies",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184567",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4614-5073-3_4",
+   "title": "Nonideal Considerations for Semi-decentralized Optimal Team Cooperation",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.automatica.2004.11.027",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": 2005
+  },
+  {
+   "doi": "10.23919/acc.1991.4791958",
+   "title": "Robust Optimal Control with a Worst Case Time Domain Performance Criterion",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/acc.2015.7172171",
+   "title": "Optimal worst-case dynamic average consensus",
+   "year": 2015
+  },
+  {
+   "doi": "10.1002/(sici)1099-1239(19990415)9:4<239::aid-rnc405>3.0.co;2-v",
+   "title": "Nonlinear robust control and minimax team problems",
+   "year": 1999
+  },
+  {
+   "doi": "10.1515/9781400825110.121",
+   "title": "Chapter 6 Minimax As A Robust Strategy For Discrete Rival Scenarios",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/ddcls71227.2026.11610573",
+   "title": "Self-Triggered Robust Optimal Consensus Control for Nonlinear Multi-Agent Systems with Control Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tsp.2024.3374082/mm1",
+   "title": "Decentralized Stochastic Optimization with Pairwise Constraints and Variance Reduction_supp1-3374082.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1002/rnc.3509",
+   "title": "Decentralized H∞ consensus protocol for a class of high-order multiagent systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/bfb0043627",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tcns.2019.2930452",
+   "title": "Robust Control for Renewable-Integrated Power Networks Considering Input Bound Constraints and Worst Case Uncertainty Measure",
+   "year": 2019
+  },
+  {
+   "doi": "10.2139/ssrn.7041258",
+   "title": "Robust Consttituonal Feedback:&amp;nbsp;Robustness Radius, Robust Certification, and Minimax&amp;nbsp;Optimal Control on Moduli Spaces",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/acc.2013.6580019",
+   "title": "Approximate optimal cooperative decentralized control for consensus in a topological network of agents with uncertain nonlinear dynamics",
+   "year": 2013
+  },
+  {
+   "doi": "10.1002/rnc.6100",
+   "title": "Adaptive neural network decentralized control for nonlinear interconnected systems with time‐varying constraints",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/acc.1984.4788483",
+   "title": "Robust Decentralized Control for Nonlinear Interconnected Systems using Optimal Control",
+   "year": 1984
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10590973",
+   "title": "A Minimax Optimal Control Approach for Robust Neural ODEs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/00207179608921684",
+   "title": "A worst-case approach to optimal tracking control with robust performance",
+   "year": 1996
+  },
+  {
+   "doi": "10.1080/02331934.2011.603322",
+   "title": "Weak lower semi-continuity of the optimal value function and applications to worst-case robust optimal control problems",
+   "year": 2012
+  }
+ ]
+}

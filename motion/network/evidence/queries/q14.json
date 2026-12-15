@@ -1,0 +1,107 @@
+{
+ "query": "event triggered control communication control updates asynchronous separate triggering",
+ "url": "https://api.crossref.org/works?query.bibliographic=event+triggered+control+communication+control+updates+asynchronous+separate+triggering&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Decentralized event-triggered control with asynchronous updates",
+   "doi": "10.1109/cdc.2011.6160582",
+   "year": 2011
+  },
+  {
+   "title": "Advances on asynchronous event-triggered control",
+   "doi": "10.1109/ebccsp.2015.7300658",
+   "year": 2015
+  },
+  {
+   "title": "Distributed Asynchronous Event-Triggered Secondary Control of Microgrids with Time-Varying Communication Delays",
+   "doi": "10.23919/ccc55666.2022.9902187",
+   "year": 2022
+  },
+  {
+   "title": "Decentralized periodic event-triggered control with quantization and asynchronous communication",
+   "doi": "10.1016/j.automatica.2018.04.045",
+   "year": 2018
+  },
+  {
+   "title": "Periodic asynchronous event-triggered control",
+   "doi": "10.1109/cdc.2016.7798457",
+   "year": 2016
+  },
+  {
+   "title": "Event-triggered control of multi-agent systems with suboptimal triggering",
+   "doi": "10.1109/ascc.2013.6606053",
+   "year": 2013
+  },
+  {
+   "title": "Improved asynchronous event-triggered control for linear systems with performance guarantees",
+   "doi": "10.1109/ecc.2016.7810419",
+   "year": 2016
+  },
+  {
+   "title": "Asynchronous Sampling for Decentralized Periodic Event-Triggered Control",
+   "doi": "10.23919/acc.2019.8814295",
+   "year": 2019
+  },
+  {
+   "title": "Control with Event‐Triggered Communication",
+   "doi": "10.1002/9781394205509.ch5",
+   "year": 2023
+  },
+  {
+   "title": "Dynamic Event-Triggered Control for LTI Systems with Asynchronous Input/Output Transmissions",
+   "doi": "10.23919/acc60939.2024.10644371",
+   "year": 2024
+  },
+  {
+   "title": "Event-Triggered ADRC for Electric Cylinders with PD-Type Event-Triggering Conditions",
+   "doi": "10.1007/978-981-16-0293-1_7",
+   "year": 2021
+  },
+  {
+   "title": "Asynchronous periodic edge-event triggered control for double-integrator networks",
+   "doi": "10.1109/chicc.2016.7554669",
+   "year": 2016
+  },
+  {
+   "title": "Performance and average sampling period of sub-optimal triggering event in event triggered state estimation",
+   "doi": "10.1109/cdc.2011.6160650",
+   "year": 2011
+  },
+  {
+   "title": "Asynchronous decentralized event-triggered control",
+   "doi": "10.1016/j.automatica.2014.10.029",
+   "year": 2014
+  },
+  {
+   "title": "Event-Triggered Anticipative Control over Packet-Based Networks",
+   "doi": "10.1007/978-3-319-21299-9_4",
+   "year": 2015
+  },
+  {
+   "title": "Decentralized event-triggered control for sampled-data systems with asynchronous sampling",
+   "doi": "10.1109/acc.2013.6580869",
+   "year": 2013
+  },
+  {
+   "title": "Event-triggered output feedback control for networked control systems using passivity: Triggering condition and limitations",
+   "doi": "10.1109/cdc.2011.6160270",
+   "year": 2011
+  },
+  {
+   "title": "Event-triggered sliding mode control using new triggering rules",
+   "doi": "10.1016/j.automatica.2026.112923",
+   "year": 2026
+  },
+  {
+   "title": "Fully Distributed Consensus Control with Event-Triggered Communication",
+   "doi": "10.1007/978-981-99-8170-0_3",
+   "year": 2023
+  },
+  {
+   "title": "Asynchronous task execution in networked control systems using decentralized event-triggering",
+   "doi": "10.1016/j.sysconle.2012.05.010",
+   "year": 2012
+  }
+ ]
+}

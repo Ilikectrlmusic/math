@@ -1,0 +1,132 @@
+{
+ "query": "asymptotic optimal sampling event triggered control tracking asymptotic sampling density high rate",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=asymptotic+optimal+sampling+event+triggered+control+tracking+asymptotic+sampling+density+high+rate&rows=25",
+ "records": [
+  {
+   "doi": "10.1109/tac.2017.2702646",
+   "title": "Robust Event-Triggered MPC With Guaranteed Asymptotic Bound and Average Sampling Rate",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9902374",
+   "title": "Event-triggered adaptive neural asymptotic tracking control of autonomous underwater vehicles",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cac57257.2022.10055382",
+   "title": "Event-triggered adaptive asymptotic horizontal tracking control of autonomous underwater vehicles",
+   "year": 2022
+  },
+  {
+   "doi": "10.21203/rs.3.rs-260899/v1",
+   "title": "Neural Network-Based Event-triggered Adaptive Asymptotic Tracking Control for Switched Nonlinear Systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.3390/sym14030451",
+   "title": "Event-Triggered, Adaptive, Exponentially Asymptotic Tracking Control of Stochastic Nonlinear Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.21203/rs.3.rs-324479/v1",
+   "title": "Event-Triggered Adaptive Asymptotic Tracking Control of Flexible Robotic Manipulators: A Command Filtered Backstepping Method",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/ebccsp.2015.7300648",
+   "title": "Optimal-sampling-inspired Self-Triggered control",
+   "year": 2015
+  },
+  {
+   "doi": "10.1201/9781003490753-5",
+   "title": "Co-optimization of Sampling and Control using Differential Games",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.956078",
+   "title": "Fixed-B Asymptotic Approximation of the Sampling Behavior of Nonparametric Spectral Density Estimators",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160650",
+   "title": "Performance and average sampling period of sub-optimal triggering event in event triggered state estimation",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/cdc.2018.8619070",
+   "title": "Event-based Near Optimal Sampling and Tracking Control of Nonlinear Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1201/b19013-3",
+   "title": "Reducing Communication by Event-Triggered Sampling",
+   "year": 2018
+  },
+  {
+   "doi": "10.1201/9781420028638-10",
+   "title": "Asymptotic Aspects in Survey Sampling",
+   "year": 2005
+  },
+  {
+   "doi": "10.21236/ad0635451",
+   "title": "ASYMPTOTIC PROPERTIES OF BAYESIAN SINGLE SAMPLING PLANS",
+   "year": 1966
+  },
+  {
+   "doi": "10.3390/s7010016",
+   "title": "Asymptotic Effectiveness of the Event-Based Sampling According to the Integral Criterion",
+   "year": 2007
+  },
+  {
+   "doi": "10.1016/j.neucom.2023.127055",
+   "title": "Distributed adaptive event-triggered asymptotic tracking control of linear uncertain multiagent systems by using output only",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/spac53836.2021.9539955",
+   "title": "Event-Triggered Adaptive Fuzzy Asymptotic Tracking Control for Single Link Robot Manipulator with Prescribed Performance",
+   "year": 2021
+  },
+  {
+   "doi": "10.1002/rnc.3587",
+   "title": "Event-triggered optimal tracking control of nonlinear systems",
+   "year": 2016
+  },
+  {
+   "doi": "10.55092/ae20250002",
+   "title": "Event-triggered adaptive neural network asymptotic tracking control of intelligent vehicles with composite learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.oceaneng.2025.121561",
+   "title": "Event-triggered adaptive asymptotic horizontal tracking control of autonomous underwater vehicles with composite neural learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.3390/sym18091472",
+   "title": "Asymptotic Theory for Kernel Density Estimation Under Dependent Length-Biased Sampling",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.4496716",
+   "title": "Dynamic Output Feedback Control of Switched Systems: A Dynamic Event-Triggered Sampling Control Scheme",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/wsc.2011.6147785",
+   "title": "Asymptotic properties of kernel density estimators when applying importance sampling",
+   "year": 2011
+  },
+  {
+   "doi": "10.23919/chicc.2019.8865715",
+   "title": "Asymptotic Efficiency of Distributed Random Sampling Algorithm",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/9781394367818.ch05",
+   "title": "Event‐triggered\n                    <scp>MPC</scp>\n                    with Periodic Sampling for Multi‐agent Systems",
+   "year": 2026
+  }
+ ]
+}

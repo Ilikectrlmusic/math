@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=minimum+dwell+time+resource+limited+identification+safety+sampling+continuous-time+multi+agent+systems&rows=20",
+ "date": "2026-12-14",
+ "query": "minimum dwell time resource limited identification safety sampling continuous-time multi agent systems",
+ "records": [
+  {
+   "doi": "10.1016/c2020-0-03380-3",
+   "title": "Second-Order Consensus of Continuous-Time Multi-Agent Systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00014-5",
+   "title": "Event-triggering sampling-based leader-following consensus in second-order multi-agent systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00003-0",
+   "title": "Copyright",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00007-8",
+   "title": "Acknowledgments",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.comnet.2024.110526",
+   "title": "Load-aware continuous-time optimization for multi-agent systems: toward dynamic resource allocation and real-time adaptability",
+   "year": 2024
+  },
+  {
+   "doi": "10.54337/aau851651686",
+   "title": "Resource-Dependent Multi-Agent Real-Time Systems: A Formal Approach to Prosumers",
+   "year": null
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00004-2",
+   "title": "Contents",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00016-9",
+   "title": "Index",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.automatica.2015.04.005",
+   "title": "Containment control of continuous-time linear multi-agent systems with aperiodic sampling",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00002-9",
+   "title": "Front Matter",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-94-011-3558-0_13",
+   "title": "Identification of multivariable continuous-time systems",
+   "year": 1991
+  },
+  {
+   "doi": "10.1201/b17571-2",
+   "title": "Consensus Control of Linear Multi-Agent Systems: Continuous-Time Case",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/b978-0-32-390131-4.00005-4",
+   "title": "List of figures",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-94-011-3558-0_16",
+   "title": "Identification of continuous-time systems using multiharmonic test signals",
+   "year": 1991
+  },
+  {
+   "doi": "10.1016/j.sysconle.2017.03.012",
+   "title": "Consensus in time-delayed multi-agent systems with quantized dwell times",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/b978-0-12-800341-1.00012-7",
+   "title": "Multi-Agent Systems for Real-Time Adaptive Resource Management",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/b978-0-44-332988-3.00014-1",
+   "title": "Resilient time-varying formation tracking of continuous-time heterogeneous linear multi-agent systems under malicious FDI and DoS attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/00207721.2014.998747",
+   "title": "Output regulation of switched linear multi-agent systems: an agent-dependent average dwell time method",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-94-011-3558-0_2",
+   "title": "Discrete-time modeling and identification of continuous-time systems: a general framework",
+   "year": 1991
+  },
+  {
+   "doi": "10.22541/au.171678604.41560492/v1",
+   "title": "Prescribed-Time Output Consensus of Heterogeneous Multi-Agent Systems: A Hybrid Sampling Strategy",
+   "year": 2024
+  }
+ ]
+}

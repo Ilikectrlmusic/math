@@ -1,0 +1,132 @@
+{
+ "query": "minimum inter event time asymptotic tracking time varying reference event triggered control zero order hold",
+ "date": "2026-12-12",
+ "url": "https://api.crossref.org/works?query.bibliographic=minimum+inter+event+time+asymptotic+tracking+time+varying+reference+event+triggered+control+zero+order+hold&rows=25",
+ "records": [
+  {
+   "doi": "10.2139/ssrn.4390631",
+   "title": "Event-Triggered Model-Parameter-Free Trajectory Tracking Control Autonomous Underwater Vehicles with Positive Minimum Inter-Event Time Guarantees",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/acc.2019.8815227",
+   "title": "Distributed Dynamic Event-Triggered Coordination with a Designable Minimum Inter-Event Time",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.oceaneng.2022.112344",
+   "title": "Dynamic event-triggered trajectory tracking control for underactuated marine surface vessels with positive minimum inter-event time guarantees",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179661",
+   "title": "Distributed Consensus Optimization with a Designable Minimum Inter-Event Time Event-Triggered Strategy",
+   "year": 2025
+  },
+  {
+   "doi": "10.22541/au.167226815.56199523/v1",
+   "title": "Fixed time event-triggered control for high-order nonlinear uncertain systems with time-varying state constraints",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/0-387-23044-0_4",
+   "title": "Integrated System Architecture for Event-Triggered and Time-Triggered Control Paradigms",
+   "year": null
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3576667",
+   "title": "Distributed Optimization for MASs Subject to Disturbances: An Event-Triggered Derivative Feedback Approach With Minimum Inter-Event Time",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.23058869.v1",
+   "title": "Improved Dynamic Event-Triggered Consensus Control for Multi-Agent Systems with Designable Inter-Event Time",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23058869",
+   "title": "Improved Dynamic Event-Triggered Consensus Control for Multi-Agent Systems with Designable Inter-Event Time",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.24138351.v1",
+   "title": "Distributed Observer-Based Dynamic Event-Triggered Control of Multi-Agent Systems with Adjustable Inter-Event Time",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.24138351",
+   "title": "Distributed Observer-Based Dynamic Event-Triggered Control of Multi-Agent Systems with Adjustable Inter-Event Time",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/asjc.3524",
+   "title": "Finite‐time practical tracking for a class of high‐order nonlinear systems with time‐varying full‐state constraints via event‐triggered control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1155/2022/7466780",
+   "title": "Adaptive Event‐Triggered Finite‐Time Tracking of Output‐Constrained High‐Order Nonlinear Systems with Time‐Varying Powers",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cac63892.2024.10865579",
+   "title": "Adaptive Event-Triggered Tracking Control for Discrete-Time Markov Jump Systems with Time-Varying Delay",
+   "year": 2024
+  },
+  {
+   "doi": "10.36227/techrxiv.23043713.v1",
+   "title": "Dynamic event-triggered control for multi-agent systems with adjustable inter-event time: a moving average approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s11071-024-10848-9",
+   "title": "Event-triggered adaptive asymptotic tracking control for uncertain nonlinear system with time-varying parameters and full state constraints",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-2942945/v1",
+   "title": "Improved Dynamic Event-Triggered Consensus Control for Multi-Agent Systems with Designable Inter-Event Time",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23043713",
+   "title": "Dynamic event-triggered control for multi-agent systems with adjustable inter-event time: a moving average approach",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.isatra.2024.11.015",
+   "title": "Dynamic event-triggered tracking control for high-order nonlinear systems with time-varying irregular full-state constraints and input saturation",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1763126/v1",
+   "title": "Trajectory tracking control for quadrotor based on time-varying threshold event-triggered extended state observer",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.engappai.2025.110368",
+   "title": "Event-triggered predefined-time tracking control for high-order nonlinear systems with time-varying actuator failures and uncertain disturbances",
+   "year": 2025
+  },
+  {
+   "doi": "10.1177/10775463251335063",
+   "title": "Distributed dynamic event-triggered asymptotic tracking control of time-varying nonlinear multi-agent systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1038/s41598-022-24083-y",
+   "title": "Distributed time-varying out formation-containment tracking of multi-UAV systems based on finite-time event-triggered control",
+   "year": 2022
+  },
+  {
+   "doi": "10.1080/00207179.2020.1854866",
+   "title": "Distributed dynamic event-triggered algorithm with positive minimum inter-event time for convex optimisation problem",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/978-0-387-23044-3_4",
+   "title": "Integrated System Architecture for Event-Triggered and Time-Triggered Control Paradigms",
+   "year": 2005
+  }
+ ]
+}

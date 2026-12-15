@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=robust+active+model+discrimination+optimal+input+design+bounded+uncertainty+switched+control&rows=20",
+ "date": "2026-12-14",
+ "query": "robust active model discrimination optimal input design bounded uncertainty switched control",
+ "records": [
+  {
+   "doi": "10.23919/ecc51009.2020.9143687",
+   "title": "Active Model Discrimination Using Partition-Based Output Feedback Input Design",
+   "year": 2020
+  },
+  {
+   "doi": "10.1002/9780470059579.ch9",
+   "title": "Robust Active Damping",
+   "year": 2007
+  },
+  {
+   "doi": "10.23919/acc.1983.4788316",
+   "title": "Optimal Input Design for Autoregressive Model Discrimination with Constrained Output Variance",
+   "year": 1983
+  },
+  {
+   "doi": "10.1109/acc.2003.1240453",
+   "title": "Robust constrained receding horizon control of PWA systems with norm-bounded input uncertainty",
+   "year": null
+  },
+  {
+   "doi": "10.21236/ada259367",
+   "title": "Robust Controller Design: A Bounded-Input-Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483378",
+   "title": "Sparse Sensing and Optimal Precision: Robust H∞ Optimal Observer Design with Model Uncertainty",
+   "year": 2021
+  },
+  {
+   "doi": "10.23919/acc.1992.4792733",
+   "title": "Quantification of model uncertainty from data: input design, interpolation, and connection with robust control design specifications",
+   "year": 1992
+  },
+  {
+   "doi": "10.1007/s40435-024-01412-9",
+   "title": "Robust-optimal control design for current-controlled electromagnetic levitation system with unmatched input uncertainty",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.971461",
+   "title": "Environmental Policy Under Model Uncertainty: A Robust Optimal Control Approach",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/cdc.1999.832847",
+   "title": "Optimal input design for Hammerstein (FIR) model identification with unknown but bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1016/b978-0-12-012753-5.50011-9",
+   "title": "Robust Controller Design: A Bounded-Input, Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.3182/20140824-6-za-1003.02332",
+   "title": "Robust Nonlinear Model Predictive Control with Reduction of Uncertainty via Robust Optimal Experiment Design",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/ecc.2003.7085183",
+   "title": "Robust predictive control for linear systems subject to norm-bounded model uncertainty",
+   "year": 2003
+  },
+  {
+   "doi": "10.1016/0167-6911(90)90088-c",
+   "title": "Robust control for linear time-invariant systems with norm-bounded uncertainty in the input matrix",
+   "year": 1990
+  },
+  {
+   "doi": "10.7176/cti/9-03",
+   "title": "Quarter Car Active Suspension System Design Using Optimal and Robust Control Method",
+   "year": 2020
+  },
+  {
+   "doi": "10.1002/rnc.2964",
+   "title": "A polynomial approach for optimal control of switched nonlinear systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/tac.1984.1103525",
+   "title": "Optimal input design for autoregressive model discrimination with constrained output variance",
+   "year": 1984
+  },
+  {
+   "doi": "10.7176/iel/10-2-04",
+   "title": "Quarter Car Active Suspension System Design Using Optimal and Robust Control Method",
+   "year": 2020
+  },
+  {
+   "doi": "10.36227/techrxiv.177205023.37359691/v1",
+   "title": "Structural Decoupling of Stability and Optimality: Inverse Optimal Control for Projection-Bounded Switched Adaptation Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/stc.1581",
+   "title": "Simultaneous optimal design of the structural model for the semi-active control design and the model-based semi-active control",
+   "year": 2013
+  }
+ ]
+}

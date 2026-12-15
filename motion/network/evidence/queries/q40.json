@@ -1,0 +1,107 @@
+{
+ "query": "optimal recovery radius information scalar linear functional inaccurate data Foucart",
+ "url": "https://api.crossref.org/works?query.bibliographic=optimal+recovery+radius+information+scalar+linear+functional+inaccurate+data+Foucart&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Radius of information for two intersected centered hyperellipsoids and implications in optimal recovery from inaccurate data",
+   "doi": "10.1016/j.jco.2024.101841",
+   "year": 2024
+  },
+  {
+   "title": "Optimal Recovery from Inaccurate Data in Hilbert Spaces: Regularize, But What of the Parameter?",
+   "doi": "10.1007/s00365-022-09590-5",
+   "year": 2022
+  },
+  {
+   "title": "Optimal recovery of holomorphic functions from inaccurate information about integration type operators",
+   "doi": "10.54014/sv2g-ypav",
+   "year": null
+  },
+  {
+   "title": "Sparse Recovery from Inaccurate Saturated Measurements",
+   "doi": "10.1007/s10440-018-0173-2",
+   "year": 2018
+  },
+  {
+   "title": "Functional linear models for scalar responses",
+   "doi": "10.1007/0-387-22751-2_15",
+   "year": null
+  },
+  {
+   "title": "Optimal Recovery of Functions and Their Derivatives from Inaccurate Information about the Spectrum and Inequalities for Derivatives",
+   "doi": "10.1023/a:1026084617039",
+   "year": 2003
+  },
+  {
+   "title": "Optimal recovery of semi-group operators from inaccurate data",
+   "doi": "10.32523/2077-9879-2019-10-4-75-84",
+   "year": 2019
+  },
+  {
+   "title": "Optimal Recovery of Holomorphic Functions from Inaccurate Information about Radial Integration",
+   "doi": "10.4236/ajcm.2012.24035",
+   "year": 2012
+  },
+  {
+   "title": "Optimal estimation of linear operators from inaccurate data: A second look",
+   "doi": "10.1007/bf02109419",
+   "year": 1993
+  },
+  {
+   "title": "Near-optimal estimation of linear functionals with log-concave observation errors",
+   "doi": "10.1093/imaiai/iaad038",
+   "year": 2023
+  },
+  {
+   "title": "Extremal problems for the generalized heat equation and optimal recovery of its solution from inaccurate data",
+   "doi": "10.1080/02331934.2010.527969",
+   "year": 2011
+  },
+  {
+   "title": "Functional Linear Models for Scalar Responses",
+   "doi": "10.1007/978-0-387-98185-7_9",
+   "year": 2009
+  },
+  {
+   "title": "Learning from non-random data in Hilbert spaces: an optimal recovery perspective",
+   "doi": "10.1007/s43670-022-00022-w",
+   "year": 2022
+  },
+  {
+   "title": "Instances of computational optimal recovery: Refined approximability models",
+   "doi": "10.1016/j.jco.2020.101503",
+   "year": 2021
+  },
+  {
+   "title": "The optimal recovery of a function from an inaccurate information on its\n                    <i>k</i>\n                    -plane transform",
+   "doi": "10.1088/0266-5611/32/6/065004",
+   "year": 2016
+  },
+  {
+   "title": "SOL: Sampling-based Optimal Linear bounding of arbitrary scalar functions",
+   "doi": "10.52202/075280-1439",
+   "year": 2023
+  },
+  {
+   "title": "Functional linear models for scalar responses",
+   "doi": "10.1007/978-1-4757-7107-7_10",
+   "year": 1997
+  },
+  {
+   "title": "Optimal Robust Control of Linear Systems by Inaccurate Measurements of Output Signals",
+   "doi": "10.1615/jautomatinfscien.v43.i11.40",
+   "year": 2011
+  },
+  {
+   "title": "Optimal recovery of derivatives of bounded analytic and harmonic functions from inaccurate data",
+   "doi": "10.1007/bf01208547",
+   "year": 1993
+  },
+  {
+   "title": "Optimal recovery of harmonic functions in the ball from inaccurate information on the Radon transform",
+   "doi": "10.1134/s0001434615070196",
+   "year": 2015
+  }
+ ]
+}

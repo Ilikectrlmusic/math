@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=quantized+Euler+Lagrange+systems+cooperative+control+finite+level+quantizer+one+bit+consensus+graph&rows=20",
+ "date": "2026-12-14",
+ "query": "quantized Euler Lagrange systems cooperative control finite level quantizer one bit consensus graph",
+ "records": [
+  {
+   "doi": "10.1109/icca54724.2022.9831972",
+   "title": "Finite-time Cooperative Control of Multiple Uncertain Euler-Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/s12555-014-0320-0",
+   "title": "Consensus of multiple Euler-Lagrange systems using one Euler-Lagrange System’s velocity measurements",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cac48633.2019.8996492",
+   "title": "Finite-Time Consensus Tracking Control for Euler-Lagrange Groups",
+   "year": 2019
+  },
+  {
+   "doi": "10.23919/chicc.2017.8028749",
+   "title": "Adaptive group consensus for networked Euler-Lagrange systems under a directed graph without relative velocity information",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/chicc.2017.8028695",
+   "title": "Finite-time tracking consensus for Networked Euler-Lagrange Systems with uncertainties",
+   "year": 2017
+  },
+  {
+   "doi": "10.36227/techrxiv.22716262.v1",
+   "title": "A Novel One-bit Dynamic Quantizer for Event-Triggered Control Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.22716262",
+   "title": "A Novel One-bit Dynamic Quantizer for Event-Triggered Control Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10239849",
+   "title": "Distributed Optimal Consensus of Multiple Euler-Lagrange Systems Using only Relative Position Measurements Under a Directed Graph",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/ssci.2016.7849871",
+   "title": "Adaptive H&lt;inf&gt;∞&lt;/inf&gt; consensus control of Euler-Lagrange systems on directed network graph",
+   "year": 2016
+  },
+  {
+   "doi": "10.1007/s12555-021-0196-8",
+   "title": "Neural Adaptive Fixed-time Consensus Tracking for Multiple Euler-Lagrange Systems with Quantized Inputs",
+   "year": 2022
+  },
+  {
+   "doi": "10.2139/ssrn.4455567",
+   "title": "A Novel One-Bit Dynamic Quantizer for Event-Triggered Control Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-030-98377-2_5",
+   "title": "Leader-Following Consensus of Multiple Euler–Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/tmech.2024.3410299/mm1",
+   "title": "Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange Systems With Event-Triggered Mechanism_supp1-3410299.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1049/iet-cta.2013.0205",
+   "title": "Finite‐time cooperative‐tracking control for networked Euler–Lagrange systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/s40313-014-0163-1",
+   "title": "Input and Output Finite-Level Quantized Linear Control Systems: Stability Analysis and Quantizer Design",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/tfuzz.2026.3665904/mm1",
+   "title": "Intention-Triggered Fuzzy Fixed-Time Control of Stochastic Euler-Lagrange Systems: Prosthesis-Human Cooperative Ambulation Method_supp1-3665904.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.isatra.2017.06.017",
+   "title": "Distributed adaptive asymptotically consensus tracking control of uncertain Euler-Lagrange systems under directed graph condition",
+   "year": 2017
+  },
+  {
+   "doi": "10.25046/aj0203147",
+   "title": "Comparative Study of Adaptive Consensus Control of Euler-Lagrange Systems on Directed Network Graph",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/acc.2018.8431632",
+   "title": "Distributed Consensus of Euler-Lagrange Systems Under Switching Directed Graphs",
+   "year": 2018
+  }
+ ]
+}

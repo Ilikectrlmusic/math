@@ -1,0 +1,107 @@
+{
+ "query": "actuation updates communication triggers separate multi-agent control",
+ "url": "https://api.crossref.org/works?query.bibliographic=actuation+updates+communication+triggers+separate+multi-agent+control&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "Context-Driven Cooperative Intelligent Control for Distributed Cyber-Physical Actuation Platforms Using CTDE Multi-Agent Reinforcement Learning",
+   "doi": "10.66054/rangwcs/01.01.06",
+   "year": 2026
+  },
+  {
+   "title": "Ergodic Control of Multi-Agent Systems Under Communication",
+   "doi": "10.2139/ssrn.5298161",
+   "year": 2025
+  },
+  {
+   "title": "Consensus of Second‐Order Multi‐agent Systems with Intermittent Communication",
+   "doi": "10.1002/9781119246213.ch8",
+   "year": 2016
+  },
+  {
+   "title": "Exponential Consensus of Multi-Agent Systems under Event-Triggered Impulsive Control with Actuation Delays",
+   "doi": "10.3390/e25060877",
+   "year": 2023
+  },
+  {
+   "title": "Formation Control of Uncertain Multi-agent Systems with Non-Identical Actuation Capacities",
+   "doi": "10.2514/6.2024-0115",
+   "year": 2024
+  },
+  {
+   "title": "Coordinated Control of Multi-Agent Systems in the Presence of Communication Delays",
+   "doi": "10.18130/v3c28f",
+   "year": null
+  },
+  {
+   "title": "Event‐Triggered Communication and Control for Multi‐Agent Average Consensus",
+   "doi": "10.1002/9781119266235.ch7",
+   "year": 2017
+  },
+  {
+   "title": "Optimizing Multi‑Agent LLM Collaboration via Communication‑Flow Control​",
+   "doi": "10.2139/ssrn.6532560",
+   "year": 2026
+  },
+  {
+   "title": "Distributed control of multi-agent systems under communication constraints : application to robotics",
+   "doi": "10.70675/63307a55z27b1z4200z8f74zbcdbf0b34cbb",
+   "year": null
+  },
+  {
+   "title": "Communication-constrained feedback stability and Multi-agent System consensusability in Networked Control Systems",
+   "doi": "10.31390/gradschool_dissertations.1794",
+   "year": null
+  },
+  {
+   "title": "Multi-Agent Reinforcement Learning With Distributed Targeted Multi-Agent Communication",
+   "doi": "10.1109/ccdc58219.2023.10327314",
+   "year": 2023
+  },
+  {
+   "title": "Multi Agent Based Congestion Control in VANETs",
+   "doi": "10.7763/ijfcc.2014.v3.277",
+   "year": 2014
+  },
+  {
+   "title": "Evolution of Multi Agent Systems Under a New Communication Topology",
+   "doi": "10.1115/dscc2014-6140",
+   "year": 2014
+  },
+  {
+   "title": "Multi-Agent Communication Based Train Control System for Indian Railways: The Structural Design",
+   "doi": "10.17706/jsw.10.3.250-259",
+   "year": 2015
+  },
+  {
+   "title": "Front Matter",
+   "doi": "10.1002/9781119885825.fmatter",
+   "year": 2023
+  },
+  {
+   "title": "Event-triggered communication and control of multi-agent systems subject to limited resources",
+   "doi": "10.1016/b978-0-44-321859-0.00014-1",
+   "year": 2024
+  },
+  {
+   "title": "Human-in-the-loop Control of Multi-agent Aerial Systems Under Intermittent Communication",
+   "doi": "10.21236/ada626937",
+   "year": 2015
+  },
+  {
+   "title": "Mechanical Actuation Systems",
+   "doi": "10.1201/9781351062183-1",
+   "year": 2018
+  },
+  {
+   "title": "Introduction",
+   "doi": "10.1002/9781119885825.ch1",
+   "year": 2023
+  },
+  {
+   "title": "Decentralized Safe and Scalable Multi-Agent Control Under Limited Actuation",
+   "doi": "10.1109/icra55743.2025.11128344",
+   "year": 2025
+  }
+ ]
+}

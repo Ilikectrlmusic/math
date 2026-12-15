@@ -1,0 +1,67 @@
+{
+ "query": "Optimal knots for odd-degree splines",
+ "url": "https://api.crossref.org/works?query.title=Optimal+knots+for+odd-degree+splines&rows=12",
+ "date": "2026-12-12",
+ "records": [
+  {
+   "title": "The Numerical Calculation of Odd-degree Polynomial Splines with Equi-spaced Knots",
+   "doi": "10.1093/imamat/7.3.384",
+   "year": 1971
+  },
+  {
+   "title": "X-Splines of odd degree",
+   "doi": "10.1016/0021-9045(85)90083-8",
+   "year": 1985
+  },
+  {
+   "title": "Odd degree splines of higher order",
+   "doi": "10.1007/bf01874647",
+   "year": 1993
+  },
+  {
+   "title": "Multidimensional natural splines of odd degree",
+   "doi": "10.1007/bf01156825",
+   "year": 1990
+  },
+  {
+   "title": "Splines (with optimal knots) are better",
+   "doi": "10.1080/00036817408839073",
+   "year": 1974
+  },
+  {
+   "title": "Bounded optimal knots for regression splines",
+   "doi": "10.1016/s0167-9473(02)00343-2",
+   "year": 2004
+  },
+  {
+   "title": "Cardinal splines of odd degree on uniform meshes",
+   "doi": "10.1016/0021-9045(72)90010-x",
+   "year": 1972
+  },
+  {
+   "title": "Optimal Degree of Approximation by Splines",
+   "doi": "10.1007/978-1-4684-2388-4_5",
+   "year": 1977
+  },
+  {
+   "title": "Note on fuzzy monotonic interpolating splines of odd degree",
+   "doi": "10.1016/j.fss.2016.03.010",
+   "year": 2017
+  },
+  {
+   "title": "Simple and Multiple Regression Splines with Bounded Optimal Knots",
+   "doi": "10.1007/978-3-642-72253-0_74",
+   "year": 1998
+  },
+  {
+   "title": "Locally optimal knots and tension parameters for exponential splines",
+   "doi": "10.1016/j.cam.2005.08.012",
+   "year": 2006
+  },
+  {
+   "title": "Evolutionary computation for optimal knots allocation in smoothing splines",
+   "doi": "10.1016/j.apm.2012.11.002",
+   "year": 2013
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=round+complexity+approximate+agreement+consensus+lower+bounds+message+delay+diameter+information+propagation&rows=20",
+ "date": "2026-12-14",
+ "query": "round complexity approximate agreement consensus lower bounds message delay diameter information propagation",
+ "records": [
+  {
+   "doi": "10.1007/978-3-319-09620-9_2",
+   "title": "Communication Complexity Lower Bounds in Distributed Message-Passing",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-3-319-03578-9_25",
+   "title": "Simultaneous Consensus vs Set Agreement: A Message-Passing-Sensitive Hierarchy of Agreement Problems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-319-48314-6_6",
+   "title": "Message Lower Bounds via Efficient Network Synchronization",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.jco.2026.102111",
+   "title": "Domain-uniform integration lower bounds and local information",
+   "year": 2027
+  },
+  {
+   "doi": "10.1109/ccc.2010.13",
+   "title": "Derandomizing Arthur-Merlin Games and Approximate Counting Implies Exponential-Size Lower Bounds",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s00037-010-0296-y",
+   "title": "Lower Bounds for Agnostic Learning via Approximate Rank",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/j.ic.2014.12.003",
+   "title": "Dual lower bounds for approximate degree and Markov–Bernstein inequalities",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.ic.2009.07.002",
+   "title": "On the round complexity of Byzantine agreement without initial set-up",
+   "year": 2009
+  },
+  {
+   "doi": "10.1016/s0020-0190(01)00191-0",
+   "title": "Entropy lower bounds for quantum decision tree complexity",
+   "year": 2002
+  },
+  {
+   "doi": "10.1016/j.ic.2005.08.002",
+   "title": "Performing work with asynchronous processors: Message-delay-sensitive bounds",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/isit.2008.4594937",
+   "title": "Information propagation speed in Delay Tolerant Networks: Analytic upper bounds",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/0020-0190(94)00012-3",
+   "title": "Message complexity of hierarchical quorum consensus algorithm",
+   "year": 1994
+  },
+  {
+   "doi": "10.1016/0890-5401(87)90037-x",
+   "title": "Lower bounds on communication complexity",
+   "year": 1987
+  },
+  {
+   "doi": "10.1016/s0020-0190(01)00203-4",
+   "title": "Lower bounds for approximate polygon decomposition and minimum gap",
+   "year": 2002
+  },
+  {
+   "doi": "10.1017/cbo9780511626371.007",
+   "title": "Complexity Lower Bounds",
+   "year": 2000
+  },
+  {
+   "doi": "10.1016/j.ic.2010.11.007",
+   "title": "Larger lower bounds on the OBDD complexity of integer multiplication",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/0020-0190(79)90107-8",
+   "title": "Lower bounds of the complexity of linear algebras",
+   "year": 1979
+  },
+  {
+   "doi": "10.1016/j.ins.2018.07.005",
+   "title": "Exploiting lower bounds to accelerate approximate nearest neighbor search on high-dimensional data",
+   "year": 2018
+  },
+  {
+   "doi": "10.1017/cbo9780511804090.017",
+   "title": "Circuit lower bounds: Complexity theory's Waterloo",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/isit.2007.4557463",
+   "title": "Capacity Lower Bounds and Approximate Enumerative Coding for 2-D Constraints",
+   "year": 2007
+  }
+ ]
+}

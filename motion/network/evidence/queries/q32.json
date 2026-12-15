@@ -1,0 +1,107 @@
+{
+ "query": "minimax estimation deterministic bounded errors linear model optimal experiment design parameter estimation",
+ "url": "https://api.crossref.org/works?query.bibliographic=minimax+estimation+deterministic+bounded+errors+linear+model+optimal+experiment+design+parameter+estimation&rows=20",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "title": "2 Optimal experiment design for linear regression models – a primer",
+   "doi": "10.1515/9783110351040-002",
+   "year": 2022
+  },
+  {
+   "title": "Optimal experiment design for bottom friction parameter estimation",
+   "doi": "10.31223/x5cg79",
+   "year": 2021
+  },
+  {
+   "title": "State estimation with bounded deterministic errors",
+   "doi": "10.23919/ecc.2001.7076023",
+   "year": 2001
+  },
+  {
+   "title": "Harnessing data sets for more accurate kinetic parameter estimation: Bayesian parameter estimation to include errors from both experiment and theory",
+   "doi": "10.1021/scimeetings.0c00082",
+   "year": 2020
+  },
+  {
+   "title": "MINIMAX AND T-MINIMAX ESTIMATION FOR FUNCTIONS OF THE BOUNDED PARAMETER OF A SCALE PARAMETER FAMILY UNDER “Lp-LOSS“",
+   "doi": "10.1524/strm.1992.10.12.45",
+   "year": 1992
+  },
+  {
+   "title": "Linear Minimax Regret Estimation of Deterministic Parameters with Bounded Data Uncertainties",
+   "doi": "10.1109/tsp.2004.831144",
+   "year": 2004
+  },
+  {
+   "title": "Optimal sampling schedule for parameter estimation of linear models with unknown but bounded measurement errors",
+   "doi": "10.1109/tac.1987.1104535",
+   "year": 1987
+  },
+  {
+   "title": "Optimal Least Squares Deterministic Parameter Estimation from a Class of Block-Circulant-with-Circulant-Block Linear Model",
+   "doi": "10.1109/isit.2006.261733",
+   "year": 2006
+  },
+  {
+   "title": "MINIMAX ESTIMATION IN SCALE PARAMETER FAMILIES WHEN THE PARAMETER INTERVAL IS BOUNDED",
+   "doi": "10.1524/strm.1989.7.4.363",
+   "year": 1989
+  },
+  {
+   "title": "Minimax estimation of deterministic parameters in linear models with a random model matrix",
+   "doi": "10.1109/tsp.2005.861734",
+   "year": 2006
+  },
+  {
+   "title": "Minimax parameter estimation for linear systems",
+   "doi": "10.1109/acc.1994.751820",
+   "year": null
+  },
+  {
+   "title": "Optimal inner bounds of feasible parameter set in linear estimation with bounded noise",
+   "doi": "10.1109/cdc.1989.70644",
+   "year": null
+  },
+  {
+   "title": "4 The product of experiment designs and its optimality",
+   "doi": "10.1515/9783110351040-004",
+   "year": 2022
+  },
+  {
+   "title": "Model-Based Optimal Experiment Design for Nonlinear Parameter Estimation Using Exact Confidence Regions",
+   "doi": "10.1016/j.ifacol.2017.08.2567",
+   "year": 2017
+  },
+  {
+   "title": "Optimal Experimental Design and Estimation when Potential Outcomes are Bounded",
+   "doi": "10.3386/w35629",
+   "year": 2026
+  },
+  {
+   "title": "Parameter Estimation for the Logistic Regression Model With Errors in Covariate",
+   "doi": "10.30707/etd2021.20211012065805038957.999968",
+   "year": null
+  },
+  {
+   "title": "Optimal Sampling Design for Parameter Estimation and P-Widths under Stochastic and Deterministic Noise",
+   "doi": "10.1007/978-1-4615-9552-6_2",
+   "year": 1989
+  },
+  {
+   "title": "Optimal Experimental Design and Estimation when Potential Outcomes are Bounded",
+   "doi": "10.2139/ssrn.7316217",
+   "year": 2026
+  },
+  {
+   "title": "MINIMAX LINEAR ESTIMATION OF THE TREND PARAMETER IN RANDOM FIELDS WITH SYMMETRIC PARAMETER RESTRICTIONS",
+   "doi": "10.1524/strm.1988.6.12.63",
+   "year": 1988
+  },
+  {
+   "title": "Minimax estimation under convex loss when the parameter interval is bounded",
+   "doi": "10.1007/bf02613979",
+   "year": 1992
+  }
+ ]
+}

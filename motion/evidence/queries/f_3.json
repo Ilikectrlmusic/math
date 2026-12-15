@@ -1,0 +1,67 @@
+{
+ "query": "Set membership active learning for system identification",
+ "url": "https://api.crossref.org/works?query.title=Set+membership+active+learning+for+system+identification&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/cca.1996.559018",
+   "title": "Adaptive set membership identification for active noise control",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)63075-1",
+   "title": "Membership Set Estimation – An Alternative Approach to System Identification",
+   "year": 1982
+  },
+  {
+   "doi": "10.36688/ewtec-2025-1057",
+   "title": "Set-membership identification of an inertial wave energy system",
+   "year": 2025
+  },
+  {
+   "doi": "10.3182/20110828-6-it-1002.03212",
+   "title": "A Fast Approximation Algorithm for Set-Membership System Identification",
+   "year": 2011
+  },
+  {
+   "doi": "10.3182/20110828-6-it-1002.02090",
+   "title": "Computational burden reduction in Set-membership Hammerstein system identification",
+   "year": 2011
+  },
+  {
+   "doi": "10.1007/978-3-642-39515-4_11",
+   "title": "Interval Algorithm for Set-Membership Identification of MIMO LTI System",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/tac.1979.1102164",
+   "title": "System identification via membership set constraints with energy constrained noise",
+   "year": 1979
+  },
+  {
+   "doi": "10.1109/wifs.2013.6707810",
+   "title": "Set-membership identification of resampled signals",
+   "year": 2013
+  },
+  {
+   "doi": "10.9746/sicetr1965.35.1053",
+   "title": "Set Membership Identification Based on Periodgrams",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/cdc.2006.377561",
+   "title": "Set--Membership Identification of Parametric Systems",
+   "year": 2006
+  },
+  {
+   "doi": "10.1007/0-8176-4470-9_3",
+   "title": "Set Membership Identification: The H ∞ Case",
+   "year": null
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)58304-4",
+   "title": "Fault Detection Using Set-Membership Identification",
+   "year": 1996
+  }
+ ]
+}

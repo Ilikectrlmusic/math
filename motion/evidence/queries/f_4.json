@@ -1,0 +1,67 @@
+{
+ "query": "Minimum number of samples in system identification bounded noise",
+ "url": "https://api.crossref.org/works?query.title=Minimum+number+of+samples+in+system+identification+bounded+noise&rows=12",
+ "date": "2026-12-13",
+ "records": [
+  {
+   "doi": "10.1109/ssap.1996.534878",
+   "title": "Blind system identification using minimum noise subspace",
+   "year": null
+  },
+  {
+   "doi": "10.1109/78.558501",
+   "title": "Blind system identification using minimum noise subspace",
+   "year": 1997
+  },
+  {
+   "doi": "10.1016/s0165-1684(98)00084-x",
+   "title": "Weighted minimum noise subspace method for blind system identification",
+   "year": 1998
+  },
+  {
+   "doi": "10.1016/0005-1098(93)90017-n",
+   "title": "The least squares algorithm, parametric system identification and bounded noise",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3580036",
+   "title": "System Identification Under Bounded Noise: Optimal Rates Beyond Least Squares",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/9.599981",
+   "title": "Identification for systems with bounded noise",
+   "year": 1997
+  },
+  {
+   "doi": "10.1080/00293652.1980.9965327",
+   "title": "Minimum number of individuals from osteological samples",
+   "year": 1980
+  },
+  {
+   "doi": "10.3182/20020721-6-es-1901.01026",
+   "title": "THE GENERALIZED LEAST-SQUARES SYSTEM IDENTIFICATION SUBJECT TO UNKNOWN BOUNDED NOISE",
+   "year": 2002
+  },
+  {
+   "doi": "10.1016/0005-1098(82)90110-8",
+   "title": "On the value of information in system identification—Bounded noise case",
+   "year": 1982
+  },
+  {
+   "doi": "10.1109/tpds.2009.28",
+   "title": "Bounded-Bypass Mutual Exclusion with Minimum Number of Registers",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2025.108061",
+   "title": "Identification of ARMAX systems with bounded noise",
+   "year": 2025
+  }
+ ]
+}

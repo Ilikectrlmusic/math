@@ -1,0 +1,8 @@
+('set1', 'abstract length', 606, [])
+('set2', 'abstract length', 468, [])
+('set3', 'abstract length', 959, ['https://hal.science/hal-02025747/document', 'https://hal.science/hal-02025747/document'])
+('set4', 'abstract length', 1269, [])
+('set5', 'abstract length', 766, [])
+('set6', 'abstract length', 0, [])
+('set7', 'abstract length', 1078, [])
+('set8', 'abstract length', 0, ['http://hdl.handle.net/11858/00-001M-0000-002E-A207-F'])

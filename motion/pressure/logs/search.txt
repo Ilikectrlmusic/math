@@ -1,0 +1,16 @@
+0 20 One-Bit Quantizer Design for Distributed Estimation under the Minimax Criterion
+1 20 Adaptive output feedback control for a class of nonlinear uncertain systems with quan
+2 20 On the distributed stable full information H minimax problem
+3 20 Scenario-Based Robust Optimization for Two-Stage Decision Making Under Binary Uncerta
+4 20 Leaderless Consensus for Multiple Euler-Lagrange Systems with Event-Triggered Communi
+5 20 Finite-time Cooperative Control of Multiple Uncertain Euler-Lagrange Systems
+6 22
+7 20 Asymptotic worst-case identification with bounded noise
+8 20 Robust Controller Design: A Bounded-Input-Bounded-Output Worst-Case Approach
+9 22
+10 20 Distance-based multi-agent formation control: a virtual tensegrity approach
+11 20 ADAPTIVE TRAJECTORY TRACKING CONTROL FOR EULER-LAGRANGE SYSTEMS WITH APPLICATION TO R
+12 20 Distributed Neural Fixed-Time Consensus Control of Uncertain Multiple Euler-Lagrange
+13 20 Robust stabilization of multiplicative/relative uncertain systems and networked feedb
+14 20 Decentralized minimax control problems with partial history sharing
+15 20 Finite Adaptability in Data-Driven Robust Optimization for Production Scheduling: A C

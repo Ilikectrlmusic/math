@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=communication+complexity+delay+tradeoff+multiagent+control+distributed+coordination+lower+bounds&rows=20",
+ "q": "communication complexity delay tradeoff multiagent control distributed coordination lower bounds",
+ "records": [
+  {
+   "doi": "10.1109/sfcs.1984.715907",
+   "title": "Lower Bounds On Communication Complexity In Distributed Computer Networks",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-319-09620-9_2",
+   "title": "Communication Complexity Lower Bounds in Distributed Message-Passing",
+   "year": 2014
+  },
+  {
+   "doi": "10.1007/978-1-4419-7393-1_3",
+   "title": "Distributed Optimal Delay Robustness and Network Throughput Tradeoff in Control-Communication Networks",
+   "year": 2010
+  },
+  {
+   "doi": "10.1201/9780429289613-5",
+   "title": "Secure Control of Distributed Multiagent Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1561/9781601982599",
+   "title": "Lower Bounds in Communication Complexity",
+   "year": 2007
+  },
+  {
+   "doi": "10.1017/cbo9780511574948.012",
+   "title": "More Boolean Circuit Lower Bounds",
+   "year": 1996
+  },
+  {
+   "doi": "10.1155/2022/4020266",
+   "title": "Distributed Coordination for a Class of High‐Order Multiagent Systems Subject to Actuator Saturations by Iterative Learning Control",
+   "year": 2022
+  },
+  {
+   "doi": "10.1145/31846.32978",
+   "title": "Lower bounds on communication complexity in distributed computer networks",
+   "year": 1987
+  },
+  {
+   "doi": "10.1007/978-3-030-86893-2_5",
+   "title": "Distributed Task Coordination of Multiagent Systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.7551/mitpress/1948.003.0008",
+   "title": "Monotone Depth Lower Bounds",
+   "year": 1989
+  },
+  {
+   "doi": "10.1109/ccc.2001.933879",
+   "title": "Communication complexity lower bounds by polynomials",
+   "year": null
+  },
+  {
+   "doi": "10.61686/vkvhv38893",
+   "title": "",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-030-86893-2_6",
+   "title": "Multiagent Distributed Optimization and Reinforcement Learning Control",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/acc.2013.6579858",
+   "title": "A generalized distributed accelerated gradient method for distributed model predictive control with iteration complexity bounds",
+   "year": 2013
+  },
+  {
+   "doi": "10.1201/9780429289613-3",
+   "title": "Distributed Intelligence in Power Systems",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/ccc.2011.31",
+   "title": "Property Testing Lower Bounds via Communication Complexity",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/ccc.2009.24",
+   "title": "Lower Bounds on Quantum Multiparty Communication Complexity",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/sfcs.2001.959903",
+   "title": "Lower bounds for quantum communication complexity",
+   "year": 2001
+  },
+  {
+   "doi": "10.1109/ccc.2009.32",
+   "title": "Lower Bounds on the Randomized Communication Complexity of Read-Once Functions",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/s00037-001-8195-x",
+   "title": "Communication complexity towards lower bounds on circuit depth",
+   "year": 2001
+  }
+ ],
+ "date": "2026-12-13"
+}

@@ -1,0 +1,22 @@
+../latency/src/joints.py: OK
+../latency/src/longer.py: OK
+../latency/notes/lift.md: OK
+../latency/notes/two-holds.md: OK
+../latency/notes/upper.md: OK
+../roundtrip/notes/return.md: OK
+../roundtrip/notes/teams.md: OK
+../roundtrip/notes/cube.md: OK
+../roundtrip/notes/three.md: OK
+Running tests/corners
+Running tests/unequal
+Running tests/star
+Running tests/certify
+Running tests/board
+Running src/limits
+Running src/resolution
+Running src/run_all
+Running src/run_hub
+Running src/analyse
+Running tests/audit
+Running src/figures
+Done

@@ -1,0 +1,6 @@
+records 560 unique DOI 530
+focus Counter({'摘要': 12, '正文选读': 9, '仅书目': 6})
+same DOI as in earlier motion catalogs
+17.3 10.23919/ccc55666.2022.9902874
+23.5 10.5802/ojmo.33
+24.0 10.1109/icma.2018.8484475

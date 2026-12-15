@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=control+system+delay+round+trip+delay+asymmetry+stability+sampled+input+actuator+limit&rows=20",
+ "date": "2026-12-14",
+ "query": "control system delay round trip delay asymmetry stability sampled input actuator limit",
+ "records": [
+  {
+   "doi": "10.23919/chicc.2017.8027427",
+   "title": "Stabilization of nonlinear delay Hamiltonian system with actuator saturation and input delay",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/springerreference_23901",
+   "title": "round-trip delay time",
+   "year": null
+  },
+  {
+   "doi": "10.1109/chicc.2015.7259859",
+   "title": "Stability analysis for sampled-data control systems using the input delay method",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-3-540-49556-7_19",
+   "title": "Robust Sampled-Data Control: An Input Delay Approach",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2014.7040066",
+   "title": "Stability analysis of asynchronous sampled-data systems with discrete-time constant input delay",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/chicc.2016.7553291",
+   "title": "Finite-time control of input-delay system with nonlinear saturating actuator",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/chicc.2014.6895574",
+   "title": "Sampled-data control of homogeneous system with uncertain time delay in the input",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/chicc.2018.8482978",
+   "title": "Finite-Time Feedback Stabilization of an Input-Delay System via Linear Sampled-Data Control",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/cac51589.2020.9327344",
+   "title": "Synthesis of Wireless Networked Control System Based on Round-trip Delay Online Estimation",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.automatica.2009.11.017",
+   "title": "A refined input delay approach to sampled-data control",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/ascc.2015.7244458",
+   "title": "Stabilization of nonlinear sampled-data systems with input update delay",
+   "year": 2015
+  },
+  {
+   "doi": "10.17487/rfc2681",
+   "title": "A Round-trip Delay Metric for IPPM",
+   "year": 1999
+  },
+  {
+   "doi": "10.1109/chicc.2015.7260720",
+   "title": "Networked predictive control based on the round-trip delay",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/ecc.2015.7330656",
+   "title": "Reduced-order observers for nonlinear sampled-data strict-feedback systems with control input update delay",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/ccdc.2010.5498086",
+   "title": "Limit cycles analysis of two-input two-output nonlinear control systems with transport delay using stability-equation method",
+   "year": 2010
+  },
+  {
+   "doi": "10.1145/3828836.3828870",
+   "title": "Input-to-State Stability of Nonlinear Time-Delay Systems Based on Sampled-Output Observers",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ccdc.2015.7162008",
+   "title": "Sampled-data synchronized output regulation of linear system based on input delay approach",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/chicc.2016.7553813",
+   "title": "Robust control of sampled-data system subject to input time-delay",
+   "year": 2016
+  },
+  {
+   "doi": "10.2139/ssrn.7664558",
+   "title": "False Stability Predictions from Sampled Pade Delay Models: An Exact Integer-Delay Benchmark for PI Feedback",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ccdc49329.2020.9163934",
+   "title": "D-stability analysis for sampled-data system with short time-varying delay",
+   "year": 2020
+  }
+ ]
+}

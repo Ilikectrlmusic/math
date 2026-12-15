@@ -1,0 +1,107 @@
+{
+ "url": "https://api.crossref.org/works?query.bibliographic=bounded+tree-depth+graphs+path+length+Nesetril+Ossona+de+Mendez+height+elimination+tree&rows=20",
+ "date": "2026-12-14",
+ "query": "bounded tree-depth graphs path length Nesetril Ossona de Mendez height elimination tree",
+ "records": [
+  {
+   "doi": "10.1007/s00373-015-1569-7",
+   "title": "On Low Tree-Depth Decompositions",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-3-642-27875-4_6",
+   "title": "Bounded Height Trees and Tree-Depth",
+   "year": 2012
+  },
+  {
+   "doi": "10.1090/memo/1272",
+   "title": "A Unified Approach to Structural Limits and Limits of Graphs with Bounded Tree-Depth",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.ejc.2005.01.010",
+   "title": "Tree-depth, subgraph coloring and homomorphism bounds",
+   "year": 2006
+  },
+  {
+   "doi": "10.14710/jfma.v7i2.24214",
+   "title": "BOUNDED TREE-DEPTH, PATH-DISTANCE-WIDTH, AND LINEAR-WIDTH OF GRAPHS",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s00446-015-0251-x",
+   "title": "A distributed low tree-depth decomposition algorithm for bounded expansion classes",
+   "year": 2015
+  },
+  {
+   "doi": "10.1016/j.disc.2017.06.013",
+   "title": "Limits of structures and the example of tree semi-lattices",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/978-3-540-30186-8_26",
+   "title": "Compact Routing Schemes for Bounded Tree-Length Graphs and for k-Chordal Graphs",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/j.ejc.2020.103223",
+   "title": "Classes of graphs with low complexity: The case of classes with bounded linear rankwidth",
+   "year": 2021
+  },
+  {
+   "doi": "10.23860/thesis-wagstrom-lilith-2023",
+   "title": "THE TREE-DEPTH AND CRITICALITY OF UNICYCLIC GRAPHS",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-642-27875-4",
+   "title": "Sparsity",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/j.tcs.2007.03.058",
+   "title": "Spanners for bounded tree-length graphs",
+   "year": 2007
+  },
+  {
+   "doi": "10.1093/forestscience/23.2.143",
+   "title": "A Model Relating Merchantable Length to Tree Diameter and Height",
+   "year": 1977
+  },
+  {
+   "doi": "10.7155/jgaa.00041",
+   "title": "Connectivity of Planar Graphs",
+   "year": 2001
+  },
+  {
+   "doi": "10.1007/3-540-45841-7_46",
+   "title": "Ground Tree Rewriting Graphs of Bounded Tree Width",
+   "year": 2002
+  },
+  {
+   "doi": "10.1007/978-3-642-14444-8_13",
+   "title": "Extremal Problems for Sparse Graphs",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/3-540-45848-4_7",
+   "title": "A Characterization of DFS Cotree Critical Graphs",
+   "year": 2002
+  },
+  {
+   "doi": "10.1007/978-3-540-27796-5_12",
+   "title": "Sparse Additive Spanners for Bounded Tree-Length Graphs",
+   "year": 2004
+  },
+  {
+   "doi": "10.1016/j.disc.2023.113700",
+   "title": "Modulo-counting first-order logic on bounded expansion classes",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ejc.2011.01.006",
+   "title": "On nowhere dense graphs",
+   "year": 2011
+  }
+ ]
+}
