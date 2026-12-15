@@ -1,0 +1,185 @@
+{
+ "key": "probe",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "safe active identification exploration unknown gain robot inertia finite time deterministic control",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=safe+active+identification+exploration+unknown+gain+robot+inertia+finite+time+deterministic+control&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.3390/s23042156",
+   "title": "Multi-Robot Exploration of Unknown Space Using Combined Meta-Heuristic Salp Swarm Algorithm and Deterministic Coordinated Multi-Robot Exploration",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icca62789.2024.10591876",
+   "title": "Robust Adaptive Finite-Time Attitude Tracking with an unknown Inertia Matrix and Disturbance",
+   "year": 2024
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v2",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v1",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.421",
+   "title": "Safe Control Design for Unknown Nonlinear Systems with Koopman-based Fixed-Time Identification",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/acc63710.2025.11107533",
+   "title": "Scalable Robust Optimization for Safe Multi-Agent Control Under Unknown Deterministic Uncertainty",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/00207179.2024.2403470",
+   "title": "Prescribed finite-time safe tracking control based on secure boundary protection method for nonlinear systems with unknown control gains",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/electronics13050999",
+   "title": "Exploration- and Exploitation-Driven Deep Deterministic Policy Gradient for Active SLAM in Unknown Indoor Environments",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.isatra.2024.11.047",
+   "title": "Smooth and safe stop: Fixed-time fault tolerant control for heavy legged robot with active identification on tolerance capability",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.isatra.2025.08.024",
+   "title": "Approximation-free finite-time control for uncertain active suspensions with unknown time-varying input delays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-981-19-8334-4_3",
+   "title": "Finite Time Control of Nonlinear Systems with Time-Varying Gain",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179323",
+   "title": "Finite-Time Active Disturbance Rejection Trajectory Tracking Control of Robot Manipulators via PPO Algorithm",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/aim65483.2026.11658136",
+   "title": "Safe Collaborative Ground–Aerial Multi-Robot Exploration in Unknown Environments Using Control Barrier Functions",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.sysconle.2022.105420",
+   "title": "Prescribed-time control under unknown control gain and mismatched nonparametric uncertainties",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lra.2025.3625496",
+   "title": "Fixed-Time Variable Gain Trajectory Tracking Control for 6-DOF Manipulators With Unknown Disturbances",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/control60310.2024.10531844",
+   "title": "AILC for Nonlinear Systems With Unknown Time-Varying Control Gain Matrices",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tii.2022.3227651",
+   "title": "Distributed Adaptive Gain-Varying Finite-Time Event-Triggered Control for Multiple Robot Manipulators With Disturbances",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179597",
+   "title": "Autonomous Exploration of Unknown Environments Using a Mobile Robot",
+   "year": 2025
+  },
+  {
+   "doi": "10.1049/cth2.12560",
+   "title": "Input channel gain adaptive active disturbance rejection control based on robust adaptive finite‐time parameter estimation",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc63176.2024.10662551",
+   "title": "Finite-time Tracking Control for Discrete-Time Second-Order Unknown Nonlinear Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1088/1361-6501/ae324d/v2/review3",
+   "title": "Review for \"Fast Sampling-Based UAV Exploration of Unknown 3D Environments with Submodular Information Gain Measure\"",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2025.3546864",
+   "title": "Finite-Time Pure Pursuit Guidance Control of a Four Mecanum Wheeled Mobile Robot With Active Disturbance Rejection",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ascc70886.2026.11701805",
+   "title": "Practical Finite-Time Adaptive Sliding Mode Controller for Unknown Time-Varying Parameters",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.7578273",
+   "title": "Safe Reinforcement Learning via a Certified Action Set for Finite-Time Nonsingular Terminal Sliding Mode Control of Active Knee Prostheses",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/math11173699",
+   "title": "Identification and Control of Rehabilitation Robots with Unknown Dynamics: A New Probabilistic Algorithm Based on a Finite-Time Estimator",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.4906020",
+   "title": "Finite-Time Safe Control of Probabilistic Boolean Networks: An Event-Triggered Approach",
+   "year": 2024
+  },
+  {
+   "doi": "10.36227/techrxiv.172114904.44789755/v2",
+   "title": "Safe and Time-Efficient Exploration in Reinforcement Learning-Based Control of Vehicle Thermal System",
+   "year": 2024
+  },
+  {
+   "doi": "10.36227/techrxiv.172114904.44789755/v1",
+   "title": "Safe and Time-Efficient Exploration in Reinforcement Learning-Based Control of Vehicle Thermal System",
+   "year": 2024
+  },
+  {
+   "doi": "10.36227/techrxiv.21674912",
+   "title": "Finite-time Nonlinear H∞ Control of Robot Manipulators with Prescribed Performance",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.21674912.v2",
+   "title": "Finite-time Nonlinear H∞ Control of Robot Manipulators with Prescribed Performance",
+   "year": 2023
+  },
+  {
+   "doi": "10.21203/rs.3.rs-3938708/v1",
+   "title": "Adaptive Finite-Time State-Feedback Control for Stochastic Nonlinear Systems with Input Saturation and Unknown Covariance Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lra.2023.3334103",
+   "title": "Skeleton Disk-Graph Roadmap: A Sparse Deterministic Roadmap for Safe 2D Navigation and Exploration",
+   "year": 2024
+  },
+  {
+   "doi": "10.5220/0012343400003636",
+   "title": "Sweeping-Based Multi-Robot Exploration in an Unknown Environment Using Webots",
+   "year": 2024
+  },
+  {
+   "doi": "10.1088/1361-6501/ae324d/v1/review1",
+   "title": "Review for \"Fast Sampling-Based UAV Exploration of Unknown 3D Environments with Submodular Information Gain Measure\"",
+   "year": 2025
+  }
+ ]
+}

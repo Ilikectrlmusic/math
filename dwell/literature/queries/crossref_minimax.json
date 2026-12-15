@@ -1,0 +1,185 @@
+{
+ "key": "minimax",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "minimax adaptive control finite horizon unknown control direction unknown gain bounded deterministic noise",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=minimax+adaptive+control+finite+horizon+unknown+control+direction+unknown+gain+bounded+deterministic+noise&rows=35",
+ "items": [
+  {
+   "doi": "10.21203/rs.3.rs-676764/v1",
+   "title": "Finite-Time Performance Guaranteed Event-Triggered Adaptive  Control for  Nonlinear Systems with Unknown Control Direction",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.12.2232",
+   "title": "Adaptive Fuzzy Control for Multivariable Nonlinear Systems with Indefinite Control Gain Matrix and Unknown Control Direction",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/isic.2006.285583",
+   "title": "Robust Adaptive Neural Control of SISO Nonlinear Systems with Unknown Dead-Zone and Completely Unknown Control Gain",
+   "year": 2006
+  },
+  {
+   "doi": "10.21203/rs.3.rs-3938708/v1",
+   "title": "Adaptive Finite-Time State-Feedback Control for Stochastic Nonlinear Systems with Input Saturation and Unknown Covariance Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tfuzz.2013.2291562",
+   "title": "Adaptive Fuzzy Control for MIMO Nonlinear Systems With Nonsymmetric Control Gain Matrix and Unknown Control Direction",
+   "year": 2014
+  },
+  {
+   "doi": "10.1080/00207179.2022.2136110",
+   "title": "Adaptive learning control for triggered switched systems based on unknown direction control gain function",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/access.2021.3078768",
+   "title": "Finite-Time Sliding Mode Control With Unknown Control Direction",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/chicc.2016.7553835",
+   "title": "Adaptive iterative learning control for bilinear parameterized uncertain systems with unknown control direction",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.fss.2014.05.015",
+   "title": "Observer-based fuzzy adaptive control for multi-input multi-output nonlinear systems with a nonsymmetric control gain matrix and unknown control direction",
+   "year": 2015
+  },
+  {
+   "doi": "10.3390/app11093919",
+   "title": "Adaptive Sliding Mode Control for a Robotic Manipulator with Unknown Friction and Unknown Control Direction",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.12.049",
+   "title": "Minimax Adaptive Control for State Matrix with Unknown Sign",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/ccdc.2010.5498901",
+   "title": "Adaptive control of time delay nonlinear systems with unknown control direction",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/ccdc.2012.6244044",
+   "title": "Unknown control direction hypersonic aircraft adaptive fault-tolerant control",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/chicc.2006.4347514",
+   "title": "Adaptive NN Control of a Class of Nonlinear Systems with Unknown Control Direction",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.isatra.2016.08.021",
+   "title": "Adaptive fuzzy prescribed performance control for MIMO nonlinear systems with unknown control direction and unknown dead-zone inputs",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9901743",
+   "title": "Model reference adaptive control of unknown control gain and asymmetrical static output constraints",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/ccdc55256.2022.10034402",
+   "title": "Adaptive Neural Network Dynamic Surface Control of Uncertain Nonlinear Systems with Unknown Control Direction and Unknown Actuator Fault",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-3-322-88847-1_7",
+   "title": "Adaptive Control of Linear Plants With Unknown High-Frequency Gain",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/chicc.2006.4346990",
+   "title": "Adaptive Neural Network Control with Unknown Dead-Zone and Gain Sign",
+   "year": 2006
+  },
+  {
+   "doi": "10.1016/j.sysconle.2025.106161",
+   "title": "Learning finite-horizon optimal control with unknown control-affine dynamics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.neucom.2015.12.010",
+   "title": "A fuzzy adaptive control approach for nonlinear systems with unknown control gain sign",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.ins.2020.02.005",
+   "title": "Adaptive finite-time neural control of non-strict feedback systems subject to output constraint, unknown control direction, and input nonlinearities",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2022.02.003",
+   "title": "Finite-time performance guaranteed event-triggered adaptive control for nonlinear systems with unknown control direction",
+   "year": 2022
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1464467/v1",
+   "title": "Adaptive finite-time event-triggered command filtered control for nonlinear systems with unknown control directions",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/icia64617.2025.11277436",
+   "title": "Adaptive Finite-time State-feedback Control for Stochastic Nonlinear Systems with Unknown Covariance Noise",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/spac53836.2021.9539969",
+   "title": "Adaptive Finite-time Stabilization of High-order Stochastic Nonlinear Systems with Unknown Control Direction",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/cdc.2017.8264662",
+   "title": "Adaptive sliding mode control with unknown control direction",
+   "year": 2017
+  },
+  {
+   "doi": "10.1051/cocv/2011200",
+   "title": "Deterministic minimax impulse control in finite horizon: the viscosity solution approach",
+   "year": 2012
+  },
+  {
+   "doi": "10.1002/asjc.70187",
+   "title": "Adaptive control of vehicle platoon with uncertain target trajectory and unknown control direction",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ccdc.2018.8407346",
+   "title": "Neural adaptive output-feedback control of non-affine nonlinear systems with unknown control direction",
+   "year": 2018
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1900840/v1",
+   "title": "Fixed-time adaptive fuzzy control for nonlinear interconnection high-order systems with  unknown control direction",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/acc.2018.8431218",
+   "title": "Adaptive Output Regulation of Output Feedback Systems with Unknown Nonlinear Exosystems and Unknown High-Frequency Gain Sign",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/acc.1994.752345",
+   "title": "Robust adaptive rejection of unknown deterministic disturbances",
+   "year": 1994
+  },
+  {
+   "doi": "10.5755/j01.itc.49.3.23879",
+   "title": "A Finite-Time Consensus Using an Adaptive Terminal Sliding Mode Control Subjected to Input Saturation and Unknown Bounded Disturbance",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/cca.2009.5281093",
+   "title": "Adaptive sliding mode control of uncertain noholonomic systems with unknown control direction",
+   "year": 2009
+  }
+ ]
+}

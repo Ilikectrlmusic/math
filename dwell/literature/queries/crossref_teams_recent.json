@@ -1,0 +1,185 @@
+{
+ "key": "teams",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "decentralized control zero error communication team decision feedback channel coding separation",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=decentralized+control+zero+error+communication+team+decision+feedback+channel+coding+separation&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1109/cdc49753.2023.10383642",
+   "title": "Reinforcement Learning for Zero-Delay Coding Over a Noisy Channel with Feedback",
+   "year": 2023
+  },
+  {
+   "doi": "10.1364/opticaopen.22673791",
+   "title": "MIMO Based GFDM with Channel Coding and Adaptive Decision Feedback Equalizer in Underwater Wireless Optical communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1364/opticaopen.22673791.v1",
+   "title": "MIMO Based GFDM with Channel Coding and Adaptive Decision Feedback Equalizer in Underwater Wireless Optical communication",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-981-97-2382-9_6",
+   "title": "Channel Measurements and Error-Control Experiments",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312128",
+   "title": "Large-Population Risk Sensitive Linear-Quadratic Optimal Control: Decentralized Feedback",
+   "year": 2025
+  },
+  {
+   "doi": "10.1017/9781108966351.032",
+   "title": "Channel Coding with Feedback",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-3-032-08236-7_14",
+   "title": "Decoding Error Probabilities for Block Codes",
+   "year": 2026
+  },
+  {
+   "doi": "10.58532/nbennuraecsb1p2c2",
+   "title": "DIGITAL MODULATION, CHANNEL CODING AND ERROR CONTROL",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ins.2024.120557",
+   "title": "Finite-time event-triggered output-feedback adaptive decentralized echo-state network fault-tolerant control for interconnected pure-feedback nonlinear systems with input saturation and external disturbances: A fuzzy control-error approach",
+   "year": 2024
+  },
+  {
+   "doi": "10.1364/sppcom.2023.sptu2e.1",
+   "title": "Channel-polarized Multilevel Coding for Reducing Decoding Complexity in Soft-decision Forward Error Correction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/codit58514.2023.10284107",
+   "title": "Application of Stochastic Zero-Order Output-Feedback to Flight Control Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/sam60225.2024.10636509",
+   "title": "Differential Error Feedback for Communication-Efficient Decentralized Optimization",
+   "year": 2024
+  },
+  {
+   "doi": "10.1177/01423312231198920",
+   "title": "Control-error-based output-feedback adaptive decentralized neural network controller for interconnected uncertain strict-feedback nonlinear systems with input saturation",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/978-3-032-08236-7_5",
+   "title": "Convolutional Codes II—Viterbi and BCJR Decoders, Error Probabilities, Special Constructions",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312317",
+   "title": "Trial-and-Error Learning in Decentralized Matching Markets",
+   "year": 2025
+  },
+  {
+   "doi": "10.7551/mitpress/15136.003.0014",
+   "title": "Decentralized Funnel Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-10203401/v1",
+   "title": "Error Control Coding for Digital Communication Systems Using BCH and Hamming Techniques",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tsp.2025.3564416",
+   "title": "Differential Error Feedback for Communication-Efficient Decentralized Learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cdc56724.2024.10886660",
+   "title": "Optimality Gap of Decentralized Submodular Maximization under Probabilistic Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.1098/rspb.2025.1407/v3/decision1",
+   "title": "Decision letter for \"Indirect feedback hinders explicit sensorimotor adaptation\"",
+   "year": 2025
+  },
+  {
+   "doi": "10.1098/rspb.2025.1407/v2/decision1",
+   "title": "Decision letter for \"Indirect feedback hinders explicit sensorimotor adaptation\"",
+   "year": 2025
+  },
+  {
+   "doi": "10.1098/rspb.2025.1407/v1/decision1",
+   "title": "Decision letter for \"Indirect feedback hinders explicit sensorimotor adaptation\"",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312213",
+   "title": "Online Feedback Optimization for Monotone Systems without Timescale Separation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.phycom.2023.102242",
+   "title": "Decentralized coded caching for shared caches using erasure coding",
+   "year": 2024
+  },
+  {
+   "doi": "10.7551/mitpress/15136.003.0011",
+   "title": "Decentralized Time-Varying Control Barrier Functions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ccdc65474.2025.11090788",
+   "title": "Calibration of Channel Error in Dual-Channel Synchronous Control Circuit for Rate Integrating Hemispherical Resonator Gyro",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-981-97-2382-9_2",
+   "title": "Error Control Based on RS Codes",
+   "year": 2024
+  },
+  {
+   "doi": "10.21203/rs.3.rs-10823448/v1",
+   "title": "Adaptive Channel Coding with Semantic-Aware Error Protection for 6G Non-Terrestrial Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-981-97-2382-9_4",
+   "title": "Error Control Based on LDPC Codes",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-97-2382-9_3",
+   "title": "Error Control Based on Turbo Codes",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/9781009318129.010",
+   "title": "Channel Coding",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.sysconle.2026.106576",
+   "title": "Dynamic regret of decentralized online quasar-convex optimization with compressed communication and feedback delays",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312075",
+   "title": "Almost Sure Convergence in Feedback Optimization via Stochastic Timescale Separation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/crsit66101.2025.11141605",
+   "title": "Secure Coding Scheme for the SIMO Broadcast Wiretap Channel with Partial Feedback",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/codit66093.2025.11321478",
+   "title": "Boundary error-feedback regulation of a Sturm-Liouville dynamical system under distributed disturbances",
+   "year": 2025
+  }
+ ]
+}

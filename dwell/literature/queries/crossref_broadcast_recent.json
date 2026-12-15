@@ -1,0 +1,185 @@
+{
+ "key": "broadcast",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "one bit communication multi-agent consensus randomized quantized finite-time tree networks",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=one+bit+communication+multi-agent+consensus+randomized+quantized+finite-time+tree+networks&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1016/j.neunet.2023.11.067",
+   "title": "Distributed time-varying optimization control protocol for multi-agent systems via finite-time consensus approach",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.neunet.2025.107225",
+   "title": "Fast finite-time quantized control of multi-layer networks and its applications in secure communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/fasta61401.2024.10595345",
+   "title": "Finite-time Consensus for Third-Order Multi-Agent Systems with Directed Communication Networks",
+   "year": 2024
+  },
+  {
+   "doi": "10.22541/au.169961405.50015765/v1",
+   "title": "Prescribed-time consensus for multi-agent systems using finite switching time-varying gain",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/iai63275.2024.10730069",
+   "title": "Distributed Finite-Time Consensus Control of Multi-Agent Systems with Communication Topology Switching*",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.4850584",
+   "title": "Neural Networks Based Finite-Time Cluster Quasi-Consensus for Unknown Nonlinear Multi-Agent Systems with Input Saturations",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ffa.2026.102814",
+   "title": "Finite-field consensus networks with multi-communication channels and time-delays",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.6041608",
+   "title": "Adaptive iterative learning control for finite-time complete consensus of uncertain time-varying multi-agent systems under switching communication topologies",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.neucom.2024.128012",
+   "title": "Adaptive finite-time bipartite consensus of multi-agent systems with communication link uncertainty under signed digraph",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/iccar57134.2023.10151755",
+   "title": "Neural-adaptive Quantized Consensus Tracking Control of High-order Power-chained Nonlinear Multi-agent Networks with Switched Dynamics: A Specified-Time Convergence Protocol",
+   "year": 2023
+  },
+  {
+   "doi": "10.47974/jim-2398",
+   "title": "A conjugate gradient framework for finite-time edge consensus in scaled multi-agent networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.neucom.2024.127970",
+   "title": "Bipartite finite-time consensus of multi-agent systems with intermittent communication via event-triggered impulsive control",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/icus66297.2025.11294256",
+   "title": "Finite-time Lag Consensus of Leader-follower Multi-agent Systems with Communication Delay",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.neunet.2022.10.028",
+   "title": "Finite-time consensus control for multi-agent systems with full-state constraints and actuator failures",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/iscsic64297.2024.00017",
+   "title": "Finite-Time Consensus of Discrete-Time Multi-Agent Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/ccc63176.2024.10661558",
+   "title": "Quantized Consensus Tracking Problem for Nonlinear Multi-agent Systems with Initial State Error and Time Delay",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/978-981-95-6557-3_11",
+   "title": "Finite-Time Bipartite Consensus Protocol for Signed Networked Multi-agent Systems Based on Quantized Information",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.neucom.2025.129391",
+   "title": "Neural networks based finite-time cluster quasi-consensus for unknown nonlinear multi-agent systems with input saturations",
+   "year": 2025
+  },
+  {
+   "doi": "10.1201/9781003394372-6",
+   "title": "Adaptive Finite-Time Consensus for Uncertain Nonlinear Mechanical Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.11591/ijaas.v13.i1.pp148-159",
+   "title": "Quantized consensus of finite-level multi-agent networked systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312007",
+   "title": "Distributed Quantized Average Consensus in Open Multi-Agent Systems with Dynamic Communication Links",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s11071-026-12894-x",
+   "title": "Event-triggered quantized consensus control for multi-agent systems with limited communication bandwidth",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-44-341644-6.00014-1",
+   "title": "Neuroadaptive finite-time command-filtered backstepping consensus tracking control for nonlinear multiagent system",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/9781119885825.ch7",
+   "title": "Distributed Consensus over Undirected Fading Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch8",
+   "title": "Distributed Consensus over Directed Fading Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.22541/au.176533041.16560509/v1",
+   "title": "Output-based dynamic event-triggered finite-time leader-following consensus for general linear multi-agent systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/b978-0-44-341644-6.00023-2",
+   "title": "Neuroadaptive finite-time command-filtered backstepping bipartite consensus control for nonlinear coopetition multiagent systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/9781119885825.ch9",
+   "title": "Distributed Consensus over Networks with Communication Delay and Packet Dropouts",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.neucom.2025.131609",
+   "title": "Finite-time lag consensus and finite-time\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si7.svg\">\n                      <mml:msub>\n                        <mml:mi>H</mml:mi>\n                        <mml:mi mathvariant=\"normal\">∞</mml:mi>\n                      </mml:msub>\n                    </mml:math>\n                    lag consensus for nonlinear multi-agent systems under communication delay",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.automatica.2025.112686",
+   "title": "Finite-gain based prescribed-time consensus control for multi-agent systems under switching topology",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-44-341644-6.00025-6",
+   "title": "Fuzzy adaptive finite-time command-filtered backstepping consensus tracking control for stochastic nonlinear multiagent systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.automatica.2025.112467",
+   "title": "The identification of parameter in a finite set under one-bit quantized observations",
+   "year": 2025
+  },
+  {
+   "doi": "10.64026/jccn/2025018",
+   "title": "Weighted Tree Similarity Based Optimization for Agent Matching in Multi Agent Markets",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icc61519.2023.10442427",
+   "title": "First-Order Dynamic Quantized Consensus of Multi-Agent Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.20944/preprints202407.0331.v1",
+   "title": "Consensus for Linear Time-Varying Multi-agent Systems via Event-Triggered Communication",
+   "year": 2024
+  }
+ ]
+}

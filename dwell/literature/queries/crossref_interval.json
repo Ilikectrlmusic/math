@@ -1,0 +1,185 @@
+{
+ "key": "interval",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "zero error source channel coding convex interval graphs scalar quantization worst case coding",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=zero+error+source+channel+coding+convex+interval+graphs+scalar+quantization+worst+case+coding&rows=35",
+ "items": [
+  {
+   "doi": "10.70675/d5e5ea5fz6571z42fcz8b84z8dafb00d1bc9",
+   "title": "Zero-error network information theory : graphs, coding for computing and source-channel duality",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781118693803.ch5",
+   "title": "Unequal Error Protection Source–Channel Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/9781118693803.ch8",
+   "title": "Error‐Resilient Source Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/b978-0-12-374485-2.00008-1",
+   "title": "Zero-error Distributed Source Coding",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/isit.2000.866535",
+   "title": "Source-channel coding strategies: tandem coding vs. channel-optimized quantization",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-1-4615-3998-8_3",
+   "title": "Error Control Coding",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/isit.2003.1228155",
+   "title": "Zero-error source-channel coding with source side information at the decoder",
+   "year": 2003
+  },
+  {
+   "doi": "10.58837/chula.the.2009.1663",
+   "title": "Joint source channel error-resilient video coding for wireless video transmission",
+   "year": null
+  },
+  {
+   "doi": "10.1002/9781118693803.ch6",
+   "title": "Source–Channel Coding with Feedback",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/9781118693803.ch4",
+   "title": "Concatenated Joint Source–Channel Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/9781118693803.ch3",
+   "title": "Channel Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/b978-0-12-374485-2.00007-x",
+   "title": "Quantization for Distributed Source Coding",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tit.2006.881718",
+   "title": "Zero-Error Source–Channel Coding With Side Information",
+   "year": 2006
+  },
+  {
+   "doi": "10.1090/dimacs/014/27",
+   "title": "A bound on the zero-error list coding capacity",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/dcc.2004.1281447",
+   "title": "Multi-resolution source coding using entropy constrained dithered scalar quantization",
+   "year": null
+  },
+  {
+   "doi": "10.1201/9781482290097-12",
+   "title": "Error Resilient Combined Source Channel Video Coder",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/9780470547168.ch8",
+   "title": "Source Coding and Channel Coding",
+   "year": 2009
+  },
+  {
+   "doi": "10.1201/9781482290097-11",
+   "title": "Error Resilient Combined Source Channel Image Coder",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/9781118693803.ch11",
+   "title": "Recent Applications and Emerging Designs in Source–Channel Coding",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/tit.2015.2496377",
+   "title": "Quantum Zero-Error Source-Channel Coding and Non-Commutative Graph Theory",
+   "year": 2016
+  },
+  {
+   "doi": "10.1002/9781118693803.ch2",
+   "title": "Source Coding and Signal Compression",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/glocom.1994.512715",
+   "title": "Combined source-channel coding with modulation organized vector quantization (MOR-VQ)",
+   "year": null
+  },
+  {
+   "doi": "10.1109/itwksps.2010.5503211",
+   "title": "Zero-error multichannel source coding",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-1-4419-1754-6_2",
+   "title": "Scalar Quantization",
+   "year": 2010
+  },
+  {
+   "doi": "10.21236/ada296328",
+   "title": "Wideband Audio Compression using Subband Coding and Entropy-Constrained Scalar Quantization.",
+   "year": 1995
+  },
+  {
+   "doi": "10.1007/978-1-4615-3232-3_24",
+   "title": "Combined Source-Channel Coding of LSP Parameters Using Multi-Stage Vector Quantization",
+   "year": 1993
+  },
+  {
+   "doi": "10.1007/978-88-7642-475-5_26",
+   "title": "Zero-error source-channel coding with entanglement",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/telfor.2011.6143629",
+   "title": "Piecewise uniform scalar quantization technique for Laplacian source with application in speech coding",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isit.2010.5513304",
+   "title": "On zero-error source coding with feedback",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/cisp.2008.583",
+   "title": "Error-Resilient Video Coding Using Multiple Description Lattice Vector Quantization with Channel Optimization",
+   "year": 2008
+  },
+  {
+   "doi": "10.1142/9781860948466_0004",
+   "title": "Channel-Adaptive Scaled Vector Quantization",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/978-1-4615-3998-8_2",
+   "title": "Source Coding Algorithms",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/dcc.2011.31",
+   "title": "Graph Entropy Characterization of Relay-Assisted Zero-Error Source Coding with Side Information",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/tit.2014.2385080",
+   "title": "Entanglement-Assisted Zero-Error Source-Channel Coding",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/pcs.2010.5702562",
+   "title": "Coding efficiency improvement using inter-picture processing of quantization error",
+   "year": 2010
+  }
+ ]
+}

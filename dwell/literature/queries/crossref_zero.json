@@ -1,0 +1,185 @@
+{
+ "key": "zero",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "zero-error capacity noisy channels state estimation stabilization control systems nonstochastic",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=zero-error+capacity+noisy+channels+state+estimation+stabilization+control+systems+nonstochastic&rows=35",
+ "items": [
+  {
+   "doi": "10.1080/002071706000981775",
+   "title": "Shannon zero error capacity in the problems of state estimation and stabilization via noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/itw44776.2019.8989045",
+   "title": "Zero-Error Capacity of Multiple Access Channels via Nonstochastic Information",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/s00498-007-0022-8",
+   "title": "State estimation via limited capacity noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.3390/info16070571",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/itw48936.2021.9611383",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_7",
+   "title": "An Analog of Shannon Information Theory: State Estimation and Stabilization of Linear Noisy Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582657",
+   "title": "Shannon Zero Error Capacity and the Problem of Almost Sure Observability over Noisy Communication Channels",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tac.2021.3120674",
+   "title": "Bounded Estimation Over Finite-State Channels: Relating Topological Entropy and Zero-Error Capacity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_6",
+   "title": "An Analog of Shannon Information Theory: State Estimation and Stabilization of Linear Noiseless Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/9780470544242.ch15",
+   "title": "The Zero Error Capacity of a Noisy Channel",
+   "year": 2009
+  },
+  {
+   "doi": "10.1201/9781003307648-2",
+   "title": "Stabilization and Control under Noisy Sampling Intervals",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc45484.2021.9683402",
+   "title": "On the Semi-Decidability of Remote State Estimation and Stabilization via Noisy Communication Channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1007/978-1-4614-7085-4_8",
+   "title": "Stochastic Stabilization Over Noisy Channels",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/tit.2022.3179029",
+   "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_3",
+   "title": "Stabilization of Linear Multiple Sensor Systems via Limited Capacity Communication Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/isit.2008.4595078",
+   "title": "Zero-error capacity for finite state channels with feedback and channel state information",
+   "year": 2008
+  },
+  {
+   "doi": "10.24425/acs.2019.131232",
+   "title": "State estimation of networked control systems over limited capacity and dropout channels",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_8",
+   "title": "An Analog of Shannon Information Theory: Stable in Probability Control and State Estimation of Linear Noisy Plants via Noisy Discrete Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/iceee.2010.5660177",
+   "title": "Stabilization of Linear Discrete-Time Systems via Limited Capacity Noisy Channels",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2_5",
+   "title": "Zero-Error Capacity of Quantum Channels",
+   "year": 2016
+  },
+  {
+   "doi": "10.1016/j.sysconle.2004.08.013",
+   "title": "The problem of optimal robust Kalman state estimation via limited capacity digital communication channels",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/allerton.2012.6483445",
+   "title": "The zero-undetected-error capacity of discrete memoryless channels with feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/tit.2017.2719581",
+   "title": "The Zero-Error Feedback Capacity of State-Dependent Channels",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/iccad69956.2026.11642993",
+   "title": "Zero-Order Feedback Control of State Wiener-type Multiplicative Noisy Delayed Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/isit.2004.1365414",
+   "title": "The zero-error capacity of compound channels",
+   "year": null
+  },
+  {
+   "doi": "10.1063/1.4903123",
+   "title": "Polaractivation for classical zero-error capacity of qudit channels",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852296",
+   "title": "When is the zero-error capacity positive in the relay, multiple-access, broadcast and interference channels?",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/tit.2010.2046211",
+   "title": "Zero-Error Feedback Capacity of Channels With State Information Via Dynamic Programming",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_5",
+   "title": "Robust Set-Valued State Estimation via Limited Capacity Communication Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/tit.1956.1056798",
+   "title": "The zero error capacity of a noisy channel",
+   "year": 1956
+  },
+  {
+   "doi": "10.1007/978-3-7091-2786-5_27",
+   "title": "On the Zero-Error Capacity of Multiple Access Channels",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/18.50386",
+   "title": "Capacity and zero-error capacity of Ising channels",
+   "year": 1990
+  },
+  {
+   "doi": "10.1109/isit54713.2023.10206568",
+   "title": "On the Capacity and State Estimation Error of Binary \"Beam-Pointing\" Channels with Block Memory and Feedback",
+   "year": 2023
+  }
+ ]
+}

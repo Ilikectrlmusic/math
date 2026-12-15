@@ -1,0 +1,185 @@
+{
+ "key": "joint",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "joint control communication zero error capacity networked control channels bounded noise estimation",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=joint+control+communication+zero+error+capacity+networked+control+channels+bounded+noise+estimation&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1109/icisct67740.2026.11576471",
+   "title": "Zero-Noise Quantum Reinforcement Learning: Error-Resilient Learning Architectures for Scalable Quantum Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.phycom.2026.103280",
+   "title": "Joint channel and residual-Doppler estimation for OTFS in LEO satellite networks with bounded ephemeris error",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcns.2024.3378450",
+   "title": "Protocol-Based Distributed Security Fusion Estimation for Networked Systems With Unknown Bounded Noise Under Quantization",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119885825.ch2",
+   "title": "Stabilization over Power Constrained Fading Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch3",
+   "title": "Stabilization over Gaussian Finite‐State Markov Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/9781119885825.ch10",
+   "title": "Distributed Consensus over Markovian Packet Loss Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.2139/ssrn.5065850",
+   "title": "Event-Triggered State Estimation for Networked Control Systems with Silent Packet Loss and Coloured Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/info16070571",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2026.3741203",
+   "title": "Error Mitigation by Zero-Noise Extrapolation (ZNE) in Indirect-Control System",
+   "year": 2026
+  },
+  {
+   "doi": "10.1201/9781003685807-8",
+   "title": "Networked Output-Feedback MPC: A Bounded Dynamic Variable and Time-Varying Threshold-Dependent Event-Based Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.6848759",
+   "title": "Joint Channel and Residual-Doppler Estimation for OTFS in LEO Satellite Networks with Bounded Ephemeris Error",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312618",
+   "title": "On the Superior Performance of Midrange Estimation in Mitigation of Bounded Measurement Noise",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/9781119885825.ch6",
+   "title": "Remote State Estimation with Stochastic Event‐Triggered Sensor Schedule and Packet Drops",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/iccworkshops63917.2026.11586582",
+   "title": "Learning-Based Joint Communication and Control Design for Wireless Networked Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.3397/1/377215",
+   "title": "Positioning error estimation of honking detection systems based on YOLOX",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/b978-0-443-14081-5.00114-8",
+   "title": "Resilient Control and Estimation of Networked Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.25144/19709",
+   "title": "OPTIMAL PLACEMENT OF SECONDARY SOURCES AND ERROR MICROPHONES FOR ACTIVE NOISE CONTROL",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.ejcon.2023.100810",
+   "title": "Predictive control of networked control system with event-triggering in two channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ecc65951.2025.11186879",
+   "title": "Error feedforward control for irrigation channels",
+   "year": 2025
+  },
+  {
+   "doi": "10.1201/9781003534853-5",
+   "title": "Observer-Based Consensus Control for Discrete-Time Multi-Agent Systems with Coding-Decoding Communication Protocol",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s40815-023-01478-1",
+   "title": "Dual-Thresholds Event-Triggered Based H∞ Control for Nonlinear Networked Control Systems with Imperfect Communication Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.isatra.2023.01.022",
+   "title": "Plant and buffer state estimation for networked predictive control over multiple erasure channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/icma69663.2026.11647474",
+   "title": "Optimal Linear Deception Attacks for Maximizing the Remote Terminal Estimation Error in Networked Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ojcsys.2024.3455899",
+   "title": "A Control-Theoretical Zero-Knowledge Proof Scheme for Networked Control Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tcns.2023.3338260",
+   "title": "Consensus of Networked Multiagent Systems Operating Over Multiple Communication Channels",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119885825.fmatter",
+   "title": "Front Matter",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/itw61385.2024.10806907",
+   "title": "Zero-Error Capacity of Broadcast Channels with Two Binary Outputs",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.sigpro.2025.110320",
+   "title": "Robust M-estimation-based algorithm with generalized minimum error entropy criterion for active noise control",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/uemcon70256.2026.11775499",
+   "title": "Grace-Sase: Bounded Offline Authorization for Zero-Trust Service Continuity During Identity and Control-Plane Outages",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tac.2023.3290130",
+   "title": "Uniformly Bounded State Estimation Over Multiple Access Channels",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/allerton63246.2024.10735181",
+   "title": "Strategies for Rate Optimization in Joint Communication and Sensing over Channels with Memory",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3410888",
+   "title": "Data-Driven Superstabilizing Control Under Quadratically-Bounded Errors-in-Variables Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.1117/12.3115985",
+   "title": "Joint optimization algorithm for UAV swarm cooperative control and wireless communication channels",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/lcsys.2024.3405390",
+   "title": "Distributed Joint Fault Estimation for Multi-Agent Systems via Dynamic Event-Triggered Communication",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119885825.ch1",
+   "title": "Introduction",
+   "year": 2023
+  }
+ ]
+}

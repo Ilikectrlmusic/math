@@ -1,0 +1,185 @@
+{
+ "key": "invariance",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "invariance feedback entropy practical stabilization quantized feedback nonlinear plants",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=invariance+feedback+entropy+practical+stabilization+quantized+feedback+nonlinear+plants&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1016/j.fraope.2026.100788",
+   "title": "Aperiodic sampling-based quantized stabilization for nonlinear switched systems under output feedback",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11071-025-11243-8",
+   "title": "Global adaptive quantized feedback stabilization for nonlinear systems via switching control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.247",
+   "title": "Output Feedback Stabilization of Nonlinear Strict-feedback Networked Control Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/rnc.7467",
+   "title": "Immersion and invariance orbital stabilization of underactuated mechanical systems with collocated pre‐feedback",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.automatica.2026.112922",
+   "title": "Quantized output feedback control for nonlinear systems under parameter criteria",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/fasta65681.2025.11138999",
+   "title": "High-Gain Observer-Based Output Feedback Stabilization for Nonlinear Systems with Quantized Input Signal: A Fully Actuated System Approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icia69307.2026.11780063",
+   "title": "Global Output Feedback Dynamic Quantized Control for Nonlinear Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.36227/techrxiv.22586425",
+   "title": "LMI Conditions for Robust Invariance of the Convex Hull of Ellipsoids with Application to Nonlinear State Feedback Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.22586425.v4",
+   "title": "LMI Conditions for Robust Invariance of the Convex Hull of Ellipsoids with Application to Nonlinear State Feedback Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.nahs.2024.101530",
+   "title": "Sampled-data feedback control design in the presence of quantized actuators",
+   "year": 2024
+  },
+  {
+   "doi": "10.3934/era.2026396",
+   "title": "Practical event-triggered intermittent stabilization of stochastic differential\tequations driven by $ G $-Brownian motion via nonlinear feedback",
+   "year": 2026
+  },
+  {
+   "doi": "10.1155/mpe/9794864",
+   "title": "Erratum to “Global Practical Conformable Stabilization by Output Feedback for a Class of Nonlinear Fractional‐Order Systems”",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.isatra.2024.01.018",
+   "title": "Quantized-output-feedback practical prescribed-time design strategy for decentralized tracking of a class of interconnected nonlinear systems with unknown interaction delays",
+   "year": 2024
+  },
+  {
+   "doi": "10.1007/s12555-026-00204-5",
+   "title": "Adaptive Neural AESO-Based Practical Prescribed-Time Output-Feedback Control for Quantized Nonlinear Systems with Barrier-Function Constrained Command Filters",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/e28050531",
+   "title": "State Feedback Optimal L2-Induced Control of Nonlinear Systems Utilizing Universal Approximation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-443-14081-5.00143-4",
+   "title": "State Feedback Stabilization of Nonlinear Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/b978-0-443-14081-5.00144-6",
+   "title": "Output Feedback Stabilization for Nonlinear Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cac63892.2024.10865543",
+   "title": "State-Feedback Stabilization of Output-Constrained High-Order Nonlinear Feedforward Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/e28121322",
+   "title": "Nonlinear Network-Coupled Belief Dynamics with Corrective Feedback: Fixed-Point Stability and Information-Theoretic Analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/icai67591.2025.11324643",
+   "title": "Conditional Feedback Control for Nonlinear Plants",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.isatra.2025.01.040",
+   "title": "Adaptive output feedback control for uncertain nonlinear systems with quantized input and output",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/mma.70302",
+   "title": "Practical Predefined‐Time Stabilization of Uncertain Nonlinear Systems Via Neuroadaptive Time‐Varying Feedback Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/asjc.70013",
+   "title": "Adaptive filter backstepping control for pure‐feedback nonlinear systems with quantized states",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/irce59430.2023.10255046",
+   "title": "Adaptive Output Feedback Tracking Control for Quantized Input/Output Nonlinear Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s11071-024-10281-y",
+   "title": "Output feedback stabilization of output-constrained stochastic switched planar systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1080/00207721.2025.2467842",
+   "title": "Non-fragile practical prescribed-time output feedback stabilization for nonlinear systems with unknown measurement noise",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.nahs.2022.101294",
+   "title": "Distributed adaptive formation tracking using quantized feedback communication for networked mobile robots with unknown wheel slippage",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/rnc.70812",
+   "title": "Adaptive Output Feedback Prescribed‐Time Stabilization for Switched Nonlinear Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.nahs.2024.101525",
+   "title": "Stabilization by delay feedback control for highly nonlinear switched stochastic systems with non-differentiable delay",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/e26080651",
+   "title": "Feedback Approach for the Relay Channel with Noisy Feedback and Its Security Analysis",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.fss.2026.110018",
+   "title": "Quantized output-feedback tracking control of networked nonlinear systems under guaranteed performance",
+   "year": 2026
+  },
+  {
+   "doi": "10.36227/techrxiv.177222995.54439383/v1",
+   "title": "Bits-Limited Leaderboards: Minimax Guarantees for Adaptive Submissions Under Quantized Feedback",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240448",
+   "title": "Quantized Feedback Stabilization of Switched Linear Systems under Denial-of-Service Attacks Based on Event-Triggering",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s11071-025-10879-w",
+   "title": "Dynamic quantized feedback control for IT2 fuzzy systems with probabilistic event-based amidst DoS attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s11071-026-12647-w",
+   "title": "Dynamic quantized output feedback $$H_\\infty $$ control of T-S fuzzy networked control systems under DoS attacks",
+   "year": 2026
+  }
+ ]
+}

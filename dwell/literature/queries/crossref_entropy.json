@@ -1,0 +1,185 @@
+{
+ "key": "entropy",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "network entropy zero error distributed invariance control decentralized channels graph capacity",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=network+entropy+zero+error+distributed+invariance+control+decentralized+channels+graph+capacity&rows=35",
+ "items": [
+  {
+   "doi": "10.1109/tac.2021.3120674",
+   "title": "Bounded Estimation Over Finite-State Channels: Relating Topological Entropy and Zero-Error Capacity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-3-319-42794-2_5",
+   "title": "Zero-Error Capacity of Quantum Channels",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/acc.2009.5160497",
+   "title": "Decentralized suboptimal control via limited capacity channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/allerton.2012.6483445",
+   "title": "The zero-undetected-error capacity of discrete memoryless channels with feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.3390/e23111518",
+   "title": "On the Non-Adaptive Zero-Error Capacity of the Discrete Memoryless Two-Way Channel",
+   "year": 2021
+  },
+  {
+   "doi": "10.3390/e24010099",
+   "title": "On the Zero-Outage Secrecy-Capacity of Dependent Fading Wiretap Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582657",
+   "title": "Shannon Zero Error Capacity and the Problem of Almost Sure Observability over Noisy Communication Channels",
+   "year": null
+  },
+  {
+   "doi": "10.70675/cd054c47z1a3dz49a6z84d4z9049f0dd6784",
+   "title": "Graph-based modelling and hierarchical distributed control design for decentralized high-pressure pumps",
+   "year": null
+  },
+  {
+   "doi": "10.3390/info16070571",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/isit.2004.1365414",
+   "title": "The zero-error capacity of compound channels",
+   "year": null
+  },
+  {
+   "doi": "10.1063/1.4903123",
+   "title": "Polaractivation for classical zero-error capacity of qudit channels",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/dcc.2011.31",
+   "title": "Graph Entropy Characterization of Relay-Assisted Zero-Error Source Coding with Side Information",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852296",
+   "title": "When is the zero-error capacity positive in the relay, multiple-access, broadcast and interference channels?",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/itw48936.2021.9611383",
+   "title": "Computability of the Zero-Error Capacity of Noisy Channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/acc.2010.5530641",
+   "title": "Decentralized robust control invariance for a network of integrators",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/978-3-7091-2786-5_27",
+   "title": "On the Zero-Error Capacity of Multiple Access Channels",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/18.50386",
+   "title": "Capacity and zero-error capacity of Ising channels",
+   "year": 1990
+  },
+  {
+   "doi": "10.1109/tcomm.2019.2931342",
+   "title": "Zero-Error Capacity of Duplication Channels",
+   "year": 2019
+  },
+  {
+   "doi": "10.1080/002071706000981775",
+   "title": "Shannon zero error capacity in the problems of state estimation and stabilization via noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/cdc.2017.8264564",
+   "title": "Decentralized and distributed robust control invariance for constrained linear systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1007/s11128-015-1014-0",
+   "title": "On channels with positive quantum zero-error capacity having vanishing n-shot capacity",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/isit.2015.7282669",
+   "title": "Zero-error capacity of binary channels with 1-memory",
+   "year": 2015
+  },
+  {
+   "doi": "10.1021/acs.iecr.3c02489.s001",
+   "title": "Semantic Knowledge Integrated Graph Convolutional Network for Zero-Sample Tracing of Control Performance Degradation",
+   "year": null
+  },
+  {
+   "doi": "10.1109/isit50566.2022.9834528",
+   "title": "On Zero-Error Capacity of \"One-Edge\" Binary Channels with Two Memories",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/itw44776.2019.8989045",
+   "title": "Zero-Error Capacity of Multiple Access Channels via Nonstochastic Information",
+   "year": 2019
+  },
+  {
+   "doi": "10.1103/physreva.85.052321",
+   "title": "Zero-error classical capacity of qubit channels cannot be superactivated",
+   "year": 2012
+  },
+  {
+   "doi": "10.1103/physreva.93.032334",
+   "title": "Quantum nonsignaling-assisted zero-error classical capacity of qubit channels",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/ita.2011.5743594",
+   "title": "On the zero-error capacity threshold for deletion channels",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isit.2008.4595078",
+   "title": "Zero-error capacity for finite state channels with feedback and channel state information",
+   "year": 2008
+  },
+  {
+   "doi": "10.2201/niipi.2011.8.10",
+   "title": "Information geometric superactivation of classical zero-error capacity of quantum channels",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/isit.2014.6875038",
+   "title": "An Elias bound on the Bhattacharyya distance of codes for channels with a zero-error capacity",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/its.2006.4433399",
+   "title": "Zero-error capacity of quantum channels and noiseless subsystems",
+   "year": 2006
+  },
+  {
+   "doi": "10.1109/itw61385.2024.10806907",
+   "title": "Zero-Error Capacity of Broadcast Channels with Two Binary Outputs",
+   "year": 2024
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "key": "bounded",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "worst case bounded error input design identification minimax uncertainty experiment optimal control",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=worst+case+bounded+error+input+design+identification+minimax+uncertainty+experiment+optimal+control&rows=35",
+ "items": [
+  {
+   "doi": "10.21236/ada259367",
+   "title": "Robust Controller Design: A Bounded-Input-Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.1016/0167-6911(93)90003-o",
+   "title": "Optimal input design for worst-case system identification in",
+   "year": 1993
+  },
+  {
+   "doi": "10.1007/bfb0036258",
+   "title": "Asymptotic worst-case identification with bounded noise",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.2003.1272697",
+   "title": "Identification for control: optimal input design with respect to a worst-case v-gap cost function",
+   "year": null
+  },
+  {
+   "doi": "10.1016/b978-0-12-012753-5.50011-9",
+   "title": "Robust Controller Design: A Bounded-Input, Bounded-Output Worst-Case Approach",
+   "year": 1992
+  },
+  {
+   "doi": "10.1016/0967-0661(95)90133-7",
+   "title": "Worst-case system identification in H∞: Error bounds and optimal models",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/cdc.1992.371794",
+   "title": "Optimal finite-sample experiment design in worst case l/sub 1/ system identification",
+   "year": null
+  },
+  {
+   "doi": "10.1137/s0363012901399866",
+   "title": "Identification For Control: Optimal Input Design With Respect To A Worst-Case $\\nu$-gap Cost Function",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/cdc40024.2019.9030003",
+   "title": "Optimal experiment design for bounded-error estimation of nonlinear models",
+   "year": 2019
+  },
+  {
+   "doi": "10.1007/978-1-4471-0807-8_33",
+   "title": "Input design for worst-case identification",
+   "year": 1999
+  },
+  {
+   "doi": "10.1016/0167-6911(92)90072-z",
+   "title": "Worst case system identification in l1: Optimal algorithms and error bounds",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184567",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": null
+  },
+  {
+   "doi": "10.1109/cdc.1992.371684",
+   "title": "Worst-case system identification in l/sub 1/: error bounds, optimal models and model reduction",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.1991.4791991",
+   "title": "Worst Case System Identification in l&lt;inf&gt;1&lt;/inf&gt;: Optimal Algorithms and Error Bounds",
+   "year": 1991
+  },
+  {
+   "doi": "10.1109/cdc.2007.4434445",
+   "title": "Time complexity and input design in worst-case identification using binary sensors",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160809",
+   "title": "On optimal input signal design for identification of output error models",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.automatica.2004.11.027",
+   "title": "On the worst-case disturbance of minimax optimal control",
+   "year": 2005
+  },
+  {
+   "doi": "10.1109/cdc.1999.832847",
+   "title": "Optimal input design for Hammerstein (FIR) model identification with unknown but bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.1992.4792067",
+   "title": "Worst-case system identification in H<sub>∞</sub>: validation of apriori information, essentially optimal algorithms, and error bounds",
+   "year": 1992
+  },
+  {
+   "doi": "10.1080/00207178808906297",
+   "title": "Worst case optimal observer design for linear discrete-time systems with unknown bounded square summable disturbances",
+   "year": 1988
+  },
+  {
+   "doi": "10.1080/00207179208934334",
+   "title": "Worst-case input-output identification",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/tac.1967.1098532",
+   "title": "Algorithm for the worst error in linear systems with bounded input and its rate of change",
+   "year": 1967
+  },
+  {
+   "doi": "10.1109/cdc.2011.6160211",
+   "title": "Output error identification for multi-input multi-output systems with bounded disturbances",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/s1474-6670(17)48230-9",
+   "title": "Worst-Case System Identification in H ∞ : Error Bounds and Optimal Models",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/tac.2011.2107091",
+   "title": "Input Design in Worst-Case System Identification Using Binary Sensors",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.sysconle.2004.05.004",
+   "title": "Optimal worst case estimation for LPV–FIR models with bounded errors",
+   "year": 2004
+  },
+  {
+   "doi": "10.1007/978-1-4757-9545-5_13",
+   "title": "Robustness to Outliers of Bounded-Error Estimators and Consequences on Experiment Design",
+   "year": 1996
+  },
+  {
+   "doi": "10.1515/9781400825110.1",
+   "title": "Chapter 1. Introduction to Minimax",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/acc.2007.4282525",
+   "title": "Optimal Input Design for Identification of Non-linear Systems: Learning From the Linear Case",
+   "year": 2007
+  },
+  {
+   "doi": "10.1007/bfb0040992",
+   "title": "D-optimal designs",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.1992.4792079",
+   "title": "Worst-Case Control Design from Batch-Least-Squares Identification",
+   "year": 1992
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2014.01.012",
+   "title": "Minimax optimal control of linear system with input-dependent uncertainty",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.automatica.2012.08.016",
+   "title": "Input design in worst-case system identification with quantized measurements",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cdc.2001.914636",
+   "title": "Optimal worst case estimation for LPV-FIR models with bounded errors",
+   "year": null
+  },
+  {
+   "doi": "10.1007/bfb0040994",
+   "title": "Sampling rate design",
+   "year": null
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "key": "tree",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "quantized consensus finite alphabet tree multi-agent systems worst-case communication limits diameter",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=quantized+consensus+finite+alphabet+tree+multi-agent+systems+worst-case+communication+limits+diameter&rows=35",
+ "items": [
+  {
+   "doi": "10.1201/9780429287770-12",
+   "title": "Quantized H ∞ Consensus for Multi-Agent Systems with Quantization Mismatch",
+   "year": 2019
+  },
+  {
+   "doi": "10.1201/9780429287770-10",
+   "title": "Non-Fragile Quantized Consensus for Multi-Agent Systems Based on Incidence Matrix",
+   "year": 2019
+  },
+  {
+   "doi": "10.21203/rs.3.rs-844351/v1",
+   "title": "Finite-Level Quantized Consensus of Multi-agent Networked Systems",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/acc.2016.7526474",
+   "title": "Resilient consensus for multi-agent systems with quantized communication",
+   "year": 2016
+  },
+  {
+   "doi": "10.23919/chicc.2017.8028657",
+   "title": "Leader-following consensus control for linear multi-agent systems with quantized communication",
+   "year": 2017
+  },
+  {
+   "doi": "10.1201/9780429287770-11",
+   "title": "Non-Fragile H∞ Consensus for Multi-Agent Systems with Interval-Bounded Variations",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/iccas.2013.6704198",
+   "title": "Quantized consensus criterion for discrete-time multi-agent systems with communication delay",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/icca.2013.6564980",
+   "title": "Quantized consensus of first-order multi-agent systems under directed communication topologies",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.neucom.2020.02.017",
+   "title": "Distributed bipartite tracking consensus of nonlinear multi-agent systems with quantized communication",
+   "year": 2020
+  },
+  {
+   "doi": "10.5204/thesis.eprints.239148",
+   "title": "Consensus of multi-agent systems with communication uncertainties",
+   "year": null
+  },
+  {
+   "doi": "10.1109/access.2020.2995637",
+   "title": "Consensus Control of Dual-Rate Multi-Agent Systems With Quantized Communication",
+   "year": 2020
+  },
+  {
+   "doi": "10.1201/9780429287770",
+   "title": "Multi-Agent Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312007",
+   "title": "Distributed Quantized Average Consensus in Open Multi-Agent Systems with Dynamic Communication Links",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s11071-026-12894-x",
+   "title": "Event-triggered quantized consensus control for multi-agent systems with limited communication bandwidth",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/chicc.2016.7553175",
+   "title": "Finite-time consensus of multi-agent systems with disturbances under directed communication topology",
+   "year": 2016
+  },
+  {
+   "doi": "10.11591/ijaas.v13.i1.pp148-159",
+   "title": "Quantized consensus of finite-level multi-agent networked systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/9781119246213.ch8",
+   "title": "Consensus of Second‐Order Multi‐agent Systems with Intermittent Communication",
+   "year": 2016
+  },
+  {
+   "doi": "10.1201/b17571-2",
+   "title": "Consensus Control of Linear Multi-Agent Systems: Continuous-Time Case",
+   "year": 2017
+  },
+  {
+   "doi": "10.1201/b17571-3",
+   "title": "Consensus Control of Linear Multi-Agent Systems: Discrete-Time Case",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/icc61519.2023.10442427",
+   "title": "First-Order Dynamic Quantized Consensus of Multi-Agent Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.3182/20140824-6-za-1003.02238",
+   "title": "Asymptotic Average Consensus of Continuous-time Multi-agent Systems with Dynamically Quantized Communication",
+   "year": 2014
+  },
+  {
+   "doi": "10.1201/9781003683957-6",
+   "title": "On Quantized \n                     \n                        \n                           H\n                           ∞\n                        \n                     \n                   Filtering for Multi-Rate Systems Under Stochastic Communication Protocols: The Finite-Horizon Case",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/iccect.2012.43",
+   "title": "Finite-Time Consensus for Multi-agent Systems Via Sinusoidal Controller",
+   "year": 2012
+  },
+  {
+   "doi": "10.1201/9780429287770-2",
+   "title": "Preliminaries",
+   "year": 2019
+  },
+  {
+   "doi": "10.1201/9780429287770-1",
+   "title": "Introduction",
+   "year": 2019
+  },
+  {
+   "doi": "10.3724/sp.j.1004.2013.01133",
+   "title": "Consensus of Linear Multi-Agent Systems with Communication and Input Delays",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/iai63275.2024.10730069",
+   "title": "Distributed Finite-Time Consensus Control of Multi-Agent Systems with Communication Topology Switching*",
+   "year": 2024
+  },
+  {
+   "doi": "10.1541/ieejeiss.139.300",
+   "title": "On Consensus in Multi-agent Systems with Quantized Signal Communication",
+   "year": 2019
+  },
+  {
+   "doi": "10.1002/rnc.3060",
+   "title": "Average consensus of continuous‐time multi‐agent systems with quantized communication",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.neucom.2017.01.109",
+   "title": "Quantized consensus of second-order multi-agent systems via impulsive control",
+   "year": 2017
+  },
+  {
+   "doi": "10.23919/chicc.2017.8028669",
+   "title": "Distributed observer-based quantized consensus control for discrete-time linear multi-agent systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/ccdc49329.2020.9164508",
+   "title": "Average-consensus Tracking for First-order Multi-agent Systems with Systems with Quantized Data",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/chicc.2015.7260697",
+   "title": "Quantized consensus analysis for a class of heterogeneous multi-agent systems",
+   "year": 2015
+  },
+  {
+   "doi": "10.1201/9780429287770-8",
+   "title": "Neuro-Adaptive Quantized PID-Based SMC of Vehicular Platoon with Deadzone",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/j.neucom.2024.128012",
+   "title": "Adaptive finite-time bipartite consensus of multi-agent systems with communication link uncertainty under signed digraph",
+   "year": 2024
+  }
+ ]
+}

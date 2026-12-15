@@ -1,0 +1,185 @@
+{
+ "key": "delay",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "fundamental limits distributed control network delays communication constraints speed consensus",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=fundamental+limits+distributed+control+network+delays+communication+constraints+speed+consensus&rows=35",
+ "items": [
+  {
+   "doi": "10.1109/ecc.2014.6862593",
+   "title": "Network consensus under distributed transmission delays",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/tcns.2020.2979862",
+   "title": "Distributed Robust Event-Triggered Control Strategy for Multiple High-Speed Trains With Communication Delays and Input Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.23919/acc50511.2021.9483384",
+   "title": "Distributed Event-Based Consensus Control for an Asynchronous Multi-Agent System with Sensor Measurement Delays, Event-detecting Delays and Communication Delays",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/allerton.2011.6120272",
+   "title": "Distributed consensus and optimization under communication delays",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/tcns.2025.3526704",
+   "title": "Consensus of Multiagent Systems Under Unbounded Communication Delays via Adaptive Distributed Observers",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tcns.2023.3237479",
+   "title": "Model-Based Distributed Asynchronous Sampling for Multiagent Consensus With Event-Detecting Delays and Network Delays",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240406",
+   "title": "Adaptive UDE-Based Distributed Consensus Control for Multiple Euler-Lagrangian Systems with Communication Delays",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240803",
+   "title": "Consensus-Based Distributed Power Economic Dispatch Algorithm Considering Communication Delays under Switching Topologies",
+   "year": 2023
+  },
+  {
+   "doi": "10.17918/d8s96x",
+   "title": "Fundamental limits of communication in distributed computation frameworks",
+   "year": null
+  },
+  {
+   "doi": "10.1109/chicc.2015.7260747",
+   "title": "Guaranteed-cost output consensus for distributed descriptor swarm systems with communication delays",
+   "year": 2015
+  },
+  {
+   "doi": "10.23919/chicc.2019.8865257",
+   "title": "Distributed Consensus of Markov Jump Multi-Agent Systems With Asynchronous Mode-Dependent Switching Topology and Communication Delays",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/allerton.2010.5707039",
+   "title": "Fundamental limits for distributed estimation using a sensor field",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/infcom.1993.253305",
+   "title": "Fundamental limits of input rate control in high speed network",
+   "year": null
+  },
+  {
+   "doi": "10.23919/ccc63176.2024.10662200",
+   "title": "Bipartite consensus in multi-agent systems with communication delays and saturation constraints",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/cdc.2012.6426050",
+   "title": "Distributed constrained consensus in the presence of unbalanced switching graphs and communication delays",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/wcica.2010.5554954",
+   "title": "Distributed consensus for multi-agent systems with communication delays and limited data rate",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/icpics66386.2025.11347231",
+   "title": "Distributed Consensus-Based Secondary Control for Islanded Microgrids with Communication Time-Delays",
+   "year": 2025
+  },
+  {
+   "doi": "10.23919/ccc55666.2022.9901748",
+   "title": "Cloud-based Distributed Predictive Consensus Control of Heterogeneous Multi-agent Systems with Random Communication Constraints",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2016.7799033",
+   "title": "Speed limits in autonomous vehicular networks due to communication constraints",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/icc.2017.7996942",
+   "title": "Fundamental limits on communication latency for distributed control via electromechanical waves",
+   "year": 2017
+  },
+  {
+   "doi": "10.1142/s2737480722500194",
+   "title": "A Lyapunov Approach to Consensus of Linear Multi-Agent Systems with Infinite Distributed Communication Delays",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10240653",
+   "title": "Event-triggered Distributed Predictive Consensus Control of Multi-agent Systems with Random Communication Constraints",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/ccdc.2015.7161703",
+   "title": "Distributed node-to-node consensus of multi-agent systems with nonlinear dynamics and communication constraints",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/allerton.2018.8635882",
+   "title": "Fundamental Limits of Distributed Data Shuffling",
+   "year": 2018
+  },
+  {
+   "doi": "10.23919/iccas55662.2022.10003693",
+   "title": "Reliable Distributed Fuzzy Control for Leader-Following Consensus of Nonlinear Multi-gent Systems with Time-varying Communication Delays",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-981-15-4230-5_9",
+   "title": "Discrete-Time Network-Based Control Under Scheduling and Actuator Constraints",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/tcns.2025.3570454",
+   "title": "Output-Feedback Consensus-Formation Control of Nonholonomic Vehicles With Input Constraints and Time-Varying Delays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1049/iet-cta.2008.0382",
+   "title": "Stabilisation of networked control systems with communication constraints and multiple distributed transmission delays",
+   "year": 2009
+  },
+  {
+   "doi": "10.2139/ssrn.5095275",
+   "title": "Dimensional Constraints and Fundamental Limits of Neural Network Explainability: A Mathematical Framework and Analysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.1137/100783091",
+   "title": "Distributed Consensus for Multiagent Systems with Communication Delays and Limited Data Rate",
+   "year": 2011
+  },
+  {
+   "doi": "10.70675/1cd40072zc3c3z4e22z8869zcb9720ad57b1",
+   "title": "Fundamental Limits of Distributed Non-Linear Function Computation in Several Multi-User Network Models",
+   "year": null
+  },
+  {
+   "doi": "10.23919/acc.2018.8431509",
+   "title": "A Conservation-Based Distributed Control Architecture for Network Consensus with Stochastic Communication Uncertainty",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.automatica.2017.12.006",
+   "title": "Consensus control for a network of high order continuous-time agents with communication delays",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/acs.2913",
+   "title": "Limits of control performance for distributed networked control systems in presence of communication delays",
+   "year": 2018
+  },
+  {
+   "doi": "10.1002/9781119216131.part1",
+   "title": "Distributed Consensus for Networked Communication Systems",
+   "year": 2017
+  }
+ ]
+}

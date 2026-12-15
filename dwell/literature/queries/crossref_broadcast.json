@@ -1,0 +1,10 @@
+{
+ "key": "broadcast",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "one bit communication multi-agent consensus randomized quantized finite-time tree networks",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=one+bit+communication+multi-agent+consensus+randomized+quantized+finite-time+tree+networks&rows=35",
+ "items": [],
+ "error": "curl: (22) The requested URL returned error: 429\ncurl: (22) The requested URL returned error: 429\n"
+}

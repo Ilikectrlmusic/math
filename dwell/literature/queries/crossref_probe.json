@@ -1,0 +1,185 @@
+{
+ "key": "probe",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "safe active identification exploration unknown gain robot inertia finite time deterministic control",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=safe+active+identification+exploration+unknown+gain+robot+inertia+finite+time+deterministic+control&rows=35",
+ "items": [
+  {
+   "doi": "10.23919/acc.2019.8815276",
+   "title": "Efficient and Safe Exploration in Deterministic Markov Decision Processes with Unknown Transition Models",
+   "year": 2019
+  },
+  {
+   "doi": "10.3390/s23042156",
+   "title": "Multi-Robot Exploration of Unknown Space Using Combined Meta-Heuristic Salp Swarm Algorithm and Deterministic Coordinated Multi-Robot Exploration",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/tase.2025.3646645/mm2",
+   "title": "Active Suspension Hydraulic Systems with Noise and Disturbances: A Novel Finite Time Variable Gain Control Method_supp1-3646645.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tase.2025.3646645/mm1",
+   "title": "Active Suspension Hydraulic Systems with Noise and Disturbances: A Novel Finite Time Variable Gain Control Method_supp2-3646645.mp4",
+   "year": null
+  },
+  {
+   "doi": "10.1109/icca62789.2024.10591876",
+   "title": "Robust Adaptive Finite-Time Attitude Tracking with an unknown Inertia Matrix and Disturbance",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ccsse.2018.8724814",
+   "title": "Adaptive Finite-Time Coordinated Attitude Tracking Control for Spacecraft Formation with Unknown Time-Varying Inertia",
+   "year": 2018
+  },
+  {
+   "doi": "10.1177/00202940221075257",
+   "title": "Active disturbance rejection control based on inertia estimation and variable gain for servomechanism of industrial robot",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc45484.2021.9683393",
+   "title": "Finite-time Identification of Unknown Discrete-time Nonlinear Systems Using Concurrent Learning",
+   "year": 2021
+  },
+  {
+   "doi": "10.2514/1.g004803",
+   "title": "Finite-Time Concurrent Learning Adaptive Control for Spacecraft with Inertia Parameter Identification",
+   "year": 2020
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v2",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v1",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.421",
+   "title": "Safe Control Design for Unknown Nonlinear Systems with Koopman-based Fixed-Time Identification",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/acc63710.2025.11107533",
+   "title": "Scalable Robust Optimization for Safe Multi-Agent Control Under Unknown Deterministic Uncertainty",
+   "year": 2025
+  },
+  {
+   "doi": "10.1049/iet-cta.2019.0245",
+   "title": "Adaptive finite‐time tracking control of 6DOF spacecraft motion with inertia parameter identification",
+   "year": 2019
+  },
+  {
+   "doi": "10.1080/00207179.2024.2403470",
+   "title": "Prescribed finite-time safe tracking control based on secure boundary protection method for nonlinear systems with unknown control gains",
+   "year": 2024
+  },
+  {
+   "doi": "10.3390/electronics13050999",
+   "title": "Exploration- and Exploitation-Driven Deep Deterministic Policy Gradient for Active SLAM in Unknown Indoor Environments",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.isatra.2024.11.047",
+   "title": "Smooth and safe stop: Fixed-time fault tolerant control for heavy legged robot with active identification on tolerance capability",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/0967-0661(93)92297-h",
+   "title": "Safe, fault-tolerant and deterministic algorithms for real-time control",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/cdc.2010.5717834",
+   "title": "Global finite-time stabilization via output feedback for upper-triangular systems with unknown output gain",
+   "year": 2010
+  },
+  {
+   "doi": "10.1016/b978-0-08-042050-9.50017-8",
+   "title": "Safe, Fault-Tolerant and Deterministic Algorithms for Real Time Control",
+   "year": 1992
+  },
+  {
+   "doi": "10.1109/ecc.2014.6862230",
+   "title": "A simple real-time algorithm for safe navigation of a non-holonomic robot in complex unknown environments with moving obstacles",
+   "year": 2014
+  },
+  {
+   "doi": "10.1016/j.isatra.2025.08.024",
+   "title": "Approximation-free finite-time control for uncertain active suspensions with unknown time-varying input delays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.isatra.2016.07.013",
+   "title": "Finite-time sliding surface constrained control for a robot manipulator with an unknown deadzone and disturbance",
+   "year": 2016
+  },
+  {
+   "doi": "10.5687/iscie.6.26",
+   "title": "Inertia Parameter Identification of Unknown Objects Handled by a Space Robot",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/0967-0661(93)91386-b",
+   "title": "Safe, fault-tolerant and deterministic algorithms for real-time control",
+   "year": 1993
+  },
+  {
+   "doi": "10.1109/iros.2013.6697164",
+   "title": "Multi-robot exploration of unknown environments with identification of exploration completion and post-exploration rendezvous using ant algorithms",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/b978-0-08-035742-3.50041-1",
+   "title": "ON-LINE IDENTIFICATION OF INERTIA, FRICTION AND GRAVITATIONAL FORCES APPLIED TO AN INDUSTRIAL ROBOT",
+   "year": 1989
+  },
+  {
+   "doi": "10.1007/978-981-19-8334-4_3",
+   "title": "Finite Time Control of Nonlinear Systems with Time-Varying Gain",
+   "year": 2023
+  },
+  {
+   "doi": "10.1177/14613484221109132",
+   "title": "Event-triggered adaptive neural finite-time tracking control for non-strict feedback stochastic nonlinear systems with unknown time-varying control directions and input nonlinearities",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/ccc64809.2025.11179323",
+   "title": "Finite-Time Active Disturbance Rejection Trajectory Tracking Control of Robot Manipulators via PPO Algorithm",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/0967-0661(93)92144-s",
+   "title": "Safe and deterministic real-time programming in a nondeterministic parallel processing system",
+   "year": 1993
+  },
+  {
+   "doi": "10.1016/j.ins.2022.05.118",
+   "title": "Adaptive finite-time direct fuzzy control for a nonlinear system with an unknown control gain based on an observer",
+   "year": 2022
+  },
+  {
+   "doi": "10.1017/s0263574700007347",
+   "title": "Tracking control of flexible robot manipulators with active inertia links",
+   "year": 1990
+  },
+  {
+   "doi": "10.2514/6.2002-4568",
+   "title": "Inertia Parameter Identification for a Free-Flying Space Robot",
+   "year": 2002
+  }
+ ]
+}

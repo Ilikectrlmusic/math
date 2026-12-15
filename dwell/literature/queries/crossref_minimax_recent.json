@@ -1,0 +1,185 @@
+{
+ "key": "minimax",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "minimax adaptive control finite horizon unknown control direction unknown gain bounded deterministic noise",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=minimax+adaptive+control+finite+horizon+unknown+control+direction+unknown+gain+bounded+deterministic+noise&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.21203/rs.3.rs-3938708/v1",
+   "title": "Adaptive Finite-Time State-Feedback Control for Stochastic Nonlinear Systems with Input Saturation and Unknown Covariance Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.sysconle.2025.106161",
+   "title": "Learning finite-horizon optimal control with unknown control-affine dynamics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icia64617.2025.11277436",
+   "title": "Adaptive Finite-time State-feedback Control for Stochastic Nonlinear Systems with Unknown Covariance Noise",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/asjc.70187",
+   "title": "Adaptive control of vehicle platoon with uncertain target trajectory and unknown control direction",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ejcon.2024.100962",
+   "title": "Adaptive command-filtered control for system with unknown control direction caused by input backlash",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/b978-0-44-341644-6.00019-0",
+   "title": "Fuzzy adaptive finite-time command-filtered backstepping consensus tracking control for nonlinear multiagent systems with unknown control directions",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/math11132965",
+   "title": "ESN-Observer-Based Adaptive Stabilization Control for Delayed Nonlinear Systems with Unknown Control Gain",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/math13060976",
+   "title": "Enhanced Sliding Variable-Based Robust Adaptive Control for Canonical Nonlinear System with Unknown Dynamic and Control Gain",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s11768-026-00338-1",
+   "title": "Adaptive RBF neural network control for nonlinear systems with unknown control direction using iterative learning method",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.164",
+   "title": "Stabilizing Unknown Nonlinear Systems via Decentralized High-gain Adaptive Control",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.automatica.2025.112320",
+   "title": "Policy optimization of finite-horizon Kalman filter with unknown noise covariance",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.automatica.2022.110845",
+   "title": "Adaptive finite-time stabilization for uncertain nonlinear systems with unknown control coefficients",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/yac59482.2023.10401455",
+   "title": "Event-Triggered Adaptive Control for First-Order Multi-agent Systems with Unknown Control Direction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1002/acs.3666",
+   "title": "Adaptive state observation of linear time‐varying systems with switching unknown parameters: Application to gain scheduling and event‐triggered control",
+   "year": 2023
+  },
+  {
+   "doi": "10.23919/ccc58697.2023.10241116",
+   "title": "Q-Learning for Finite-Horizon H∞ Tracking Control of Unknown Linear Discrete-Time Systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/app13137423",
+   "title": "Adaptive Synchronization Sliding Mode Control for an Uncertain Dual-Arm Robot with Unknown Control Direction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2025.107681",
+   "title": "Adaptive fuzzy tracking control for constrained stochastic nonlinear systems with unknown control direction",
+   "year": 2025
+  },
+  {
+   "doi": "10.3390/app13179552",
+   "title": "Finite-Time Adaptive Dynamic Surface Asymptotic Tracking Control of Uncertain Multi-Agent Systems with Unknown Control Gains",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s11071-025-11767-z",
+   "title": "Fuzzy Adaptive Predefined Time and Precision Control for Nonlinear Systems with Unknown Control Direction",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v1",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710.v2",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.36227/techrxiv.23578710",
+   "title": "Output Feedback Control for Deterministic Unknown Dynamics Discrete-Time System using Deep Recurrent Q-Networks",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/jmse13050846",
+   "title": "Neural Unilateral Nussbaum Gain Sliding Mode Control for Uncertain Ship Course Keeping with an Unknown Control Direction",
+   "year": 2025
+  },
+  {
+   "doi": "10.59247/jfsc.v3i3.320",
+   "title": "Design of an Indirect Adaptive Controller Based on Fuzzy Logic Control for Linear Cascade Systems Affected by Bounded Unknown Disturbances",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/978-981-97-3340-8_40",
+   "title": "Adaptive Finite-Time Control for High-Order Stochastic Nonlinear Systems with Unknown Covariance Noise",
+   "year": 2024
+  },
+  {
+   "doi": "10.1017/aer.2023.93",
+   "title": "Adaptive backstepping fault-tolerant control for hypersonic aircraft with unknown control direction under actuator and sensor faults",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/ascc70886.2026.11701805",
+   "title": "Practical Finite-Time Adaptive Sliding Mode Controller for Unknown Time-Varying Parameters",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11071-023-08724-z",
+   "title": "Fixed-time adaptive fuzzy control for nonlinear interconnection high-order systems with unknown control direction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/iccsse67426.2025.11552545",
+   "title": "Adaptive fault-tolerant control for hypersonic vehicles with unknown control direction and actuator fault",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/23307706.2024.2394077",
+   "title": "K-filter-based distributed adaptive bipartite tracking for nonlinear multi-agent systems with unknown control direction",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/icmsp58539.2023.10171043",
+   "title": "Adaptive Control for Nonlinear State-Constrained Systems with Time-Varying Delays and Unknown Control Direction",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/s12555-024-0916-y",
+   "title": "Adaptive Path-following Control of Underactuated Surface Vessels Subject to Unknown Disturbances With Uniform Bounded Lateral Motion",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/00207179.2023.2204381",
+   "title": "Robust adaptive finite-time containment control for nonlinear multi-agent systems with unknown input saturations",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/b978-0-443-14081-5.00147-1",
+   "title": "Adaptive Consensus Control With Unknown Control Directions",
+   "year": 2026
+  },
+  {
+   "doi": "10.11159/cdsr24.127",
+   "title": "Data-Driven Adaptive Control, For Unknown Non-Affine Nonlinear Systems with Varying Control Direction",
+   "year": 2024
+  }
+ ]
+}

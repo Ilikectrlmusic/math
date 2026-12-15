@@ -1,0 +1,185 @@
+{
+ "key": "arms",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "cooperative manipulators physical parameter identification excitation tracking safety constraints robot calibration",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=cooperative+manipulators+physical+parameter+identification+excitation+tracking+safety+constraints+robot+calibration&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1016/j.mechmachtheory.2026.106661",
+   "title": "Robot dynamic parameter identification with workspace-driven excitation and density-bounded moment constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11071-024-09755-w",
+   "title": "A three-loop physical parameter identification method of robot manipulators considering physical feasibility and nonlinear friction model",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5736549",
+   "title": "Kalman filter based constrained adaptive model predictive visual servoing control of continuum robot manipulators for non-cooperative target tracking",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/aiea66061.2025.11160591",
+   "title": "Reinforcement Learning-Based Optimized Tracking Control for Uncertain Robot Manipulators with Composite Constraints",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.ifacol.2024.10.141",
+   "title": "Formation Control of Cooperative-Competitive Robot Manipulators with Inter-agent Constraints",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tac.2023.3269359",
+   "title": "On the Exact Parameter Estimation for Robot Manipulators Without Persistence of Excitation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/codit70676.2026.11630809",
+   "title": "Lyapunov-Based Adaptive Control for Constrained Kinematic Tracking of Robot Manipulators under Parameter Uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.5280850",
+   "title": "Optimization of Parameter Identification Algorithm in Industrial Robot Calibration Based on Error Contribution Analysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tro.2025.3543296",
+   "title": "An Analytical Approach for Dealing With Explicit Physical Constraints in Excitation Optimization Problems of Dynamic Identification",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/fasta70174.2026.11548783",
+   "title": "Neuroadaptive Fully Actuated Attitude Tracking for Robot Manipulators with Asymmetric Full-State Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s10846-025-02244-1",
+   "title": "Parameter Identification of a Flexible-Joint Robot Axis using Sinusoidal Position Tracking",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/sisy71351.2026.11738555",
+   "title": "Online Geometric Parameter Identification for Robot Manipulators via Diversity-Driven Adaptive Particle Swarm Optimization",
+   "year": 2026
+  },
+  {
+   "doi": "10.20944/preprints202405.1752.v1",
+   "title": "Parameter Identification of Flexible Link Manipulators Using Evolutionary Algorithms",
+   "year": 2024
+  },
+  {
+   "doi": "10.21203/rs.3.rs-9584130/v1",
+   "title": "Robot Kinematic and Hand-Eye Parameter Identification Based on Multi-Plane Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/rnc.7106",
+   "title": "On the exact parameter estimation of robot manipulators with a predefined minimal amount of excitation",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/airc61399.2024.10671694",
+   "title": "Enhancing Parameter Identification in Robot Manipulators: Experimental Validation",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tim.2025.3542857",
+   "title": "An Efficient Parameter Identification Framework: A Case Study on Robot Manipulators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2026.3757296",
+   "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2023.3314344",
+   "title": "Improved Barrier Function With Adjustable Parameter-Based Tracking Control for Robot Under Position Constraints",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/dynamics3040045",
+   "title": "Cooperative Robot Manipulators Dynamical Modeling and Control: An Overview",
+   "year": 2023
+  },
+  {
+   "doi": "10.24963/ijcai.2026/693",
+   "title": "Obstacle Avoidance and Trajectory Tracking of Redundant Manipulators with Unknown Physical Parameters Under Multiple Constraints",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/s25185749",
+   "title": "Research on Identification of Minimum Parameter Set in Robot Dynamics and Excitation Strategy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1142/9789819810192_0009",
+   "title": "Passivity-Based Tracking Control of Robot Manipulators under Joint Velocity Constraints",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icarm65671.2025.11293517",
+   "title": "Safety-Critical Predictive Control for Dynamic Visual Servoing of Robot Manipulators with Visibility Constraints",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tcyb.2021.3104044",
+   "title": "Distributed Cooperative Control of Redundant Mobile Manipulators With Safety Constraints",
+   "year": 2023
+  },
+  {
+   "doi": "10.3389/fnbot.2025.1553623",
+   "title": "A distributed penalty-based zeroing neural network for time-varying optimization with both equality and inequality constraints and its application to cooperative control of redundant robot manipulators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.measurement.2026.121356",
+   "title": "Optimization of parameter identification algorithm in industrial robot calibration based on error contribution analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1177/16878132261497939",
+   "title": "PSO-GA-based excitation trajectory optimization for robot dynamics parameter identification",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/s25061900",
+   "title": "Redundancy-Based Motion Planning with Task Constraints for Robot Manipulators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1007/s42835-025-02351-x",
+   "title": "Decentralized Robust Optimal Tracking Control for Robot Manipulators with State and Input Constraints",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.172668991.18490918/v1",
+   "title": "Adaptive Observer-Based Backstepping-Super Twisting Control for Robust Trajectory Tracking in Robot Manipulators",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/ecc64448.2024.10591043",
+   "title": "A Robust Algorithm for the Tracking Control of Robot Manipulators",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/isrimt67769.2025.11413231",
+   "title": "Dynamic Parameter Identification of Collaborative Manipulators Diana7 Robot based on Linear Matrix Inequality and Semi-definite Programming",
+   "year": 2025
+  },
+  {
+   "doi": "10.22541/essoar.15010622/v1",
+   "title": "Solar-System Constraints on Substrate-Perturbation Gravity: Compatibility Analysis, Parameter Calibration, and Cross-Scale Signatures",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.measurement.2024.115887",
+   "title": "A stepwise parameter identification strategy for probe-based robot on-machine measurement system calibration based on sensitivity analysis",
+   "year": 2025
+  }
+ ]
+}

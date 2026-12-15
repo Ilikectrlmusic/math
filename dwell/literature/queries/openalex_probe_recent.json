@@ -1,0 +1,10 @@
+{
+ "key": "probe",
+ "date": "2026-12-15",
+ "source": "openalex",
+ "query": "safe active identification exploration unknown gain robot inertia finite time deterministic control",
+ "recent": true,
+ "url": "https://api.openalex.org/works?search=safe+active+identification+exploration+unknown+gain+robot+inertia+finite+time+deterministic+control&per_page=25&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Copen_access&filter=from-publication-date%3A2023-01-01%2Cuntil-publication-date%3A2026-12-15",
+ "items": [],
+ "error": "curl: (22) The requested URL returned error: 429\n"
+}

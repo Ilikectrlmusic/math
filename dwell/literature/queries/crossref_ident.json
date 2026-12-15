@@ -1,0 +1,185 @@
+{
+ "key": "ident",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "learning stabilization data rate unknown linear systems distributed set membership identification",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=learning+stabilization+data+rate+unknown+linear+systems+distributed+set+membership+identification&rows=35",
+ "items": [
+  {
+   "doi": "10.1109/cac57257.2022.10055736",
+   "title": "Zonotopic Fault Diagnosis Method for Linear Systems with Unknown Input Set-membership Filters",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/acc.2006.1656576",
+   "title": "Set-membership identification of linear systems with input backlash",
+   "year": 2006
+  },
+  {
+   "doi": "10.1142/9789814355452_0004",
+   "title": "Set membership identification of state-space LPV systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.automatica.2026.113242",
+   "title": "Data-driven robust MPC for unknown nonlinear systems via set-membership learning",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9304214",
+   "title": "Finite Data-Rate Feedback Stabilization of Continuous-Time Switched Linear Systems with Unknown Switching Signal",
+   "year": 2020
+  },
+  {
+   "doi": "10.1016/j.ifacol.2023.10.763",
+   "title": "Fast identification and stabilization of unknown linear systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.automatica.2021.109802",
+   "title": "A distributed set-membership estimator for linear systems with reduced computational requirements",
+   "year": 2021
+  },
+  {
+   "doi": "10.1016/j.automatica.2017.12.042",
+   "title": "Set-membership errors-in-variables identification of MIMO linear systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1504/ijmic.2023.10056513",
+   "title": "Distributed set-membership state estimation based on a zonotope method for linear parameter-varying systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/ddcls58216.2023.10167172",
+   "title": "Set-membership identification recursive algorithm based on adaptive noise bounding",
+   "year": 2023
+  },
+  {
+   "doi": "10.1504/ijmic.2024.139094",
+   "title": "Distributed set-membership state estimation based on a zonotope method for linear parameter-varying systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ddcls.2019.8909020",
+   "title": "Data-Driven Based Iterative Learning Control for Unknown Linear Discrete-Time System by Adaptive System Identification",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/tac.2017.2767822",
+   "title": "Feedback Stabilization of Switched Linear Systems With Unknown Disturbances Under Data-Rate Constraints",
+   "year": 2018
+  },
+  {
+   "doi": "10.1016/j.automatica.2017.07.041",
+   "title": "Distributed set-membership observers for interconnected multi-rate systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.automatica.2011.08.034",
+   "title": "Enforcing stability constraints in set-membership identification of linear dynamic systems",
+   "year": 2011
+  },
+  {
+   "doi": "10.1016/j.automatica.2014.10.101",
+   "title": "Set membership identification of switched linear systems with known number of subsystems",
+   "year": 2015
+  },
+  {
+   "doi": "10.1109/access.2025.3554187",
+   "title": "Set Membership Adaptive Non Parametric Identification of Non-Linear Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1080/00207721.2010.521596",
+   "title": "Linear set-membership state estimation with unknown but bounded disturbances",
+   "year": 2012
+  },
+  {
+   "doi": "10.1016/b978-0-08-029361-5.50024-0",
+   "title": "STABILIZATION OF LINEAR DISTRIBUTED SYSTEMS",
+   "year": 1983
+  },
+  {
+   "doi": "10.1109/cdc.1994.411600",
+   "title": "Learning stabilization of linear unknown unstable systems",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.ifacol.2020.12.2457",
+   "title": "A distributed set-membership estimator for linear systems considering multi-hop subspace decomposition",
+   "year": 2020
+  },
+  {
+   "doi": "10.1201/9781003683957-7",
+   "title": "Distributed Set-Membership Filtering for Multi-Rate Systems under the Round-Robin Scheduling over Sensor Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc42340.2020.9304276",
+   "title": "Data-driven filtering for linear systems using Set Membership multistep predictors",
+   "year": 2020
+  },
+  {
+   "doi": "10.1109/acc.2013.6579830",
+   "title": "Exponential stability and stabilization of linear multi-rate sampled-data systems",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ifacol.2022.07.398",
+   "title": "Joint Learning-Based Stabilization of Multiple Unknown Linear Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.23919/acc.2017.7963162",
+   "title": "Zonotope-based set-membership parameter identification of linear systems with additive and multiplicative uncertainties: A new algorithm",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.automatica.2024.111943",
+   "title": "Adaptive learning-based model predictive control for uncertain interconnected systems: A set membership identification approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.neucom.2025.129798",
+   "title": "Data-driven stabilization for linear sampled-data systems with unknown parameters: A pure data analytics perspective",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.automatica.2013.11.037",
+   "title": "Finite data-rate feedback stabilization of switched and hybrid linear systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/cdc.1994.411183",
+   "title": "Linear optimal algorithms in set membership identification",
+   "year": null
+  },
+  {
+   "doi": "10.1016/j.jprocont.2025.103613",
+   "title": "Distributed set-membership estimation for Markov jump linear systems with uncertain transition probabilities",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ddcls.2019.8909035",
+   "title": "Data-Driven Optimal Fault-Tolerant Control for Unknown Linear Systems",
+   "year": 2019
+  },
+  {
+   "doi": "10.1016/b978-0-08-029991-4.50027-1",
+   "title": "COMBINED ANGULAR RATE AND LINEAR ACCELERATION MULTIPLE SENSORS FOR STABILIZATION AND MIDCOURSE GUIDANCE APPLICATIONS",
+   "year": 1983
+  },
+  {
+   "doi": "10.1016/j.automatica.2023.111130",
+   "title": "Minimum input design for direct data-driven property identification of unknown linear systems",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/cdc.2009.5399506",
+   "title": "Set-membership identification based adaptive robust control of systems with unknown parameter bounds",
+   "year": 2009
+  }
+ ]
+}

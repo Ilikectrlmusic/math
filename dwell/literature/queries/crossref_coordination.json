@@ -1,0 +1,185 @@
+{
+ "key": "coordination",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "distributed coordination synchronization worst case quantization feedback tree optimal communication",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=distributed+coordination+synchronization+worst+case+quantization+feedback+tree+optimal+communication&rows=35",
+ "items": [
+  {
+   "doi": "10.33612/diss.108085222",
+   "title": "Distributed coordination and partial synchronization in complex networks",
+   "year": null
+  },
+  {
+   "doi": "10.1007/s00453-013-9856-2",
+   "title": "Worst-Case Optimal Tree Layout in External Memory",
+   "year": 2014
+  },
+  {
+   "doi": "10.1145/1993806.1993849",
+   "title": "Transforming worst-case optimal solutions for simultaneous tasks into all-case optimal solutions",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852338",
+   "title": "On the worst-case communication overhead for distributed data shuffling",
+   "year": 2016
+  },
+  {
+   "doi": "10.1109/allerton.2008.4797620",
+   "title": "Worst-case asymmetric distributed source coding",
+   "year": 2008
+  },
+  {
+   "doi": "10.1145/1007568.1007608",
+   "title": "The Priority R-tree",
+   "year": 2004
+  },
+  {
+   "doi": "10.1109/allerton.2014.7028511",
+   "title": "Localized distributed optimal control with output feedback and communication delays",
+   "year": 2014
+  },
+  {
+   "doi": "10.1023/a:1021556508005",
+   "title": "Worst-Case Optimal Static Output Feedback for Uncertain Systems",
+   "year": 2002
+  },
+  {
+   "doi": "10.1109/cdc.2013.6760818",
+   "title": "Optimal distributed LQG state feedback with varying communication delay",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/icassp43922.2022.9746607",
+   "title": "Communication-Efficient Distributed MAX-VAR Generalized CCA via Error Feedback-Assisted Quantization",
+   "year": 2022
+  },
+  {
+   "doi": "10.1145/1328911.1328920",
+   "title": "The priority R-tree",
+   "year": 2008
+  },
+  {
+   "doi": "10.1016/j.ifacol.2018.12.001",
+   "title": "Adaptive state-feedback synchronization with distributed input: the cyclic case",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/isit.2000.866446",
+   "title": "Worst-case rate of scalar vs. vector quantization",
+   "year": null
+  },
+  {
+   "doi": "10.1109/infocom.2014.6848199",
+   "title": "Optimal CSMA-based wireless communication with worst-case delay and non-uniform sizes",
+   "year": 2014
+  },
+  {
+   "doi": "10.1101/2023.11.20.567826",
+   "title": "Design of Worst-Case-Optimal Spaced Seeds",
+   "year": 2023
+  },
+  {
+   "doi": "10.1007/bfb0043627",
+   "title": "Worst-case performance measures for linear control problems",
+   "year": null
+  },
+  {
+   "doi": "10.1006/jpdc.1995.1006",
+   "title": "Optimal Communication Algorithms on Star Graphs Using Spanning Tree Constructions",
+   "year": 1995
+  },
+  {
+   "doi": "10.1109/18.86993",
+   "title": "Worst-case interactive communication. II. Two messages are not optimal",
+   "year": 1991
+  },
+  {
+   "doi": "10.1201/9781315218434-26",
+   "title": "Clock Synchronization in Distributed Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/cscita.2017.8066547",
+   "title": "Sub-optimal user scheduling for MU-MIMO system using channel quantization with two-stage feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/18.57210",
+   "title": "Worst-case interactive communication. I. Two messages are almost optimal",
+   "year": 1990
+  },
+  {
+   "doi": "10.11606/d.45.2021.tde-10032022-204719",
+   "title": "Optimal Communication Spanning Tree",
+   "year": null
+  },
+  {
+   "doi": "10.3030/949272",
+   "title": "",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tai.2026.3724511/mm1",
+   "title": "Distributed Optimal Aggregative Coordination in Open Multi-Agent Systems_supp1-3724511.pdf",
+   "year": null
+  },
+  {
+   "doi": "10.52202/079017-2818",
+   "title": "Improving the Worst-Case Bidirectional Communication Complexity for Nonconvex Distributed Optimization under Function Similarity",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.6828039",
+   "title": "Worst-Case Quality Collapse in KV Cache Quantization: A Per-Head Minimum-Cosine Diagnostic and a Norm-Direction Decomposition",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ism.2006.161",
+   "title": "Worst Case Attack on Quantization Based Data Hiding",
+   "year": 2006
+  },
+  {
+   "doi": "10.70675/ab27708cz2dcez4457zb91ez684b73b38ce0",
+   "title": "Exact worst-case communication delay analysis of AFDX network",
+   "year": null
+  },
+  {
+   "doi": "10.1109/acc.2014.6858633",
+   "title": "Adaptive output feedback synchronization of networked distributed parameter systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.2139/ssrn.2349120",
+   "title": "Optimal Portfolios Under Worst-Case Scenarios",
+   "year": 2013
+  },
+  {
+   "doi": "10.1007/978-3-642-15234-4_16",
+   "title": "Global Best-Case Response Time for Improving the Worst-Case Response Times in Distributed Real-Time Systems",
+   "year": 2010
+  },
+  {
+   "doi": "10.1109/dcc.2011.39",
+   "title": "Distributed Quantization of Order Statistics with Applications to CSI Feedback",
+   "year": 2011
+  },
+  {
+   "doi": "10.1109/imccc.2014.204",
+   "title": "Worst-Case Based Robust Distributed Beamforming for Two-Way Relay Networks",
+   "year": 2014
+  },
+  {
+   "doi": "10.1049/cp.2011.0839",
+   "title": "Optimal quantization for DC coefficient of Wyner-Ziv frame in unidirectional distributed video coding",
+   "year": 2011
+  },
+  {
+   "doi": "10.1145/301308.301387",
+   "title": "Optimal, distributed decision-making",
+   "year": 1999
+  }
+ ]
+}

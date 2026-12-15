@@ -1,0 +1,185 @@
+{
+ "key": "joint",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "joint control communication zero error capacity networked control channels bounded noise estimation",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=joint+control+communication+zero+error+capacity+networked+control+channels+bounded+noise+estimation&rows=35",
+ "items": [
+  {
+   "doi": "10.1109/tac.2021.3120674",
+   "title": "Bounded Estimation Over Finite-State Channels: Relating Topological Entropy and Zero-Error Capacity",
+   "year": 2022
+  },
+  {
+   "doi": "10.1080/002071706000981775",
+   "title": "Shannon zero error capacity in the problems of state estimation and stabilization via noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/allerton.2017.8262798",
+   "title": "On the zero-error capacity of channels with noisy feedback",
+   "year": 2017
+  },
+  {
+   "doi": "10.1109/allerton.2012.6483445",
+   "title": "The zero-undetected-error capacity of discrete memoryless channels with feedback",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/allerton.2018.8636006",
+   "title": "On the zero-error capacity of channels with rate limited noiseless feedback",
+   "year": 2018
+  },
+  {
+   "doi": "10.24425/acs.2019.131232",
+   "title": "State estimation of networked control systems over limited capacity and dropout channels",
+   "year": 2019
+  },
+  {
+   "doi": "10.1109/cdc.2005.1582657",
+   "title": "Shannon Zero Error Capacity and the Problem of Almost Sure Observability over Noisy Communication Channels",
+   "year": null
+  },
+  {
+   "doi": "10.1109/allerton.2016.7852296",
+   "title": "When is the zero-error capacity positive in the relay, multiple-access, broadcast and interference channels?",
+   "year": 2016
+  },
+  {
+   "doi": "10.32657/10356/161286",
+   "title": "Networked supervisory control with imperfect communication channels",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-981-10-6250-6_10",
+   "title": "Error Bounded Sensing for Packet-Based Networked Control Systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.70675/331a2327zf084z49bcz87deza19e8dec739f",
+   "title": "Networked control and estimation under restrictions on channel capacity",
+   "year": null
+  },
+  {
+   "doi": "10.1109/tit.2022.3179029",
+   "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+   "year": 2022
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_13",
+   "title": "Linear-Quadratic Gaussian Optimal Control via Limited Capacity Communication Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_14",
+   "title": "Kalman State Estimation in Networked Systems with Asynchronous Communication Channels and Switched Sensors",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_5",
+   "title": "Robust Set-Valued State Estimation via Limited Capacity Communication Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cdc.2002.1184404",
+   "title": "A mixed probabilistic/bounded-error approach to parameter estimation in the presence of amplitude bounded white noise",
+   "year": null
+  },
+  {
+   "doi": "10.1049/pbce076e_ch16",
+   "title": "Stabilization of multi-input networked control systems over additive white Gaussian noise channels",
+   "year": 2012
+  },
+  {
+   "doi": "10.3103/s0146411621020073",
+   "title": "State Estimation of Networked Control Systems over Digital Communication Channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/acc.1995.532079",
+   "title": "Bounded error parameter estimation: noise models, recursive algorithms and H/sub ∞/ optimality",
+   "year": null
+  },
+  {
+   "doi": "10.1007/978-3-642-03199-1_14",
+   "title": "Admission Control in Variable Capacity Communication Networks",
+   "year": 2009
+  },
+  {
+   "doi": "10.1007/978-0-85729-033-5_8",
+   "title": "Feedback Control over Limited Capacity Channels",
+   "year": 2010
+  },
+  {
+   "doi": "10.1007/s00498-007-0022-8",
+   "title": "State estimation via limited capacity noisy communication channels",
+   "year": 2007
+  },
+  {
+   "doi": "10.1109/ccdc.2009.5192225",
+   "title": "LQG optimal control of networked control systems with limited communication channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1109/cca.2015.7320865",
+   "title": "SNR limitation for amplitude-bounded noise in control over channels with feedback",
+   "year": 2015
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_3",
+   "title": "Stabilization of Linear Multiple Sensor Systems via Limited Capacity Communication Channels",
+   "year": 2009
+  },
+  {
+   "doi": "10.1177/01423312211019305",
+   "title": "Iterative learning control for nonlinear nonaffine networked systems with stochastic noise in communication channels",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/.2001.980208",
+   "title": "Optimal state estimation in networked systems with asynchronous communication channels and switched sensors",
+   "year": null
+  },
+  {
+   "doi": "10.5923/j.control.20120204.04",
+   "title": "Maximum Allowable Delay Bound Estimation in Networked Control of Bounded Nonlinear Systems",
+   "year": 2012
+  },
+  {
+   "doi": "10.1109/cdc45484.2021.9683203",
+   "title": "Scheduling networked control systems under limited communication capacity",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/icisct67740.2026.11576471",
+   "title": "Zero-Noise Quantum Reinforcement Learning: Error-Resilient Learning Architectures for Scalable Quantum Control Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/allerton.2015.7447002",
+   "title": "Bounded stability in networked systems with parameter mismatch and adaptive decentralized estimation",
+   "year": 2015
+  },
+  {
+   "doi": "10.7764/tesisuc/ing/105103",
+   "title": "Stability Guarantees for networked control systems with multiple communication channels",
+   "year": null
+  },
+  {
+   "doi": "10.2316/j.2022.201-0213",
+   "title": "NETWORKED STATE ESTIMATION OVER LOSSY COMMUNICATION CHANNELS WITH DATA RATE LIMITATION, 115-121.",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.phycom.2026.103280",
+   "title": "Joint channel and residual-Doppler estimation for OTFS in LEO satellite networks with bounded ephemeris error",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-0-8176-4607-3_4",
+   "title": "Detectability and Output Feedback Stabilizability of Nonlinear Systems via Limited Capacity Communication Channels",
+   "year": 2009
+  }
+ ]
+}

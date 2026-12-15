@@ -1,0 +1,185 @@
+{
+ "key": "bounded",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "worst case bounded error input design identification minimax uncertainty experiment optimal control",
+ "recent": true,
+ "url": "https://api.crossref.org/works?query.bibliographic=worst+case+bounded+error+input+design+identification+minimax+uncertainty+experiment+optimal+control&rows=35&filter=from-pub-date%3A2023-01-01%2Cuntil-pub-date%3A2026-12-15",
+ "items": [
+  {
+   "doi": "10.1101/2023.11.20.567826",
+   "title": "Design of Worst-Case-Optimal Spaced Seeds",
+   "year": 2023
+  },
+  {
+   "doi": "10.3390/app152312665",
+   "title": "Optimal Input Design for Fractional-Order System Identification Using an LMI-Based Frequency Error Criterion",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-12002041/v1",
+   "title": "The Distributional-to-Worst-Case Chasm: Exact Query Limits and Geometric Coverage for Multi-Fidelity Safety Testing under Bounded Error",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc49753.2023.10383377",
+   "title": "Exact Differentiator with Lipschitz Continuous Output and Optimal Worst-Case Accuracy Under Bounded Noise",
+   "year": 2023
+  },
+  {
+   "doi": "10.59400/sv4699",
+   "title": "Interval type-2 fuzzy α-plane minimax co-design of multi-tuned mass dampers for broadband vibration control under bounded uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/cdc56724.2024.10886809",
+   "title": "Guaranteed Privacy-Preserving H<sub>∞</sub>-Optimal Interval Observer Design for Bounded-Error LTI Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/ncc68160.2026.11478931",
+   "title": "RIS-Assisted SWIPT Under Bounded CSI Uncertainty: A Worst-Case Max-Min Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s40435-024-01412-9",
+   "title": "Robust-optimal control design for current-controlled electromagnetic levitation system with unmatched input uncertainty",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.conengprac.2026.107133",
+   "title": "Uncertainty quantification methods for optimal excitation design in parameter identification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1515/9783111354231-003",
+   "title": "Chapter 3 Essay on reliability index, probabilistic interpretation of safety factor, and worst-case design",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5018835",
+   "title": "Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification",
+   "year": 2024
+  },
+  {
+   "doi": "10.20944/preprints202509.1390.v2",
+   "title": "An Approximate Bayesian Approach to Optimal Input Signal Design for System Identification",
+   "year": 2025
+  },
+  {
+   "doi": "10.20944/preprints202509.1390.v3",
+   "title": "An Approximate Bayesian Approach to Optimal Input Signal Design for System Identification",
+   "year": 2025
+  },
+  {
+   "doi": "10.20944/preprints202509.1390.v1",
+   "title": "An Approximate Bayesian Approach to Optimal Input Signal Design for System Identification",
+   "year": 2025
+  },
+  {
+   "doi": "10.5270/esa-gnc-icatt-2026-227",
+   "title": "Robust Control and Filtering for New Space Satellites Worst Case Pointing Budgets over Explicit Uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.sysconle.2026.106457",
+   "title": "Lifting-based interval observer design for linear systems with bounded uncertainty",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tie.2026.3711431",
+   "title": "Contouring Error Bounded Control for Biaxial Systems With Structural Flexibility and Input Delay",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tac.2026.3734814",
+   "title": "Worst-case Nonlinear Regression with Error Bounds",
+   "year": 2026
+  },
+  {
+   "doi": "10.23919/acc55779.2023.10156058",
+   "title": "A structured input-output approach to characterizing optimal perturbations in wall-bounded shear flows",
+   "year": 2023
+  },
+  {
+   "doi": "10.1109/lcsys.2025.3580036",
+   "title": "System Identification Under Bounded Noise: Optimal Rates Beyond Least Squares",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.neucom.2023.127200",
+   "title": "Prescribed-time prescribed performance control for stochastic nonlinear input-delay systems with arbitrary bounded initial error",
+   "year": 2024
+  },
+  {
+   "doi": "10.1177/01423312241254590",
+   "title": "Optimal bounded policy for nonlinear tracking control of unknown constrained-input systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.23919/acc63710.2025.11107708",
+   "title": "On Minimax Optimal Dual Control for Fully Actuated Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ojcsys.2026.3737635",
+   "title": "Worst-Case Distance-Aware Error Bounds for Neural Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/e27101041",
+   "title": "An Approximate Bayesian Approach to Optimal Input Signal Design for System Identification",
+   "year": 2025
+  },
+  {
+   "doi": "10.1137/22m1503889",
+   "title": "Reliable Error Estimates for Optimal Control of Linear Elliptic PDEs with Random Inputs",
+   "year": 2023
+  },
+  {
+   "doi": "10.17775/cseejpes.2022.06390",
+   "title": "Identification of the Worst-Case Static Voltage Stability Margin Interval of AC/DC Power System Considering Uncertainty of Renewables",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/icsc58660.2023.10449868",
+   "title": "Identification of Output Error Model with Bounded Disturbances",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.spl.2025.110589",
+   "title": "Adaptive minimax-optimal Wasserstein deconvolution with unknown error distributions",
+   "year": 2026
+  },
+  {
+   "doi": "10.2139/ssrn.4750381",
+   "title": "Worst-case reinsurance strategy with likelihood ratio uncertainty",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.5960258",
+   "title": "Optimal Uncertainty Quantification under General Moment Constraints on Input Subdomains",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cdc57313.2025.11312613",
+   "title": "Minimax Optimal Adaptive Control for Systems on Cones",
+   "year": 2025
+  },
+  {
+   "doi": "10.23919/acc63710.2025.11107981",
+   "title": "Online Optimal Input Excitation Signal for Sparse Identification of Euler-Lagrangian Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.2307/jj.4418217.16",
+   "title": "WHAT’S THE WORST CASE?",
+   "year": 2023
+  },
+  {
+   "doi": "10.1115/1.4068144",
+   "title": "A Case Study Comparing Both Stochastic and Worst-Case Robust Control Co-Design Under Different Control Structures",
+   "year": 2025
+  }
+ ]
+}

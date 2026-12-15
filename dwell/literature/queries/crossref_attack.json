@@ -1,0 +1,185 @@
+{
+ "key": "attack",
+ "date": "2026-12-15",
+ "source": "crossref",
+ "query": "secure consensus multi-agent Euler Lagrange denial of service sampled control robustness",
+ "recent": false,
+ "url": "https://api.crossref.org/works?query.bibliographic=secure+consensus+multi-agent+Euler+Lagrange+denial+of+service+sampled+control+robustness&rows=35",
+ "items": [
+  {
+   "doi": "10.1109/chicc.2014.6896775",
+   "title": "Consensus with connectivity preservation of uncertain Euler-lagrange multi-agent systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.23919/chicc.2018.8482898",
+   "title": "Leader-Following Consensus of Uncertain Euler-Lagrange Multi-Agent Systems with Communication Delays",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/iscas45731.2020.9180585/video",
+   "title": "Video for Consensus in Multi-Agent System under Aperiodic Denial-of-Service Attacks",
+   "year": null
+  },
+  {
+   "doi": "10.1002/acs.3544",
+   "title": "Sampled‐data bipartite consensus control of nonlinear multi‐agent systems under denial‐of‐service attacks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/cdc.2014.7039852",
+   "title": "Leader-following consensus with connectivity preservation of uncertain Euler-lagrange multi-agent systems",
+   "year": 2014
+  },
+  {
+   "doi": "10.1109/cac67268.2025.11486966",
+   "title": "Event-Triggered Practical Secure Consensus Control for Nonlinear Multi-Agent Systems with Hysteresis Quantization under Denial-of-Service Attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.neucom.2024.128817",
+   "title": "Secure bipartite consensus of leader–follower multi-agent systems under denial-of-service attacks via observer-based dynamic event-triggered control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1002/asjc.2953",
+   "title": "Secure consensus of multi‐agent systems under denial‐of‐service attacks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.nahs.2020.100969",
+   "title": "Sampled-data-based consensus of multi-agent systems under asynchronous denial-of-service attacks",
+   "year": 2021
+  },
+  {
+   "doi": "10.1109/icca51439.2020.9264314",
+   "title": "Group Consensus for Euler-Lagrange Multi-Agent Systems with Dynamic Event-Triggered Control",
+   "year": 2020
+  },
+  {
+   "doi": "10.1007/978-981-96-0950-5_8",
+   "title": "Distributed Optimal Consensus for Euler-Lagrange Systems Based on Event-Triggered Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1002028/v1",
+   "title": "Distributed Event-Triggered Consensus Control of Multi-Agent Systems under Denial-of-Service Jamming Attacks",
+   "year": 2021
+  },
+  {
+   "doi": "10.3390/electronics14050878",
+   "title": "Semi-Global Observer-Based Secure Consensus of Multi-Agent Systems with Input Saturation and Denial-of-Service Attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ascc70886.2026.11701789",
+   "title": "Resilient Consensus Control for Multi-Agent Systems Against Denial-of-Service Attacks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1002/9781119246213.ch7",
+   "title": "Consensus of Multi‐agent Systems with Sampled Data Information",
+   "year": 2016
+  },
+  {
+   "doi": "10.1115/1.4039666",
+   "title": "Consensus and Flocking With Connectivity Preservation of Uncertain Euler–Lagrange Multi-Agent Systems",
+   "year": 2018
+  },
+  {
+   "doi": "10.1007/s12555-024-0941-x",
+   "title": "Secure Consensus of Multi-agent Systems via Fully Distributed Dynamic Edge-based Event Triggered Under Denial-of-service Attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/cacre58689.2023.10208583",
+   "title": "Consensus of Uncertain Euler-Lagrange Multi-agent Systems under Switching Digraphs and Disturbances",
+   "year": 2023
+  },
+  {
+   "doi": "10.1016/j.isatra.2024.05.053",
+   "title": "Secure output consensus for multi-agent systems under edge-based event-trigger against denial-of-service",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/rnc.3010",
+   "title": "Second-order consensus for directed multi-agent systems with sampled data",
+   "year": 2013
+  },
+  {
+   "doi": "10.1016/j.ins.2018.02.008",
+   "title": "Distributed consensus control for multi-agent systems under denial-of-service",
+   "year": 2018
+  },
+  {
+   "doi": "10.1109/iciea69691.2026.11760656",
+   "title": "Secure Quantized Event-triggering Consensus for Networked Multi-agent Systems under distributed Denial of Service",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/978-3-030-98377-2_5",
+   "title": "Leader-Following Consensus of Multiple Euler–Lagrange Systems",
+   "year": 2022
+  },
+  {
+   "doi": "10.1109/icocta64736.2024.00061",
+   "title": "Optimal Denial-of-Service Attack Sequence towards the Consensus of Multi-Agent Systems",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tits.2025.3554274",
+   "title": "Secure Consensus for Multi-Agent Systems With Euler-Lagrange Dynamics and Multiple DoS Attacks",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/icc64753.2024.10883684",
+   "title": "Quantifying Deviation in Average Consensus Equilibrium in a Multi-Agent System Subject to Periodic Denial-of-Service Attacks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1002/rnc.7556",
+   "title": "Secure consensus for positive multi‐agent systems with bumpless transfer control under Denial‐of‐Service attacks",
+   "year": 2024
+  },
+  {
+   "doi": "10.1016/j.automatica.2013.07.002",
+   "title": "Coordination of multi-agent Euler–Lagrange systems via energy-shaping: Networking improves robustness",
+   "year": 2013
+  },
+  {
+   "doi": "10.1109/cdc51059.2022.9992836",
+   "title": "Secure Formation-Containment Control for Multi-Agent Systems Subject to Denial-of-Service Attacks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.6417",
+   "title": "Leader‐following consensus of multiple uncertain Euler–Lagrange systems under denial‐of‐service attacks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.ifacol.2022.04.114",
+   "title": "Bipartite Consensus Control of Multi-agent Systems Under Multiple Denial-of-Service Cyber Attacks",
+   "year": 2022
+  },
+  {
+   "doi": "10.1016/j.amc.2022.127367",
+   "title": "Robust finite-time consensus control for Euler–Lagrange multi-agent systems subject to switching topologies and uncertainties",
+   "year": 2022
+  },
+  {
+   "doi": "10.1002/rnc.3830",
+   "title": "Leader‐following consensus with connectivity preservation of uncertain Euler–Lagrange multi‐agent systems",
+   "year": 2017
+  },
+  {
+   "doi": "10.1016/j.jfranklin.2024.106716",
+   "title": "Observer-based secure consensus tracking of positive multi-agent systems under periodic denial-of-service attacks",
+   "year": 2024
+  },
+  {
+   "doi": "10.2139/ssrn.4647988",
+   "title": "Secure Intermittent Impulsive Consensus Control for Fractional-Order Multiagent Systems Under Denial-of-Service and Deception Attacks",
+   "year": 2023
+  }
+ ]
+}
