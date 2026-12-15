@@ -1,0 +1,70 @@
+\section{有限深度的凸约束与可核查证书}\label{sec:convex}
+\subsection{实数消息的等价条件}
+固定一条向下的有根路径 $0,\ldots,d$，每层取非负首输入 $u_j=2z_j/(1-q)$。同层复制给该层所有节点，可用于高度为 $d$ 的有根树。反向可只取最长路径。若限为共同首输入，整体反射即能去除非负限制。本节的 $l_j,h_j$ 表示响应界，$h_j$ 与式~\eqref{eq:pair} 的函数以有无自变量区分。
+
+\begin{theorem}\label{thm:convex}
+设 $G=S-\gamma,\ \gamma>0$。在两时刻递推中，采用非负首输入与任意精度的实数下行消息可达到 $G$，当且仅当存在 $0\le z_j\le Z,l_j,h_j$ 满足
+\begin{align}
+ 2+2(z_i-qz_j)/(1-q)&\le G \quad (|i-j|=1),\label{eq:feaspilot}\\
+ \mathcal H(z_0,l_0)&\le h_0,\label{eq:feasroot}\\
+ \mathcal H(z_j,l_j)&\le l_{j-1}+G,\quad
+ \mathcal H(z_j,h_{j-1}-G)\le h_j,\label{eq:feasdown}\\
+ l_{j-1}-l_j&\le G,\quad h_j-h_{j-1}\le G \quad(1\le j\le d).\label{eq:feasreal}
+\end{align}
+物理问题以此计算下确界。若用下式取代式~\eqref{eq:feasreal}，则逐边发送一位即可实现相同的下确界保证，
+\begin{equation}
+                        h_j-l_j\le 2G,\qquad 1\le j\le d . \label{eq:feasbit}
+\end{equation}
+这些都是凸可行性问题，亦可直接最大化 $\gamma$。
+\end{theorem}
+\begin{proof}
+必要性中取各层实际响应的下确界与上确界。由式~\eqref{eq:first} 得第一组。根在每一斜率下都必须能将响应置入 $[l_0,h_0]$，等价于第二组。令父响应趋近其下确界，对每个子斜率，子响应小端至少为 $l_j$ 而大端不超过父值加 $G$。对斜率取最坏值得式~\eqref{eq:feasdown} 第一式。趋近上确界时，子小端至少为父值减 $G$，用连续性得第二式。末组由边差得出。未使用父可达集的连通性。
+
+反向，由 $\mathcal H(z,t)\ge t+S$ 得 $l_j\le l_{j-1}-\gamma$ 和 $h_j\ge h_{j-1}+\gamma$。宽度由根的至少 $S$ 严格递增，故式~\eqref{eq:feasbit} 蕴含式~\eqref{eq:feasreal}。根取小端 $l_0$。收到实数 $y\in[l_{j-1},h_{j-1}]$ 后取小端
+\[
+                      t=\max\{l_j,y-G\}.
+\]
+需验证 $\mathcal H(z_j,t)\le\min(h_j,y+G)$。对 $l_j$ 用式~\eqref{eq:feasdown} 第一式和 $l_{j-1}+G<h_{j-1}<h_j$。对 $y-G$，至 $h_j$ 的界用单调性，另一侧用 $\mathcal H(z_j,y-G)-y$ 凸故只需检验两个端点，分别由式~\eqref{eq:feasreal} 与式~\eqref{eq:feasdown} 给出。
+
+在一位方案中，发送 $\mathbf1_{\{y>c_j\}}$，$c_j=(l_j+h_j)/2$。收 0 时取 $l_j$，收 1 时取 $h_{j-1}-G$。因 $h_j-G\le c_j\le l_j+G$，两者均在上述允许范围。阈值在父区间内，因为 $l_j+G< h_{j-1},\ h_j-G>l_{j-1}$。固定激励替换保持所有包络结论。由第~\ref{sec:channel} 节可实现为任意小正等待的物理控制器。
+\end{proof}
+
+\paragraph{适用界限}
+无约束实数最优值的必要性只在首输入非负时使用。额外约束 $z_j=z_0$ 使它对所有共同试探成立。一位式~\eqref{eq:feasbit} 给可行内界。若最后一边的两组父速度闭凸包相交，它也是必要条件。事实上，令最后一层父速度极值为 $l,h$。在覆盖 $l$ 的那一组，若组右端为 $a$，则 $\mathcal H(z_d,a-G)\le l+G$。在覆盖 $h$ 的一组，若左端为 $b$，则 $\mathcal H(z_d,h-G)\le b+G$。两组都需要，因为单组长度至多 $2G-S<S$。若 $b\le a$，可取 $l_d=\min(a-G,l)$ 与 $h_d=\mathcal H(z_d,h-G)$，这里 $a-G<l$。得 $h_d-l_d\le2G$。其余层保持原界，宽度严格递增。这个论证本身不处理有空档的两个符号组。
+
+\subsection{精确下界与对偶上界}
+式~\eqref{eq:env} 使每个包络约束等价于两族线性约束。取有限个斜率，得到最大改善的上界。每轮首先对 $A$ 取 $q,1$，对 $B$ 取 $1,1/r,1/q$，后续累加每个受违反分支的最坏斜率，四舍五入为小数点后 14 位再截回合法区间。取整只影响下轮切面选取，检查时用未取整精确极值。用 $\beta_j=Z-z_j$、$l_j-Y_-$、$h_j-Y_+$ 为变量，后两者各拆为正负部。原点为静默可行解，免去第一阶段。整数表枢轴采用 Bland 规则。所有输入、输出均为有理数，所选 $L>5$ 时 $L-1$ 为平方数。
+
+对松弛解，设根、逐层低端及高端三类约束的最大正残差分别为 $b_0,b_j^-,b_j^+$，没有违反则记零。取
+\[
+ \delta_g=\max\{b_0,\ \max_{j}b_j^-,\
+        \max_{j}(b_j^+/q+\mathbf1_{\{j=1\}}b_0)\}.
+\]
+增加 $h_0$ 以 $b_0$，减少 $\gamma$ 以 $\delta_g$。高端的自变量下降至少 $b_j^+/q$，由所有包络斜率不小于 $q$，高端残差被消去。其余约束直接核对。所得正改善为严格可核算的下界。按相对于上界的区间宽度不超过 $10^{-6}$ 停止。没有把松弛值当成可行值，也没有用有理数小数近似来判定优劣。
+
+独立程序按原始坐标重建每条非零权重的切面，用非负乘子加总，检查各 $l_j,h_j$ 系数全为零、$\gamma$ 系数至少为一、剩余各 $z_j$ 系数非正。若所得不等式为 $a\gamma+\sum_j c_j z_j\le b$，则
+\[
+                  \gamma\le (b-\sum_j c_j Z)/a .
+\]
+共同输入合并为一列。独立程序另在 $0,1,2$ 三点插值各次抛物线，再检查端点和顶点处的值，验证所有原始约束。程序不调用生成器或数值优化器。有限松弛的复杂度受切面轮数与整数位长共同影响，单纯形最坏情形无多项式保证。
+
+\subsection{已优化策略的正等待证书}
+给定上述一位解，要求 $u_{\min}=\min_j u_j>0$，$|l_j|,|h_j|\le10$。层间隔为 $s>0$，$\sigma_j=js$，$ds\le1/2$，短读数时窗 $s/2$，单边交付上限 $s/2$。记
+\[
+ H_f=64+(210+16/u_{\min})L,\quad \delta=\nu+\rho,\quad
+ \eta_f=(2+16L/u_{\min})\delta+4\nu/s.
+\]
+要求 $H_f\delta\le1$。用第~\ref{sec:robust} 节的比较投影得到合法参数 $\alpha^\circ=\hat\alpha,k^\circ$，$|k-k^\circ|\le\delta/u_{\min}$。因 $|\alpha^\circ|<3$，增量不超过 $16L$。在比较响应 $y=2\alpha^\circ+k^\circ\Delta$ 上，快估计误差至多 $\eta_f$。故报 0 时父区间可与 $(-\infty,c_j+\eta_f]$ 相交，报 1 时与 $[c_j-\eta_f,\infty)$ 相交。子区间为 $[t,\mathcal H(z_j,t)]$，$t$ 由接收位决定。
+
+分别将每端斜率 $a\in[qu_j-1,u_j+1]$ 与比较响应 $y$ 的区间独立放大为矩形。对延迟 $\sigma$，检验速度
+\[
+ W(t)=\begin{cases}
+ ta,&t\le1+\sigma,\\
+ ta+(t-1-\sigma)(y-2a),&1+\sigma\le t\le2+\sigma,\\
+ (3+\sigma-t)(\sigma a+y),&2+\sigma\le t\le3+\sigma,\\
+ 0,&t\ge3+\sigma .
+ \end{cases}
+\]
+每段对 $a,y$ 的两个系数非负。故只需检查两端折点的并集加 0 和 4 共八个时刻，在每个时刻用一端全上界减另一端全下界，再反向。按层、按位取最大记 $P$。
+
+真实速度在 $T_j=2+\sigma_j$ 前相对 $W$ 误差至多 $(6+16L/u_{\min})\delta$，由 $\sigma_j\le1/2$、测量投影和两段积分得。故 $|V(T_j)|\le12.5$，制动输入小于 $16L$。估计 $k,\xi$ 的误差至多 $12\delta,25\delta$，制动段实际加速度相对 $-V(T_j)$ 误差至多 $(192L+26)\delta$。到制动结束时初始速度误差被抵消，再维持至 4 的附加速度误差至多 $(12L+26)\delta$。制动段内用初始误差线性衰减与加速度误差积分。综上整个窗口的速度误差与各终端指标至多 $H_f\delta$。因此 $P+2H_f\delta$ 为真实最坏峰值的上界。本节使用单独的终端常数 $H_f$。用浮点搜索提出正等待和噪声候选，再逐个用分数重算所有折点。所得为可行时延，不声称它是最大时延。
