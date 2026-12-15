@@ -1,0 +1,60 @@
+\section{共同试探最优改善的精确指数}\label{sec:common}
+限制所有设备首输入相同，数值可依赖树、时延和性能目标，后续控制和通信不受对称性限制。定义
+\[
+ A_q=\log(1/q),\quad A_r=\log(1/r),\qquad
+ \eta=\frac{2A_r}{A_q+A_r},\qquad
+ \kappa=\exp[-2A_q A_r/(A_q+A_r)]=q^\eta=r^{2-\eta}.
+\]
+\begin{theorem}\label{thm:common}
+共同试探的最优零时延改善在强弱两种服务下均为 $\Theta_L(\kappa^d)$。最大有益隔离长度在强服务下为 $\Theta_L(\kappa^d)$。弱服务的有益逐边时延比上确界在 $\Omega_L(\kappa^d/(d+1))$ 与 $O_L(\kappa^d)$ 之间，故 $d$ 次根极限也为 $\kappa$。
+\end{theorem}
+若 $3<L\le5$，$q=r=\kappa$。若 $L>5$，$q<\kappa<r$。因此后一范围内，共同首输入和全网强服务的最大零时延改善，除以自由首输入和逐边一位的最大改善，为 $\Theta_L((\kappa/r)^d)\to0$。换成前者的最大有益隔离长度与后者的最大有益逐边交付时延，结论相同。比较的是相对静默的改善量。两种总峰值均趋于 $S$。分界来自第二个凹二次函数的最坏斜率从边界移到内部。
+
+\subsection{偏离中心的切口}
+共同试探可整体反射为非负。取直径路径 $n$ 个点，$h=\lfloor\eta d\rfloor,\ b=n-h$，左侧 $h$ 个 H、右侧 $b$ 个 L。共同亏量 $D_c=1-z/Z$。充分大 $d$ 下两臂非空。由单向切口判据
+\[
+ 0<U_I-W_J\le K(q^h+r^b)-[B-q/(1-q)]D_c-(1+r)g.
+\]
+因 $B/q>3$，方括号为正。又 $2d\le n\le2d+1,\ q^h\le\kappa^d/q,\ r^b\le\kappa^d$，给出改善的上界及 $D_c=O_L(\kappa^d)$。
+
+此处无须交换两个实验。若两侧各前 $2m$ 个点均无长 $m$ 的等待段，则每侧各有两名早动者。式~\eqref{eq:return} 在 H 臂给 $v_i<qD_c/(1-q)$，在 L 臂给 $v_p>BD_c/(1-r)$。按同侧传递到切口仍分别小于和大于对应不动点，故与 $A_I>D_J$ 矛盾。切口固定邻域内阈值趋于 $Y_-$，由复合式直接得到。第~\ref{sec:delay} 节的局部时间改动遂给 $S-G+c_0\min(\tau,1/2)\le K_1\kappa^d$，常数只依赖 $L$。归一化和延拓读数同样保留共同试探约束。
+
+\subsection{两段改变偏移方向的构造}
+无须预知全网斜率。用式~\eqref{eq:quadratic} 的单位，小端为 $Y_-+4v$。令
+\[
+ R=1/r,\quad K'=2K_0,\quad C'=B/r+2K_0 E^2+1,\quad
+ t_*=\min\{\chi,S/64,(R-q)/K',1/4\}.
+\]
+当 $\beta\le Z/2,\ |v|\le t_*$，大端相对 $Y_+$ 的偏移除以 4 至多为
+\[
+ f(v)=\begin{cases}qv+C'\beta,&v\le0,\\Rv+K'v^2+C'\beta,&v\ge0.\end{cases}
+\]
+因为负的 $v$ 满足 $Rv+K'v^2\le qv$。取 $\vartheta=1/8$，$C''=C'+2R+2K'+2,\ K''=2K'$，并令
+\[
+ j_0=d-h,\quad J=2d-h+1,\quad
+ M'=2C''/(R-1),\quad N'=(C'+\vartheta)/(1-q).
+\]
+取
+\[
+ b_0=\min\left\{ Z/2,\ (R-1)/(2K''M'),\ t_*/[2(M'R+N'+\vartheta)]\right\},
+ \qquad \beta=b_0 r^{2d-h},\qquad z=Z-\beta .
+\]
+则 $b_0r\kappa^d\le\beta\le b_0\kappa^d\le b_0q^h$。定义
+\[
+ W_0=0,\qquad W_{p+1}=R W_p+K''W_p^2+C''\beta,\quad p<J .
+\]
+有 $W_p\le M'\beta R^p$。除以 $\beta R^p$ 逐步累加，常数项和至多为 $M'/2$，二次项在归纳假设下总和至多为 $K''M'^2\beta R^J/[R(R-1)]=K''M'^2b_0/(R-1)\le M'/2$。
+每层取
+\[
+ v_j=\begin{cases}W_{j_0-j},&0\le j\le j_0,\\
+ [v_{j-1}-(C'+\vartheta)\beta]/q,&j_0<j\le d,\end{cases}
+ \qquad e_j=W_{j_0+1+j}.
+\]
+外侧 $|v_j|\le N'\beta q^{-h}\le N'b_0$，所有偏移均在有效范围。$v_j$ 递减，$e_j$ 递增。由递推和平方和界
+\[
+ f(v_0)\le e_0,\quad f(v_j)\le v_{j-1}-\vartheta\beta,\quad
+ f(e_{j-1}+\vartheta\beta)\le e_j\quad(j\ge1).
+\]
+根或收到 0 取小端 $Y_-+4v_j$，收到 1 取 $Y_-+4(e_{j-1}+\vartheta\beta)$。用固定激励替换及同一阈值 $X$。响应在 $[Y_-+4v_j,Y_++4e_j]$，低目标另有上界 $Y_++4(v_{j-1}-\vartheta\beta)$（非根），故时刻 2 的边差至多 $S-4\vartheta\beta$，时刻一至多 $S-2\beta$。
+
+逐边服务取 $\omega=\vartheta\beta/[1000L(d+1)]$，$s_j=2j\omega$，故 $\tau\le\omega$ 可行。强服务取 $\tau\le\vartheta\beta/(1000L)$，全体先等隔离结束，再按 $s_j=\tau+2j\omega$ 执行，隔离后即时交付。两服务都有 $20s_j<\vartheta\beta$，按第~\ref{sec:achieve} 节实现，$G\le S-3\vartheta\beta$。共同试探弱服务的 $d+1$ 因子尚未消除。\hfill$\square$

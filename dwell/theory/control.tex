@@ -1,0 +1,107 @@
+\section{逐层只发送一位的实现}\label{sec:achieve}
+\subsection{明确的常数}
+取树中心为根，层号 $j=0,\ldots,d$。选
+\[
+ r<\sigma<\frac{q(1+B)}{B+qr},\qquad
+ \frac{B}{1-\sigma r}<a<\frac{q}{\sigma-q}.
+\]
+可取两开区间的中点。第一段非空，因为 $q(1-r^2)-B(r-q)=q(1-r)(B+r)>0$，上端小于一，用 $(1-q)B=q(1-r)/r$。第二段由第一段上界得到。取
+\begin{equation}\begin{aligned}
+ m_0&=\min\{q(a+1)-a\sigma,(a-B)/r-a\sigma\}>0,\\
+ \theta&=\min\{m_0/4,(\sigma-q)/(4(1-q)),1/16\},\\
+ M&=2(\theta+B)/(\sigma-r),\quad A_\sigma=(1-\sigma)^{-2},\\
+ \lambda&=\min\left\{Z/2,\frac{m_0}{2K_0(1+(E-a)^2)},\
+ \frac{M(1-r)}{2K_0(Mr+\theta+E)^2},\
+ \frac{\min(\chi,S/16)}{a+M+\theta}\right\},\\
+ \beta_j&=\lambda r^d\sigma^{-j},\qquad \zeta_j=\lambda r^{d-j},\qquad
+ u_j=2(Z-\beta_j)/(1-q).
+\end{aligned}\label{eq:graded}\end{equation}
+本节的 $M$ 为幅度常数。$0<\beta_j\le\zeta_j\le\lambda$，越靠近树心，实际先导 $u_j$ 越接近 $u_*$。定义
+\begin{equation}
+ e_0=0,\qquad e_j=[e_{j-1}+(\theta+B)\beta_j]/r+
+             K_0[e_{j-1}+(\theta+E)\beta_j]^2 .\label{eq:e}
+\end{equation}
+则 $e_j\le M\zeta_j$。将递推除以 $\zeta_j$，一次项的增量为 $(\theta+B)(r/\sigma)^j/r$，从 1 求到无穷至多 $M/2$。假设前项均满足界，二次项的增量至多 $K_0\zeta_j(Mr+\theta+E)^2$，其和至多 $K_0\lambda(Mr+\theta+E)^2/(1-r)\le M/2$。归纳完成。此处没有把指数底数放宽成 $r+\delta$，也没有损失 $1/d$ 因子。
+
+\subsection{理想响应}
+令 $\alpha=k u_j-\xi$，则 $\ell=\max\{q,(\alpha-1)/u_j\},\ u'=\min\{1,(\alpha+1)/u_j\}$。根或收到 0 时取小端 $Y_- -4a\beta_j$，收到 1 时取 $Y_-+4(e_{j-1}+\theta\beta_j)$。用式~\eqref{eq:pair} 反求增量并执行固定激励替换。理想响应为 $y=2\alpha+k\Delta$，告知所有子节点同一位 $\mathbf1_{\{y>X\}}$。不需知道父节点的斜率、参数或响应幅度。
+
+对所有观测与增益，
+\begin{equation}
+                 Y_--4a\beta_j\le y\le Y_++4 e_j. \label{eq:box}
+\end{equation}
+在负偏移下式~\eqref{eq:quadratic} 第一项为 $-q(a+1)\beta_j$，第二项至多 $[(B-a)/r+m_0/2]\beta_j$，因此还满足 $y\le Y_+-4(a\sigma+m_0/2)\beta_j$。正偏移时第二项占优并等于式~\eqref{eq:e}。两种偏移除以 4 的绝对值均不大于 $\chi$。激励替换不会越过真实包络。
+
+若父速度不超过 $X$，子减父至多 $S-2m_0\beta_j$，父减子至多 $S/2+4a\beta_j$。若父超过 $X$，父减子至多 $S-4\theta\beta_j$，子减父至多 $S/2+4e_j$。均不超过 $S-4\theta\beta_j$。事实上报 0 时只需父响应不高于 $X+S/8$，报 1 时只需不低于 $X-S/8$，因为 $(a+M+\theta)\lambda\le S/16$。该重叠用于短时测量。时刻一的最坏边差由式~\eqref{eq:first} 得 $S-2(\sigma-q)\beta_j/(1-q)\le S-4\theta\beta_j$。理想轨迹由 $0,\alpha,y,0,0$ 在时刻 $0,1,2,3,4$ 线性插值得到，全程均满足同一边界。
+
+\subsection{物理时序}
+取
+\[
+ \omega=\frac{\theta\beta_0}{1000LA_\sigma},\quad
+ 0\le\tau\le\omega,\qquad s_j=2j\omega .
+\]
+各台从首段测得 $\alpha$。在 $1+s_j$ 写 $u_j+\Delta$，在 $1+s_j+\omega$ 用该小段平均斜率与 $\alpha$ 之差除以 $\Delta$ 得 $k$，再得 $\xi$。计算 $y$ 并发送所述位，必于下一层改写前或恰好同时到达。时刻 $T_j=2+s_j$ 的实际速度为 $V=y+s_j\alpha$。施加 $u_j-(V+\alpha)/k$ 保持一单位，在 $3+s_j$ 写入 $\xi/k$ 并维持。由 $j\sigma^j\le A_\sigma$，有 $s_j\le2\theta\beta_j/(1000L)$。全部在 4 前完成。$|u_j|<2,|\alpha|<3,|y|<4,|\Delta|\le10L,|V|<5$，输入均小于 $200L$。
+
+把理想轨迹右移 $s_j$，左侧零延拓。实际速度与移后轨迹之差至多 $3s_j$，核验各折点即可。平移引入至多 $7s_j$，故边两端误差和至多 $20s_j<\theta\beta_j$。于是
+\begin{equation}
+ G\le S-3\theta\lambda r^d,\qquad
+ 0\le\tau\le\theta\lambda r^d/(1000LA_\sigma). \label{eq:achieve}
+\end{equation}
+结合式~\eqref{eq:cut}、\eqref{eq:delay} 即得定理~\ref{thm:scale}。预计算用 $O(d)$ 次实数运算，每个点在线 $O(1)$ 次。单播记账共 $|T|-1$ 位。可靠交付、短时测量和时钟精度不包括在载荷数内。
+
+\section{传感噪声、模型残差与多轴机械系统}\label{sec:robust}
+\subsection{联合界}
+考虑
+\[
+ \dot V_i=k_iU_i-\xi_i+w_i(t),\qquad |w_i|\le\rho,\qquad
+ \widetilde V_i=V_i+n_i,\quad |n_i|\le\nu .
+\]
+只使用速度读数，没有精确位置、加速度或其他参数旁路。误差有界可测，限于适定历史。强服务可以公开所有设备的首段实际平均加速度。终端要求改为 $k,\xi$ 估计误差、时刻 4 的速度及最后维持段加速度均不超过 $H(\rho+\nu)$，其中 $D_0=(1-q)/Z,\ H=60+(100+10D_0)L$。加速度界按几乎处处理解。基准仍为无误差静默值 $S$，故下述改善针对绝对安全要求。
+
+\begin{theorem}\label{thm:noise}
+目标为 $G\le S-\gamma$，$\gamma>0$。对充分大直径，存在只依赖 $L$ 的正数 $a_4,a_5$。若 $\gamma+\tau+\nu+\rho\le a_4 r^d$，则一位方案可行。反之即使强服务只要求运动峰值，也必须 $\gamma+\tau+\nu+\rho\le a_5r^d$。
+\end{theorem}
+\begin{proof}
+先取 $w_i$ 为常量，合并负载得到整个区间 $[-1-\rho,1+\rho]$。把速度、输入和有效负载都除以 $1+\rho$，输入上限仍不超过 $200L$，记 $G'=G/(1+\rho),\ \nu'=\nu/(1+\rho)$。不使用辨识要求。提供精确首斜率，随后至时刻 $1+\nu'/(200L+2)$ 提供首段的线性延拓。由式~\eqref{eq:first} 首输入绝对值小于 2，实际与延拓相差至多 $(200L+2)(t-1)$，故是合法历史。即使全网可观察所有命令，这段历史仍不透露任何新增益。误差结束时可免费公开已动者增益。未动者仍只有首斜率。
+
+分别检验固定隔离和读数延拓。这两种历史都能应用等待段证明，检验的是真实速度。由式~\eqref{eq:delay}
+\[
+ 2(1+q)(S-G')+c q^{4m+1}s_0
+ \min\{\max(\tau,\nu'/(200L+2)),1/2\}\le16ZK r^d .
+\]
+先用 $S-G'\ge S\rho/(1+\rho)$ 排除 $\rho>1$，再用 $S-G'\ge(\gamma+S\rho)/(1+\rho)$ 和 $\nu'\ge\nu/2$ 即得结论。两项时长没有相加，最大值和总和仅相差常数倍。
+
+反向令 $\delta=\rho+\nu$，取原来的时序和
+\begin{equation}
+ \tau\le\omega,\quad \delta\le\min\left\{\theta\beta_0/(4H),\ S/[8(2+10LD_0+2/\omega)]\right\}.\label{eq:noise}
+\end{equation}
+右端至少为 $r^d$ 的固定正倍数。算 $\hat\alpha=\Pi_{[qu_j-1,u_j+1]}\widetilde V(1)$，用其代替真斜率，$|\hat\alpha-\alpha|\le\delta$。将真 $k$ 投影到 $\hat\alpha$ 的条件区间得到 $k^\circ$，只供证明。因端点 Lipschitz 常数至多 $1/u_j\le D_0$，$|k-k^\circ|\le D_0\delta$。所以 $y^\circ=2\hat\alpha+k^\circ\Delta$ 是上述区间中的合法比较响应，增量由实际收到的位计算，不要求控制律在替换点连续。
+
+在 $t_j=1+s_j$ 改写，$t_j+\omega$ 只计算
+\[
+  \hat y_f=\hat\alpha+
+    [\widetilde V(t_j+\omega)-\widetilde V(t_j)]/\omega .
+\]
+误差至多 $(2+10LD_0+2/\omega)\delta\le S/8$。报告 $\mathbf1_{\{\hat y_f>X\}}$，每条边都符合允许的重叠判据。到 $T_j=t_j+1$，用完整保持段重估
+\[
+ \hat k=\Pi_{[q,1]}\frac{\widetilde V(T_j)-\widetilde V(t_j)-\hat\alpha}{\Delta},
+ \qquad \hat\xi=\Pi_{[-1,1]}(\hat k u_j-\hat\alpha).
+\]
+由 $|\Delta|\ge1/4$ 得 $|\hat k-k|\le12\delta,\ |\hat\xi-\xi|\le25\delta$。用 $(\hat\xi-\widetilde V(T_j))/\hat k$ 制动一段，再用 $\hat\xi/\hat k$ 维持。在 $[0,T_j]$ 真速度相对比较轨迹平移后误差至多 $3s_j+(6+10LD_0)\delta$，因首斜率误差和残差各积分至多 3，再加第二段的增益误差。故 $|\widetilde V(T_j)|<6$，制动输入至多 $7L$。制动加速度相对 $-V(T_j)$ 的误差至多 $(84L+26)\delta$，维持段加速度至多 $(12L+26)\delta$。计入平移，全程误差至多 $10s_j+H\delta$，终端各指标满足要求。两端误差和不超过 $2\theta\beta_j$，故 $G\le S-2\theta\lambda r^d$。
+\end{proof}
+
+\subsection{完全驱动机械系统的局部结论}
+考虑物理时间 $s$ 下工作点已平移至零的系统
+\[
+ M_i(Q)\ddot Q+C_i(Q,\dot Q)\dot Q+g_i(Q)=R_i U_i,\qquad
+ M_i(0)^{-1}R_i=\operatorname{diag}(k_{i\ell}),\quad M_i(0)^{-1}g_i(0)=\xi_i.
+\]
+输入坐标 $R_i$ 给定，$M_i$ 在公共邻域一致正定，$M_i^{-1}R_i$ 与 $M_i^{-1}g_i$ 局部一致 Lipschitz，$M_i^{-1}C_i(Q,v)v=O(\|v\|_\infty^2)$ 一致成立。$k_{i\ell}\in[q,1]$，$\|\xi_i\|_\infty\le1$。惯性可有非对角项，只要求在工作点的已知坐标下有上述结构。以最大分量范数计边差与变换后的输入，按轴并行，每边每轴一位，整个命令向量共享时钟。
+
+令 $s=ht,\ Q=h^2x,\ \dot Q=hV$。先截到固定邻域的首次退出。由输入限制，加速度一致有界，积分得在 $[0,4h]$ 位置为 $O(h^2)$，速度为 $O(h)$，故充分小的 $h$ 排除退出。可先施加输入饱和再由式~\eqref{eq:noise} 逐段验证饱和未触发。代回方程得残差 $\rho\le C_{\rm mech}h^2$。若另有黏性阻尼，通常只得 $O(h)$。用实际速度误差 $\epsilon_v$ 和交付上限 $\Delta_t$，在先以负载加速度为单位后
+\[
+  \gamma+\Delta_t/h+\epsilon_v/h+C_{\rm mech}h^2\le a_4r^d
+\]
+是充分条件。分配固定比例的余量给改善时，可取 $h$ 为 $r^{d/2}$ 的小常数倍，得到 $r^{3d/2}$ 量级的充分物理预算，不能将此作为光滑机械系统的普遍必要上限。
+
+若族包含独立仿射轴全体实例，必要界可从一轴直接移植。即使同一设备各轴共享未知 $k_i$，若各轴负载独立，首段其余轴的斜率可取区间中心 $(1+q)u_{i\ell}/2$，因为式~\eqref{eq:first} 给 $z_{i\ell}<1$，其他轴在整体首次改写前不会额外泄露 $k_i$。若同一设备各轴能错时探测、可使用别的精确传感通道，或非线性轨迹本身通过高阶导数暴露参数，必要性不自动成立。终端辨识只涉及工作点有效量，维持误差只在所述窗口内有效。
