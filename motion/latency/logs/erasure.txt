@@ -1,5 +1,0 @@
-free masks 16 L 1 cliques 16 code ((0, 0, 0, 0),)
-count masks 11 L 2 cliques 40 code ((0, 0, 0, 0), (0, 1, 1, 1))
-adjacent masks 8 L 4 cliques 16 code ((0, 0, 0, 0), (0, 0, 1, 1), (1, 1, 0, 0), (1, 1, 1, 1))
-full masks 1 L 16 cliques 1 code ((0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 1, 0), (0, 0, 1, 1))
-receiver runs 18432

@@ -1,5 +1,0 @@
-('high', 'https://arxiv.org/pdf/1611.01850', 'pdf')
-('opt', 'https://lup.lub.lu.se/search/files/5287726/4222336.pdf', 'pdf')
-('knots', 'abstract length', 0, ['https://doi.org/10.1016/0021-9045(79)90128-x'])
-('id', 'abstract length', 971, [])
-('event', 'abstract length', 1030, [])

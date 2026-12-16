@@ -1,4 +1,0 @@
-independent interval/elimination checks 2760 1675
-n 3 no witness in this grid
-n 4 no witness in this grid
-no single root order 5 (0, Fraction(1, 2), Fraction(1, 2), Fraction(1, 2), 1) 1/4 (0, 1, 2, 4, 3)

@@ -1,5 +1,0 @@
-('sw25', 'https://lmcs.episciences.org/15803/pdf', 'pdf')
-('hy26', 'https://arxiv.org/pdf/2308.05244', 'pdf')
-('hd25', 'https://arxiv.org/pdf/2311.18633', 'pdf')
-('edge24', 'abstract length', 1697, [])
-('sched24', 'https://arxiv.org/pdf/2202.12277', 'pdf')

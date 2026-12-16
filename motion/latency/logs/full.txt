@@ -1,8 +1,0 @@
-0 uniform 256 ok 256 maxpair first overall, mean and max scaled, peak force, effort 0.717240893 0.717240893 1.045887607 1.863622489 124.675785555 1.383815826
-1 corners 64 ok 64 maxpair first overall, mean and max scaled, peak force, effort 0.94141045 0.94141045 1.535049016 2.573741833 126.103547762 1.386747368
-2 alternating 64 ok 64 maxpair first overall, mean and max scaled, peak force, effort 0.94141045 0.94141045 1.501702171 1.928228467 126.712537344 1.386768988
-3 opposed 32 ok 32 maxpair first overall, mean and max scaled, peak force, effort 0.999906886 0.999906886 1.752543332 2.464627491 124.716760171 1.353261131
-4 opposed 32 ok 0 maxpair first overall, mean and max scaled, peak force, effort 1.000013815 1.000013815 1.752543332 2.464627491 124.716762555 1.353275823
-5 uniform 32 ok 32 maxpair first overall, mean and max scaled, peak force, effort 0.672951968 0.672951968 1.060186282 1.637578212 124.665123094 1.383231703
-6 uniform 64 ok 64 maxpair first overall, mean and max scaled, peak force, effort 0.863940431 0.863940431 1.042914429 1.688099335 336.262349884 1.472983113
-7 clean 32 ok 32 maxpair first overall, mean and max scaled, peak force, effort 0.672951968 0.672951968 5.064e-06 5.315e-06 124.551605087 1.383254048

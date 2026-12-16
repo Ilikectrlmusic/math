@@ -1,5 +1,0 @@
-alphabet cases 112
-C5^1 code=2 product=2 nodes=2 peak=41/19 product-peak=41/19
-C5^2 code=5 product=4 nodes=6 peak=17/8 product-peak=507/238
-C5^3 code=10 product=8 nodes=22767 peak=32763/15442 product-peak=2729/1286
-binary channels 53 pair tests 31755

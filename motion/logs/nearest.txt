@@ -1,6 +1,0 @@
-('rate', 'https://arxiv.org/pdf/2503.16817', 'pdf')
-('traces', 'https://arxiv.org/pdf/2402.06562', 'pdf')
-('worstcase', 'abstract length', 0, ['https://dspace.mit.edu/bitstream/1721.1/3278/1/P-2128-26981422.pdf', 'https://dspace.mit.edu/bitstream/1721.1/3278/1/P-2128-26981422.pdf'])
-('info', 'abstract length', 0, [])
-('design', 'http://webee.technion.ac.il/people/feuer/JournalPapers/56_Robust_Optimal_Experiment.pdf', 'pdf')
-('finite', 'https://arxiv.org/pdf/2409.11141', 'pdf')

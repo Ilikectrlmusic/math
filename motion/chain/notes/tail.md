@@ -118,7 +118,7 @@ $$
 * $P\ge x/100,\ E_2/2+P\ge x/100$，且 $43/20\le w\le3$ 上 $E_2+P\ge x/100$。
 * $E_3-\Delta/(1-q)\ge 7x/10,\ b_2-1\ge x/2$。
 
-[修订前日志](../logs/middle_early_tau_failed.txt) 保留了 $\tau\ge\alpha q^2$ 的失败，现行检验证书见 [日志](../logs/middle.txt)。涉及 $x$ 的商用代数消去 $x$ 因子后检验。相应的区间均未用浮点抽样代替证明。
+[修订前日志](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/chain/logs/middle_early_tau_failed.txt) 保留了 $\tau\ge\alpha q^2$ 的失败，现行检验证书见 [日志](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/chain/logs/middle.txt)。涉及 $x$ 的商用代数消去 $x$ 因子后检验。相应的区间均未用浮点抽样代替证明。
 
 **推论 F6.1（上边界）。** 令
 $$

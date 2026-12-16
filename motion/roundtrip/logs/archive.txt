@@ -1,4 +1,0 @@
-local links and math delimiters ok, checked archives 334
-runs 17472 matched to trajectories
-noise_runs 10752 matched to trajectories
-guard_runs 30720 matched to trajectories

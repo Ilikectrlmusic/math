@@ -1,10 +1,10 @@
 # 文献、适用边界与优先权风险
 
-2026-12-14，接续 [学院网页与项目核验](../../../evidence/background/official_profile.md)、[前轮文献核查](../../latency/evidence/READING.md) 与 [早期定位](../../network/evidence/READING.md)。学院列出的项目 62376171 涉及复杂攻击下的 EL 型多智能体安全防御控制。本阶段讨论通信不可用期间哪些控制动作必不可少，属于相近的基础问题。没有得到该项目资助、导师指导或实验数据。
+2026-12-14，接续 [学院网页与项目核验](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md)、[前轮文献核查](../../latency/evidence/READING.md) 与 [早期定位](../../network/evidence/READING.md)。学院列出的项目 62376171 涉及复杂攻击下的 EL 型多智能体安全防御控制。本阶段讨论通信不可用期间哪些控制动作必不可少，属于相近的基础问题。没有得到该项目资助、导师指导或实验数据。
 
 ## 检索口径
 
-[30 个检索式](search_round.py) 分别请求 Crossref 前 20 项。[本地快照](queries) 留存题名、年份字段、标识、查询和日期。600 个命中对应 552 个不同的 DOI，含重复工作、无关论文和报告。14 的首次请求出错，重取成功。00–15 以 EL 协同、通信与执行器更新、最坏控制及实验设计为主，16–23 补查信息传播、异步一致轮数和预览控制，24–29 补查非经典信息、图上环比值和少变量函数逼近。只对 [重点目录](catalog.csv) 中 31 个标识另按 DOI 核对 Crossref，结合 OpenAlex、Semantic Scholar 或公开稿记录阅读层次。6 项正文选读、19 项摘要、6 项仅书目。此前两份目录中已出现 5 个标识，不能全算新增。29.0 和 29.1 同题同作者，按一项工作考虑。年份缺失不据 DOI 猜测。公开稿只保存 URL 和内容散列，未分发正文或摘要副本。编号为查询号和从 0 起的返回顺序。
+[30 个检索式](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/roundtrip/evidence/search_round.py) 分别请求 Crossref 前 20 项。[本地快照](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/roundtrip/evidence/queries) 留存题名、年份字段、标识、查询和日期。600 个命中对应 552 个不同的 DOI，含重复工作、无关论文和报告。14 的首次请求出错，重取成功。00–15 以 EL 协同、通信与执行器更新、最坏控制及实验设计为主，16–23 补查信息传播、异步一致轮数和预览控制，24–29 补查非经典信息、图上环比值和少变量函数逼近。只对 [重点目录](catalog.csv) 中 31 个标识另按 DOI 核对 Crossref，结合 OpenAlex、Semantic Scholar 或公开稿记录阅读层次。6 项正文选读、19 项摘要、6 项仅书目。此前两份目录中已出现 5 个标识，不能全算新增。29.0 和 29.1 同题同作者，按一项工作考虑。年份缺失不据 DOI 猜测。公开稿只保存 URL 和内容散列，未分发正文或摘要副本。编号为查询号和从 0 起的返回顺序。
 
 ## 与张瑞梅团队的联系
 

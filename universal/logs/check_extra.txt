@@ -1,7 +1,0 @@
-test_bracket (__main__.More.test_bracket) ... ok
-test_tiny_game (__main__.More.test_tiny_game) ... ok
-
-----------------------------------------------------------------------
-Ran 2 tests in 0.514s
-
-OK

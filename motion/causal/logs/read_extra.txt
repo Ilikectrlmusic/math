@@ -1,7 +1,0 @@
-('17.0', 'abstract length', 673, [])
-('17.1', 'abstract length', 966, [])
-19.6 22
-('19.6', 'abstract length', 0, [])
-('19.9', 'abstract length', 1050, [])
-('20.0', 'abstract length', 0, [])
-('21.0', 'abstract length', 1320, [])

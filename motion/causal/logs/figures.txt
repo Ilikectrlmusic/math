@@ -1,1 +1,0 @@
-example hub_06 4 breakpoint times [ 0.         0.5        1.         1.0000002  2.0000002 26.0000002]

@@ -1,6 +1,0 @@
-Collecting networkx==3.5
-  Downloading networkx-3.5-py3-none-any.whl.metadata (6.3 kB)
-Downloading networkx-3.5-py3-none-any.whl (2.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 2.0 MB/s  0:00:01
-Installing collected packages: networkx
-Successfully installed networkx-3.5

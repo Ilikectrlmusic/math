@@ -19,3 +19,13 @@ paper/*.log
 paper/*.fls
 paper/*.fdb_latexmk
 .DS_Store
+**/paper/*.log
+**/paper/*.pdf
+**/paper/*.fls
+**/paper/*.fdb_latexmk
+**/paper/*.xdv
+*.ilean
+*.olean
+.lake/
+orders/profiles.log
+/replay/

@@ -1,0 +1,222 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm,headheight=13.6pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,graphicx,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{17364C}
+\definecolor{sea}{HTML}{087569}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea]{hyperref}
+\hypersetup{pdftitle={Optimal comparison profiles of linear orders},pdfauthor={Research draft}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Lin}{\operatorname{Lin}}
+\newcommand{\ov}[1]{\overline{#1}}
+\newcommand{\card}[1]{\lvert#1\rvert}
+\setlength{\emergencystretch}{1em}
+\setlength{\parindent}{1.1em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Optimal comparison profiles of linear orders}
+\fancyhead[R]{\small\color{sea}Research draft}
+\fancyfoot[C]{\small\thepage}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink} Optimal comparison profiles of linear orders\par}
+\medskip
+{\small 16 December 2026 \qquad AI-assisted research draft for independent review}
+\end{center}
+\begin{abstract}
+Given $p$ linear orders on $m$ points, record the $p$ comparison bits for each ordered pair of distinct points. We prove that the largest possible number of profiles is $\min\{m(m-1),2^p\}$. One construction for each $p$ attains both the maximum size of a separating configuration and the minimum size of a configuration realizing every profile. The induction adds two orders at a time and controls the missing profiles by a distinguished extra point. For an infinite set $V$, the minimum size of a separating family and the topological density of the space of linear orders both equal $\log_2 |V|$ in ZFC. These conclusions answer questions posed by Haddad, Miyakawa, Pouzet and Tatsumi in 2021. For prescribed well-order types, a count of increasing runs determines when cofinality is an additional obstruction. The finite extremal theorem and the infinite cardinal criteria have accompanying Lean proofs.
+\end{abstract}
+
+\section{The two thresholds}
+A family of orders is indexed, so repetitions are allowed. Write $a_i(x)$ for the rank of $x$ in order $i$. Our convention for the profile of an ordered pair is
+\[
+    b(x,y)=(\mathbf 1_{a_i(x)>a_i(y)})_{i=1}^p,\qquad x\ne y.
+\]
+Reversing all comparisons gives the equivalent convention using precedence. A family \emph{separates} if all $m(m-1)$ profiles are distinct. It \emph{covers} if every binary word of length $p$ occurs. Geometrically the latter asks that the differences of distinct points in $\mathbb R^p$ meet all open orthants. A coordinate tie may be broken arbitrarily since it contributes no strict profile on that pair.
+
+Haddad, Miyakawa, Pouzet and Tatsumi \cite{hmpt} related separation to hereditary rigidity, obtained the counting bound, and attained it for tournaments. They asked whether the same bound is sharp for linear orders, indicating $m=8$ as the first undecided case in Section IV. The construction below also deals with the opposite size inequality.
+
+\begin{thm}\label{main}
+The maximum number of distinct profiles on $m$ points in $p$ linear orders is
+\[
+              \min\{m(m-1),\ 2^p\}.
+\]
+For each fixed $p$, one may choose orders on a countable list of points whose restrictions to every initial segment attain this maximum.
+\end{thm}
+\begin{cor}\label{finite}
+For $m\ge2$, the minimum number of linear orders separating the ordered pairs is
+$h_{\Lin}(m)=\lceil\log_2(m(m-1))\rceil$.
+For $p\ge1$, the minimum number of points covering all profiles is
+$N_p=\lceil(1+\sqrt{1+4\cdot 2^p})/2\rceil$.
+\end{cor}
+Repeated orders can be dropped in a separating family, so indexing does not affect the minimum. The two conclusions of the corollary follow by comparing the two terms in Theorem~\ref{main}. For $m\le 1$ separation is vacuous. For $p=0$, an ordered pair, whenever available, realizes the unique empty word.
+
+\section{An extra point for the induction}
+For $p\ge2$ set
+\[
+ n=\left\lfloor\frac{1+\sqrt{1+4\cdot 2^p}}2\right\rfloor,\qquad
+ r=2^{p-1}-\binom n2 .
+\]
+Then $1\le r<n$. The product of two consecutive positive integers can equal a power of two only when the factors are 1 and 2. Since $b(y,x)=\ov{b(x,y)}$ is the bitwise complement of $b(x,y)$, call a complementary pair of words a \emph{class}. Normalize the class by using the word whose first bit is zero. An unordered pair of points realizes exactly one class.
+
+\begin{lemma}\label{extra}
+There are $n$ ordinary points and one extra point $*$ with distinct ranks along each axis such that
+\begin{enumerate}
+\item the ordinary pairs have distinct classes and the edges from $*$ cover all $r$ missing classes,
+\item if $2r\ge n$, the edges from $*$ give only missing classes, each once or twice. A repeated class has the same directed word on both edges oriented from $*$.
+\end{enumerate}
+\end{lemma}
+
+\noindent
+For $p=2$ take $(0,1),(1,0)$ and $*=(2,2)$. For $p=3$ take $(0,0,1),(1,2,0),(2,1,2)$ and $*=(3,-1,-1)$. Direct comparison verifies the two assertions. In the induction below the second assertion matters only when $2r\ge n$. It lets us control the orientation of the new comparisons even when an old class occurs twice.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.97\linewidth]{construction.pdf}
+\caption{Left, two split groups $i<j$. The labels give the two new raw bits in the direction from $i$ to $j$. Each of the four possibilities occurs. Right, the $m=8$ example in Section~\ref{eight}. The first three comparison bits index rows, the last three index columns. An entry $xy$ denotes an ordered pair. The extra point supplies the eight starred words.}
+\label{fig}
+\end{figure}
+
+\subsection{How to add two axes}
+Write $n',r'$ for the parameters at $p+2$. Comparing consecutive triangular numbers with $4\cdot 2^{p-1}$ gives
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Range & $n'$ & $r'$ \\
+\midrule
+$4r<n$ & $2n-1$ & $4r+n-1$\\
+$n\le 4r<3n$ & $2n$ & $4r-n$\\
+$3n\le 4r$ & $2n+1$ & $4r-3n$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each old class has four extensions, indexed by the two-bit suffix of the normalized word. The parity of a suffix is the sum of its two bits modulo two. Simultaneously complementing these two bits preserves parity.
+
+Split selected old points into groups of two copies. Keep each group consecutive on every old axis, choosing its internal order separately on each axis. Number the $m_0$ groups in any order. On the two new axes give group $i$ the respective pairs of coordinates
+\[
+                  \{\pm 2(m_0+1-i)\},\qquad\{\pm 2i\}.
+\]
+Either copy can receive the positive coordinate on each axis. Between groups $i<j$ the first new bit depends only on the copy in $i$, the second only on the copy in $j$. Therefore their four edges realize all extensions of their old class. On the internal edge of each group the old comparison bits are entirely free.
+
+Consider a single point $P$ placed at the position of an old point distinct from the split points. With $o$ groups listed first, put it at $(0,2o+1)$ on the new axes. Its comparisons to any particular group have the same old bits on both copies. The following are the only restrictions on internal edges.
+\begin{itemize}
+\item For $i\le o$, $P$ is between the copies on the first new axis and above both on the second. Its two suffixes have a fixed second bit and opposite first bits. The internal suffix is unrestricted.
+\item For $i>o$, $P$ is between the copies on both axes. Its suffixes form the complementary pair of whichever parity we prescribe. The internal suffix must have that parity and either suffix of that parity can be used.
+\end{itemize}
+Indeed in the second case the signs of one copy on the two axes determine one suffix and those of the other copy are opposite. Interchanging the two copies exchanges the suffixes. The internal order on the first old axis can also be set freely. This proves the claims after normalization.
+
+\subsection{The two cases with small old remainder}
+\begin{proof}[Proof of Lemma~\ref{extra}, induction step]
+\emph{Case 1.} Suppose $4r<n$. Set aside one ordinary point $x$ and split the other $n-1$ ordinary points. Discard the old extra point. Replace $x$ by two adjacent points $P,Q$ on the old axes and set
+\[
+      P=(-2n,0),\qquad Q=(2n,2k+1),\qquad k=n-4r
+\]
+on the new axes. Point $P$ is ordinary and $Q$ is the new extra point.
+
+For each split group the edges from $P$ realize two extensions of its old class with $x$. The edges from $Q$ have the opposite first suffix bit. In the first $k$ groups they realize the same extension twice in the same direction. In each remaining group they realize both remaining extensions. All these sets are independent of the internal choices. Give the edge $PQ$ any old missing class by ordering $P,Q$ within their block on the old axes. The extensions left uncovered consist of $4r-1$ from old missing classes and $k$ from the first $k$ groups. Assign these $4r-1+k=n-1$ extensions bijectively to the unrestricted internal edges. All ordinary pairs are distinct in class and the edges from $Q$ give exactly the required missing classes, with the stated repetition property.
+
+\medskip
+\emph{Case 2.} Suppose $n\le 4r<3n$ and $2r<n$. Split all $n$ ordinary points. Keep the old extra point as $P$ with $o=n$. From each old missing class, $P$ covers at least two extensions. Among the $4r$ extensions of these classes at most $2r<n$ are still required. Choose $n$ different extensions including all required ones, and assign them to the $n$ unrestricted internal edges. All ordinary pairs are distinct in class. The extra point covers the rest and $2r'<n'$.
+
+\medskip
+\noindent\textbf{Preparing the remaining cases.}
+Now $2r\ge n$. Split all $n$ ordinary points. Let $P$ occupy the position of the old extra point. Every old missing class $c$ has a representative group $f(c)$, and a subset $D$ of $d=n-r$ such classes has a second group $g(c)$. In this latter case the directed words from $P$ on the old axes agree by induction.
+
+Choose nested subsets $B\subseteq A\subseteq D$. Require that $P$ be between both copies on both axes in groups $f(c)$ for $c\in A$ with even suffixes, and in groups $g(c)$ for $c\in B$ with odd suffixes. List all other groups first, so that $o=n-|A|-|B|$ and the placement described above implements all these choices. The account for a single old missing class is as follows.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Class & Distinct extensions at $P$ & Missing even & Missing odd \\
+\midrule
+$c\notin A$ & 2 & 1 & 1\\
+$c\in A\setminus B$ & 3 & 0 & 1\\
+$c\in B$ & 4 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first row the two groups of a repeated class have the same fixed second bit after normalization. In the second row one suffix is repeated. In every row a repetition consists of exactly two equal directed words from $P$. Consequently $r-|A|$ even and $r-|B|$ odd extensions are available for internal edges. Of the $n$ internal edges, $|A|$ require even suffixes and $|B|$ require odd ones. We may give each forced edge a different available extension of the required parity and then use any remaining extensions for the free edges, provided that
+\[
+             2|A|\le r,\qquad 2|B|\le r,\qquad 2r-|A|-|B|\ge n.
+\]
+
+\emph{Case 3.} Suppose $2r\ge n$ and $4r<3n$. Let $P$ be the new extra point. Set
+\[
+ |A|=\lceil(2r-n)/2\rceil,\qquad |B|=\lfloor(2r-n)/2\rfloor .
+\]
+These sizes are at most $d$ because $2r-n\le2(n-r)$. Also $2|A|\le 2r-n+1\le r$ since $r<n$. The number available is exactly $n$. Assigning all these extensions leaves exactly the classes realized by $P$ missing among ordinary edges. The repetition property follows from the table.
+
+\medskip
+\emph{Case 4.} Suppose $4r\ge3n$. Use $A=B=D$ and make $P$ ordinary. Its $2n$ comparisons are all distinct in class. The available extensions number $4r-2n\ge n$, and $2d\le r$. Assign $n$ different available extensions to the internal edges as above. The remaining ones come from old classes with just one representative group. Put the new extra point $Q$ next to $P$ on the old axes and at $(1,-2o-1)$ on the new ones. For every single representative group it is still between the two copies on the first new axis but below both on the second. Its comparisons therefore give both extensions omitted by $P$ for that group. This covers every remaining class. Since $2r'=8r-6n<2n+1=n'$, no multiplicity condition is required. This completes the induction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Each of the two terms in the bound is immediate by counting. For $p\ge2$, list the $n$ ordinary points of Lemma~\ref{extra} in any order, then $*$, and then append arbitrarily many further points, placing the tail after the original list in every order. An initial segment of length at most $n$ separates, and one of length at least $n+1$ covers. For $p=1$ any linear order works. The case $p=0$ was noted above.
+\end{proof}
+
+\subsection{The eight-point check}\label{eight}
+The six orders below list objects from smallest to largest rank. They are the ordinary points produced after two induction steps from the planar base case.
+\[
+ \begin{array}{ccc}
+   56123478 & 34785612 & 56874312 \\
+   78125634 & 13687542 & 86421357
+ \end{array}
+\]
+The 56 distinct profiles omit just $000000$, $000010$, $001000$, $001010$ and their complements. This gives $h_{\Lin}(8)=6$. Insert point 9 at the end of orders 1, 2, 4, 6 and after the fourth entry in orders 3 and 5. Every missing profile now occurs twice, as seen by comparing the new point to the old ones. Figure~\ref{fig} shows the original 56 entries.
+
+\paragraph{Construction cost.}
+At each induction step only the missing classes and the comparisons from the extra point need be stored beyond the coordinates. Even in Case 1 the additional old classes to track are just the $n-1$ incident to $x$. All required lists have length $O(n)$. With $p$-bit words one can implement a step in $O(pn)$ elementary bit and comparison operations on ranks of $O(p)$ bits each, using radix sorting to order the classes. The sizes grow geometrically. The resulting rank table can thus be generated in time proportional to its $O(pn)$ entries on a word RAM with $O(p)$-bit words. Exhaustive testing of all pairs is unnecessary for the construction.
+
+\section{Infinite sets and topological density}
+Let $V$ be infinite of cardinality $\kappa$. Give $\Lin(V)$ the subspace topology inherited from $\{0,1\}^{V\times V}$ by identifying an order with its strict comparison relation. Put $\log_2\kappa=\min\{\lambda:\kappa\le 2^\lambda\}$. The question about removing the generalized continuum hypothesis appears after Lemma 18 of \cite{hmpt}.
+
+\begin{thm}\label{density}
+In ZFC,
+\[
+         h_{\Lin}(\kappa)=d(\Lin(V))=\log_2\kappa ,
+\]
+where $d$ denotes the least size of a dense subfamily. The dense family may consist entirely of well-orders.
+\end{thm}
+\begin{proof}
+A family is dense exactly when on any finite subset of $V$ it realizes every order of that subset. Indeed the endpoints of finitely many prescribed comparisons form a finite set. Conversely one can prescribe all comparisons on a finite set, and any order there extends to $V$. A dense family separates ordered pairs. For distinct ordered pairs $(x,y)$ and $(u,v)$ off the diagonal, $x<y$ and $v<u$ can be imposed together. If $x\ne u$, place $x$ first and $u$ last among the endpoints. If $x=u$, place $v$ before $x$ before $y$. This proves the middle inequality of $\log_2\kappa\le h_{\Lin}(\kappa)\le d(\Lin(V))$, the first being the injection of ordered pairs into the binary cube.
+
+For the reverse inequality take a set $I$ of cardinality $\lambda=\log_2\kappa$ and an injection $e:V\to\{0,1\}^I$. Fix a well-order of $V$. For every finite $F\subseteq I$ and every linear order of the finite pattern set $\{0,1\}^F$, sort $V$ by $e(x)|_F$, using the fixed well-order within ties. Each resulting order is a finite ordinal sum of well-orders. There are at most $\lambda$ choices, since $\lambda$ is infinite. Given any finite $U\subseteq V$, choose a differing coordinate for each pair of elements of $U$ and take $F$ to be the union of these singletons. The traces on $U$ are distinct. Ordering the patterns can now realize any prescribed order on $U$, proving density.
+\end{proof}
+The density here concerns a space of relations. The argument imposes no restriction on the density of the interval topology of an individual order of cardinality $\kappa$.
+
+\input{types}
+\section{Verification and scope}
+The files under \nolinkurl{formal/Orders} contain the Lean 4 proof, checked with version 4.19.0 and a pinned mathlib. For actual linear orders the key declarations are
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Statement & Declaration under \texttt{Profiles}\\
+\midrule
+Finite bound and attainment & \texttt{FiniteOrders.count}, \texttt{FiniteOrders.maximum}\\
+Separation and coverage & \texttt{FiniteOrders.separation\_iff}, \texttt{FiniteOrders.coverage\_iff}\\
+Finite restrictions and closure & \texttt{InfiniteOrders.closure\_iff}\\
+Infinite separation & \texttt{InfiniteOrders.infinite\_separation}\\
+Density & \texttt{InfiniteOrders.product\_density}\\
+Well-orders & \texttt{InfiniteOrders.wellorder\_density}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The infinite criteria use the equivalent formulation with an arbitrary index set $I$ and the inequality $|V|\le 2^{|I|}$. The indexed finite theorem uses the same separation predicate. The initial-segment observation, the prescribed-type results of Section~\ref{types}, the operation count and the physical application are stated here as ordinary mathematical deductions. The machine-checked statements and their logical assumptions can be inspected in \nolinkurl{formal/axioms.log}. A separate implementation in \nolinkurl{src/optimal.py} constructs rank tables, with an independent pair enumerator in \nolinkurl{src/check_optimal.py}. The check for $1\le p\le27$ uses no search for orders.
+
+This draft and its proof scripts were prepared with AI assistance. They await independent human review. The reference identifies the questions addressed. Priority relative to other possible solutions remains unverified.
+
+\begin{thebibliography}{1}
+\bibitem{hmpt}
+L. Haddad, M. Miyakawa, M. Pouzet and H. Tatsumi.
+\emph{Hereditary rigidity, separation and density. In memory of Professor I.G. Rosenberg.}
+51st IEEE International Symposium on Multiple-Valued Logic, 2021, pp. 62--67.
+\href{https://doi.org/10.1109/ISMVL51352.2021.00020}{doi.org/10.1109/ISMVL51352.2021.00020}.
+\href{https://arxiv.org/abs/2104.00292}{arXiv 2104.00292}.
+\bibitem{er}
+P. Erd\H os and R. Rado.
+\emph{A partition calculus in set theory.}
+Bulletin of the American Mathematical Society 62 (1956), 427--489.
+\href{https://doi.org/10.1090/S0002-9904-1956-10036-0}{doi.org/10.1090/S0002-9904-1956-10036-0}.
+\end{thebibliography}
+\end{document}

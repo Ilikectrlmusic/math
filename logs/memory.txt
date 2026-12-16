@@ -1,2 +1,0 @@
-rational intercept a 1.71149487892285397867040256 irrational beta 1.10997078210823933056998767
-symbolic identities checked

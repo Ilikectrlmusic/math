@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Offline verification of the migration checkpoint. Never replace tracked results.
+# Offline verification of the reference data. Never replace tracked results.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
 case "$#" in
@@ -10,8 +10,8 @@ esac
 unset PYTHONOPTIMIZE
 export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 export LC_ALL=C.UTF-8
-sha256sum --quiet -c MIGRATION.sha256
-echo 'All files listed in dwell/MIGRATION.sha256 are intact.'
+sha256sum --quiet -c CHECKSUMS.sha256
+echo 'All files listed in dwell/CHECKSUMS.sha256 are intact.'
 PY=python3
 "$PY" --version
 work=$(mktemp -d)
@@ -36,7 +36,7 @@ from research_notes.rank_scratch.postest import test
 test((2,4,3,4,4),True)
 PY
 cmp "$work/example.txt" logs/transfer_example.txt
-echo 'Five-node scratch counterexample replayed. This does not validate the open conjecture.'
+echo 'Five-node counterexample matched the reference trace.'
 if [[ "$#" == 0 ]]; then exit 0; fi
 # The optional numerical replay always runs in a new copy, keeping the snapshot intact.
 mkdir -p replay

@@ -1,12 +1,12 @@
 # 本轮文献核对与优先权风险
 
-核对日 2026-12-14。此前的[作者、项目及身份核对](../../../evidence/background/official_profile.md)、[作者索引](../../../evidence/background/author_index.csv)、[上一轮文献表](../../roundtrip/evidence/catalog.csv) 继续适用。本轮检查顺序决策、有限精度和约束图。所作对照只适用于实际查到的版本。全文可取得不等于通读完毕。
+核对日 2026-12-14。此前的[作者、项目及身份核对](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md)、[作者索引](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/author_index.csv)、[上一轮文献表](../../roundtrip/evidence/catalog.csv) 继续适用。本轮检查顺序决策、有限精度和约束图。所作对照只适用于实际查到的版本。全文可取得不等于通读完毕。
 
 ## 数据来源和范围
 
-[22 条英文检索式](search_stage.py) 对应 [Crossref 命中快照](queries)。含重复共 439 项、391 个不同 DOI。[本轮目录](catalog.csv) 的 24 条记录逐条匹配 DOI，7 条选读正文，12 条依据摘要，5 条仅书目。两条与以前 motion 文献表有重复。00.6 于本年建档但卷期为 2027 年，仅作线索。18.6 在线和卷期不同。18.0 的 Crossref 记录缺作者，按 [OpenAlex 的同 DOI 记录](https://openalex.org/W2744608379) 补并保留 [PubMed 入口](https://pubmed.ncbi.nlm.nih.gov/28809715/)。年份按 published、print_date、online 分列。18 号查询最初返回非成功状态，换较短词组后取回快照。19.6 首次书目请求失败，重试取得元数据。星图检索式 16 含不少无关图论记录，未把命中数当作查新覆盖率。
+[22 条英文检索式](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/evidence/search_stage.py) 对应 [Crossref 命中快照](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/evidence/queries)。含重复共 439 项、391 个不同 DOI。[本轮目录](catalog.csv) 的 24 条记录逐条匹配 DOI，7 条选读正文，12 条依据摘要，5 条仅书目。两条与以前 motion 文献表有重复。00.6 于本年建档但卷期为 2027 年，仅作线索。18.6 在线和卷期不同。18.0 的 Crossref 记录缺作者，按 [OpenAlex 的同 DOI 记录](https://openalex.org/W2744608379) 补并保留 [PubMed 入口](https://pubmed.ncbi.nlm.nih.gov/28809715/)。年份按 published、print_date、online 分列。18 号查询最初返回非成功状态，换较短词组后取回快照。19.6 首次书目请求失败，重试取得元数据。星图检索式 16 含不少无关图论记录，未把命中数当作查新覆盖率。
 
-[抓取脚本](read_stage.py) 通过公开元数据与作者稿入口尝试获取合法版本。12.7 的旧 Optimization Online 地址失效，换用公开新地址。作者稿与期刊排版、定理编号或表述可能不同。表内给出链接和读取时的文件散列，论文正文未放入仓库。不可用入口、无可靠摘要、仅题名的条目不推测贡献。公开检索没有覆盖所有中文学位论文、付费引文网络或未公开在审稿。本轮没有重新做全作者滚动普查。
+[抓取脚本](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/evidence/read_stage.py) 通过公开元数据与作者稿入口尝试获取合法版本。12.7 的旧 Optimization Online 地址失效，换用公开新地址。作者稿与期刊排版、定理编号或表述可能不同。表内给出链接和读取时的文件散列，论文正文未放入仓库。不可用入口、无可靠摘要、仅题名的条目不推测贡献。公开检索没有覆盖所有中文学位论文、付费引文网络或未公开在审稿。本轮没有重新做全作者滚动普查。
 
 ## 张瑞梅老师的工作与本文的具体联系
 

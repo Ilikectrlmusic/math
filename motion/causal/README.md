@@ -1,5 +1,7 @@
 # 同步约束图如何改变欧拉–拉格朗日团队的通信收益
 
+[机械臂研究目录](../README.md) · [复现指南与大型原始轨迹](../../REPRODUCE.md#历史轨迹)。下文涉及的原始轨迹需按子项目单独恢复。
+
 2026 年 12 月 14 日 · 阶段研究稿。接续 [上一轮的团队界与回传问题](../roundtrip/README.md)。尚未投稿、未经人工同行评审，无作者或资助署名。
 
 **研究问题**　每台机械臂的惯量与恒定负载未知，初始对齐静止。要求在校准窗口内保持同步，同时让每台在截止前辨识自身参数。若执行器每次改写力矩后至少要保持 $h$，给定速度差容限 $\epsilon$，最大可保证的 $h$ 是多少？用小尺度极限 $H=\lim h_*/\epsilon$ 表示答案。越大对执行器越宽松。比较的是最坏条件下能够容忍的最短保持时间，不是累计发送次数或平均跟踪误差。
@@ -49,7 +51,7 @@ $$
 | [C8](notes/delay.md) | 固定正时延下，星形与全体速度约束的严格分离 |
 | [计算记录](notes/experiments.md) | 线性规划、精确算术、闭环、配对统计、失败数据与积分复核 |
 | [文献核对](evidence/READING.md) | 张瑞梅等作者稿与相关工作的比较、查新风险、阅读层级 |
-| [进度及质疑](PROGRESS.md) | 仍未证明的部分、修改原因与下轮问题 |
+| [进度及质疑](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/PROGRESS.md) | 仍未证明的部分、修改原因与下轮问题 |
 
 ![同一条件下的力矩配对与星形约束反例](figures/physical.png)
 
@@ -68,7 +70,7 @@ bash rerun.sh
 sha256sum -c logs/numerical.sha256
 ~~~
 
-脚本重新生成 results 和 figures 中的产品。运行日志按步骤保存在 logs。不同 BLAS、字体和 PDF 渲染环境可能改变文件字节。当前同机 [干净复算](logs/clean_replay.txt) 的 146 个结果文件和 4 个图形文件逐字节一致。[检索脚本](evidence/search_stage.py) 与数值复现分离，不需要下载论文才能复算。原始探索在 logs，历史反例文件均不导入运行代码。
+脚本重新生成 results 和 figures 中的产品。运行日志按步骤保存在 logs。不同 BLAS、字体和 PDF 渲染环境可能改变文件字节。当前同机 [干净复算](logs/clean_replay.txt) 的 146 个结果文件和 4 个图形文件逐字节一致。[检索脚本](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/evidence/search_stage.py) 与数值复现分离，不需要下载论文才能复算。原始探索在 logs，历史反例文件均不导入运行代码。
 
 ## 适用范围和责任说明
 

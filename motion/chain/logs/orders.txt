@@ -1,3 +1,0 @@
-21/10 5 {'positive': 29993, 'end-H': 26, 'internal': 1406, 'negative': 1279, 'end-L': 16, 'split': 48} exact schedule checks passed
-56/25 6 {'positive': 29993, 'end-H': 26, 'internal': 1406, 'negative': 1279, 'end-L': 16, 'split': 48} exact schedule checks passed
-17/8 11/2 {'end-H': 1220, 'end-L': 754} 31-node one-sided cores passed

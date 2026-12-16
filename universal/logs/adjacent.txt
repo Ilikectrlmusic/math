@@ -1,3 +1,0 @@
-('fluid', 'abstract length', 567, [])
-('groot', 'https://arxiv.org/pdf/1604.06512', 'pdf')
-('poll', 'https://arxiv.org/pdf/2112.14898', 'pdf')

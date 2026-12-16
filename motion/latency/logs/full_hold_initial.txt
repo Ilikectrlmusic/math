@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/workspace/math/motion/latency/tests/full_hold.py", line 110, in <module>
-    if __name__=='__main__':main()
-                            ^^^^^^
-  File "/workspace/math/motion/latency/tests/full_hold.py", line 104, in main
-    assert upper>1
-           ^^^^^^^
-AssertionError

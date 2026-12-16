@@ -17,7 +17,6 @@ case "${1:-experiments}" in
     run_stage tests.extra
     ;;
   paper)
-    python evidence/catalog.py
     run_stage src.figures
     bash paper/build.sh 2>&1 | tee logs/replay/typeset.txt
     ;;
@@ -36,7 +35,6 @@ PY
     done
     bash run.sh test
     if [[ "${1:-experiments}" == all ]];then
-       python evidence/catalog.py
        bash paper/build.sh 2>&1 | tee logs/replay/typeset.txt
     fi
     ;;

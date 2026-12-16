@@ -91,4 +91,4 @@ $x_{\rm N}$ 是 N 的正前缀斜率 $.1$ 最优轨迹，使用 [late_bound.py](
 
 ## 5. 数值实现的边界
 
-$10^{-15}$ 量级的归一化读数误差对浮点实现苛刻。扩展精度的角点试验中，单个 $c$ 坐标出现超过精确实数上界的结果，见 [首次报警](../logs/joints_initial.txt) 及 [差值](../logs/joints.txt)。[独立高精度程序](../tests/mp_joints.py) 只读取参数与噪声，重新计算全部闭环输入和读数，不使用扩展精度的决策或真值估计。精度实验只用于交叉验证，不替代本节的连续时间不等式。归一化时间的微小首段及理想化读数条件是实质局限。
+$10^{-15}$ 量级的归一化读数误差对浮点实现苛刻。扩展精度的角点试验中，单个 $c$ 坐标出现超过精确实数上界的结果，见 [首次报警](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/latency/logs/joints_initial.txt) 及 [差值](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/latency/logs/joints.txt)。[独立高精度程序](../tests/mp_joints.py) 只读取参数与噪声，重新计算全部闭环输入和读数，不使用扩展精度的决策或真值估计。精度实验只用于交叉验证，不替代本节的连续时间不等式。归一化时间的微小首段及理想化读数条件是实质局限。

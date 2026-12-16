@@ -2,7 +2,7 @@
 
 ## 证据范围
 
-身份、项目、教师历年论文清单和用户原列 18 项沿用上级项目 evidence 目录，尤其是 [师资证据](../../evidence/background/official_profile.md)。本阶段选用 [学院页面](https://ccs.scu.edu.cn/info/1383/1141.htm)列出的欧拉–拉格朗日多智能体安全防御控制项目 62376171 作为方向背景。未声称受该项目资助。无教师参与、联系或背书。
+身份、项目、教师历年论文清单和用户原列 18 项沿用上级项目 evidence 目录，尤其是 [师资证据](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md)。本阶段选用 [学院页面](https://ccs.scu.edu.cn/info/1383/1141.htm)列出的欧拉–拉格朗日多智能体安全防御控制项目 62376171 作为方向背景。未声称受该项目资助。无教师参与、联系或背书。
 
 本轮用 Crossref 题名、书目字段，并沿开放索引和作者稿追踪。search.py、target.py、ident.py、follow.py、geometry.py 共 85 组查询，82 份响应存于 queries/，1,424 个条目，按小写 DOI 去重为 1,240 项。search 的 spline、target 的 observation 和 idd 请求失败，见 logs。关键词包括零阶保持、采样间纹波、自由结点、非零运动跟踪、触发间隔、最优采样、机械臂激励、集合辨识、最坏情况试验长度、非线性安全探索和有界误差学习。检索结果有明显噪声，命中数远大于有效文献数。未接入 Web of Science、Scopus 或全文相似性库，检索不保证完备。脚本中的日期为本次查询日期，日后重检应另存时间和响应。
 

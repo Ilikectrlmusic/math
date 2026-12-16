@@ -1,10 +1,10 @@
 # 查新记录与结论边界
 
-2026-12-14。研究对象和项目沿用川大两站的[前期核验](../../../evidence/background/official_profile.md)、[作者记录](../../../evidence/background/author_index.csv) 和 [上一阶段的正文比对](../../causal/evidence/READING.md)。本轮补查物理同步图、通信轮数、连通次序与规模限制，未重复统计作者全部成果。
+2026-12-14。研究对象和项目沿用川大两站的[前期核验](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md)、[作者记录](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/author_index.csv) 和 [上一阶段的正文比对](../../causal/evidence/READING.md)。本轮补查物理同步图、通信轮数、连通次序与规模限制，未重复统计作者全部成果。
 
 ## 证据层级
 
-[检索式](search_graph.py) 与 [Crossref JSON](queries) 保存两轮共 28 次英文检索，每次最多 20 项，得到 560 条、530 个不同 DOI。20–27 号为发现 D5、D6 问题后的定向补查。若干查询召回明显偏题，计数不能表示题目覆盖率。选出 [27 条](catalog.csv) 逐项匹配 DOI 和作者，其中正文选读 9 篇、仅摘要 12 篇、仅书目 6 条。17.3、23.5、24.0 与早期 motion 目录重叠。作者稿和出版社版本可能不同。20.5、23.5 的 HAL 入口在本次取回中没有可用正文，未假定读过。通过 Crossref、OpenAlex 和公开稿入口获取的资料仅保留元数据、分级、简短分析、公开地址和可用稿的 SHA-256，不打包原文。没有声称通读全部版本。
+[检索式](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/topology/evidence/search_graph.py) 与 [Crossref JSON](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/topology/evidence/queries) 保存两轮共 28 次英文检索，每次最多 20 项，得到 560 条、530 个不同 DOI。20–27 号为发现 D5、D6 问题后的定向补查。若干查询召回明显偏题，计数不能表示题目覆盖率。选出 [27 条](catalog.csv) 逐项匹配 DOI 和作者，其中正文选读 9 篇、仅摘要 12 篇、仅书目 6 条。17.3、23.5、24.0 与早期 motion 目录重叠。作者稿和出版社版本可能不同。20.5、23.5 的 HAL 入口在本次取回中没有可用正文，未假定读过。通过 Crossref、OpenAlex 和公开稿入口获取的资料仅保留元数据、分级、简短分析、公开地址和可用稿的 SHA-256，不打包原文。没有声称通读全部版本。
 
 ## 和张瑞梅老师研究的关系
 

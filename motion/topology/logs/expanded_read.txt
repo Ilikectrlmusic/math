@@ -1,6 +1,0 @@
-('20.5', 'abstract length', 1549, ['https://hal.science/hal-03327307/document'])
-('23.5', 'abstract length', 1203, ['https://hal.science/hal-04097679/document', 'https://hal.science/hal-04097679v4/document', 'https://hal.science/hal-04097679v5/document'])
-('24.0', 'abstract length', 1201, [])
-('24.12', 'https://arxiv.org/pdf/2401.16566', 'pdf')
-('24.16', 'abstract length', 869, [])
-('26.4', 'abstract length', 0, [])

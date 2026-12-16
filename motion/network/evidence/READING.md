@@ -1,10 +1,10 @@
 # 与已发表工作的边界
 
-2026-12-13。与 [上阶段文献表](../../evidence/READING.md)、[师资和项目证据](../../../evidence/background/official_profile.md) 配套。仅用公开信息查重和定位，研究代码没有接入真实通信装置。
+2026-12-13。与 [上阶段文献表](../../evidence/READING.md)、[师资和项目证据](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md) 配套。仅用公开信息查重和定位，研究代码没有接入真实通信装置。
 
 ## 检索记录
 
-本阶段增加 54 组 Crossref 题名或书目字段查询，50 组保留响应。q12、q20、q28、q36 请求失败，见 logs/search*.txt。其余 [queries](queries) 内有查询词、URL、日期、年份字段和 DOI。1,000 条记录按 DOI 小写去重 882 条，含大量噪声。范围包括通信复杂度、沉默与时序、异步控制更新、最小代价广播、集合辨识、信息半径、机械臂动力学标定、受限激励和最坏误差实验设计。无证据表明单一数据库足以覆盖整个领域。
+本阶段增加 54 组 Crossref 题名或书目字段查询，50 组保留响应。q12、q20、q28、q36 请求失败，见 logs/search*.txt。其余 [queries](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/network/evidence/queries) 内有查询词、URL、日期、年份字段和 DOI。1,000 条记录按 DOI 小写去重 882 条，含大量噪声。范围包括通信复杂度、沉默与时序、异步控制更新、最小代价广播、集合辨识、信息半径、机械臂动力学标定、受限激励和最坏误差实验设计。无证据表明单一数据库足以覆盖整个领域。
 
 [40 个重点条目](catalog.csv) 分列作者、题名、期刊或会议、Crossref published 年份、DOI、阅读级别和关联。空白年份是字段缺失。公开作者稿与最终版可能不同。张瑞梅等接收稿重点核对模型、定理及实验，另有 8 篇正文选读，22 条只看摘要或摘要节选，9 条仅书目。重复版本不作独立首创性证据。公开稿记录来源及文件散列，不随仓库再分发。access*.py 沿 Crossref、OpenAlex 等定位公开版本，部分落地链接未取得有效 PDF。临时下载内容不属于实验依赖。题名命中不代表读过全文。未检索收费全文库、封闭评审稿或所有中文学位论文。
 

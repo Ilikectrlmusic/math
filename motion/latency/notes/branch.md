@@ -80,7 +80,7 @@ $u=\sqrt{2(1-B/A)}-1$，$\Phi=3A-B-2\sqrt{2A(A-B)}$。解
 | 固定正负划分，或要求前缀净速度增量为零 | 11.4563526276 |
 | 联合优化，允许任意前缀和二元编码 | 11.3724870139 |
 
-[精确二分](../tests/late.py) 用整数平方根有理包围、58 轮比较，端点见 [late.json](../results/late.json)。[独立线性规划](../results/prefix_lp.json) 在实际折点直接计算两格到过原点直线的距离。离散搜索在前缀上允许 16 个独立斜率，分母点对按 1/40 网格，三次均达到迭代上限，未收敛，见 [日志](../logs/late.txt)。不用搜索来证明上界或最优性。
+[精确二分](../tests/late.py) 用整数平方根有理包围、58 轮比较，端点见 [late.json](../results/late.json)。[独立线性规划](../results/prefix_lp.json) 在实际折点直接计算两格到过原点直线的距离。离散搜索在前缀上允许 16 个独立斜率，分母点对按 1/40 网格，三次均达到迭代上限，未收敛，见 [日志](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/latency/logs/late.txt)。不用搜索来证明上界或最优性。
 
 ## 三、有限尺度的严格分离
 

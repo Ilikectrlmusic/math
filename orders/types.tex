@@ -1,0 +1,49 @@
+\section{Prescribing one order type}\label{types}
+The construction for Theorem~\ref{density} used well-orders of possibly different types. There is a distinction between the two tasks when every member must have a prescribed type. In this section $\kappa$ is an infinite initial ordinal, $|V|=\kappa$, $\eta$ is an ordinal of cardinality $\kappa$, and products such as $\kappa\cdot 2$ are ordinal products. Put $\lambda=\log_2\kappa$ and $\mu=\max\{\lambda,\operatorname{cf}(\kappa)\}$.
+
+\begin{cor}\label{typed}
+For families consisting entirely of well-orders of type $\eta$, the least sizes for separation and for density in $\Lin(V)$ are as follows.
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Prescribed type & Separation & Density\\
+\midrule
+$\kappa\le\eta<\kappa\cdot 2$ & $\mu$ & $\mu$\\
+$\kappa\cdot 2\le\eta<\kappa\cdot\omega$ & $\lambda$ & $\mu$\\
+$\kappa\cdot\omega\le\eta$ & $\lambda$ & $\lambda$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{cor}
+For instance on $\aleph_1$ points, orders of type $\omega_1\cdot 2$ can separate with a countable family, but density requires $\aleph_1$ members. No continuum hypothesis is needed. The following more general statement explains the two thresholds.
+
+\paragraph{Finite requirements.}
+For an integer $t\ge2$ let $\mathcal A$ be a nonempty set of permutations of $[t]$. The requirement $(t,\mathcal A)$ asks that for every tuple of $t$ different points, some member of the family lists their indices in an order in $\mathcal A$. We may prescribe any collection of such requirements, at least one having $\mathcal A\ne S_t$. Different requirements may be witnessed by different members. For two lists $\pi,\tau\in S_t$, let $r_\pi(\tau)$ be the number of increasing runs of $\tau$ in the reference order $\pi$. This equals one plus the number of adjacent descents relative to $\pi$. Set
+\[
+       R=\sup_{(t,\mathcal A)}\ \max_{\pi\in S_t}\ \min_{\tau\in\mathcal A} r_\pi(\tau).
+\]
+Thus $2\le R\le\omega$.
+
+\begin{thm}\label{runs}
+The least size of a family of well-orders of type $\eta$ meeting all the requirements is $\lambda$ when $\eta\ge\kappa\cdot R$, and $\mu$ when $\eta<\kappa\cdot R$.
+\end{thm}
+\begin{proof}
+\emph{The logarithmic bound.} Any family of $\theta<\lambda$ well-orders agrees on arbitrarily large finite subsets. For finitely many orders, start with a countable sequence of different points and take an increasing subsequence for each order successively. A single well-order allows this by repeatedly selecting the least point of the remaining tail. For infinite $\theta$, use the pair case of the Erd\H os--Rado partition theorem \cite{er}. In a fixed reference well-order, colour a pair $x<y$ by the first of the $\theta$ orders reversing it, and give it a special colour if there is none. Since $\kappa>2^\theta$, there is an infinite homogeneous subset. A reversal colour would give an infinite descending sequence in one well-order. Only the special colour remains. Relabel a finite subset in a way forbidden by a proper requirement. This contradicts that requirement.
+
+For completeness, the partition step used here follows by a short closure argument. Restrict the reference order to type $\nu=(2^\theta)^+$. Build a subset $H$ of size at most $2^\theta$ in $\theta^+$ increasing stages. At each successor stage, for every set of at most $\theta$ earlier members and every prescribed list of colours to them, add a point above them with those colours if one exists below $\nu$. Take unions at limit stages. There are at most $(2^\theta)^\theta=2^\theta$ requests per stage. Fix $y$ above $H$ in $\nu$. Recursively choose $x_\alpha\in H$ for $\alpha<\theta^+$, above all previous choices and having to them the colours of $y$. This is possible since the previous choices lie in some common stage by regularity of $\theta^+$. Thin to $\theta^+$ indices on which the colour from $x_\alpha$ to $y$ is constant. Every pair of the thinned sequence has that colour.
+
+\emph{The cofinality bound.} Suppose $\eta<\kappa\cdot R$. Write $\eta=\kappa\cdot k+\rho$ with $k$ a positive finite integer, $k<R$, and $\rho<\kappa$. Choose a requirement and a reference order $\pi$ in which every acceptable list has more than $k$ runs. Suppose there are fewer than $\operatorname{cf}(\kappa)$ orders. Choose the points successively in order $\pi$. Avoid the tails of type $\rho$ in all orders and the predecessors of every previously chosen point within its own $\kappa$-block in each order. Also avoid all previous points. This excludes a union of fewer than $\operatorname{cf}(\kappa)$ sets of cardinality less than $\kappa$, so the choices are possible. Each order lists these points as the concatenation of at most $k$ increasing lists in $\pi$, a contradiction.
+
+\emph{An upper bound of $\mu$.} Exhaust $V$ by an increasing chain of $\operatorname{cf}(\kappa)$ sets of size less than $\kappa$. For each such set, use the finite-pattern construction of Theorem~\ref{density} on its points. Each resulting order has order type less than $\kappa$ and hence can be realized on an initial segment of $\eta$ and extended to all of $V$. Every finite subset occurs in a stage. This already gives density.
+
+\emph{An upper bound of $\lambda$ with enough blocks.}
+Fix a reference well-order of type $\kappa$ on $V$. Choose the binary encoding $e$ of Theorem~\ref{density} so that every finite pattern has $\kappa$ preimages. Indeed, start with a set of $\kappa$ codewords and close it under finite bit changes. Its size is still $\kappa$, as $\lambda\le\kappa$. Finite flips give bijections between the parts of any finite-coordinate partition, so every part has size $\kappa$. Use a bijection from $V$ onto this enlarged set.
+
+For every finite $h\le R$, every finite support, and every surjective assignment of its patterns to $h$ groups and one reserve group, form an order of type $\eta$. List the first $h$ groups in the first $h$ successive blocks of type $\kappa$, respecting the reference order within each. Fill the tail of $\eta$ from the reserve group and add any unused reserve points to the last block in reference order. This is possible even for a tail of cardinality $\kappa$. Each of the first $h$ groups has size $\kappa$ and hence reference type $\kappa$. The number of assignments is at most $\lambda$.
+
+Given a tuple, take its reference order $\pi$ and an acceptable $\tau$ with $h=r_\pi(\tau)\le R$. Choose a finite support distinguishing all tuple entries, enlarged so that one unused pattern exists. Assign their patterns to the $h$ increasing runs of $\tau$ and the remaining patterns to the reserve. The corresponding order realizes $\tau$, as required.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{typed}]
+Density imposes all singleton permutation requirements, so $R=\omega$ by taking reversed lists. Separation asks for opposite comparison bits on two specified distinct ordered pairs, with one requirement for each possible overlap of the endpoints. Disjoint pairs can be separated in two runs by putting the first endpoint of one pair and the second endpoint of the other in the first run, and the remaining two in the second, sorting each run in reference order. On three points an acceptable list and its reverse are both acceptable, and one has at most one descent. On two points the two comparisons already disagree. At least one requirement is proper, so $R=2$.
+\end{proof}

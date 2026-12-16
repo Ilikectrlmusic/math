@@ -1,0 +1,62 @@
+def Profiles.Admissible : {X : Type} → {p : ℕ} → (Fin p → X → ℤ) → Prop :=
+fun {X} {p} a => ∀ (i : Fin p), Function.Injective (a i)
+def Profiles.profile : {X : Type} → {p : ℕ} → (Fin p → X → ℤ) → X × X → Fin p → Bool :=
+fun {X} {p} a xy i => decide (a i xy.1 > a i xy.2)
+def Profiles.Separating : {X : Type} → {p : ℕ} → (Fin p → X → ℤ) → Prop :=
+fun {X} {p} a => ∀ (x y u v : X), x ≠ y → u ≠ v → Profiles.profile a (x, y) = Profiles.profile a (u, v) → x = u ∧ y = v
+def Profiles.Covering : {X : Type} → {p : ℕ} → (Fin p → X → ℤ) → Prop :=
+fun {X} {p} a => ∀ (b : Fin p → Bool), ∃ x y, x ≠ y ∧ Profiles.profile a (x, y) = b
+def Profiles.observed : {p m : ℕ} → (Fin p → Fin m → ℤ) → Finset (Fin p → Bool) :=
+fun {p m} a => Finset.image (Profiles.profile a) Finset.univ.offDiag
+Profiles.count_bound {p m : ℕ} (a : Fin p → Fin m → ℤ) : (Profiles.observed a).card ≤ min (m * (m - 1)) (2 ^ p)
+Profiles.separation_iff (m p : ℕ) : (∃ a, Profiles.Admissible a ∧ Profiles.Separating a) ↔ m * (m - 1) ≤ 2 ^ p
+Profiles.coverage_iff (m p : ℕ) : (∃ a, Profiles.Admissible a ∧ Profiles.Covering a) ↔ 2 ^ p ≤ m * (m - 1)
+Profiles.maximum (m p : ℕ) : ∃ a, Profiles.Admissible a ∧ (Profiles.observed a).card = min (m * (m - 1)) (2 ^ p)
+'Profiles.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.separation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Profiles.InfiniteOrders.relation.{u} : {X : Type u} → LinearOrder X → X × X → Bool :=
+fun {X} o p => decide (Profiles.InfiniteOrders.before o p.1 p.2)
+def Profiles.InfiniteOrders.DenseInProduct.{u} : {I X : Type u} → (I → LinearOrder X) → Prop :=
+fun {I X} d =>
+  ∀ (o : LinearOrder X),
+    Profiles.InfiniteOrders.relation o ∈ closure (Set.range fun i => Profiles.InfiniteOrders.relation (d i))
+def Profiles.InfiniteOrders.Separates.{u, v} : {X : Type u} → {I : Type v} → (I → LinearOrder X) → Prop :=
+fun {X} {I} d =>
+  ∀ (x y a b : X),
+    x ≠ y →
+      a ≠ b →
+        (∀ (i : I), Profiles.InfiniteOrders.before (d i) x y ↔ Profiles.InfiniteOrders.before (d i) a b) → x = a ∧ y = b
+Profiles.InfiniteOrders.closure_iff.{u} {I X : Type u} (d : I → LinearOrder X) :
+  Profiles.InfiniteOrders.DenseInProduct d ↔ Profiles.InfiniteOrders.Dense d
+Profiles.InfiniteOrders.product_density.{u} (X I : Type u) [Infinite X] :
+  (∃ d, Profiles.InfiniteOrders.DenseInProduct d) ↔ Cardinal.mk X ≤ 2 ^ Cardinal.mk I
+Profiles.InfiniteOrders.wellorder_density.{u} (X I : Type u) [Infinite X] :
+  (∃ d, (∀ (i : I), WellFounded (Profiles.InfiniteOrders.before (d i))) ∧ Profiles.InfiniteOrders.DenseInProduct d) ↔
+    Cardinal.mk X ≤ 2 ^ Cardinal.mk I
+Profiles.InfiniteOrders.infinite_separation.{u} (X I : Type u) [Infinite X] :
+  (∃ d, Profiles.InfiniteOrders.Separates d) ↔ Cardinal.mk X ≤ 2 ^ Cardinal.mk I
+'Profiles.InfiniteOrders.closure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.InfiniteOrders.product_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.InfiniteOrders.wellorder_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.InfiniteOrders.infinite_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Profiles.FiniteOrders.vector.{u} : {X : Type u} → {p : ℕ} → (Fin p → LinearOrder X) → X × X → Fin p → Bool :=
+fun {X} {p} d xy i => decide (Profiles.InfiniteOrders.before (d i) xy.1 xy.2)
+def Profiles.FiniteOrders.realized.{u} : {X : Type u} →
+  [inst : Fintype X] → {p : ℕ} → (Fin p → LinearOrder X) → Finset (Fin p → Bool) :=
+fun {X} [Fintype X] {p} d => Finset.image (Profiles.FiniteOrders.vector d) Finset.univ.offDiag
+def Profiles.FiniteOrders.Full.{u} : {X : Type u} → {p : ℕ} → (Fin p → LinearOrder X) → Prop :=
+fun {X} {p} d => ∀ (b : Fin p → Bool), ∃ x y, x ≠ y ∧ Profiles.FiniteOrders.vector d (x, y) = b
+Profiles.FiniteOrders.count.{u} {X : Type u} [Fintype X] {p : ℕ} (d : Fin p → LinearOrder X) :
+  (Profiles.FiniteOrders.realized d).card ≤ min (Fintype.card X * (Fintype.card X - 1)) (2 ^ p)
+Profiles.FiniteOrders.maximum.{u} (X : Type u) [Fintype X] (p : ℕ) :
+  ∃ d, (Profiles.FiniteOrders.realized d).card = min (Fintype.card X * (Fintype.card X - 1)) (2 ^ p)
+Profiles.FiniteOrders.separation_iff.{u} (X : Type u) [Fintype X] (p : ℕ) :
+  (∃ d, Profiles.InfiniteOrders.Separates d) ↔ Fintype.card X * (Fintype.card X - 1) ≤ 2 ^ p
+Profiles.FiniteOrders.coverage_iff.{u} (X : Type u) [Fintype X] (p : ℕ) :
+  (∃ d, Profiles.FiniteOrders.Full d) ↔ 2 ^ p ≤ Fintype.card X * (Fintype.card X - 1)
+'Profiles.FiniteOrders.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.FiniteOrders.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.FiniteOrders.separation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.FiniteOrders.coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

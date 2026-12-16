@@ -1,1 +1,0 @@
-connected bipartite n=2..7 71

@@ -1,8 +1,0 @@
-('17.3', 'https://link.springer.com/content/pdf/10.1007/s00446-025-00480-0.pdf', 'pdf')
-('17.5', 'https://arxiv.org/pdf/2004.09054', 'pdf')
-('18.0', 'https://arxiv.org/pdf/2203.15271', 'pdf')
-('19.4', 'abstract length', 956, ['https://researchers.mq.edu.au/files/62428031/Publisher%20version%20(open%20access).pdf'])
-('20.2', 'abstract length', 545, [])
-('21.2', 'abstract length', 986, [])
-('21.5', 'https://arxiv.org/pdf/2507.15283', 'pdf')
-('23.6', 'abstract length', 533, [])

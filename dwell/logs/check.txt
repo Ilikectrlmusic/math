@@ -1,9 +1,0 @@
-Independent primal+dual checks: 140. Analytic equalities: 56.
-Maximum relative bracket: 9.937938259e-07.
-L=17 d=6 free 1-bit lower=2.356383133e-06 common-real upper=1.621047704e-06 ratio>=1.45361739
-L=17 d=7 free 1-bit lower=3.641934058e-07 common-real upper=1.48324456e-07 ratio>=2.45538339
-L=65 d=4 free 1-bit lower=1.526097033e-05 common-real upper=1.03956811e-05 ratio>=1.46801063
-L=65 d=5 free 1-bit lower=1.440738789e-06 common-real upper=3.180832708e-07 ratio>=4.52943905
-L=65 d=6 free 1-bit lower=1.373260411e-07 common-real upper=2.048573409e-08 ratio>=6.70349623
-L=65 d=7 free 1-bit lower=1.31845609e-08 common-real upper=1.852418796e-09 ratio>=7.11748387
-Strict separations: 6 out of 35.

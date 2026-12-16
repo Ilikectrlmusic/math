@@ -1,4 +1,4 @@
-> 历史探索记录，含未核的猜想。最终条件和修正见 [阶段记录](../PROGRESS.md)。
+> 历史探索记录，含未核的猜想。最终条件和修正见 [阶段记录](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/topology/PROGRESS.md)。
 
 # 工作起点（2026-12-14）
 

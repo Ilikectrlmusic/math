@@ -1,5 +1,0 @@
-{'root': 1, 'limit': [16.8202411945, 16.8202411946], 'root_vertex': (1, 0, 1), 'gls_lower': 17.4880333, 'adjusted_lower': 17.0806129, 'target_vertex': (1, 1, 0), 'other_a_upper': 13.8698816, 'bernstein_coeff': 729}
-{'root': 2, 'limit': [16.5928650075, 16.5928650076], 'root_vertex': (1, 0, 0), 'gls_lower': 17.23606, 'adjusted_lower': 17.1263044, 'target_vertex': (1, 0, 0), 'other_a_upper': 13.9852268, 'bernstein_coeff': 27}
-{'root': 3, 'limit': [16.8017895061, 16.8017895062], 'root_vertex': (1, 0, 1), 'gls_lower': 17.4699315, 'adjusted_lower': 17.0573875, 'target_vertex': (1, 1, 0), 'other_a_upper': 13.8523673, 'bernstein_coeff': 729}
-{'root': 4, 'limit': [16.8010657213, 16.8010657215], 'root_vertex': (1, 0, 1), 'gls_lower': 17.4692239, 'adjusted_lower': 17.0564842, 'target_vertex': (1, 1, 0), 'other_a_upper': 13.8516861, 'bernstein_coeff': 729}
-{'root': 5, 'limit': [16.830213524, 16.8302135241], 'root_vertex': (1, 0, 1), 'gls_lower': 17.4976818, 'adjusted_lower': 17.0927324, 'target_vertex': (1, 1, 0), 'other_a_upper': 13.8790209, 'bernstein_coeff': 729}

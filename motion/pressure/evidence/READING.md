@@ -1,8 +1,8 @@
 # E 阶段近邻文献、查重风险与关系说明
 
-2026-12-14。沿用[川大两站的师资和项目核对](../../../evidence/background/official_profile.md)、[作者题录](../../../evidence/background/author_index.csv)、[C 阶段研究对照](../../causal/evidence/READING.md)、[D 阶段图深查新](../../topology/evidence/READING.md)。本轮补查集中于一位信息、分散极小极大控制、有限备选策略、控制与辨识联合设计。未重做全作者普查，也不能断言覆盖了所有中文文献、收费平台或在审稿。
+2026-12-14。沿用[川大两站的师资和项目核对](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/official_profile.md)、[作者题录](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/evidence/background/author_index.csv)、[C 阶段研究对照](../../causal/evidence/READING.md)、[D 阶段图深查新](../../topology/evidence/READING.md)。本轮补查集中于一位信息、分散极小极大控制、有限备选策略、控制与辨识联合设计。未重做全作者普查，也不能断言覆盖了所有中文文献、收费平台或在审稿。
 
-[16 个检索式](search_bit.py) 的 [Crossref 快照](queries) 含 320 条、301 个不同 DOI。06、09 首次请求失败后重试取得。按关联性选 19 条逐项匹配 [书目](catalog.csv) 与作者元数据，其中 10 条与前面阶段重叠。两个公开稿选读正文，14 条本轮读到摘要，3 条仅有书目信息。00.2、07.0、07.3 的 Crossref published 字段空缺，保留原状。公开稿与正式出版版本的页码和公式可能不同。[公开资源读取脚本](read_bit.py) 依次尝试 Crossref、OpenAlex、Semantic Scholar 提供的公开访问路径，仅保存链接、散列和简要笔记。未将论文原文放入项目。
+[16 个检索式](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/pressure/evidence/search_bit.py) 的 [Crossref 快照](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/pressure/evidence/queries) 含 320 条、301 个不同 DOI。06、09 首次请求失败后重试取得。按关联性选 19 条逐项匹配 [书目](catalog.csv) 与作者元数据，其中 10 条与前面阶段重叠。两个公开稿选读正文，14 条本轮读到摘要，3 条仅有书目信息。00.2、07.0、07.3 的 Crossref published 字段空缺，保留原状。公开稿与正式出版版本的页码和公式可能不同。[公开资源读取脚本](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/pressure/evidence/read_bit.py) 依次尝试 Crossref、OpenAlex、Semantic Scholar 提供的公开访问路径，仅保存链接、散列和简要笔记。未将论文原文放入项目。
 
 ## 直接近邻
 

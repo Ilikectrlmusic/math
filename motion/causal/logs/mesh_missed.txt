@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/workspace/math/motion/causal/tests/star.py", line 49, in <module>
-    if __name__=='__main__':boxes();compare()
-                            ^^^^^^^
-  File "/workspace/math/motion/causal/tests/star.py", line 45, in boxes
-    if L>=F('6.47'): assert loss>0
-                            ^^^^^^
-AssertionError

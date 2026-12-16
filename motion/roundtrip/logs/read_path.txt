@@ -1,7 +1,0 @@
-('25.0', 'abstract length', 372, [])
-('25.3', 'abstract length', 657, [])
-('26.2', 'abstract length', 675, [])
-('27.0', 'abstract length', 848, [])
-('28.2', 'abstract length', 0, ['https://doi.org/10.1016/0021-9045(80)90028-3'])
-('29.0', 'abstract length', 0, [])
-('29.1', 'abstract length', 0, [])

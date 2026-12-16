@@ -74,7 +74,7 @@ $W_i$ 包含真实增量、剩余时间和逆质量上端。固定其他人参�
 \[
                     G\ge \tfrac{\delta}{2}\, C_{mn}. \tag{Z5}
 \]
-式 (Z1) 的幂次来自**对侧**的折扣。最初将幂次放在同侧会在 $\ell\ne r$ 时得到错误下界；[失败样例](../logs/pilot/cube_error.txt) 为 $m=1,n=2,\ell=1/9,r\approx.1860$，错误值 1.28038 大于可行值 1.26542。修正依据是上述两路权重的逐项求和。
+式 (Z1) 的幂次来自**对侧**的折扣。最初将幂次放在同侧会在 $\ell\ne r$ 时得到错误下界；[失败样例](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/roundtrip/logs/pilot/cube_error.txt) 为 $m=1,n=2,\ell=1/9,r\approx.1860$，错误值 1.28038 大于可行值 1.26542。修正依据是上述两路权重的逐项求和。
 
 ## 4　相同组内基值时，放宽问题恰能达到
 

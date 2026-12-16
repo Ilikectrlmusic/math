@@ -1,9 +1,0 @@
-results 241 files
-all other files byte-identical
-figures 8 files
-figures/communication.pdf different binary, identical rendering at 180 dpi
-figures/delayed.pdf different binary, identical rendering at 180 dpi
-figures/five.pdf different binary, identical rendering at 180 dpi
-figures/phase.pdf different binary, identical rendering at 180 dpi
-all other files byte-identical
-After adding holdout and nonlinear comparison, 270 result files were byte-identical.

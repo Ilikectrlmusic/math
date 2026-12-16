@@ -48,6 +48,6 @@ $\max\{2(1+z),2(1-z)C_0\}$。比较类将 $C_0$ 换成 $R_0$，即得对应 $H$ 
  u^k=\sum_{j=k}^{m}\frac{\binom j k}{\binom m k}
              \binom m j u^j(1-u)^{m-j}
 \]
-转换为 Bernstein 系数。每轴基函数非负、和为 1，系数下界是函数下界。计算全用有理数和任意精度整数，保存各多项式尺寸、最小值和非零数。原次数和 $X$ 升到 20 次时有负系数，未能证明 (U2)，见 [第一次](../logs/certificate_first.txt) 与 [第二次](../logs/certificate_second.txt)。这不能推出函数为负。仅将 $X$ 升至 48 次后，全部 41,241 个系数通过要求，见 [证书](../results/certificate.json)。这给出整个闭矩形的充分证明，尚未搜索优势区域的最大边界。
+转换为 Bernstein 系数。每轴基函数非负、和为 1，系数下界是函数下界。计算全用有理数和任意精度整数，保存各多项式尺寸、最小值和非零数。原次数和 $X$ 升到 20 次时有负系数，未能证明 (U2)，见 [第一次](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/roundtrip/logs/certificate_first.txt) 与 [第二次](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/roundtrip/logs/certificate_second.txt)。这不能推出函数为负。仅将 $X$ 升至 48 次后，全部 41,241 个系数通过要求，见 [证书](../results/certificate.json)。这给出整个闭矩形的充分证明，尚未搜索优势区域的最大边界。
 
 另用物理端点的线性规划逐点交叉检查，见 [实验记录](experiments.md)。数值搜索中 BB、WW 最佳值约 .419664 和 .419574，网格精度不足以把这两个数当作精确极限。比较类的严格分离来自 (U1)。

@@ -1,11 +1,13 @@
-*.csv -text whitespace=cr-at-eol
-*.npz binary
-*.zip binary
+# Preserve reference data and checksums on all platforms.
+* -text
 *.pdf binary
 *.png binary
+*.gz binary
+*.npz binary
+*.csv -whitespace
 *.sh text eol=lf
-*.tex text eol=lf
 *.py text eol=lf
-*.svg -text -whitespace
-logs/*.txt -whitespace
-archive/*/logs/*.txt -whitespace
+*.lean text eol=lf
+*.md text eol=lf
+*.tex text eol=lf
+*.svg -whitespace
