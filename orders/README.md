@@ -2,7 +2,7 @@
 
 **Optimal comparison profiles of linear orders** · [英文手稿](profiles.pdf) · [Lean 4](formal/) · [TeX 源文件](profiles.tex) · [复现指南](REPRODUCE.md) · [仓库首页](../README.md)
 
-给定 $m$ 个对象、$p$ 个全序，对每个不同对象组成的有序对，记录各序中的大小关系。手稿给出的不同二进制记录数最大值为 $\min\{m(m-1),2^p\}$。另讨论无限集合上的分离与拓扑稠密性。问题背景见 [Haddad 等的论文](https://arxiv.org/abs/2104.00292)。
+给定 $m$ 个对象、 $p$ 个全序，对每个不同对象组成的有序对，记录各序中的大小关系。手稿给出的不同二进制记录数最大值为 $\min\lbrace m(m-1),2^p\rbrace$。另讨论无限集合上的分离与拓扑稠密性。问题背景见 [Haddad 等的论文](https://arxiv.org/abs/2104.00292)。
 
 ## 从一个小例子开始
 

@@ -27,7 +27,7 @@
 | [通信图与同步图](networks/) · 谁能看见谁的响应 | 标量五点环沿路径通信，入口只能区分两个字时，后续三跳都达到四字后，再增加精度也不降低最优峰值。 | [PDF](networks/networks.pdf) · [复现](networks/REPRODUCE.md) |
 | [短窗标定](dwell/) · 一位下行能改善多少 | 深度 1、质量比 4 时，静默与一位下行的峰值下确界分别为 24/11 和 27/13。另附 [140 组分数证书](dwell/results/certificates.csv)。 | [PDF](dwell/dwell.pdf) · [复现](dwell/REPRODUCE.md) |
 | [同步运动中的辨识](motion/) · 如何分配力矩更新 | 五臂留出组中，逐级重估通过 64/64 个采样检查，固定 140 ns 合并方案通过 63/64 个。另有 [七篇配套研究](motion/README.md#七项配套研究)。 | [PDF](motion/motion.pdf) · [复现](motion/REPRODUCE.md) |
-| [线性序](orders/) · 比较记录最多有几种 | $m$ 个对象、$p$ 个全序可得到 $\min\{m(m-1),2^p\}$ 种记录。[八点到九点的图解](orders/results/profiles.svg)展示如何补齐最后八格。 | [PDF](orders/profiles.pdf) · [复现](orders/REPRODUCE.md) |
+| [线性序](orders/) · 比较记录最多有几种 | $m$ 个对象、 $p$ 个全序可得到 $\min\lbrace m(m-1),2^p\rbrace$ 种记录。[八点到九点的图解](orders/results/profiles.svg)展示如何补齐最后八格。 | [PDF](orders/profiles.pdf) · [复现](orders/REPRODUCE.md) |
 | [切换系统](universal/) · 限制切换阶段有何代价 | 在给出的 $2k$ 阶段族上，只保留两个阶段将一阶代价系数从 $1/6$ 提高至 $k/6$。 | [英文稿](universal/deliverables/00_IEEE_Manuscript.pdf) · [中文简报](universal/deliverables/01_研究成果简报.pdf) · [复现](universal/REPRODUCE.md) |
 | [惯性网络](inertial/) · 改动率接近下界时瞬态有多大 | 在指定谱带，最小增益的对数按额外预算的倒数增长。[区间证书](inertial/results/certified.json)给出首项系数的上下界。 | [英文稿](inertial/deliverables/00_IEEE_Manuscript.pdf) · [中文简报](inertial/deliverables/01_研究成果简报.pdf) · [复现](inertial/REPRODUCE.md) |
 
