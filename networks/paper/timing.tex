@@ -1,0 +1,145 @@
+\section{单次整包转发下的时延与测量误差}\label{timing}
+本节改变通信时间假设。通信为路径，每边仅在一个预定时刻发送一次，整包同时可读，交付时延在 $[0,\tau]$，不允许前缀、反馈或时间旁路。必要性允许每包含任意多实数，充分性只用最少无差错码。标量设备只读速度，
+\[
+ \dot V_i=k_iU_i-\xi_i+w_i(t),\qquad
+ \widetilde V_i=V_i+n_i(t),\qquad |w_i|\le\rho,\quad |n_i|\le\nu .
+\]
+误差有界可测，协议须适定。仍用真速度和无误差静默值 $S$ 衡量峰值。终端要求改为两参数估计误差、时刻四速度和末段维持加速度均为 $O_L(\rho+\nu)$，加速度按几乎处处计。
+
+\begin{theorem}[物理环的联合预算]\label{timingring}
+同步图为 $C_n$。共同和自由先导分别取
+\[
+ \chi_c=e^{-4A_q A_r n/(A_q+A_r)},\qquad
+ \chi_f=\begin{cases}q^{2n},&3<L\le5,\\ e^{-\Lambda n},&L>5.\end{cases}
+\]
+对两类先导分别以 $\chi$ 记其尺度。存在仅依赖于 $L$ 的正数 $a,b$，使对充分大的 $n$ 和 $\gamma>0$，
+\begin{align*}
+ \gamma+\rho+n(\tau+\nu)\le a\chi
+   &\ \Longrightarrow\ \text{入口两字、其余每边四字可以保证 }G\le S-\gamma,\\
+ G\le S-\gamma
+   &\ \Longrightarrow\ \gamma+\rho+n(\tau+\nu)\le b\chi .
+\end{align*}
+第二行只要求峰值。这一附加的 $n$ 因子连 $3<L\le5$ 也存在。该结论依赖首尾同步和单次整包转发。
+\end{theorem}
+
+\subsection{异质先导下的串行传递}
+先令残差为零，各包恰延迟 $\tau$。在每台设备首次有效改写后，继续给出原首段速度的线性延拓，经过 $\mu=\nu/(200L+3)$ 再恢复精确读数。因 $|k_i(U_i-u_i)|<200L+2$，这种历史合法。先导满足式~\eqref{pilot}。对固定入包和首斜率，时刻二的响应仍为第~\ref{physical} 节的形式。
+
+\begin{lemma}[每个中继均有必须等待的观测]\label{serial}
+设 $n\ge4$，同步图包含全部路径边。若有严格改善，考虑任一连续三台 $A,P,C$。记 $P$ 的收包时刻为 $t$，发包时刻为 $t'$。则 $t<2$ 且
+\[
+                      t'\ge\max(1,t)+\mu .
+\]
+在下述两种指定首斜率中，至少一种使 $P$ 在 $\max(1,t)$ 之前不能改写，对一切上游历史成立。
+\end{lemma}
+\begin{proof}
+称一个观测为早定，如果未等到入包便已经锁定了时刻二的响应规则。具体地，$t<2$ 时指在 $t$ 前有效改写，$t\ge2$ 时包括一直没有改写，等效于在二时锁定零增量。是否早定只依赖本机首斜率。同一上游历史下固定一个观测，让保留的增益遍历全区间，得到时刻二的一段响应。若该段可由同一种 $C$ 的策略安全接续，称其可覆盖。若 $t'<\max(1,t)+\mu$，每个非早定观测在每一上游历史下都可覆盖，因为发包时还无法区分保留的增益。可固定信道的一个合法输出。下证两种观测不可能均早定，也不可能各自满足早定或在所有上游历史下可覆盖。
+
+\paragraph{小质量比}
+用定理~\ref{formula} 的两种全增益观测，高型 H 给 $h\ge ql+(1-q)c_i+A_i$，低型 L 给 $l\le qh+(1-q)c_i-A_i$。对相邻设备 $i,j$，
+\[
+ A_i+A_j-(1-q)|c_i-c_j|-(1+q)G\ge (3-q)\gamma>0,
+\]
+直接代入式~\eqref{pilot} 及 $S=S_0$ 即得。若 $P$ 的 H 早定，则 $l_P\ge h_A-G, h_P\le l_A+G$，其中 $A$ 取全局端点。与 $A$ 的 L 线合并违反上式。若 $P$ 的 H 可覆盖，则 $l_C\ge h_P-G,h_C\le l_P+G$，与 $C$ 的 L 线合并同样矛盾。交换两类观测也成立。
+
+\paragraph{大质量比}
+由引理~\ref{sign} 可令所有先导为正。用产生式~\eqref{rays} 的观测
+$\alpha_{\rm H}=1+qu_i$、$\alpha_{\rm L}=-1+qu_i/r$，分别保留 $[q,1]$、$[q,q/r]$。写 $b_i=Z-z_i>0$，首段给相邻两点 $b_i>q b_j$，反向亦然。记区间两端相对 $Y_-,Y_+$ 的偏移为 $x,y$。在 $i$ 处有
+\begin{alignat*}{2}
+ {\rm H}:\quad &y\ge qx-4qb_i,&\qquad
+ {\rm L}:\quad &x\le ry-4Bb_i .
+\end{alignat*}
+总区间同时满足两式。若该区间由后继 $j$ 接续，对后继的 H、L 分别有
+\begin{align}
+ x&\ge qy-4qb_j+(1+q)\gamma,\label{covh}\\
+ y&\le rx-4Bb_j-(1+r)\gamma.\label{covl}
+\end{align}
+若 $P$ 只有 H 或 L 早定，则在 $A$ 的总区间上只用后继 $P$ 对应的一式。两类同时早定不可能，因为它们合并跨度至少 $S$，且要与 $A$ 的全部速度独立兼容。
+
+在 $P$ 固定上游历史。L 可覆盖时，由 L 线与式~\eqref{covh}--\eqref{covl} 得
+\[
+ y_{\rm L}<0,\quad x_{\rm L}<-4B(b_P+rb_C)/(1-r^2),\qquad
+ (r-q)y_{\rm L}>4(Bb_P-qb_C).
+\]
+特别地 $Bb_P<qb_C$。H 可覆盖时，同理得
+\[
+ x_{\rm H}>4(Bb_C-qb_P)/(r-q),\qquad
+ y_{\rm H}>4q(Bb_C-rb_P)/(r-q).
+\]
+若两类在所有历史下均可覆盖，则 $y_{\rm H}>0$，因为 $B^2>qr$。让上游速度分别逼近其两端，必须有 $x_A>0$ 和 $y_A<0$，与 $x_A\le y_A$ 矛盾。这里 $x_A,y_A$ 是 $A$ 的总区间偏移。
+
+若 L 早定，式~\eqref{covl} 及 $A$ 的两线给 $x_A<-4Bb_A$、$Bb_P<qb_A$。若 H 总可覆盖，则由 $b_C>qb_P$、$r-q=r(1-q)(1-B)$ 得
+\[
+ y_{\rm H}>-4q\big(1+q/[r(1-q)]\big)b_P .
+\]
+在 $A$ 的下端极限，须有 $y_{\rm H}\le x_A-\gamma$，但 $B^2/q>1>q(1+q/[r(1-q)])$。若 H 早定，式~\eqref{covh} 与 $A$ 的 L 线给 $y_A>-4q b_P/[r(1-q)]$。若 L 总可覆盖，则 $x_{\rm L}<-4B(1+rB/q)b_P$。在 $A$ 的上端极限，须有 $x_{\rm L}\ge y_A+\gamma$，但 $B(1+rB/q)>B+q/(1-q)=q/[r(1-q)]$。所用数值不等式由 $0<q<1/5,\ q<r,\ 3q<B\le1,\ B^2>q$ 即得。所有估计在改变上游历史时一致，无需让响应规则连续。四种情形全部排除。
+\end{proof}
+
+\subsection{把等待变成峰值损失}
+\begin{proof}[定理~\ref{timingring} 的必要性]
+取恒定残差，并把速度、输入、有效负载都除以 $1+\rho$，可得到无误差全负载区间模型，峰值至多 $(S-\gamma)/(1+\rho)$。前述无误差界给 $\gamma+\rho=O_L(\chi)$。小质量比用定理~\ref{formula} 的 $D=2n-3$，其余用定理~\ref{ringrate} 的上界。以下单独取引理~\ref{serial} 的历史。深度 $i\ge2$ 的中继至少有一种指定观测，在 $1+(i-1)(\tau+\mu)$ 前不能有效改写。
+
+\paragraph{关键位置}
+沿用定理~\ref{ringrate} 的环列，根位置 $d=2N+1$，$N=n-2$。先在全部比较边上使用时刻二，取第~\ref{physical} 节的完整祖先极端树。下端偏移记为 $x_k=(l_k-Y_-)/4$，末端外再取 $x_m=(h_{m-1}-G-Y_-)/4$。这些量一致有界、递增。以下找一个位置 $K\le2N$，其前任意固定长度的区段都在第一段上升列 $u_1,\ldots,u_N$ 内，且物理深度为 $\Theta_L(n)$。在该区段内有
+\begin{equation}\label{critical}
+    x_k\ge-O_L(\chi),\qquad \beta_{v_k}=O_L(\chi),\qquad
+    x_{k+1}\le O_L(\chi).
+\end{equation}
+常数也可依赖固定区段长度。最后一式需在修改区段内的历史、区段结束后恢复时刻二时，对出口的下一个位置仍成立。
+
+共同先导且 $L>5$ 时，取 $K=\lfloor m A_r/(A_q+A_r)\rfloor$。以共同两线交点为原点作定理~\ref{equivalence} 的两向推算，每步至少多 $\gamma+c_*\beta$，故 $\beta=O_L(\chi)$。从左用 $q$、从右用 $1/r$，因 $q^K+r^{m-K}=O_L(\chi)$ 即得式~\eqref{critical}。右推只用出口以后的比较。
+
+自由先导且 $L>5,h_*<1$ 时，取 $K=N+\lfloor h_*N\rfloor$。使用定理~\ref{ringrate} 上界证明的 $D_j$ 和 $s_k$ 估计。它们只用有界性、首段和相邻列比较，不用末端闭合，故同样给出 $s_{K-j}=O_L(\chi)$（任意固定 $j\ge0$）。从右推仍给 $x_{k+1}\le O_L(\chi)$。在原列用 $x_{k+1}\ge(x_k+B\beta_{v_k})/r$ 得中间一式。
+
+其他情形取 $K=2N$，此时 $\chi\asymp_L r^{2N}$。整体反射令根先导非负。用相同物理节点的两个出现项配对，置
+$E'_j=h_{d+j}-l_{d-j}-S$，$0\le j\le d$。与式~\eqref{expand} 同理，过各自交点的斜率 $r,1/r$ 弱两线给 $E'_j\ge E'_{j-1}/r$，无须全网同号。因而 $E'_j=O_L(\chi)$ 对每个固定 $j$ 成立。根的两线给 $\beta_0+|x_d|=O_L(\chi)$，又 $4(x_d-x_{d-j})\le E'_j$。由根与末台有首段同步边，再经固定步数的路径边，区段内 $\beta=O_L(\chi)$ 且先导同为正。出口至根的未修改比较给 $x_{k+1}\le x_d$，根本身的两端选择保留不动。
+
+\paragraph{只移动内部比较}
+取固定大整数 $m_0\ge3$。紧靠 $K$ 左侧的 $2m_0$ 个中继各标一种必须等待的观测。要么出现连续 $m_0$ 个相同标记，要么有相邻的 L、H 两个标记，因为无 LH 的串形如 H 若干次再接 L 若干次。选出这样一段，记其首、尾为 $a,b$。段内每一项均至少等到 $1+s$，
+\[
+ s=\min\{s_0,c_1n(\tau+\mu)\},
+\]
+其中 $c_1>0$ 足够小，$0<s_0<1/2$ 待定。因此到 $2+s$，这些观测至多有一次对速度有效的改写。
+
+把段内部的比较时刻改成 $2+s$，其余比较仍在二。按严格祖先位串重选极端树。每个段内出现项固定所标观测，在保留的增益中分别选使入边时刻速度最小、出边时刻速度最大的两个参数，其余项取原规则的近极值。每个出现项有独立的严格祖先位串索引。保持首项全部严格祖先选择，重算受影响的后代。其余项使用时刻二原样取极端。这样首项在二的新下端不会比原下确界更小。根选择未变，出口以后的未移动比较仍可使用上段的右界。形式上可对每个近似精度分别进行，再取共同子列，避免对实数消息或策略取极限。相邻项由原始同步边比较，所用两个端点具有相容前缀，所以后一项入边下端至少为前一项出边上端减 $G$。这里同一项的两个端点可以属于不同实验，每次实验的增益仍是固定的。
+
+\paragraph{局部时间不等式}
+以入边速度下界 $y$ 传向下一项。两边都在二时，基本传递为
+\[
+ {\cal L}_i(y)=2\alpha_i+p_i(y-2\alpha_i)-G,\qquad
+ p_{\rm H}=q,\quad p_{\rm L}=1/r .
+\]
+从 $Y_--C\chi$ 开始，仅用基本传递，固定长度内各下界都是 $Y_-+O_L(\chi)$。在静默点有 $Y_-<0$、$\alpha_{\rm H}>0$、$\alpha_{\rm L}<0$、
+$Y_--2\alpha_{\rm L}=rS/(1-r)>0$ 且
+$\alpha_{\rm L}+(Y_--2\alpha_{\rm L})/r>0$。缩小 $s_0$，只需在这些严格不等式保持的邻域推下界。取 $c>0$ 为下述正系数的一致下界，$D_0=200L+1$。
+\begin{itemize}
+\item 两边都在 $2+s$，传递至少增加 $(1-p_i)\alpha_i s\ge cs$。
+\item 首项为 L 时，入边在二且 $y>2\alpha_i$。必在 $v<2$ 已作正增量，故出边上端至少为
+$(2+s)\alpha_i+(1+s/(2-v))(y-2\alpha_i)/r$，传递增加至少 $cs$。
+\item 末项为 H 时，出边在二且 $y<0$。若在 $v<2$ 改写，上端至少为
+$2\alpha_i+q(2-v)[y-(2+s)\alpha_i]/(2+s-v)$，
+相对基本式的增加为 $qs(v\alpha_i-y)/(2+s-v)>0$。否则二时速度已为 $2\alpha_i$，也够用。
+\item 首项 H 或末项 L，可只用加速度界，传递至多少 $D_0s$。
+\end{itemize}
+在 H 段，仅保留倒数第二项的增加，净增加至少 $q(c-D_0q^{m_0-2})s$。在 L 段，仅保留第二项的增加，净增加至少 $(c r^{-(m_0-2)}-D_0)s$。在 LH 对上至少增加 $qcs$。先取 $m_0$ 充分大，再取 $s_0$ 足够小，三者均给正的固定系数。于是出口下一项下端至少为 $Y_- -O_L(\chi)+c_2s$。由式~\eqref{critical} 的右界，$s=O_L(\chi)$。对充分大 $n$ 即得必要性。
+\end{proof}
+
+\subsection{两次读数的实现}
+\begin{proof}[定理~\ref{timingring} 的充分性]
+由式~\eqref{bitformula}、定理~\ref{equivalence} 与定理~\ref{ringrate} 的构造，可取非负列方案，保留至少 $a_0\chi$ 的改善，$a_0>0$ 只依赖于 $L$。再与静默点作固定小比例的凸组合，可令所有理想端点离各自静默端点不超过 $S/16$，且 $u_i\ge Z/(1-q)$。取阈值 $X=(Y_-+Y_+)/2$。位 0 允许速度高至 $X+S/8$，位 1 允许低至 $X-S/8$。同位差至多 $11S/16$，异位中反方向至多 $S/4$，正方向由列约束保证。允许这种重叠后仍可用原来的转移表。
+
+置 $\delta=\rho+\nu,\ \omega=c_3\chi/n$，$t_i=1+2i\omega$。从 $\widetilde V_i(1)$ 投影到 $[qu_i-1,u_i+1]$ 得 $\hat\alpha_i$，误差至多 $\delta$。按到达的编号和 $\hat\alpha_i$ 求增量 $\Delta_i$，使用第~\ref{physical} 节的激励替换，故 $1/4\le |\Delta_i|\le22L$。在 $t_i$ 改写。将真 $k_i$ 投影至估计斜率的条件区间得到仅供证明用的 $k_i^\circ$，则 $|k_i-k_i^\circ|\le\delta/u_i$。对应理想响应 $y_i^\circ=2\hat\alpha_i+k_i^\circ\Delta_i$ 在所选目标区间内。以
+\[
+ \hat y_{f,i}=\hat\alpha_i+
+ [\widetilde V_i(t_i+\omega)-\widetilde V_i(t_i)]/\omega
+\]
+对 $X$ 判决，在 $t_i+\omega$ 发出下一编号。误差至多 $(2+22L/u_i)\delta+2\nu/\omega$。先选小 $c_3$ 再取足够小的 $a$，即可使它小于 $S/8$ 且 $\tau\le\omega$。
+
+在 $T_i=t_i+1$ 用一整段割线重估
+\[
+ \hat k_i=\Pi_{[q,1]}\frac{\widetilde V_i(T_i)-\widetilde V_i(t_i)-\hat\alpha_i}{\Delta_i},
+ \qquad
+ \hat\xi_i=\Pi_{[-1,1]}(\hat k_i u_i-\hat\alpha_i).
+\]
+误差分别至多 $12\delta,25\delta$（割线的残差与首段残差共至多 $2\rho$，三次读数共至多 $3\nu$）。施加 $(\hat\xi_i-\widetilde V_i(T_i))/\hat k_i$ 一单位，再用 $\hat\xi_i/\hat k_i$。至 $T_i$ 与平移后的理想折线相比，速度误差由积分至多 $3(t_i-1)+(6+22L/u_i)\delta$。制动段输入小于 $20L$，加速度相对 $-V_i(T_i)$ 的误差至多 $(240L+26)\delta$，维持段同阶。加回平移的误差，每台全程偏差为 $O_L(n\omega+\delta)$，终端各指标为 $O_L(\delta)$。依次缩小 $c_3,a$ 即保留所需余量。
+\end{proof}

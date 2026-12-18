@@ -1,6 +1,6 @@
 # 线性序的比较剖面
 
-**Optimal comparison profiles of linear orders** · [英文手稿](profiles.pdf) · [Lean 4](formal/) · [TeX 源文件](profiles.tex) · [仓库首页](../README.md)
+**Optimal comparison profiles of linear orders** · [英文手稿](profiles.pdf) · [Lean 4](formal/) · [TeX 源文件](profiles.tex) · [复现指南](REPRODUCE.md) · [仓库首页](../README.md)
 
 给定 $m$ 个对象、$p$ 个全序，对每个不同对象组成的有序对，记录各序中的大小关系。手稿给出的不同二进制记录数最大值为 $\min\{m(m-1),2^p\}$。另讨论无限集合上的分离与拓扑稠密性。问题背景见 [Haddad 等的论文](https://arxiv.org/abs/2104.00292)。
 
@@ -17,18 +17,19 @@
 86421357
 ~~~
 
-从项目根目录运行 `python3 orders/check.py`。程序逐对检查八个对象上的 56 种不同记录，再按手稿规定插入第九个对象，检查能否覆盖全部 64 种。还核对 1 至 13 轴构造的所有前缀以及已存秩表。只需要 Python 标准库。
+设 $(i,j)$ 的第 $k$ 位为 1 当且仅当 $i$ 在第 $k$ 个全序中排在 $j$ 之后。把六位记录分成两段，前三位选列，后三位选行。每格写一对产生该记录的对象。
 
-## 扩大检查规模
+![六个线性序的全部比较记录，浅蓝为八点已经覆盖的 56 格，橙色为新补的 8 格](results/profiles.svg)
 
-在独立副本的 `orders` 目录内，使用本目录 [requirements.txt](requirements.txt) 安装依赖。
+将 9 插入第三、第五个全序的第四个对象之后，其余四行都放在末尾。左上角的 `000000` 可以取 $(6,9)$，右下角的 `111111` 由相反的 $(9,6)$ 给出。橙色格恰好就是此前[缺少的八条记录](results/example8.log)。加入 9 后每一个六位串都有代表。
 
-~~~bash
-python -m src.check_optimal 27 > reproduced.csv
-diff -u results/optimal.csv reproduced.csv
-python -m src.draw_profile
-~~~
+## 审阅路径
 
-第一条命令会重新写出部分秩表，最后一条重绘示意图。检查表的 `classes` 将互补的两个方向合为一个无向类别。[构造程序](src/optimal.py) 和 [枚举程序](src/check_optimal.py) 分开实现。有限枚举用于检查构造实现，一般结论的证明见 [Lean 声明及公理输出](formal/axioms.log)。编译手稿可在此目录执行 `tectonic profiles.tex`。
+| 想检查的内容 | 入口 |
+|---|---|
+| 八点例子与 1 至 13 维的全部前缀 | [标准库验证器](check.py) · [比较矩阵生成器](src/profile_grid.py) |
+| 1 至 27 维秩表及无向互补类 | [构造](src/optimal.py) · [独立枚举](src/check_optimal.py) · [结果表](results/optimal.csv) |
+| 有限最大值、分离、覆盖与无限情形 | [Lean 4 定理](formal/Orders.lean) · [公理输出](formal/axioms.log) · [构建指南](formal/README.md) |
+| 指定序型的进一步分类 | [论文附加章节](types.tex)，未纳入本版形式化核验 |
 
-AI 辅助研究稿，尚未经人工同行评议。手稿关于指定序型的分类在 [types.tex](types.tex)，未纳入本版形式化核验。
+AI 辅助研究稿，未经独立同行评审。图中颜色区分记录的来源，重复出现的记录只显示一对代表。

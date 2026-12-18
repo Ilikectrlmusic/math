@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 248" role="img" aria-labelledby="t d">
+<title id="t">Five links, two feasible allocations</title>
+<desc id="d">Individual minima cannot be attained together. The second and third links can carry larger alphabets to retain seven symbols at link five.</desc>
+<rect width="920" height="248" fill="#f2f6f7" rx="11"/>
+<text x="27" y="35" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#1a3545">Alphabet size</text>
+<text x="801" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#1a3545">Joint test</text>
+<text x="257" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#1a3545">Link 1</text>
+<text x="349" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#1a3545">Link 2</text>
+<text x="441" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#1a3545">Link 3</text>
+<text x="533" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#1a3545">Link 4</text>
+<text x="625" y="35" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#1a3545">Link 5</text>
+<path d="M27 49H893" stroke="#b9cbd0"/>
+<text x="27" y="90" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1a3545">Separate minima</text>
+<path d="M257 84H625" stroke="#8fa7ae" stroke-width="2"/>
+<rect x="227" y="63" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="257" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">4</text>
+<rect x="319" y="63" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="349" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">6</text>
+<rect x="411" y="63" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="441" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<rect x="503" y="63" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="533" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<rect x="595" y="63" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="625" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<text x="801" y="90" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#a33818">Infeasible</text>
+<text x="27" y="150" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1a3545">Smallest total</text>
+<path d="M257 144H625" stroke="#8fa7ae" stroke-width="2"/>
+<rect x="227" y="123" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="257" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">4</text>
+<rect x="319" y="123" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="349" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">6</text>
+<rect x="411" y="123" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="441" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<rect x="503" y="123" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="533" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<rect x="595" y="123" width="60" height="42" rx="7" fill="#00695f"/>
+<text x="625" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="white">8</text>
+<text x="801" y="150" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#00695f">Feasible</text>
+<text x="27" y="210" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1a3545">Keep link 5 at 7</text>
+<path d="M257 204H625" stroke="#8fa7ae" stroke-width="2"/>
+<rect x="227" y="183" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="257" y="211" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">4</text>
+<rect x="319" y="183" width="60" height="42" rx="7" fill="#00695f"/>
+<text x="349" y="211" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="white">8</text>
+<rect x="411" y="183" width="60" height="42" rx="7" fill="#00695f"/>
+<text x="441" y="211" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="white">8</text>
+<rect x="503" y="183" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="533" y="211" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<rect x="595" y="183" width="60" height="42" rx="7" fill="#d9e6ea"/>
+<text x="625" y="211" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#183847">7</text>
+<text x="801" y="210" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#00695f">Feasible</text>
+</svg>

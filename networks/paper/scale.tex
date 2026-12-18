@@ -1,0 +1,153 @@
+\section{最少消息与自由先导的尺度}\label{rates}
+本节仍要求路径通信且 $F$ 包含全部路径边。先给一个与图规模无关的保证，然后精确求环上的指数。此处的改善量始终为静默值减最优峰值。
+
+\subsection{最少消息保留固定比例的实数下行改善}
+\begin{lemma}\label{sign}
+若 $L>5$ 且 $n\ge4$，任意严格改善方案即使允许实数下行，所有先导也必同号。
+\end{lemma}
+\begin{proof}
+复核前期单向路径的符号论证。令 $K=(1+q)/(1-q)$。每个非末节点 $i$ 的可能速度 $y$ 必能被下一台的整体条件增益两标签接续，即 $H_{i+1}(y-G)\le y+G$。代入全增益端点两线得
+$|y-c_{i+1}|\le KG-2+2z_{i+1}$，从而 $E_i\le (2K+1)S-8<S$，最后余量为 $8(2w-3)/(w^2+2w-1)$。式~\eqref{expand} 如前排除非末边异号。
+
+若末边异号，记父节点 $p=n-2$、末点幅值 $z$。首段给 $\beta_p>qZ+z,\ \beta_{p-1}>q\beta_p$。因 $p\ge2$，两次式~\eqref{expand} 给出
+\[
+ E_p>c_* (1+1/r)(1+q/r)(qZ+z).
+\]
+而上述接续界要求 $E_p\le2KS-4-S+4z$。左边关于 $z$ 的系数大于 4，常数项之差清去正分母 $(w-1)(w+1)(w^2+1)^2(w^2+2w-1)$ 后，令 $u=w-2$，得到
+$4(2u^7+24u^6+124u^5+355u^4+600u^3+581u^2+278u+45)>0$。矛盾。
+\end{proof}
+
+\begin{theorem}\label{factor}
+$n\ge4$ 时，无论 $F$ 的其余弦如何，只要达到式~\eqref{count} 的容量，就有
+\[
+ \tfrac{1-r}{2}(S-G_{\rm R})\le S-G_W\le S-G_{\rm finite}\le S-G_{\rm R}.
+\]
+这里 $G_{\rm finite}$ 为给定有限关系下的最优值，$G_{\rm R}$ 为实数下行值。$G_W$ 仅使用最少码字。固定 $L>5$ 时，这一比较乘上式~\eqref{mix} 的系数同样给出双轴乃至任意多轴相对实数下行改善的常数保证。
+\end{theorem}
+\begin{proof}
+小质量比实数最优解可取全非负，其余用引理~\ref{sign}。任取可行的非负实数策略，抽取式~\eqref{successor}，只可能违反末端跨度。最后两台实际全局宽度满足 $E_{n-1}\le E_{n-2}+2G$，又由式~\eqref{expand} 有 $E_{n-2}\le r E_{n-1}$。因此 $E_{n-1}\le 2G/(1-r)$。以比例 $\lambda=(1-r)/2$ 保留原先导和各目标下端，其余比例取静默先导与 $Y_-$。由凸性，峰值目标变为 $S-\lambda\gamma$，末端跨度至多 $S+\lambda E_{n-1}\le2(S-\lambda\gamma)$。向量情形用单轴下界和公共判决即可。
+\end{proof}
+
+\subsection{常数因子内的两直线线性规划}
+下文把列下标改为 $0,\dots,m-1$，另加一个虚下端 $x_m$。取 $L>5$，令
+\[
+ F_b(x)=\max\{q(x-b),(x+Bb)/r\},\quad
+ a_0=\frac{B+qr}{1-qr},\quad
+ \sigma=\frac{q(1+B)}{B+qr}.
+\]
+则 $F_b(-a_0 b)=-\sigma a_0 b$，对一切 $x,b\ge0$ 或 $x<0,b\ge0$ 都有 $F_b(x)\ge\sigma x$。并且 $q<r<\sigma<\sqrt q<1$。此处 $\sigma=(w^2+w-1)/(w^3+w^2+w-1)$，清分母后 $q-\sigma^2$ 的分子为 $w^2(3w^2-1)$。
+
+用线性规划最大化 $g\ge0$，约束为
+\begin{equation}\label{lp}
+ \begin{gathered}
+ |x_k|\le1,\quad 0\le b_i\le1,\qquad
+ b_i-qb_j\ge2(1-q)g\quad(ij\in F,\ \text{双向}),\\
+ x_{k+1}\ge F_{b_{v_k}}(x_k)+g\quad(0\le k<m).
+ \end{gathered}
+\end{equation}
+\begin{lemma}\label{surrogate}
+式~\eqref{lp} 最优值与 $S-G_W$ 在仅依赖 $L$ 的常数因子内相同。
+\end{lemma}
+\begin{proof}
+从锥解取实际下端减 $Y_-$ 后除以四，$b_i=Z-z_i$，$g=(S-G)/4$，虚下端取最后包络大端减 $G$ 后同样换坐标。式~\eqref{rays} 给出递推。所有坐标一致有界，因为总跨度至多 $2G$ 且首项的两条支撑线在两侧线性远离对角线。统一缩放即可。
+
+反向须消除非线性余项，直接逐步放宽指数会丢失常数因子。令 $P(x)=x|x|$，$f=F_b(x)$。存在 $c>0$ 使对 $s=q,1/r$ 都有
+\[
+ P(f)-s P(x)\ge c(x^2+b^2).
+\]
+当 $x\ge0$，用 $f\ge(x+Bb)/r$；当 $x<0,f\le0$，用 $|f|\le\sigma|x|, Bb\le |x|$ 和 $q>\sigma^2$；当 $x<0<f$，左侧至少为 $f^2+qx^2$，又 $Bb=rf-x$。
+
+对小常数 $\lambda>0$ 设 $\psi(x)=\lambda x+K\lambda^2 P(x)$，先导亏量取 $\lambda b$。在静默点用第~\ref{physical} 节同一配方，得到
+\[
+ \frac{\mathcal H(Z-\lambda b,Y_-+4\psi(x))-Y_+}4
+ \le F_{\lambda b}(\psi(x))+C_L\lambda^2(x^2+b^2).
+\]
+这里先要求 $K\lambda\le1$，则 $C_L$ 可与 $K$ 无关。取 $Kc\ge C_L$，上式至多 $\psi(f)$。又 $\psi(x_{k+1})\ge\psi(f)+\lambda g$。最后取足够小的固定 $\lambda$，全部下端 $Y_-+4\psi(x_k)$ 和末项上端落在静默端点的小邻域，因而满足式~\eqref{wrap}。首段与相邻列约束在 $G=S-4\lambda g$ 下都成立。
+\end{proof}
+
+\subsection{物理环的第二个临界质量比}
+\begin{theorem}[环上的精确指数]\label{ringrate}
+取路径通信、同步图恰为 $C_n$，$L>5$ 固定。置
+\begin{align*}
+ A&=\log(1/q),\quad R=\log(1/r),\quad C=\log(1/\sigma),\quad
+ j_0=R/A-1/2,\\
+ h_0&=\frac{3R-A-(A-C)j_0}{R+C},\quad
+ h_*=\min(1,h_0),\qquad \Lambda=R(3-h_*).
+\end{align*}
+无论各通信边只提供最少字母、更多有限字或实数，只要达到定理~\ref{finite} 的要求，均有
+\[
+ I_f=\Theta_L(e^{-\Lambda n}),\qquad
+ I_c=\Theta_L(e^{-4ARn/(A+R)}).
+\]
+上述两个量级对共享增益、任意维独立分量负载同样成立，常数可与维数无关。对一切 $L>5$，$\Lambda<4AR/(A+R)$。当 $5<L\le L_\dagger$，$\Lambda=2R$；当 $L>L_\dagger$，$\Lambda>2R$。$L_\dagger$ 为
+\begin{equation}\label{transition}
+ R-A/2=AC/(A+C)
+\end{equation}
+在 $L>5$ 的唯一根，约为 $6.64338$。
+\end{theorem}
+
+\begin{proof}
+只需分析式~\eqref{lp}。实数服务的共同输入上界也可沿完整历史列用定理~\ref{equivalence} 的同一论证。记 $N=n-2$，$u_j$ 在本证明中只表示物理点 $1+j$，不用来表示输入。插入列为
+\[
+ u_N,\ldots,u_0,u_1,\ldots,u_N,\ 0,\ u_N,\ldots,u_0,u_1,\ldots,u_N .
+\]
+根在 $2N+1$，$m=4N+3$。有 $0<j_0<1/2$。设 $h_c=(3R-A)/(A+R)$，由 $1/2<R/A<1$ 可知 $j_0<h_c<1$。因 $C<A$，有 $h_0>h_c$，得到严格指数差。$h_0\ge1$ 等价于式~\eqref{transition} 的左侧至少为右侧。随 $w>2$ 增大，左侧严格下降至零，其导数为
+$-w(2w^2-3w+3)/[(w-1)(w^2+1)(w^2+w-1)]$；
+右侧因 $A,C$ 都严格增加而增加。$w=2$ 时左侧较大，故只有一个根。
+
+\paragraph{上界}
+记根亏量 $b_{\rm root}$。在根及其两侧等距处配对，定义 $D_j=x_{2N+2+j}-x_{2N+1-j}$，$0\le j\le 2N+1$。$F_b$ 的两线交点处函数值减横坐标为 $a_0(1-\sigma)b$，记为 $cb$。用同一交点、斜率 $r,1/r$ 的弱两线，在左端向左推、右端向右推，得 $D_0\ge cb_{\rm root}+g$ 和 $D_j\ge D_{j-1}/r$。故
+\[
+ g+b_{\rm root}\lesssim_L r^{2N},\qquad
+ b_{u_j}\lesssim_L r^{2N}q^{-j}.
+\]
+这里 $\lesssim_L$ 表示不超过只依赖 $L$ 的常数倍，第二式用首段约束和环上根至 $u_j$ 的正向路径。
+
+令 $s_k=\max(0,-x_k)$。沿首个下降段用 $s_{k+1}\le q(s_k+b_{v_k})$，得 $s_N\lesssim_L q^N+Nr^{2N}\lesssim_L q^N$，因 $r^2<q$。沿上升段至 $J=\lfloor j_0 N\rfloor$ 得
+\[
+ s_{N+J}\lesssim_L q^{N+J}+r^{2N}q^{-J}\lesssim_L q^{N+J}.
+\]
+若 $h_0\ge1$，根界已经足够。否则令 $H=\lfloor h_0 N\rfloor$，用 $s_{k+1}\le\sigma s_k$ 至 $N+H$，再从列尾倒推斜率 $1/r$ 的约束，得
+\[
+ rg\le s_{N+H}+r^{m-N-H}
+ \lesssim_L q^{N+J}\sigma^{H-J}+r^{3N-H}\lesssim_L e^{-\Lambda N}.
+\]
+
+\paragraph{下界的参数选择}
+若 $h_0<1$，取 $j_*=j_0$；否则取 $j_*=(2R-A-C)/(A-C)$。两种情况都满足
+\[
+ j_0\le j_*<h_*\le1,\qquad
+ A(1+j_*)+C(h_*-j_*)=R(3-h_*).
+\]
+取 $J=\lceil j_*N\rceil,H=\lfloor h_*N\rfloor$，只需证明充分大的 $N$。写
+\[
+ Q=q^{N+J},\qquad P=Q\sigma^{H-J}\asymp_L r^{3N-H},\qquad
+ Qq^J\le r^{2N},\qquad P\ge q r^{3N-H}.
+\]
+末式由舍入 $J$ 至多损失 $q/\sigma$、向下舍入 $H$ 只增大比值。取 $g=\epsilon P$，$c_0=1/[a_0(1-\sigma)]$。在核心段 $J\le j\le H$ 指定
+\[
+ B_j=Q\sigma^{j-J}-c_0g,\qquad
+ b_i=2g+\max_{J\le j\le H}\{(B_j-2g)q^{\operatorname{dist}_{C_n}(i,u_j)}\}.
+\]
+后一式用于整个环，自动满足两向首段约束。取 $\epsilon>0$ 足够小，核心内 $b_{u_j}=B_j$。确实，沿直路有
+$q(B_j-2g)\le B_{j+1}-2g\le B_j-2g$，因为 $\sigma>q$。绕根的另一条路中，仅较大值传向较小值可能有影响，最坏为两端，且
+\[
+ Q q^{N+2-H+J}\le q^2 r^{3N-H}\le qP\le B_H-2g .
+\]
+因此绕行也不会抬高核心指定值。
+
+\paragraph{拼接负段}
+先令 $x_k=-K q^k+g/(1-q)$，$0\le k<N+J$。取固定大 $K$，因 $b_i\le Q$，该段始终在 $q$ 支，最后可跳到 $x_{N+J}=-a_0 B_J$。在 $J\le j<H$ 令 $x_{N+j}=-a_0 B_j$。由 $a_0 c_0(1-\sigma)=1$，沿交点恰有 $F_{B_j}(-a_0B_j)+g=-a_0 B_{j+1}$。到 $N+H$ 直接提高至零，故负段满足全部递推。
+
+\paragraph{正段的统一界}
+此后以 $x_{k+1}=(x_k+B b_{v_k})/r+g$ 取等。须验证 $\sum_{k=N+H}^{m-1} b_{v_k} r^{-(m-k)}=O_L(1)$。先有 $b_{\rm root}\lesssim_L r^{2N}$，因为绕两侧到根的最大项分别不超过 $Qq^{J+1}$ 与 $P q^{N+1-H}$，且 $g=O_L(P)$。由两侧路径和核心的几何序列，
+\[
+ b_{u_j}\lesssim_L
+ \begin{cases}
+ P\sigma^{j-H}+r^{2N}q^j,&0\le j\le H,\\
+ P+r^{2N}q^{N-j},&H\le j\le N.
+ \end{cases}
+\]
+在根前剩余上升段 $j\ge H$，代入第二行后两项之和分别受 $O_L(P r^{-3N+H})$ 和 $O_L(\sum_{l\ge0}(q/r)^l)$ 控制。根项有界。根后两个段中 $u_j$ 较早出现时还剩 $N+1+j$ 步。$j\ge H$ 的贡献不超过根前对应项。$j\le H$ 代入第一行，分别受
+$O_L(P r^{-N-H}\sum_{l\ge0}(r/\sigma)^l)$ 和 $O_L(r^N\sum_{l\ge0}(q/r)^l)$ 控制。因 $P r^{-N-H}\asymp_L r^{2N-2H}\le 1$（此处最后的不等式针对右侧幂），得到所需界。$g$ 的贡献同样有界。全部变量最后除以同一个仅依赖 $L$ 的常数进入单位盒，线性规划的可行改善仍为 $\Theta_L(e^{-\Lambda N})$。结合定理~\ref{factor}、引理~\ref{surrogate} 和式~\eqref{mix} 得证。
+\end{proof}

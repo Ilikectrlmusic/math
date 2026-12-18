@@ -1,6 +1,6 @@
 # 同步运动中的机械臂辨识、执行器写入与邻居通信
 
-[机械臂研究目录](../README.md) · [复现指南与大型原始轨迹](../../REPRODUCE.md#历史轨迹)。下文涉及的原始轨迹需按子项目单独恢复。
+[机械臂研究目录](../README.md) · [论文 PDF](network.pdf) · [LaTeX](paper/network.tex) · [复现指南](REPRODUCE.md) · [原始数据 ZIP](https://github.com/Ilikectrlmusic/math/releases/download/v2026.12.18/motion-network.zip)
 
 2026-12-13 · 阶段性证明与实验，未送审。该目录承接上一级 motion 的研究，源自 Ruimei Zhang 等 [IEEE TCYB 2026](https://doi.org/10.1109/TCYB.2026.3721396) 的欧拉–拉格朗日机械臂参数和事件通信问题。研究由 AI 独立辅助完成，包括文献筛选、建模、推导、程序、测试和记录。未与教师合作，无机构署名、基金资助或同行评审声明。
 
@@ -26,39 +26,8 @@
 
 极限常数、有限尺度的严格界、有限样本统计各自有不同的有效范围。运动约束、持续时间、方向幅度、有界误差假设均由研究自行设定。只在真实初态已知、各臂无力学耦合、消息无延迟、每类发送对每个接收者最多连续漏一次且丢失无通知等条件下作五臂比较。传感器读取、比特、每次发送的真实用时没有计费。文献中的任意初态一致、时间占用型 DoS 和本模型之间没有直接等价性。
 
-## 可复现性
+## 结果与延伸阅读
 
-依赖 Python 3.12.14、NumPy 2.3.5、SciPy 1.17.0、pandas 2.2.3、Matplotlib 3.10.8。依赖配置沿用上级目录。以当前目录为工作目录运行下列命令。保留上级 tests/first_hold.py 和 requirements.txt。实验不依赖互联网。重跑将覆盖该副本的同名结果和运行日志，建议在另一份工作副本执行。
+[方向证书](results/orientation.json) · [旋转与重排](results/rotated.json) · [配对表](results/design_paired.csv)
 
-~~~bash
-python -m venv /tmp/el-research
-source /tmp/el-research/bin/activate
-python -m pip install -r ../requirements.txt
-./rerun.sh
-~~~
-
-只核验主要不等式时，可依次执行以下脚本。全部断言依赖正常的 Python 模式，请勿使用 -O。
-
-~~~bash
-python tests/twins.py
-python tests/orientation.py
-python tests/rotated.py
-python tests/primal.py
-~~~
-
-用 OPENBLAS_NUM_THREADS=1 python src/explore.py 可另行重建候选角度和固定权重搜索。角度候选是浮点网格、局部搜索及两项误差平衡的结果。接受条件来自有理区间证明。重放核查命令为 python tests/compare.py /path/to/another/network。干净目录重建结果见 logs/replay.txt，共 176 个结果和图形逐字节相符，另两表去掉耗时后精确一致。跨平台浮点与 PDF 字体栈可能产生差别。MANIFEST.sha256 用于检查本次归档，重新计时后的散列会变化。
-
-| 数据入口 | 含义 |
-|---|---|
-| config.json，logs/before.sha256 | 五臂物理值与第一批预设。各后续实验的日程另列在 tests/certify.py 的 cases、tests/orientation.py 的 TRIAL 与 tests/rotated.py 的 TUNED。 |
-| results/development.csv，development.npz，sweep.csv | 开发试跑和级数扫描。前者包含历史，扫描只存逐例指标。 |
-| results/batch.csv，summary.csv，raw_00 至 raw_75 | 第一批完整表与按 id 汇总。编号为同目录的 .npz 文件后缀，root=0 表示静默，其余为 1–5。 |
-| results/verified.csv，proof_00 至 proof_44，paired.csv | 可证明日程的实际试验及配对统计。ablation.csv 与 ablation_stats.csv 为前 15 组上九个估计器的重拟合。 |
-| results/signs.csv，signs_00 至 signs_03 | 极端符号扰动，按精度从大到小四组。 |
-| results/design.csv，design_paired.csv，rot_00 至 rot_24 | 旋转、重排和根的五种对照，含参数角点及确定性符号测试。 |
-| results/first_hold.json，certificate.json，cumulative.json，twins.json，rotated.json | 有限尺度上界、不可区分参数和逐步包围。 |
-| results/minimax.json，orientation.json，arcs.json | 原次序下各根的极限常数、旋转候选上界和 201 段下界见证。 |
-| results/graphs.csv，solver.csv，primal.csv，order_primal.csv | 费用子集枚举、独立积分、直接灵敏度 LP 与顶点核验。 |
-| figures，logs，evidence | 矢量 PDF 及 320 dpi PNG、程序输出、文献清单与逐查询记录。 |
-
-轨迹档案的主要字段为 times、command、writes、deviation、obs、initial_obs、peaks、plants、seeds 和 hs。状态偏差前两列为位置减 $Q+tV$，后两列为速度减 $V$。每个更新边界提供带噪观测记录，内部 RK 阶段未逐步落盘。非静默试验另有 attempts 与 delivered。尝试记录的四列为帧序号、超边序号、该类型累计尝试序号和接收者位掩码，底层索引从零起。估计器只用本地带噪历史，附带真实物理参数仅用于仿真和评价。
+[上一篇 · 五臂同步巡航](../) · [下一篇 · 单程时延与保持时间](../latency/)

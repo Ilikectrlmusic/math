@@ -1,0 +1,75 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={保持时间约束下的短窗标定与通信代价},pdfauthor={AI-assisted research draft}]{hyperref}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\newtheorem{corollary}{推论}
+\renewcommand{\proofname}{证明}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\title{保持时间约束下的短窗标定与通信代价\\[4pt]
+\large Short-Horizon Calibration Under a Minimum Dwell Time\\
+Peak Disagreement and the Value of Communication}
+\author{研究手稿\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+树上的设备须在四个最短保持时间内辨识各自的未知增益和常负载，随后恢复静止。我们以全程最坏相邻速度差衡量标定代价。对固定质量比 $L>3$，沿树从中心向外每边发一位，与除一段隔离外允许全网即时实数交互的服务，在自由选择首输入时有同阶的峰值改善和有益时延尺度。限制所有设备的首输入相同时，$L>5$ 的改善会以更快的指数速度衰减。有限深度下，单向一位与实数下行的下确界均可用线性规模的二阶锥问题计算。140 份分数证书中有六组参数可以严格区分自由一位与共同实数下行。抽样中同时出现最坏峰值改善和平均代价增加。
+\end{abstract}
+\noindent\textbf{Abstract.}
+Each unit in a tree must identify an unknown gain and a constant load, brake and hold still within four minimum input dwell times. We minimize the worst adjacent velocity disagreement over the entire trajectory. For fixed mass ratio $L>3$ and freely chosen pilots, outward one-bit messages and a global feedback service with a single blackout give the same asymptotic orders for peak improvement and beneficial delay. For $L>5$ a common pilot changes the exponential rate. With fixed depth, the one-bit and real-valued unidirectional problems each admit a linear-size second-order cone formulation. Rational primal and dual certificates separate free one-bit pilots from common pilots with real forwarding in six of 35 comparisons. Better worst-case guarantees can coexist with higher sample means.
+\par\medskip\noindent
+\textbf{关键词}\quad 短窗标定，最小保持时间，网络控制，零差错通信，鲁棒辨识\\
+\textbf{Keywords}\quad Calibration, dwell time, networked control, zero-error coding, robust identification.
+\clearpage
+\tableofcontents
+\clearpage
+\section{信息何时对标定有用}
+设一台设备静止时写入常命令。它的速度斜率只给出惯性和负载的一条线性关系。第二次动作能揭示剩余未知量，却要等第一次命令保持足够久才能写入。若每台都要在获得新信息的同时控制邻接速度差，最有价值的消息可能只能在极短时间里发挥作用。下文研究的是这段时间的大小和能够保证的峰值改善。
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=2.72cm,y=1cm]
+\foreach \i/\txt in {0/首输入,1/再激励,2/制动,3/保持,4/窗口终点}{
+\draw[gray!60,dashed] (\i,-.17)--(\i,1.42);
+\node[below] at (\i,-.17) {\small $\i$};
+\node[above] at (\i,1.43) {\small \txt};}
+\draw[->] (-.1,0)--(4.26,0) node[right] {$t$};
+\draw[teal,very thick] (0,0)--(1,.81) -- (2,1.26)--(3,0)--(4,0);
+\draw[orange!80!black,thick,dashed] (0,0)--(1,.34)--(2,.98)--(3,0)--(4,0);
+\draw[<->] (1,.34)--(1,.81);
+\node[below,align=center] at (2,-.66) {\small 时刻一已有首斜率。锁定新命令后才能从新的斜率辨识增益。};
+\end{tikzpicture}
+\caption{两台邻接设备的理想分段速度示意。折点处的差决定无等待时的峰值。正时延使折点错开，需要额外余量。图中线段仅示意时序。}
+\end{figure}
+
+\paragraph{相关问题}
+控制输入既决定物理响应，又改变后续可用的信息。双重效应和面向控制的试验设计分别见文献~\cite{dual,hjalmarsson}。无概率信息与分散稳定化分别提供了可区分性与通信约束的参照~\cite{nair,yukselbasar}。本问题有确定的短时终点和保持限制，要求覆盖全部合法交付。有限关系信道采用 Shannon 零差错模型~\cite{shannon}，五边形算例借用其经典图论背景~\cite{lovasz}。机械应用与事件触发一致性~\cite{zhang}相关，此处初始状态已对齐，目标为保护标定过程中的速度同步。
+
+\paragraph{比较对象}
+记静默最优峰值为 $S$，所研究方案的峰值为 $G$。在弱服务下，树以中心为根，消息单向向外，每条边最多一位。强服务额外公开首斜率并允许全网交互，但有一段新信息不能跨设备传播的时间。两者的延时参数有不同物理含义。有限精度部分还要单独研究实数下行，它既不公开其他设备的首斜率，也不提供回传。
+
+\paragraph{主要结论}
+第~\ref{sec:model} 至~\ref{sec:global} 节推导静默、有限字母表和全网反馈基准。第~\ref{sec:delay} 至~\ref{sec:common} 节分析等待和首输入的指数尺度。第~\ref{sec:channel} 节刻画有限关系信道。第~\ref{sec:convex}、\ref{sec:gap} 节把固定深度的最优值归约成凸问题，第~\ref{sec:energy} 节处理二级代价，第~\ref{sec:rank} 节讨论两张图，最后在第~\ref{sec:results} 节检验证书、样本和失效情形。
+\input{../theory/model}
+\input{../theory/alphabet}
+\input{../theory/global}
+\input{../theory/cut}
+\input{../theory/control}
+\input{../theory/common}
+\input{../theory/channel}
+\input{../theory/certificates}
+\input{../theory/reduction}
+\input{../theory/energy}
+\input{../theory/rank}
+\input{evidence}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

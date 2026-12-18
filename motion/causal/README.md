@@ -1,6 +1,6 @@
 # 同步约束图如何改变欧拉–拉格朗日团队的通信收益
 
-[机械臂研究目录](../README.md) · [复现指南与大型原始轨迹](../../REPRODUCE.md#历史轨迹)。下文涉及的原始轨迹需按子项目单独恢复。
+[机械臂研究目录](../README.md) · [论文 PDF](causal.pdf) · [LaTeX](paper/causal.tex) · [复现指南](REPRODUCE.md) · [原始数据 ZIP](https://github.com/Ilikectrlmusic/math/releases/download/v2026.12.18/motion-causal.zip)
 
 2026 年 12 月 14 日 · 阶段研究稿。接续 [上一轮的团队界与回传问题](../roundtrip/README.md)。尚未投稿、未经人工同行评审，无作者或资助署名。
 
@@ -57,23 +57,14 @@ $$
 
 左图每点是一组四台双关节臂。控制器先确定能够达到最优极限的可行集合，再在其中减少当前力矩。右图选 48 臂星形试验中同一批全体直径最大的样本，连接实际观测时刻的数值，回零段仅显示到 $4h$。中心到各叶片合规，两叶片之间仍可能达到 1.92 倍容限。
 
-## 复现
-
-项目保留在 math 仓库的 motion/causal 内。依赖相邻的 latency 和 roundtrip 目录，散列见 [依赖清单](logs/dependencies.sha256)。Linux x86-64，Python 3.12.14，需 NumPy 的 longdouble 精度高于 binary64。安装 [固定版本](requirements.txt) 后数值运行无需网络。
-
-~~~bash
-cd motion/causal
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-bash rerun.sh
-sha256sum -c logs/numerical.sha256
-~~~
-
-脚本重新生成 results 和 figures 中的产品。运行日志按步骤保存在 logs。不同 BLAS、字体和 PDF 渲染环境可能改变文件字节。当前同机 [干净复算](logs/clean_replay.txt) 的 146 个结果文件和 4 个图形文件逐字节一致。[检索脚本](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/causal/evidence/search_stage.py) 与数值复现分离，不需要下载论文才能复算。原始探索在 logs，历史反例文件均不导入运行代码。
-
 ## 适用范围和责任说明
 
 标量对象是平移 EL 关节，独立的逆质量与负载加速度先验。非线性对象仅为 [S 中有内部点的相关五参数族](../latency/notes/lift.md)，不覆盖任意独立机构参数。设备无先验标定，无外部机械耦合，时钟准确、输入已知、传递内容可信，最坏有界测量噪声。工作研究短时同步校准。没有把它表述成一般有向图渐近一致、任意网络攻击防御或已验证硬件系统。
 
 本轮由 AI 完成检索、选题、推导、实现、运行和内部审查。代码对拍和独立求解器重放都在同一工作环境进行。未经第三方独立复现、人工同行评审或证明助手形式化。无合作、项目参与、录用或全球首创声明。
+
+## 结果与延伸阅读
+
+[递推核对](results/history.csv) · [全对](results/summary.csv) · [星形](results/hub_summary.csv) · [延迟](results/delay_summary.csv)
+
+[上一篇 · 双向回传与团队规模](../roundtrip/) · [下一篇 · 树深、直径与反馈轮数](../topology/)

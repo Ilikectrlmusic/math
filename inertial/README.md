@@ -2,9 +2,22 @@
 
 **The Transient Cost of Minimal Intervention in Switched Inertial Networks**
 
-独立研究初稿 · 2026 年 12 月 12 日 · 未经同行评议
+[研究目录](../README.md) · [英文论文](deliverables/00_IEEE_Manuscript.pdf) · [中文论文](deliverables/02_研究论文初稿.pdf) · [复现指南](REPRODUCE.md) · [全部材料](deliverables/)
+
+AI 辅助研究初稿 · 2026 年 12 月 12 日 · 未经同行评议
 
 在采样次数完全相同的前提下，如果调度器尽量少改动其他任务的时隙请求，系统需要承受多大的瞬态？本文给出一个必要下界、与其首项相同的可行策略，以及有限状态控制器达到该精度的算术条件。结果适用于文中定义的二阶矩阵对和相应的采样惯性网络。
+
+## 从一个数值界开始
+
+令 $\delta$ 为相对最低加权改动率的额外预算。对本文指定的采样网络和谱带，当 $\delta$ 从正侧趋近零时，所需最小增益满足
+
+$$
+\log G_{\min}(\delta)=\frac{\kappa_G}{\delta}+O(1),\qquad
+0.0010898006<\kappa_G<0.0010898008 .
+$$
+
+从[区间证书](results/certified.json)的 `kappaGain` 读取两个整数端点，同除以 `scale` 后与[简报](deliverables/01_研究成果简报.pdf)核对。[极值区间](results/curvature.json)和[配对统计](results/validation_stats.csv)分别用于检查解析界和给定分布上的平均表现。涉及更一般切换系统时可接读[转换代价研究](../universal/)。
 
 ## 阅读与下载
 
@@ -27,24 +40,6 @@
 - **有限状态定理有特定口径。** 只讨论单模态、无外部时钟的确定性时间齐次因果机。计数对象是内部状态，二进制存储位数按状态数的对数增长。
 - **平均表现有反例。** 同一充分预算的滚动基线在独立公平请求下平均改动更少，在线放行方案的平均对数峰值更低。较严格滚动策略在该分布的两项均值都更低。研究核心是最坏情形的可证边界。
 - **验证范围有限。** 实验均为本地合成计算，未接入控制设备。论文没有真实机器人或真实网络安全试验，也没有宣称对一般非线性欧拉–拉格朗日系统或任意切换对成立。
-
-## 复现
-
-从[仓库根目录](../REPRODUCE.md)运行 `bash tools/replay.sh inertial` 可在独立副本执行 9 项测试。以下完整复算命令从 `inertial/` 运行。
-
-建议在新的副本中运行，脚本按固定文件名重新生成结果。已测试 Linux、Python 3.12.14、g++ 14.2 和单线程 BLAS。安装依赖后数值工作不需要联网。不要启用 Python 的断言禁用选项。
-
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-bash reproduce.sh
-```
-
-- `bash reproduce.sh --numeric` 运行区间证书、符号和枚举核验、网络、半定规划、鲁棒性、施压输入和测试。
-- `bash reproduce.sh --archive` 还复算早期两版主实验与全部正式图表。
-- `bash reproduce.sh --pdf` 另编译中英文稿和附件。已有数据时可单独运行 `python -m experiments.plots`、`bash paper/build.sh`。
-- PDF 需 TeX Live 的 XeLaTeX、pdfLaTeX、BibTeX、IEEEtran 类与同名文献样式、latex-extra、推荐字体、Noto Serif CJK SC、Noto Sans CJK SC 及 DejaVu Sans Mono。Debian 常用包为 texlive-xetex、texlive-latex-extra、texlive-publishers、texlive-fonts-recommended、fonts-noto-cjk 和 fonts-dejavu-core。以 `kpsewhich IEEEtran.cls` 和 `kpsewhich IEEEtran.bst` 检查安装。若发行版未提供，可安装 [CTAN 的 IEEEtran](https://ctan.org/pkg/ieeetran)。使用期刊模板不表示已投稿。
 
 ## 复核入口
 

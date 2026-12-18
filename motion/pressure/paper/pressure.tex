@@ -1,0 +1,34 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={同步辨识的反馈批数与星形图上的一比特控制},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{同步辨识的反馈批数与星形图上的一比特控制\\[4pt]\large Feedback Batches and One-Bit Control on Stars\\ for Synchronized Identification}
+\author{同步辨识研究系列\enspace 06\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+研究首次改写可分为多少批才能严格改善启动静默下的最短保持间隔。对任意异质首输入建立统一的长路径必要条件，给出完全图的精确批数及路径上相邻的候选值。在质量比 10 的邻域内，整数证书排除七点路径的两批方案。质量比 $L>5$ 且星形图至少有两片叶时，一批内即使免费共享首段斜率，最优保持比也可用中心的一位广播达到。绝对增益在阈值右侧以三次方起始，大质量比时按平方倒数衰减。双关节仿真同时检验量化代价和失败条件。
+\end{abstract}
+\noindent\textbf{Abstract.} We ask how many feedback batches are needed to improve strictly on silent startup. We bound the length of a feasible path with heterogeneous first commands, give the exact batch count for complete graphs, and narrow the path problem to adjacent integers. An integer certificate rules out two batches on a seven-vertex path near mass ratio ten. For stars with at least two leaves and mass ratio above five, a single central bit attains the one-batch optimum even compared with full sharing of initial slopes. The absolute gain has cubic onset and inverse-square decay. Coupled simulations test quantization and adverse cases.
+\par\medskip\noindent
+\textbf{关键词}\quad 同步辨识，反馈批数，星形图，量化控制\\
+\textbf{Keywords}\quad Identification, feedback batches, star graphs, quantized control.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/pressure/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{bounds}
+\input{validation}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

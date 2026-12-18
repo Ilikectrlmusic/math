@@ -1,0 +1,44 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={同步巡航中机械臂辨识的精度与力矩更新代价},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\title{同步巡航中机械臂辨识的精度与力矩更新代价\\[4pt]
+\large Accuracy and Torque Updates for Identification During Synchronized Robot Motion}
+\author{研究手稿\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+已对齐的机械臂在继续运动时辨识自身动力学。允许相对任务有共同偏移 $\rho$，同时要求臂间速度差不超过更小的 $\epsilon$。在给定双连杆模型、局部可辨识和有界状态读数误差 $\nu$ 下，我们推导最坏参数误差的 $\nu/\rho$ 尺度，并研究达到该精度需要的分段常值力矩区间数。下界允许连续观测，上界通过分级试探逐次校准。另对五臂参数盒证明，速度差限 $10^{-6}$ 时首段可保持 650 纳秒，保持到 660 纳秒已无法对所有参数保证同步。64 个配对留出样本上，逐级重估都通过采样检查；在相同试探写入数下，逐级加权估计相对固定短段的误差较小，耗时更长。
+\end{abstract}
+\noindent\textbf{Abstract.}
+Several robots start aligned and must identify inertial parameters while moving. A common tracking deviation of size $\rho$ is admissible, but pairwise velocity differences are limited to $\epsilon\ll\rho$. For the stated two-link model and bounded state errors of size $\nu$, we derive the minimax identification scale $\nu/\rho$ and bounds on the number of constant-torque intervals. The lower bound permits continuous observation. A staged probing scheme gives the upper bound. For five robots with independent parameter boxes, a rational enclosure permits an initial hold of 650 ns and rules out 660 ns at $\epsilon=10^{-6}$. On 64 held-out networks, staged re-estimation passes every sampled trajectory check. With equal probe counts, weighted staged regression improves accuracy at the cost of a longer probe window.
+\par\medskip\noindent
+\textbf{关键词}\quad 机械臂，惯量辨识，最坏误差，零阶保持，同步运动\\
+\textbf{Keywords}\quad Manipulators, inertial identification, minimax error, zero-order hold, synchronization.
+\clearpage
+\tableofcontents
+\medskip
+\section*{研究问题和已有工作}
+若只看任务跟踪，设计者可能希望把每台机械臂的额外速度扰动压到最小。然而，公共速度有较大的偏移余量，可以用来探测惯量。真正困难的是在尚不知道惯量时让这些探测足够一致。本文分别计算辨识期间的保持区间数、启动第一段的可行时长和固定时域内的逐臂下发总数。三个量不能相互替代。
+
+辨识实验设计与闭环性能的联系见文献~\cite{hjalmarsson}。有界误差约束下的非线性估计已有最优设计研究~\cite{bounded}。安全激励、在线参数包络和机械臂实验见文献~\cite{safe}。线性二次控制的最优采样讨论了更新时刻的选择~\cite{bini}。我们限制两种不同宽度的运动偏差，且把执行器写入单独计费。五臂例采用 Zhang 等的双连杆参数~\cite{zhang}，重新指定已同步的初态、常速任务、参数不确定性与观测误差。这里没有重新评价原论文的事件触发一致性协议。
+
+定理 A 和 B 分析辨识精度与次数。命题 C 独立给出可用分数区间核验的首段证书。命题 D 研究已知模型的巡航极限。第 10 节分别报告留出对照、探索性预算比较与数值误差。一般异构模型的异步上下界仍有间隙。
+\clearpage
+\input{identification}
+\input{achieve}
+\input{volume}
+\input{first_hold}
+\input{cruise}
+\input{integration}
+\input{evidence}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

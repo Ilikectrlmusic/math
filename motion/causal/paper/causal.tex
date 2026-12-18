@@ -1,0 +1,34 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={因果改写次序与机械臂同步约束图},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{因果改写次序与机械臂同步约束图\\[4pt]\large Causal Torque Updates under Pairwise and Star-Shaped\\ Synchronization Constraints}
+\author{同步辨识研究系列\enspace 04\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+研究有界误差校准中最大可保证的力矩保持下限。对每台臂首次改变输入前仍无法辨认的增益，建立允许逐次改序的连续博弈。全体两两受约束、快速广播且质量比不超过 5 时，给出任意固定团队的精确极限。质量比在 $(3,5]$ 时，相对启动静默的增量随人数双指数衰减。若只要求中心与各叶臂同步，四臂及以上一次中心广播即可在指定范围内达到精确值。质量比 4 时，星形图达到 $1/2$，四臂完全图为 $311/672$。给出有限位数算法与双关节算例，并讨论正时延下的分离。
+\end{abstract}
+\noindent\textbf{Abstract.} We study the largest enforceable dwell time during synchronized identification. A continuous game retains the uncertainty in each gain until its first torque change and allows adaptive reordering. With fast broadcasts and mass ratios up to five, the all-pairs problem admits an exact limit for every fixed team size. For ratios in $(3,5]$, the gain over silence decays doubly exponentially. Under star constraints and at least four units, a single central broadcast attains an exact value in the stated range. At mass ratio four the star reaches one half, versus $311/672$ for four fully constrained units. We also analyze finite precision and positive delays.
+\par\medskip\noindent
+\textbf{关键词}\quad 同步约束图，因果控制，保持时间，区间递推\\
+\textbf{Keywords}\quad Synchronization graphs, causal control, dwell time, interval recursion.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/causal/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{causality}
+\input{test}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

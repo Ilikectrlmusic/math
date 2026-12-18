@@ -1,0 +1,36 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={链式同步辨识的临界长度与有限反馈排程},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{链式同步辨识的临界长度与有限反馈排程\\[4pt]\large Critical Path Lengths and Finite Feedback Schedules\\ for Synchronized Identification}
+\author{同步辨识研究系列\enspace 07\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+在路径的每条边上限制速度差，允许公开首段观测，研究取得严格保持时间收益所需的最少反馈批数。对质量比 $L>5$，一批与两批的最大可行长度分别是 3 和 6。$R\ge3$ 批时只余两个相邻候选值，并给出增长路径的临界质量比尺度。另以有理数复核十五个关节的三批排程，覆盖 32,768 个先验共享的二值标签串。在 $L=3541/625$ 的有限设计中，保持时间相对增量约为 $3.35\times10^{-14}$。进一步区分名义端点检验、网格化启动证明与有限精度压力试验。
+\end{abstract}
+\noindent\textbf{Abstract.} On a path with pairwise velocity constraints we ask how many feedback batches are required to improve strictly on silence, assuming that initial observations may be shared. For mass ratios above five the longest paths admitting one and two batches have three and six vertices. For $R\ge3$ only two consecutive lengths remain possible. We study the asymptotic critical window and check a three-batch schedule on fifteen vertices using exact arithmetic over 32,768 shared label strings. The nominal relative gain is about $3.35\times10^{-14}$. We separate this certificate from quantized startup and finite numerical stress tests.
+\par\medskip\noindent
+\textbf{关键词}\quad 链式同步，反馈排程，临界长度，有理证书\\
+\textbf{Keywords}\quad Path synchronization, feedback scheduling, critical length, rational certificates.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/chain/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{path}
+\input{witness}
+\input{resolution}
+\input{tests}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

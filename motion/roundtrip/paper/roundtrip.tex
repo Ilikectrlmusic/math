@@ -1,0 +1,34 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={回传时机、力矩峰值与同步辨识的团队规模效应},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{回传时机、力矩峰值与同步辨识的团队规模效应\\[4pt]\large When to Wait for Feedback in Synchronized Identification\\ Torque Limits and Team Size}
+\author{同步辨识研究系列\enspace 03\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+研究静止起步的独立关节在有界误差下能保证的最小输入保持时间。两台设备的双向交付比均在 $[0,1]$ 时，将条件最优值化为有限个分式的极值。在一块闭参数矩形上，依据实际机械响应选择是否等待回传，比观察首段后即选定路径的最优策略多出 $1\%$ 以上。进一步求出维持首段极限的峰值代价，并用传播窗口与逆质量盒上的路径比较限制大团队收益。质量比为 9、单向交付比为 .65 时，两臂的极限比为 $24611/57920$，至少五臂时静默已达最优。
+\end{abstract}
+\noindent\textbf{Abstract.} We study the largest enforceable dwell time for synchronized identification with unknown masses and loads. A finite family of fractional expressions describes the two-unit conditional value. On a closed parameter rectangle, deciding whether to wait for a return message after observing the new response improves the worst-case guarantee by over one percent compared with committing after observing the initial slopes. We characterize the torque cost of the first-hold limit. Propagation windows and paths on a parameter box bound the gain for larger teams. At mass ratio nine and one-way delay ratio .65, silence is optimal for five or more units.
+\par\medskip\noindent
+\textbf{关键词}\quad 同步辨识，双向时延，峰值力矩，团队规模\\
+\textbf{Keywords}\quad Synchronized identification, feedback delay, torque limits, team size.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/roundtrip/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{theory}
+\input{evidence}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

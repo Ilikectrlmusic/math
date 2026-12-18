@@ -1,0 +1,34 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={同步辨识的图结构、树上极限与反馈轮数},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{同步辨识的图结构、树上极限与反馈轮数\\[4pt]\large Tree-Depth, Exact Dwell Times on Trees and Feedback Rounds\\ in Synchronized Identification}
+\author{同步辨识研究系列\enspace 05\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+每张有限图先固定，再取辨识尺度极限。若质量比 $L>3$，可信快速广播相对启动静默的保持比增量在整个图族上一致为正，当且仅当图族树深有界。在 $L\le5$ 时求出所有有限树的精确极限，四点以上只依赖树的边直径。对 $3<L\le5$ 的二分图，严格超越静默所需的最少反馈批数恰等于树深。进一步研究给定初始观测后的消元策略，并用冻结后的随机种子检验双关节例子。
+\end{abstract}
+\noindent\textbf{Abstract.} For each finite synchronization graph we first take a small-scale limit. For mass ratios above three, fast reliable broadcasts yield a uniform positive improvement over startup silence on a graph family if and only if its tree-depth is bounded. For ratios at most five we obtain the exact limit on every tree. From four vertices onward it depends only on the edge diameter. On bipartite graphs with mass ratios in $(3,5]$, the least number of feedback batches needed for a strict gain equals tree-depth. We also analyze conditional elimination after initial observations and compare two controllers on new simulation seeds.
+\par\medskip\noindent
+\textbf{关键词}\quad 树深，直径，同步辨识，反馈批数\\
+\textbf{Keywords}\quad Tree-depth, diameter, synchronized identification, feedback batches.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/topology/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{tree}
+\input{experiments}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

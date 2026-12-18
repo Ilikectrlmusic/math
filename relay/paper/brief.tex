@@ -1,0 +1,134 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,left=22mm,right=22mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,xcolor}
+\usepackage[colorlinks=true,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={三轴机械标定链 | 三页简报},pdfauthor={AI 辅助研究手稿}}
+\definecolor{ink}{HTML}{172E42}
+\definecolor{bay}{HTML}{00665F}
+\definecolor{orange}{HTML}{A33F18}
+\definecolor{muted}{HTML}{476174}
+\definecolor{cloud}{HTML}{E9F3F2}
+\definecolor{sand}{HTML}{FDEDE4}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\startpage}[2]{%
+{\small\color{bay}\sffamily 三轴机械标定链\quad|\quad 研究简报\hfill #1\quad/\quad 03}\par
+{\color{bay}\hrule height .85pt}\vspace{5mm}
+{\LARGE\bfseries\color{ink}#2}\par\vspace{1mm}}
+\newcommand{\subt}[1]{\par\vspace{2mm}{\large\bfseries\color{bay}#1}\par}
+\newcommand{\footnoteinfo}[1]{\vfill{\color{muted}\hrule height .4pt}\vspace{1mm}
+{\footnotesize\color{muted}#1\hfill 2026 年 12 月 17 日\quad|\quad AI 辅助，未经同行评审}}
+\newcommand{\callout}[1]{\par\begingroup\setlength{\fboxsep}{3mm}
+\colorbox{cloud}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par}
+\newcommand{\extra}[1]{\colorbox{sand}{\makebox[2.1em]{\color{orange}\bfseries #1}}}
+\newcommand{\base}[1]{\makebox[2.1em]{#1}}
+\begin{document}\color{ink}
+\startpage{01}{第五跳少用一个字，要在哪一跳补回来？}
+{\large Minimum Message Alphabets on a Path of Three-Axis Calibration Units}
+
+一条单向链上，每台设备从静止出发，在四个时间单位内完成参数辨识、制动并保持静止。每条边只能发一个无差错字。目标是让全程最坏相邻速度差严格低于静默时的下确界。一个字有 $M$ 种取值，称该跳可用 $M$ 个字。
+
+\subt{逐条优化时，前五跳的最小字母数为 4、6、7、7、7}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\foreach \x/\z in {5/0,30/1,55/2,80/3,105/4,130/5,155/6}{
+\node[draw=ink,fill=white,circle,inner sep=0pt,minimum size=7mm,font=\small] at (\x,0) {$\z$};}
+\foreach \x/\z in {5/4,30/6,55/7,80/7,105/7,130/8}{
+\draw[->,line width=.75pt,ink] (\x+4,0)--(\x+21,0);
+\node[above,font=\bfseries\large,text=bay] at (\x+12.5,0) {\z};}
+\draw[orange,line width=.8pt] (5,-5)--(5,-7)--(130,-7)--(130,-5);
+\node[below,font=\small,text=orange] at (67.5,-7) {这五个最小值无法同时实现};
+\node[below,font=\small,text=bay] at (142.5,-7) {此后均为 8};
+\end{tikzpicture}
+\end{center}
+长度不超过四跳时，达到图中对应的前缀就够了。从五跳起，前五跳必须逐项覆盖下表至少一行，之后每一跳至少八字。这个条件也是充分的。橙底标出超过单条下界的部分。
+\begin{center}
+\renewcommand{\arraystretch}{1.21}
+\begin{tabular}{@{}ccccc@{\hspace{9mm}}rrr@{}}
+\toprule
+第一跳&第二跳&第三跳&第四跳&第五跳&字母数和&乘积&定长位数\\\midrule
+\base{4}&\base{6}&\base{7}&\base{7}&\extra{8}&\textbf{32}&\textbf{9\,408}&14\\
+\base{4}&\extra{8}&\extra{8}&\base{7}&\base{7}&34&12\,544&14\\
+\extra{5}&\extra{7}&\extra{8}&\base{7}&\base{7}&34&13\,720&15\\
+\base{4}&\extra{7}&\extra{9}&\base{7}&\base{7}&34&12\,348&15\\
+\extra{5}&\base{6}&\extra{9}&\extra{8}&\base{7}&35&15\,120&16\\
+\base{4}&\base{6}&\extra{10}&\extra{9}&\base{7}&36&15\,120&16\\\bottomrule
+\end{tabular}
+\end{center}
+\callout{\textbf{预算示例}\quad 前两跳限为 $4,6$ 字时，若第五跳只给七字，就必须把第三、四跳分别增加到十字、九字。第二跳放宽到七字后，$(4,7,9,7,7)$ 可以实现，第四跳随之降回七字。}
+\subt{按什么代价选表}
+对长度 $d\ge5$ 的链，首行接续八字是唯一同时使字母数和与乘积最小的分配。若第五跳限为七字，表中第 2、3、4 行都能使前五跳的和达到最小值 34。其中第 4 行的乘积最小，第 2 行的定长位数最少。
+
+每条边分别用定长二进制编码，整链最少共 $3d-1$ 位。字母数的乘积只衡量预算，实际发字组合可能更少。
+\footnoteinfo{适用范围为 $3<L\le5$，三轴共享本机增益，通信和同步均沿路径。}
+\clearpage
+\startpage{02}{为何逐条够用，合起来仍会不足？}
+每台设备面对三维常负载 $\xi_i\in[-1,1]^3$ 和同一未知增益 $k_i\in[q,1]$，其中 $q=1/L$。动力学为 $\ddot Q_i=k_iU_i-\xi_i$。输入每次至少保持一个时间单位。静默时最坏相邻速度差的下确界为 $S=8(1-q)/(3-q)$。峰值按最大分量范数计，覆盖整个标定窗。
+
+\subt{同一次观测可能对应两个相反的增益端点}
+前一单位时间只能得到 $\alpha_i=k_i u_i-\xi_i$。在时刻二以前，最多有一次改写能影响时刻二的速度。于是 $y_i=2\alpha_i+k_iD_i$，其中 $D_i$ 由观测和入字决定。某些观测对 $q$ 和 $1$ 同时成立。控制器在辨清增益之前就要为两种结果选好同一个 $D_i$。
+
+对每轴，两个端点迫使后继状态之间出现带类型的严格比较。这种比较可以沿同增益或特定交替增益序列继续传播。把最后一跳的字按各轴速度下界分别排序，重编第一轴的编号后，七字只剩 $(7!)^2$ 组排列。每轴沿全高、全低轨迹到达的末端秩必须能被切点分开。
+
+\subt{七字末跳能支撑多长的链？}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\foreach \y/\lab/\width/\tot in {36/一/102.995/{22\,741\,048},27/二/96.224/{7\,466\,488},18/三/83.697/{951\,440},9/四/67.266/{63\,784},0/五/46.882/{2\,232}}{
+\node[anchor=east,font=\small] at (12,\y) {\lab 跳};
+\fill[cloud] (15,\y-2.4) rectangle (120,\y+2.4);
+\fill[bay] (15,\y-2.4) rectangle (15+\width,\y+2.4);
+\node[anchor=east,font=\small] at (153,\y) {$\tot$};}
+\node[anchor=east,font=\small] at (12,-9) {六跳};
+\draw[orange,thick] (15,-9)--(120,-9);
+\node[anchor=west,fill=white,text=orange,font=\small] at (23,-9) {所有排列均已排除};
+\node[anchor=east,text=orange,font=\small] at (153,-9) {$0$};
+\end{tikzpicture}
+
+{\small\color{muted}每一行给出通过该长度必要检验的排列数。条长按十进对数绘制，零单列。}
+\end{center}
+\subt{从单跳限制到联合限制}
+五跳存活的 2\,232 组归入 47 个对称类。还需检查不同历史共用同一入字时，能否使用相同控制和发字规则。将这些要求写成有限布尔约束，141 份可重放的反证排除了六类不足预算。
+\callout{\textbf{证据互补}\quad 下界允许每台、每轴选择不同首输入。每个可行分配则有一张确定性发字表，三个轴的比较图均无环。按图上最长路安排偏移，即可构造全部中间增益都适用的共同首输入方案。}
+\footnoteinfo{正文给出比较传递、切点递推、六类联合排除和全部充分性证明。}
+\clearpage
+\startpage{03}{能严格改善，实际保证的幅度有多大？}
+\subt{一条具体可执行的时间表}
+在时刻一保存本机速度。节点 $i$ 于 $1+i\tau$ 收齐入字后改写输入，用半个 $\tau$ 测速辨识，在后半段发送一个字。再过一单位制动，再过一单位保持。每一跳留有正时间，三轴同时更新。
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\foreach \x/\w/\col/\lab in {6/43/bay/先导与等待,49/35/ink/分支控制,84/35/orange/匀减速,119/29/bay/保持}{
+\fill[\col] (\x,0) rectangle (\x+\w-.4,8);
+\node[text=white,font=\small] at (\x+\w/2,4) {\lab};}
+\foreach \x/\lab in {6/0,49/{1+i\tau},84/{2+i\tau},119/{3+i\tau},148/4}{
+\draw[muted] (\x,-.8)--(\x,-2.2);
+\node[below,font=\small] at (\x,-2.2) {$\lab$};}
+\draw[->,bay] (41,14)--(41,8.7);
+\node[above,text=bay,font=\small] at (41,14) {时刻一留存速度};
+\node[above,text=muted,font=\footnotesize] at (123,11) {示意图放大了等待时间};
+\end{tikzpicture}
+\end{center}
+令三个比较图中最长路的最大点数为 $m$。主文给出由 $m,L$ 显式计算的 $\gamma>0$。取 $\tau=\gamma/[64(d+1)]$ 后，真实窗口内全程峰值至多 $S-3\gamma/4$。这些数值是充分构造给出的界。
+\subt{取 $L=4$，静默下确界为 $24/11$}
+\begin{center}
+\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+字母数分配&$m$&每跳时间 $\tau$&可保证的改善量 $3\gamma/4$\\\midrule
+$(4,6)$ &11&$9.46\times10^{-7}$&$1.36\times10^{-4}$\\
+$(4,6,7,7)$ &29&$2.16\times10^{-12}$&$5.20\times10^{-10}$\\
+$(4,6,7,7,8)$ &31&$4.51\times10^{-13}$&$1.30\times10^{-10}$\\
+$(4,7,9,7,7)$ &43&$1.10\times10^{-16}$&$3.17\times10^{-14}$\\
+$(4,6,10,9,7)$ &45&$2.75\times10^{-17}$&$7.93\times10^{-15}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\callout{\textbf{结论的边界}\quad 判据精确回答给定容量能否严格改善。构造的改善下界可能极小，最优改善幅度尚未由此确定。精确本机读数、可任意缩短的正传输时间、无反馈和禁止时刻传信都是模型条件。这里没有硬件实测。}
+
+\subt{核验到哪一步}
+在 $L=3+10^{-40},\,7/2,\,4,\,5$ 上，以有理数重放 4\,656 条轨迹，逐条检查辨识、限幅、全部折点和静止保持。另对 332 个末端状态验证零增量时的微小激励。全参数保证由解析证明给出。
+
+两套程序核过 626\,767 条反证推导。另以五组可行表检验 35 个可满足实例。Lean 已核验若干局部引理和整数判据，整套模型到布尔约束的转换仍需数学审阅。
+\footnoteinfo{复验脚本为 \texttt{relay/verify.sh}。}
+\end{document}

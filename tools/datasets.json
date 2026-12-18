@@ -1,0 +1,68 @@
+{
+  "tag": "v2026.12.18",
+  "datasets": {
+    "base": {
+      "file": "motion-base.zip",
+      "files": 13,
+      "bytes": 97365518,
+      "unpacked": 97363844,
+      "sha256": "b99af4758a2519d16d995d846f10005f9a6ce4a5fd9dbc2be091e107cae3caeb"
+    },
+    "causal": {
+      "file": "motion-causal.zip",
+      "files": 125,
+      "bytes": 75545938,
+      "unpacked": 75527478,
+      "sha256": "706ec60bcab4ae0773e72c63eaaa5012c07b75587a011b9c0678bcbba7757fbf"
+    },
+    "latency": {
+      "file": "motion-latency.zip",
+      "files": 228,
+      "bytes": 132128024,
+      "unpacked": 132094698,
+      "sha256": "0f15cbcf606c83e98c047359191230b07eade65a120a3c1e65667ac3b3fade16"
+    },
+    "network": {
+      "file": "motion-network.zip",
+      "files": 157,
+      "bytes": 170702894,
+      "unpacked": 170680358,
+      "sha256": "140b8f3b4fe0b8eb909c34158dd342a9855c25a924bad33c6c97344110c66081"
+    },
+    "pilots": {
+      "file": "pilot-records.zip",
+      "files": 46,
+      "bytes": 19421150,
+      "unpacked": 19413736,
+      "sha256": "07d7eec8936030661a3beec1bfd80492c2a99816790599af61e892a08f5abab4"
+    },
+    "pressure": {
+      "file": "motion-pressure.zip",
+      "files": 196,
+      "bytes": 80003514,
+      "unpacked": 79973708,
+      "sha256": "14e53cadbbe88a026b9cf58e26dd11e070b2db2a069b362f3ded2b0abe7f73c3"
+    },
+    "relay": {
+      "file": "relay-lrat.zip",
+      "files": 141,
+      "bytes": 51574700,
+      "unpacked": 51557476,
+      "sha256": "3f341e2e67df2837e76b0fcba3e8d54e5d9f31fd16443983330f622dede50f7a"
+    },
+    "roundtrip": {
+      "file": "motion-roundtrip.zip",
+      "files": 314,
+      "bytes": 183539643,
+      "unpacked": 183492203,
+      "sha256": "7cbf739eae131fba48dfa631aa1c272f806c5c94108bab45aa516cb56930c235"
+    },
+    "topology": {
+      "file": "motion-topology.zip",
+      "files": 132,
+      "bytes": 76078462,
+      "unpacked": 76057184,
+      "sha256": "f99018d223ef92fd5ea170b2a1f1bb1a46778420eabeeab8d6b19d1cb5de096d"
+    }
+  }
+}

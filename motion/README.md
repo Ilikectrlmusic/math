@@ -1,12 +1,24 @@
 # 同步巡航时辨识机械臂惯量的精度与力矩更新代价
 
+[研究目录](../README.md) · [论文 PDF](motion.pdf) · [LaTeX](paper/motion.tex) · [复现指南](REPRODUCE.md) · [原始数据 ZIP](https://github.com/Ilikectrlmusic/math/releases/download/v2026.12.18/motion-base.zip)
+
 阶段记录 · 2026-12-13 · 研究草稿，未送审，未获硬件验证。工作由 AI 辅助独立完成，含资料提取、选题、推导、编程、模拟、检查和撰写。没有张瑞梅老师参与、授权署名或项目资助的含义。上一阶段的一般切换系统研究仍单独保留。
 
-## 相关实验
+## 七项配套研究
 
-[邻居通信](network/) · [通信时延](latency/) · [往返通信](roundtrip/) · [因果约束](causal/) · [同步图](topology/) · [反馈批数](pressure/) · [链式排程](chain/)
+每项都附独立论文、证明推导、参考结果和复现命令。邻居通信研究固定费用下的辨识精度，后六项从保持时间出发讨论反馈与图结构。可按下表选择阅读顺序。
 
-当前目录包含证明笔记、配置、源代码、汇总表和图。大型原始轨迹按子项目[单独取回](../REPRODUCE.md#历史轨迹)。从仓库根目录运行 `bash tools/replay.sh motion` 即可检查反馈批数和十五台设备的排程证书，无须下载轨迹。
+| 课题 | 关键结果 | 论文与复验 |
+|---|---|---|
+| [01 邻居通信与试探方向](network/) | 36 μs 内，两种方案同为 53 次写入、54 次广播尝试，归一化最坏误差界从至少 16.78 到至多 15.6292926。 | [PDF](network/network.pdf) · [复验](network/REPRODUCE.md) |
+| [02 单程时延与保持时间](latency/) | 质量比 10 时，原始静默极限为 7/18。所述短单程时延下，依次响应达到 283/648。 | [PDF](latency/latency.pdf) · [复验](latency/REPRODUCE.md) |
+| [03 双向回传与团队规模](roundtrip/) | 质量比 9、单程时延比 0.65 时，两臂精确值为 24611/57920，五臂及以上静默最优。 | [PDF](roundtrip/roundtrip.pdf) · [复验](roundtrip/REPRODUCE.md) |
+| [04 因果次序与约束图](causal/) | 质量比 4 且快速广播时，四臂完全图的极限为 311/672，四臂星形图为 1/2。 | [PDF](causal/causal.pdf) · [复验](causal/REPRODUCE.md) |
+| [05 树深、直径与反馈轮数](topology/) | 固定质量比大于 3，每张图先取尺度极限。图族的通信增益一致为正当且仅当树深有界。 | [PDF](topology/topology.pdf) · [复验](topology/REPRODUCE.md) |
+| [06 反馈批数与一比特控制](pressure/) | 质量比 10 时，星形图一批方案的保持增益约为 0.01576%，随机层的平均力矩平方积分却增加。 | [PDF](pressure/pressure.pdf) · [复验](pressure/REPRODUCE.md) |
+| [07 链式排程与有限精度](chain/) | 十五点路径的三批见证覆盖 32,768 个可预先共享的标签串，理想相对增益约为 $3.35\times10^{-14}$。 | [PDF](chain/chain.pdf) · [复验](chain/REPRODUCE.md) |
+
+[分包下载](../DATA.md)提供按项目整理的原始数据。链式排程的压缩表已在源码中。更短时窗的标定模型另见[保持时间约束](../dwell/)、[双图通信](../networks/)与[三轴链](../relay/)。
 
 ## 科学问题
 
@@ -53,18 +65,3 @@
 - 主段力矩平方积分均值约 $6.81\times10^3$，各法相近。该积分不等同于实际能耗。程序记录整段积分和峰值。主方法主段 C++ 数值模拟本次平均约 0.112 秒，未计编译和试探。这不是实时控制器的执行延迟。试探最小间隔 70 ns，未验证硬件可行性。
 - 两种读数幅度同时增至 $10^{-8}$，逐级每组重估在相同 64 个参数样本下仍 64 组通过。另 16 个参数种子用于改变试探噪声形态（固定、交替和端点）及改变容差，主段仍为编号驱动的均匀噪声。前八个留出种子各两个噪声幅度下，把试探每段 RK4 子步从 8 加到 24、主段全网事件之间从 6 加到 24，16 个工况更新次数不变，归一化速度、位置峰值变化最大分别为 $4.16\times10^{-9}$、$2.51\times10^{-4}$。没有穷尽最坏噪声或证明这些数值轨迹连续合格。
 - tests/limits.py 另用 DOP853 和单独实现的机械模型重放首个留出样本试探。tests/second_solver.py 核对名义主段的控制与动力学。前者检查了惯量映射行列式、80 组几何例子及 15 个短窗积分余项算例。results/scaling.csv 收录 216 次试探的跨尺度检查。程序采用保守的级间增长上限，有限试验不检验定理 B 的精确极限常数。
-
-## 本地复现
-
-从 motion 目录运行，建议先复制源码到独立目录。需要 Linux Bash、C++17 编译器、Python 3.12 和 requirements.txt。此次使用 Python 3.12.14、GCC 14.2。模拟无须联网或下载论文。
-
-~~~bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-bash rerun.sh new
-~~~
-
-- new 生成新主实验、压力组、同次数对照、图表和结构核验。check 需要先恢复 base 轨迹，再从已保存数据重做结构与统计核验。full 包含早期实验及独立求解器。脚本会更新同目录生成物。
-- 复跑比较可在原目录用 python tests/compare.py /path/to/second/motion。已在同一机器的清洁目录运行 new，5 个压缩档 6,652 个数组逐项相同，9 张 CSV 数值一致（忽略耗时），3 个 JSON 按字节相同，见 logs/replay.txt。后续仅改动图 a 的横轴显示精度，未更改模拟或统计函数。旧实验未全部纳入本轮清洁复跑。
-- [进度、失败与文件字典](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/PROGRESS.md)列出原始输出键、已知问题和下一步验证。包含主要结果的图另有 [PDF 矢量版](figures/held.pdf)。文献检索另行执行，需要访问公开书目服务，复现实验不调用这部分。

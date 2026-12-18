@@ -1,0 +1,43 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={三轴机械标定链的最小消息与逐跳取舍},pdfauthor={AI 辅助研究手稿}}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{corollary}{推论}
+\renewcommand{\proofname}{证明}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\title{三轴机械标定链的最小消息与逐跳取舍\\[5pt]
+\large Minimum Message Alphabets on a Path of Three-Axis\\ Mechanical Calibration Units}
+\author{研究手稿\quad|\quad AI 辅助推导与计算，未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+一条有向路径上，每台设备的三个分量共享一个未知增益，负载分量可以独立变化。各设备必须在保持时间约束下完成辨识和制动。每条边只允许发一个无差错字。对质量比 $3<L\le5$，本文确定了哪些容量分配能使整个窗口内的最坏相邻速度差严格低于静默基准。逐条优化时，最少字母数从根起依次为 $4,6,7,7,7$，第六跳起恒为 $8$。前五跳的这些最小值无法同时达到。五跳共有六个逐项极小向量，其中 $(4,6,7,7,8)$ 唯一地使字母数和与乘积都最小。证明将两个增益端点的速度比较沿路径传播，再用交替增益构造末端切点。有限排除有离线证书。反向构造使用一个共同首输入，给出全部中间增益和正时延下的改善保证。
+\par\smallskip\noindent\textbf{关键词}\quad 网络化控制，鲁棒标定，最小保持时间，有限字母表，零差错通信。
+\end{abstract}
+\noindent\textbf{Abstract.}
+We characterize the link alphabets that permit a strict reduction in worst-case velocity disagreement over a finite calibration window. Each unit has one unknown gain shared across three axes and three independent constant loads. Each link sends one noiseless symbol. For mass ratios $3<L\le5$, optimizing links separately yields $4,6,7,7,7$ symbols on the first five links and eight thereafter. The separate minima cannot be attained together. Six minimal vectors describe the full five-link region. A two-type comparison rule and alternating gain sequences reduce the converse to finite tests with checkable refutations. Explicit relay tables yield causal controls for the entire gain interval and allow strictly positive communication times.
+
+\medskip
+\noindent\textbf{Keywords}\quad Networked control, robust calibration, minimum dwell time, finite alphabets, zero-error communication.
+
+\medskip
+\noindent\textbf{阅读提示}\quad 第~\ref{pathresult} 节给出容量判据。第~\ref{relay} 节至第~\ref{joint} 节给出证明。第~\ref{relayexperiment} 节列出控制保证、证书及适用边界。另附三页简报、核验册和全部离线重放文件。
+\clearpage
+\input{relay_model}
+\input{path_claim}
+\input{relay}
+\input{alternating}
+\input{joint}
+\input{relay_experiment}
+\input{relay_related}
+\begingroup
+\small\linespread{1.06}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

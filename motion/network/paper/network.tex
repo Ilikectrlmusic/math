@@ -1,0 +1,35 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={等写入与广播预算下五臂同步辨识的误差分离},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{等写入与广播预算下五臂同步辨识的误差分离\\[4pt]\large Error Separation for Five Synchronized Arms at Matched\\ Torque-Write and Broadcast Budgets}
+\author{同步辨识研究系列\enspace 01\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+在 36 微秒的双连杆同步窗口中，保持 53 次逐臂力矩写入和 54 次邻居广播尝试，比较两种参考臂、试探方向和估计校正的组合。对原 2 号根输入，构造全程读数相同的两组参数，推出任意估计器的归一化最坏误差至少为 16.78。将根换成 4 号、旋转三个方向并固定对称性校正后，连续时间误差上界为 15.6292926。证明包括全参数盒上的运动约束。抽样均值的差异远小于最坏情形的分离。
+\end{abstract}
+\noindent\textbf{Abstract.} We compare two probing designs for five two-link manipulators on a 36-microsecond horizon. Both use 53 torque-vector writes and 54 neighbor broadcast attempts. For the original input with arm 2 as the reference, two indistinguishable histories force normalized worst-case error at least 16.78 for any estimator. A rotated three-direction probe with arm 4 as reference and a fixed symmetry correction achieves at most 15.6292926. The certificate covers the full parameter box and the continuous motion constraints. The comparison changes several design choices together and does not establish statistical superiority in mean error.
+\par\medskip\noindent
+\textbf{关键词}\quad 机械臂，最坏辨识误差，激励设计，邻居通信\\
+\textbf{Keywords}\quad Robot identification, minimax error, excitation, broadcast.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/network/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{finite}
+\input{rotated}
+\input{evidence}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

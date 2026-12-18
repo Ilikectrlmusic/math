@@ -1,0 +1,73 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={通信图与同步图分离时的短窗标定},pdfauthor={AI-assisted research draft}]{hyperref}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{corollary}{推论}
+\renewcommand{\proofname}{证明}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\title{通信图与同步图分离时的短窗标定\\[4pt]
+\large Message Thresholds and Peak Disagreement in Short-Horizon Calibration on Two Graphs}
+\author{研究手稿\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+设备在辨识未知增益和常负载时必须保持每次输入，所见消息来自一张有向无环图，需要同步的速度对却可由另一张图指定。我们证明，标量设备能严格降低静默最坏峰值，当且仅当存在一个有限比较协议。加权逆序消元刻画完整祖先信息所需的秩数。若通信为外树且所有树边均需同步，最近项转移同时实现各入口所需的最少字母数。路径末端与根也须同步时，首边只容许两个零差错字便会固定下游可达的最优峰值。我们进一步分析实数下行、保持时间、共享增益以及单块信道结构。五轴例子表明，仅知零差错码大小可能无法判定可控性。文末给出精确证书和非线性算例的数值边界。
+\end{abstract}
+\noindent\textbf{Abstract.}
+A communication DAG and an undirected graph of velocity constraints need not coincide. We reduce strict improvement over the silent calibration peak to a finite comparison problem for scalar units. Weighted elimination tests information availability and gives the minimum number of ranks with full forwarding. When the communication graph is an out-tree whose edges are constrained, a local transition attains all feasible per-edge thresholds simultaneously. On a directed path with an endpoint constraint, a two-word zero-error bottleneck at the root fixes the optimum even with real-valued forwarding downstream. With a shared gain across axes, the one-block independence number alone can fail to predict feasibility from five axes onward. We give checkable certificates and distinguish analytic guarantees from sampled two-link arm trajectories.
+\par\medskip\noindent
+\textbf{关键词}\quad 短窗辨识，零差错通信，图消元，最坏峰值，最小保持时间\\
+\textbf{Keywords}\quad Calibration, zero-error communication, graph elimination, peak disagreement, dwell time.
+\clearpage
+\tableofcontents
+\clearpage
+\section{边上的约束需要哪些信息}
+考虑图~\ref{twographs}。若末端还须对齐首台的速度，读数沿单向链传递，根设备却从来收不到任何下游信息。一个直接问题是，末端拿到的一个编号应当区分多少种历史。另一个问题是，若下游消息可以无限精确，根边的容量是否仍限制峰值。两个问题分别对应严格优于静默和最优改善量，答案需要不同的证明。
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[line width=.75pt,scale=.96]
+\foreach \i in {0,1,2,3,4}{
+\node[draw,circle,inner sep=3pt] (a\i) at (2.05*\i,0) {\i};
+\node[draw,circle,inner sep=3pt] (b\i) at (2.05*\i,-1.18) {\i};
+}
+\node[anchor=east] at (-.6,0) {通信 $A$};
+\node[anchor=east] at (-.6,-1.18) {同步 $F$};
+\foreach \i/\j/\m in {0/1/2,1/2/4,2/3/4,3/4/4}{
+\draw[->,teal] (a\i) -- node[above,black] {$\m$} (a\j);
+\draw (b\i) -- (b\j);}
+\draw[teal] (b0) to[bend right=19] node[below,black] {附加首尾约束} (b4);
+\end{tikzpicture}
+\caption{五点标量环。箭头上是达到严格改善所需的最小字母数。根边和后续边共同决定一个有 15 个出现项的有序列。}\label{twographs}
+\end{figure}
+
+\paragraph{问题边界}
+不假设参数分布或平均信道质量。零差错的混淆关系来自 Shannon 的模型\cite{shannon}，与无概率估计中的可区分性\cite{nair}有关。这里同时考察标定完成之前的连续时间峰值以及终端辨识，因而即使某条边只发送一个字，也要说明发送前后的所有速度。有限时域与保持约束使其有别于固定策略下的分散稳定化问题\cite{yukselbasar}。网络函数计算中切割条件的适用范围需根据函数和网络结构检查\cite{huang}。本文在单入口树上给出必要性和匹配的局部构造，在一般图上分别讨论完整转发与有限通信。
+
+\paragraph{阅读路径}
+先给出不涉及微分方程的比较问题，再在第~\ref{physical} 节证明它与标量机械问题等价。第~\ref{transcript} 节保留一般信道的交付关系。式~\eqref{realvalue} 和定理~\ref{rootbit} 分别回答实数服务和入口一位的峰值问题。第~\ref{vector} 至~\ref{counter} 节允许同台各轴共享未知增益。第~\ref{lift} 节讨论非线性提升，第~\ref{rates} 至~\ref{timing} 节研究长度、时延与误差。第~\ref{checks} 节按证据类型给出复核方法。多轴中的排列构造也可独立阅读仓库内的线性序论文。三轴路径逐跳预算的联合分类另有专稿。
+\input{order}
+\input{physical}
+\input{transcript}
+\input{real}
+\input{chain}
+\input{vector}
+\input{orders_vector}
+\input{gain_graph}
+\input{counter}
+\input{lift}
+\input{scale}
+\input{timing}
+\input{evidence}
+\begingroup
+\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

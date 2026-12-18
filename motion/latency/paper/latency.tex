@@ -1,0 +1,34 @@
+\documentclass[UTF8,fontset=fandol,11pt]{ctexart}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,tikz}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={同步辨识中的单程时延与最短力矩保持时间},pdfauthor={AI-assisted research draft}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\title{同步辨识中的单程时延与最短力矩保持时间\\[4pt]\large One-Way Delay and the Minimum Torque Dwell Time\\ in Synchronized Identification}
+\author{同步辨识研究系列\enspace 02\quad AI 辅助推导、编程与写作\quad 未经同行评审}
+\date{2026 年 12 月 17 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+相邻力矩写入必须至少相隔 $h$。给定速度差上限 $\epsilon$，考察在整个短时辨识窗口可保证的最大间隔 $h_*$。通过对初段斜率条件化，把首次执行器改写化成区间极值问题。对两台标量设备，在无早期通信、只共享首斜率和允许传递第一台新响应三种条件下求解小尺度极限。质量比为 10 时，从启动静默改为及时转发，可将 $h_*/\epsilon$ 的极限从 $7/18$ 提高至 $283/648$。将结果提升到明确限定的双关节相关参数族，并报告加长时窗下的数值对照。
+\end{abstract}
+\noindent\textbf{Abstract.} We maximize the enforced separation between successive torque writes while two units remain synchronized and identify their unknown parameters. Conditioning on the initial slope gives an interval problem for the first input change. We distinguish silence, simultaneous decisions with shared slopes, and sequential feedback with delay. At mass ratio ten, the limiting ratio of admissible dwell time to velocity tolerance increases from $7/18$ to $283/648$ for every fixed worst one-way delay ratio below one half. A coupled two-joint extension uses a specified correlated parameter family. Paired simulations examine the effects of longer windows.
+\par\medskip\noindent
+\textbf{关键词}\quad 同步辨识，时延，最小保持时间，反馈次序\\
+\textbf{Keywords}\quad Identification, communication delay, dwell time, sequential feedback.
+\par\bigskip\noindent
+\textbf{复核材料}\quad \nolinkurl{motion/latency/} 中的 \nolinkurl{REPRODUCE.md} 给出依赖、脚本和数据定位。本文基于数学模型与计算，尚无硬件验证或独立优先性结论。
+\clearpage
+\input{limits}
+\input{evidence}
+\begingroup\small\linespread{1.03}\selectfont
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

@@ -1,5 +1,7 @@
 # S 的留出检验和完整动力学对照
 
+[latency 数据包](../REPRODUCE.md#对照原始文件) 的 `motion/latency/results/` 下包含逐例结果。
+
 2026-12-13。读者可先查 [冻结说明](holdout.md)、[当时散列](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/latency/logs/held_fixed.sha256) 和 [配对结果](../results/held_paired.csv)。主检验在新种子上运行，之后补做完整动力学对照。以下均以每对两台设备、共十个未知坐标的最大绝对误差乘 $T/\nu$ 计。全部使用同一时序、实测本地数据及准确已知的输入，不对真实网络或设备操作。
 
 ## 冻结后的主检验

@@ -3,6 +3,7 @@
 *.pdf binary
 *.png binary
 *.gz binary
+*.xz binary
 *.npz binary
 *.csv -whitespace
 *.sh text eol=lf

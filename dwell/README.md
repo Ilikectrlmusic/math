@@ -1,32 +1,37 @@
-# 机械系统短窗标定的通信、信息时序和峰值代价
+# 保持时间约束下的短窗标定与通信代价
 
-在一棵树上，每台设备需要在四个最短保持时间内辨识自身参数并恢复静止。研究稿以相邻设备的最坏速度差峰值 $G$ 衡量代价，以静默基准 $S$ 衡量通信带来的改善 $S-G$。比较单向每边一位与可交换实数的两种信息条件。尚未经独立同行评议或硬件验证。
+**Short-horizon calibration under a minimum dwell time** · [论文 PDF](dwell.pdf) · [LaTeX](paper/dwell.tex) · [复现指南](REPRODUCE.md) · [研究目录](../README.md)
 
-从[模型与静默基准](theory/model.tex)读起，再看[一位编码的等价性](theory/reduction.tex)、[有限信道](theory/channel.tex)与[证书推导](theory/certificates.tex)。数值结果可从 [140 组证书](results/certificates.csv)追溯到[原始有理数解](data/certificates.jsonl)和[验证程序](src/check.py)。[失败记录](research_notes/failures.md)说明抽样表现与最坏情况保证的差别。
+设备从静止起步，只有四个最短保持时间来辨识未知增益和常值负载，随后必须制动并维持静止。要求树上相邻设备在整个窗口内的速度差尽量小。**先试探什么、何时知道邻居的响应，会一起影响同步代价。**
 
-## 复核
+## 一组可以手算的结果
 
-在仓库根目录执行以下命令。默认检查只需 Python 3 标准库、Bash 和系统校验工具。第二项为可选，需安装本目录 requirements.txt，原记录保留不动。
+取质量比 $L=4$、深度 $d=1$，令 $S$ 为静默的最坏峰值，$G$ 为指定消息条件下的最优峰值下确界。把 $q=1/4$ 代入[有限字母表公式](theory/alphabet.tex)可得
 
-~~~bash
-bash dwell/restore_check.sh
-bash dwell/restore_check.sh --replay
-~~~
+| 单向信息条件 | 峰值 $G$ | 改善量 $S-G$ |
+| --- | ---: | ---: |
+| 静默 | $24/11$ | 0 |
+| 每边一位 | $27/13$ | $15/143$ |
+| 实数下行 | 2 | $2/11$ |
 
-下表列出单独运行时的模块。工作目录为 dwell，示例命令为 python3 -m src.check。直接运行各模块通常会写入 data 和 results，建议先复制到独立目录，或使用上面的隔离重放。环境 Python 3.12.14，数值库版本见 requirements.txt。不要设置 PYTHONOPTIMIZE。
+这里的实数下行只向子节点传递信息。论文另研究允许全网实数交互、免费公开首斜率且有一段隔离期的强服务。三类信息条件必须分开比较。
 
-| 入口 | 主要证据 |
-|---|---|
-| src.design → src.check | 分数切面和整数枢轴，独立核验原始与对偶证书。data/certificates.jsonl 含全部有理数解、切面、历史、对偶乘子。results/dominance.csv 比较一位自由试探与共同实数试探 |
-| src.timing → src.symbolic | data/timing.jsonl 正时延和噪声充分界。results/symbolic.json 载明空档消除余量多项式系数 |
-| experiments.finite → experiments.star | data/alphabet.jsonl、pentagon.json、star.jsonl。有限字母表、混淆图、翻转擦除及固定观测星形博弈。区分闭式全称证明和有限个检验 |
-| experiments.soc | 独立锥建模与浮点误差。data/soc.jsonl 含状态、结果、警告及部分不可行状态，不能取代精确证书 |
-| experiments.study → experiments.stats | src/policy.py、src/plant.py、baselines/local.py。输入、逐运行和逐节点原始记录在 data/study_*.csv.gz，统计见 results/study.csv、pairs.csv、device.csv |
-| experiments.stress | data/stress_*.csv.gz 和 results/stress.csv。中断数据仅在历史提交保留，不重复纳入统计。具体见 research_notes/failures.md |
-| [五点反例](research_notes/rank_scratch/postest.py) | 复核指定参数的转移轨迹，输出与 [参考记录](logs/transfer_example.txt) 比对。 |
+## 主要发现
 
-随机种子、样本量、噪声场景和数值容差在 configs/*.json。统计单位为整网，精确二项符号检验按族 Holm 校正。百分位区间为配对均值的重抽样结果。未经新的统计设计，不把后续方案与主要比较混为一组。
+- 在固定 $L>3$、允许各层选择首输入、树以中心为根时，一位方案和强服务的最优改善量与最大有益时延均按 $r^d$ 同阶衰减。$r$ 的定义见[模型](theory/model.tex)。限制[共同首输入](theory/common.tex)且 $L>5$ 时，改善量衰减更快。
+- 固定深度，单向一位和实数下行各能用一个线性规模的二阶锥问题表示。[分数证书](data/certificates.jsonl)覆盖 140 组问题。[35 组对照](results/dominance.csv)中有 6 组能证明自由首输入的一位方案优于共同首输入的实数方案。
+- 在 $L=65,d=7$ 时，两种峰值约为 3.240506316 和 3.240506327。**超过 7 的比值指改善量之比。** 无扰动的正时延[充分证书](results/timing.csv)只给出约 $1.39\times10^{-10}$ 的逐边归一化交付预算。
 
-## 研究背景
+## 阅读证据
 
-张瑞梅等的 [IEEE Transactions on Cybernetics 论文](https://doi.org/10.1109/TCYB.2026.3721396)讨论分布式事件触发一致性。[同步辨识实验](../motion/)沿用其中的[机械臂参数](../motion/config.json)。本目录单独研究从静止开始的短窗标定，复核数据无需获取第三方论文全文。
+| 关注点 | 推导 | 可以重查的记录 |
+| --- | --- | --- |
+| 保持与等待 | [全网反馈](theory/global.tex) · [等待下界](theory/cut.tex) · [一位实现](theory/control.tex) | [星形树](results/star.csv) · [时延](results/timing.csv) |
+| 字母表和不可靠链路 | [有限字母表](theory/alphabet.tex) · [信道](theory/channel.tex) | [量化](results/alphabet.csv) · [比特错误](results/binary.csv) |
+| 凸归约与计算误差 | [证书](theory/certificates.tex) · [先导符号](theory/reduction.tex) | [精确界](results/certificates.csv) · [850 次浮点对照](results/soc.csv) |
+| 抽样与二级代价 | [控制代价](theory/energy.tex) · [失败记录](research_notes/failures.md) | [配对比较](results/pairs.csv) · [逐台统计](results/device.csv) · [压力测试](results/stress.csv) |
+| 两张图 | [有限判别](theory/rank.tex) | [五点反例](logs/transfer_example.txt) · [一般通信网络论文](../networks/) |
+
+在 5 组均匀抽样中，原始自由一位策略的平均峰值和平均二次控制代价都高于静默策略。配对实验以整棵树为单位。二级动作保证只针对原策略的积分平方输入，实际电机能耗还需要专门模型。
+
+从仓库根目录运行 `bash tools/check.sh dwell` 即可离线复核。AI 参与推导、编程和写作。工作未经独立同行评审或硬件验证。[机械臂同步辨识](../motion/)讨论运动中的另一类任务。

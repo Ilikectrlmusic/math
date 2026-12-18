@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五跳消息容量 · Five-link message budgets</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:3em 4vw 5em;max-width:1030px;color:#173449;background:#f3f6f7;font:16px/1.6 system-ui,sans-serif}
+main,section{background:#fff;border:1px solid #dce6e8;border-radius:16px;margin:1.2em 0;padding:1.45em 2em}
+header p,small{color:#475e6a}
+h1{font-size:clamp(27px,4vw,38px);line-height:1.3;margin:.25em 0}h2{font-size:1.13em;margin:0 0 .65em}
+p{margin:.45em 0}a{color:#00685e;text-underline-offset:3px}
+#links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2em;margin:.6em 0 1em}
+label{display:grid;text-align:center;gap:4px;font-weight:600}
+select,button{border:1px solid #b6cccf;border-radius:8px;padding:.45em .7em;font:inherit;color:inherit;background:white;cursor:pointer}
+select{font-size:1.5em;font-weight:700;text-align:center;min-width:0;width:100%;color:#005951;background:#f5faf9}
+button:hover{border-color:#137269;background:#edfaf7}button:focus-visible,select:focus-visible{outline:3px solid #428dca}
+.presets{display:flex;gap:.5em;flex-wrap:wrap}.notice{padding:1em 1.15em;margin-top:1.1em;background:#fff5ed;border-left:5px solid #ab431c}
+.notice strong{color:#973610;font-size:1.12em}.ok{background:#e8f6f2;border-color:#00685e}.ok strong{color:#006055}
+table{border-collapse:collapse;width:100%;text-align:center;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #d9e4e7;padding:.6em .55em}th{font-size:.94em}
+td.short{background:#fff1e7;color:#973610;font-weight:700}td.short::after{content:" ↑";font-size:.7em}
+tr.fits{background:#ecf8f4}td button{padding:.2em .7em;font-size:.9em}.scroll{overflow-x:auto}
+code{font-size:1.02em;overflow-wrap:anywhere}footer{font-size:.93em;color:#475e6a}
+@media(max-width:680px){body{padding-top:1em;font-size:15px}main,section{padding:1em .85em}#links{gap:.33em}select{font-size:1.15em;padding:.45em 0}th,td{padding:.58em .25em;font-size:.9em}td button{padding:.18em .3em}label{font-size:.94em}}
+</style>
+</head>
+<body>
+<header>
+<small>三轴机械标定链 &nbsp; / &nbsp; Five-link message budgets</small>
+<h1>第五跳只留七个字，前面要多给多少？</h1>
+<p>从每跳单独的最低容量开始。每台设备沿单向链只发一个字，数字表示该字可取的值数。改变任一跳，查看是否存在严格优于静默的联合方案。</p>
+</header>
+<main>
+<h2>各跳可用的字母数</h2>
+<div id="links"></div>
+<div class="presets">
+<button type="button" id="reset">逐跳最低值</button>
+<button type="button" id="total">总数最小</button>
+<button type="button" id="last">第五跳保留七字</button>
+</div>
+<div class="notice" id="result" role="status" aria-live="polite"></div>
+<noscript>交互计算需要 JavaScript。请打开同目录的 path.pdf 查看六组最小方案。</noscript>
+</main>
+<section>
+<h2>六组最小可行方案</h2>
+<p>若当前五个上限逐项覆盖至少一行，即可严格改善。橙色上箭头表示该跳还需要提高上限。“采用”会把五个数都换成该行。</p>
+<div class="scroll"><table>
+<thead><tr><th>跳 1</th><th>跳 2</th><th>跳 3</th><th>跳 4</th><th>跳 5</th><th>合计</th><th>定长位</th><th>选择</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p><small>定长位为每跳字母数取以 2 为底的对数、分别向上取整后求和。选择器展示 1 至 12。更大字母数可按同一逐项判据检查。</small></p>
+</section>
+<footer>
+<p><strong>适用范围</strong>　质量比 3 &lt; L ≤ 5，三轴共享增益，负载独立，本机精确读数，允许任意短的正传输时间，无反馈与时间编码。判定严格改善的存在性，未计算某个硬件上的实际峰值。</p>
+<p>本页仅在本地执行比较。<a href="path.pdf">论文</a> · <a href="brief.pdf">三页简报</a> · <a href="audit.pdf">证明核验册</a> · <a href="https://github.com/Ilikectrlmusic/math/tree/v2026.12.18/relay">在线代码与复现</a></p>
+</footer>
+<script type="application/json" id="allocations">
+[[4,6,7,7,8],[4,8,8,7,7],[5,7,8,7,7],[4,7,9,7,7],[5,6,9,8,7],[4,6,10,9,7]]
+</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const front = JSON.parse(byId('allocations').textContent);
+const sum = row => row.reduce((a,b) => a+b, 0);
+const product = row => row.reduce((a,b) => a*b, 1);
+const fits = (budget, row) => row.every((n,i) => budget[i] >= n);
+const cost = row => sum(row.map(x => Math.ceil(Math.log2(x))));
+const low = front[0].map((_,i) => Math.min(...front.map(row => row[i])));
+function cell(parent, tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  parent.appendChild(el);
+  return el;
+}
+const selects = low.map((x,i) => {
+  const title = cell(byId('links'),'label','第 '+(i+1)+' 跳');
+  const field = cell(title,'select','');
+  field.setAttribute('aria-label','第 '+(i+1)+' 跳字母数');
+  for(let n=1;n<=12;n++) field.add(new Option(n,n));
+  field.addEventListener('change',render);
+  return field;
+});
+function choose(row) {
+  row.forEach((n,i) => selects[i].value = n);
+  render();
+}
+function suggestion(budget) {
+  const enough = front.filter(row => fits(budget,row));
+  const candidates = enough.length ? enough : front.map(row => row.map((x,i) => Math.max(x,budget[i])));
+  candidates.sort((a,b) => {
+    const i = a.findIndex((x,j) => x!==b[j]);
+    return sum(a)-sum(b) || product(a)-product(b) || (i<0 ? 0 : a[i]-b[i]);
+  });
+  return {count:enough.length, best:candidates[0]};
+}
+const table = front.map(row => {
+  const tr = cell(byId('rows'),'tr','');
+  const fields = row.map(x => cell(tr,'td',x));
+  cell(tr,'td',sum(row)); cell(tr,'td',cost(row));
+  const button = cell(cell(tr,'td',''),'button','采用');
+  button.setAttribute('aria-label','采用 '+row.join(' '));
+  button.onclick = () => choose(row);
+  return {tr,fields};
+});
+function render() {
+  const budget = selects.map(field => Number(field.value));
+  const {count,best} = suggestion(budget);
+  const result = byId('result');
+  result.classList.toggle('ok',count>0);
+  result.replaceChildren();
+  cell(result,'strong',count ? '可行 · 覆盖 '+count+' 组最小方案' : '不可行 · 还没有覆盖任一最小方案');
+  if (count) {
+    cell(result,'p','在已覆盖的方案中，按总数、乘积依次最小可选 '+best.join(' · ')+'。共 '+sum(best)+' 个字母，定长编码共 '+cost(best)+' 位。');
+  } else {
+    const changes = best.flatMap((x,i) => x>budget[i] ? ['第 '+(i+1)+' 跳从 '+budget[i]+' 提到 '+x] : []);
+    cell(result,'p','合计至少还需增加 '+(sum(best)-sum(budget))+' 个字母。一种办法是将'+changes.join('，将')+'。');
+  }
+  cell(result,'code','python3 region.py '+budget.join(' '));
+  table.forEach(({tr,fields},r) => {
+    tr.classList.toggle('fits',fits(budget,front[r]));
+    fields.forEach((td,i) => td.classList.toggle('short',budget[i]<front[r][i]));
+  });
+}
+byId('reset').onclick = () => choose(low);
+byId('total').onclick = () => choose(front[0]);
+byId('last').onclick = () => choose(front[1]);
+choose(low);
+</script>
+</body></html>

@@ -37,6 +37,9 @@ test((2,4,3,4,4),True)
 PY
 cmp "$work/example.txt" logs/transfer_example.txt
 echo 'Five-node counterexample matched the reference trace.'
+"$PY" paper/exhibits.py > "$work/exhibits.tex"
+cmp "$work/exhibits.tex" paper/exhibits.tex
+echo 'Paper exhibits agree with the archived tables.'
 if [[ "$#" == 0 ]]; then exit 0; fi
 # The optional numerical replay always runs in a new copy, keeping the snapshot intact.
 mkdir -p replay
@@ -52,4 +55,5 @@ done
 for name in certificates.jsonl timing.jsonl pentagon.json star.jsonl alphabet.jsonl; do
   cmp "data/$name" "../../data/$name"
 done
-echo 'Replay completed. Exact files agree. Review floating-point tables separately.'
+echo 'Replay completed. Exact files agree.'
+echo "Strict comparison command from dwell/: python3 compare_replay.py '$dest'"

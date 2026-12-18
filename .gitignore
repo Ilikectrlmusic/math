@@ -29,3 +29,10 @@ paper/*.fdb_latexmk
 .lake/
 orders/profiles.log
 /replay/
+/dwell/replay/
+
+# Optional Release files belong in a separate extraction directory.
+/relay/traces/
+/dwell/data/failed/
+/motion/roundtrip/logs/pilot/
+/motion/**/results/**/*.npz

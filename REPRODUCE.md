@@ -1,69 +1,70 @@
-# 复现指南 · Reproduction guide
+# 复现索引 · Replication
 
-[研究目录](README.md) · [线性序的 Lean 工程](orders/formal/) · [历史轨迹](#历史轨迹)
+[首页](README.md) · [English](README.en.md) · [论文](PAPERS.md) · [本版复算记录](VERIFICATION.md) · [数据与下载](DATA.md) · [源码 ZIP](https://github.com/Ilikectrlmusic/math/archive/refs/tags/v2026.12.18.zip)
 
-## 先核对分发文件
+## 离线核验
 
-在 Linux 或 WSL 的仓库根目录运行。使用 Bash、GNU Coreutils、diffutils 与 Python 3.12 标准库。关闭 Python 优化模式，保留断言。
+解压完整源码，在根目录运行。使用 Linux 或 WSL、Bash、GNU Coreutils、diffutils 和带 gzip、lzma 的 Python 3.12 标准库。无需 Git、额外数据或第三方 Python 包。保留相邻目录，部分项目会使用已有的模型或证书。
 
-```bash
+~~~bash
 bash tools/check.sh
-```
+~~~
 
-成功时最后一行是 `Offline checks passed.`。脚本核对两组各六份 PDF 及 `motion`、`orders`、`dwell` 三个项目清单内的文件。另行执行以下计算。
+末行应为 `Offline checks passed.`。这一步核对文件清单、论文目录和引用，重算部分精确证书、反例和图表。两项切换系统在此步骤仅检查分发文件。完整模拟、三轴链的全量证明重放与 Lean 构建需单独执行。
 
-- 线性序检查八个对象上的 56 种比较记录、增加第九个对象后的全部 64 种记录，以及前 13 个维数中各前缀的记录数。
-- 短窗标定重新核验 140 组有理数证书、数据行数和异常清单，并比较五点反例的输出。
+## 按项目选择
 
-散列校验只能确认与分发版本一致。一般定理的形式化范围见 [Lean 说明](orders/formal/README.md)。安装 elan 后，可从 `orders/formal/` 运行 `lake exe cache get` 和 `bash check.sh`。工具链和依赖首次下载需要网络。
+第一列链接到每篇论文自己的复现指南，列出依赖、运行位置、预期结果与核验范围。第二列是 `bash tools/check.sh` 后的参数。例如只核对链式排程时运行 `bash tools/check.sh motion chain`。第三列为进一步复算的入口，在安装相应依赖后将参数接在 `bash tools/replay.sh` 之后。
 
-## 选择一项复算
+| 指南 | 离线检查参数 | 复算参数 | 重点核对 |
+|---|---|---|---|
+| [三轴机械标定链](relay/REPRODUCE.md) | `relay` | `relay` | 从头生成 141 个布尔公式并重放精简证明。另有 `--raw`、`--lrat` 和 `--lean` |
+| [通信图与同步图](networks/REPRODUCE.md) | `networks` | `networks --full` | 树、路径及有序图枚举。数值重算用 `--numeric`，重建分数证书用 `--regenerate` |
+| [保持时间与标定](dwell/REPRODUCE.md) | `dwell` | `dwell` | 140 组原始与对偶证书，26 份数据与结果文件 |
+| [线性序](orders/REPRODUCE.md) | `orders` | `orders` | 1 至 27 维的秩表，另有 [Lean 4 工程](orders/formal/README.md) |
+| [切换系统](universal/REPRODUCE.md) | `universal` | `universal full` | 78 个有限图问题、统计与图。去掉 `full` 只运行测试 |
+| [惯性网络](inertial/REPRODUCE.md) | `inertial` | `inertial full` | 区间、曲率、网络和压力场景。去掉 `full` 只运行单元测试 |
+| [五臂同步巡航](motion/REPRODUCE.md) | `motion base` | `motion base` | 首段区间、64 组留出试验和对照 |
+| [邻居通信](motion/network/REPRODUCE.md) | `motion network` | `motion network` | 等写入与广播预算的误差界 |
+| [单程时延](motion/latency/REPRODUCE.md) | `motion latency` | `motion latency` | 静默极限与顺序反馈 |
+| [双向回传](motion/roundtrip/REPRODUCE.md) | `motion roundtrip` | `motion roundtrip` | 回传时机、力矩与团队规模 |
+| [因果次序](motion/causal/REPRODUCE.md) | `motion causal` | `motion causal` | 完全图和星形图 |
+| [同步约束图](motion/topology/REPRODUCE.md) | `motion topology` | `motion topology` | 树深、直径及反馈轮数 |
+| [反馈批数](motion/pressure/REPRODUCE.md) | `motion pressure` | `motion pressure` | 星形图分数界、七点反证与重算轨迹 |
+| [链式排程](motion/chain/REPRODUCE.md) | `motion chain` | `motion chain` | 两次 32,768 个标签检查、48,384 条方案记录 |
 
-在仓库根目录创建 Python 环境。下列依赖覆盖表中五条命令。仅复算一个项目时也可以使用对应目录的 requirements.txt，机械臂的这项测试使用 [pressure 的依赖](motion/pressure/requirements.txt)。需要 GNU tar，惯性网络测试另需 PATH 中有支持 C++17 的 `c++`。
+## 复算与参考数据
 
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r dwell/requirements.txt
-bash tools/replay.sh orders
-```
+[复算脚本](tools/replay.sh)使用临时目录或在 `replay/` 中创建新副本。后者会打印保留结果的路径，需要 GNU tar。各项目的 `requirements.txt`、C++17 编译器及可选 Lean 依赖见上表链接。数值复算采用单线程 BLAS，保留 Python 断言。跨平台末位差异应根据原始误差和残差判断。
 
-| 仓库根目录下的命令 | 计算与预期结果 |
-| --- | --- |
-| `bash tools/replay.sh orders` | 重新计算 1 至 27 维的表格，与 [optimal.csv](orders/results/optimal.csv) 逐行比较。成功时 diff 无输出。 |
-| `bash tools/replay.sh universal` | 用已有数据运行两组[测试](universal/tests/)，包括有限图与响应检查。 |
-| `bash tools/replay.sh inertial` | 运行 [9 项单元测试](inertial/tests/test_main.py)，其中滚动基线会临时编译 C++ 共享库。 |
-| `bash tools/replay.sh motion` | 检查反馈批数证书和七点算例，再独立核对[全部 32,768 种标签](motion/chain/notes/finite.md)。 |
-| `bash tools/replay.sh dwell` | 耗时较长。重算设计、时延、有限信道、锥优化和模拟统计。脚本逐字节比较五份精确数据，浮点表需另行比较。 |
+以下用五臂实验演示。第一种方式从头生成数据并核对仓库内的结果表。第二种另下载原始记录，一次重算同时完成两类比对。选择一种即可。输出目录须尚不存在。
 
-每次调用都把项目复制到 `replay/` 下的新目录。首行显示该目录，便于保留结果和检查日志。`dwell` 还会打印内层输出位置。各项目的原生脚本可能覆盖生成文件，完整重算请在新副本中操作。
+~~~bash
+bash tools/replay.sh motion base
+~~~
 
-| 在对应子目录运行 | 用途 |
-| --- | --- |
-| [inertial](inertial/) 内运行 `bash reproduce.sh --numeric` | 证书、仿真、统计与测试 |
-| [universal](universal/) 内运行 `bash run.sh experiments` | 重新求解有限图问题，生成模拟和图表 |
-| [motion](motion/) 内运行 `bash rerun.sh full` | 基础五臂实验。其他课题各有自己的依赖和脚本，部分需要 networkx 或 C++17 |
+~~~bash
+python3 tools/datasets.py get base ../ref-base
+bash tools/replay.sh motion base --data ../ref-base
+~~~
 
-旧版 PDF 和实验笔记中出现的打包脚本、检索快照和旧路径可在[历史目录](https://github.com/Ilikectrlmusic/math/tree/b083b0bb6ef666bf1288268a9d6be9997677e5c1)对照。原根目录的惯性网络项目现位于 `inertial/`。不同平台的浮点舍入、耗时、图表元数据及字体可能不同。
+七组轨迹均支持 `--data`。可到[数据页](DATA.md)选择其中一包，或使用 `get motion` 取得全部七包。链式排程的压缩表已在源码内。额外的 LRAT 证明与早期失败对照另包提供。
 
-## 历史轨迹
+## 重建论文
 
-[数据清单](tools/motion-files.tsv)逐行记录相对路径、字节数和 SHA-256。共 1,165 份文件，约 777 MiB。上面的核验命令无需这些文件。下载 ZIP 的读者如需历史数据，请先按[首页](README.md)说明进行 Git 克隆。
+从源码根目录执行。排版与数值复算相互独立，使用已有图表。[排版脚本](tools/papers.sh)将工作文件和成品分别放在 `replay/papers-…/work` 和 `replay/papers-…/pdf`。可只运行需要的一行。
 
-```bash
-python3 tools/restore_motion.py list
-# 浅克隆需要取得历史提交。这一步可能下载整个旧快照。
-git fetch --depth=1 origin b083b0bb6ef666bf1288268a9d6be9997677e5c1
-python3 tools/restore_motion.py base ../motion-base
-```
+~~~bash
+bash tools/papers.sh relay
+bash tools/papers.sh motion chain
+bash tools/papers.sh motion all
+bash tools/papers.sh all
+~~~
 
-把 `base` 换成列表中的其他名称可以提取单个子课题，用 `all` 提取全部。输出目录必须尚不存在。程序从本地 Git 历史读取文件并逐一验证尺寸与散列。单选只减少提取量。检查旧五臂数据时，把代码复制进刚生成的副本。
+使用 Tectonic 0.15.0 测试，首次运行可能联网下载排版资源。缓存齐全时可用 `CACHED_ONLY=1 bash tools/papers.sh dwell`。新中文稿使用 Fandol。两项切换系统的中文材料还需 Noto Serif CJK SC、Noto Sans CJK SC 和 DejaVu Sans Mono。原始 TeX Live 流程见[切换系统](universal/REPRODUCE.md)与[惯性网络](inertial/REPRODUCE.md)。引擎、字体和元数据可影响分页或文件散列。
 
-```bash
-cp -R motion/. ../motion-base/motion/
-(cd ../motion-base/motion && bash rerun.sh check)
-```
+`motion` 默认只编五臂主稿，`motion all` 编该系列八篇。`all` 还会试编惯性网络的背景材料，公开合集只收[论文目录](PAPERS.md)中的 26 份 PDF。要验证目录并从收录版本生成离线合集，运行 `python3 tools/publications.py pack ../math-papers.zip`，目标文件须尚不存在。
 
 ## English quick start
 
-Run `bash tools/check.sh` on Linux with Python 3.12 for the offline integrity checks, finite examples and rational certificates. For a numerical replay, activate the environment above and run `bash tools/replay.sh PROJECT` with a project name from the table. Each run writes to a fresh directory under `replay/`. The inertial tests require a C++17 compiler. For the formal proofs, install elan, enter `orders/formal`, then run `lake exe cache get` and `bash check.sh`. The optional commands above fetch a historical snapshot and extract verified motion data to a new directory. A shallow clone keeps the initial download small.
+From the extracted source root on Linux or WSL, run `bash tools/check.sh` with Python 3.12, Bash, GNU Coreutils and diffutils. No external Python packages or Git history are required for this step. The table links to individual guides. Append column two to `bash tools/check.sh` for a subset, or column three to `bash tools/replay.sh` after installing that project's dependencies. The latter runs the computations listed, with separate options for formal proofs and large reference datasets. See [downloads and validation](DATA.md#english-quick-start). Run `bash tools/papers.sh all` to rebuild the collection with Tectonic in a fresh working directory.

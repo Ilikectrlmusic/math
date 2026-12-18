@@ -2,9 +2,15 @@
 
 **Intervention Under Transient Constraints: A Variational Law for Switched Systems**
 
+[研究目录](../README.md) · [英文论文](deliverables/00_IEEE_Manuscript.pdf) · [中文论文](deliverables/02_研究论文初稿.pdf) · [复现指南](REPRODUCE.md) · [全部材料](deliverables/)
+
 独立理论研究 · 2026 年 12 月 12 日 · AI 生成、未获人工同行评议
 
 对每次请求，监督器可以放行或改写。如果约束任意时刻开始的放大，最少要比只要求长期衰减时多改动多少请求？本稿把前版的具体二阶问题推广到有序历史动力学，并给出序关系失效时的反例和可解族。
+
+## 只保留两个阶段会损失多少
+
+在文中构造的 $2k$ 阶段族上，完整优化给出的一阶系数为 $1/6$，只准在两个阶段之间切换时为 $k/6$。取 $k=2$ 得到四阶段反例，代价系数翻倍。该比值描述文中的渐近系数。有限预算看[上下界表](results/enclosures.csv)，在线与离线差距看[有限博弈](results/game.csv)。要从具体模型进入，可先读[切换惯性网络](../inertial/)。
 
 ## 审阅入口
 
@@ -28,29 +34,6 @@
 * **一般矩阵的能力边界。** 有严格收缩词时得到无隙价格公式。即便两个有理输出矩阵稳定且正交共轭，仍不能统一近似其无预算最优值。死亡性归约使用非正矩阵，并允许维数增长。
 
 优先权仍需领域专家复核。实验为本地合成离散模型，未对实际网络或机器人执行操作，未向期刊投稿。原有二阶网络应用和初始 18 篇论文、五项项目的核查保留在[上一版目录](../inertial/)。
-
-## 复算
-
-从[仓库根目录](../REPRODUCE.md)运行 `bash tools/replay.sh universal` 可在独立副本执行测试。以下命令从 `universal/` 运行。使用 Linux、Python 3.12 和支持 C++17 的编译器。本次环境及各阶段秒数见 [运行记录](logs/replay/environment.txt) 和 [耗时表](logs/replay/time.txt)。程序不使用 GPU。大型证书会占用数百 MB 内存，建议预留 2 GB 内存和临时编译空间。网络只在首次安装依赖时需要。
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-bash run.sh experiments
-```
-
-这会构建临时共享库，重算全部 78 个有限图优化问题、九项离线检查、模拟和统计表，重绘 PDF 与 360 dpi PNG。使用单线程 BLAS，脚本依赖 Python 断言，不要启用优化删除断言。使用仓库附带的结果时，可先跳过求解，直接运行 `bash run.sh test`。无参数运行 `bash run.sh` 等价于实验复算。再次运行会覆盖生成表和重放日志。
-
-要重建论文，还需 TeX Live（含 IEEEtran 类和 BibTeX 样式、XeLaTeX、pdfLaTeX、xurl、titlesec、enumitem 等）、Noto Serif CJK SC、Noto Sans CJK SC、DejaVu Sans Mono 和 Poppler。验证过的环境为 Debian 上的 TeX Live 2025/dev。以下命令分别执行完整重算和成品验证。
-
-```bash
-bash run.sh all
-python verify_release.py
-```
-
-
-已有实验结果时，可用 `bash run.sh paper` 重绘图表并编译论文。核对六份原始 PDF 时，请在覆盖前运行 `python verify_release.py --manifest`。使用仓库附带的文献表，复算无需查询书目服务。
 
 ## 如何追查一条记录
 

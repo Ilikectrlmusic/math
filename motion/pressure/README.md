@@ -1,6 +1,6 @@
 # 欧拉–拉格朗日设备同步辨识中的反馈批数与一比特控制
 
-[机械臂研究目录](../README.md) · [复现指南与大型原始轨迹](../../REPRODUCE.md#历史轨迹)。下文涉及的原始轨迹需按子项目单独恢复。
+[机械臂研究目录](../README.md) · [论文 PDF](pressure.pdf) · [LaTeX](paper/pressure.tex) · [复现指南](REPRODUCE.md) · [原始数据 ZIP](https://github.com/Ilikectrlmusic/math/releases/download/v2026.12.18/motion-pressure.zip)
 
 2026-12-14 · 阶段 E · AI 辅助研究记录，未经过独立人工审阅或同行评议。前序为 [D 阶段](../topology/README.md)。这里研究静止对齐后的短时参数校准，信息可经可信广播传送，图的边指定必须全程维持相对速度约束的设备对。物理系统包括独立标量平移关节和有明确相关参数范围的非线性双关节族。
 
@@ -30,4 +30,8 @@
 * [E6 同号首命令的一般图有限判定](notes/linear.md) · [E7 七点路径双向约束及整数证书](notes/seven.md)
 * [实验和失败记录](notes/experiments.md) · [复现入口](REPRODUCE.md) · [与张瑞梅等工作及近邻方法的关系](evidence/READING.md) · [阶段审查](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/pressure/PROGRESS.md)
 
-在本目录运行 `./rerun.sh verify` 即可只用 Python 标准库重验星形和七点证书。完整实验入口为 `./rerun.sh`。不需要网络访问或付费服务。
+## 结果与延伸阅读
+
+[星形界](results/bounds.csv) · [七点证书](results/seven.csv) · [配对检验](results/paired_tests.csv)
+
+[上一篇 · 树深、直径与反馈轮数](../topology/) · [下一篇 · 链式排程与有限精度](../chain/)

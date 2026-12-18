@@ -1,6 +1,6 @@
 # 同步约束图如何决定欧拉–拉格朗日系统的辨识时间与通信收益
 
-[机械臂研究目录](../README.md) · [复现指南与大型原始轨迹](../../REPRODUCE.md#历史轨迹)。下文涉及的原始轨迹需按子项目单独恢复。
+[机械臂研究目录](../README.md) · [论文 PDF](topology.pdf) · [LaTeX](paper/topology.tex) · [复现指南](REPRODUCE.md) · [原始数据 ZIP](https://github.com/Ilikectrlmusic/math/releases/download/v2026.12.18/motion-topology.zip)
 
 2026-12-14 · 阶段研究记录 D0–D7。接续 [C1–C8](../causal/README.md)。AI 辅助推导、实现、选读和内部验证，未经人工独立审阅、同行评审或投稿。
 
@@ -45,3 +45,9 @@
 * [D3 轮数下界](notes/rounds.md) 和 [D7 幅值种类界](notes/pilots.md) 分别处理交替斜率成立和不成立的情形。[D4](notes/elimination.md) 是独立的固定次序消元算法。
 * [文献分级](evidence/READING.md) 和 [书目](evidence/catalog.csv) 记录与张瑞梅老师的 EL 研究、已有图论及鲁棒控制工作的关系。没有认定全球优先权。
 * [复现说明](REPRODUCE.md) 给出运行、数据字段和文件完整性检查。[阶段记录](https://github.com/Ilikectrlmusic/math/blob/b083b0bb6ef666bf1288268a9d6be9997677e5c1/motion/topology/PROGRESS.md) 列出需要外部审阅的假设和仍未解决的问题。
+
+## 结果与延伸阅读
+
+[路径顺序](results/path_orders.csv) · [树的枚举](results/trees.csv) · [冻结后对照](results/validation_tests.csv)
+
+[上一篇 · 因果次序与约束图](../causal/) · [下一篇 · 反馈批数与一比特控制](../pressure/)

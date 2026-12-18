@@ -1,0 +1,180 @@
+[
+  {
+    "directory": "relay",
+    "title": "三轴机械标定链的最小消息与逐跳取舍",
+    "english": "Minimum Message Alphabets on a Path of Three-Axis Mechanical Calibration Units",
+    "pdf": "path.pdf",
+    "tex": "paper/path.tex",
+    "pages": 14,
+    "extra": [
+      {
+        "pdf": "brief.pdf",
+        "title": "研究简报",
+        "pages": 3
+      },
+      {
+        "pdf": "audit.pdf",
+        "title": "证明核验册",
+        "pages": 7
+      }
+    ]
+  },
+  {
+    "directory": "networks",
+    "title": "通信图与同步图分离时的短窗标定",
+    "english": "Message Thresholds and Peak Disagreement in Short-Horizon Calibration on Two Graphs",
+    "pdf": "networks.pdf",
+    "tex": "paper/networks.tex",
+    "pages": 37
+  },
+  {
+    "directory": "dwell",
+    "title": "保持时间约束下的短窗标定与通信代价",
+    "english": "Short-Horizon Calibration Under a Minimum Dwell Time: Peak Disagreement and the Value of Communication",
+    "pdf": "dwell.pdf",
+    "tex": "paper/dwell.tex",
+    "pages": 36
+  },
+  {
+    "directory": "orders",
+    "title": "线性序的比较剖面",
+    "english": "Optimal comparison profiles of linear orders",
+    "pdf": "profiles.pdf",
+    "tex": "profiles.tex",
+    "pages": 7
+  },
+  {
+    "directory": "universal",
+    "title": "切换系统在瞬态约束下的最小干预与转换代价",
+    "english": "Intervention Under Transient Constraints: A Variational Law for Switched Systems",
+    "pdf": "deliverables/00_IEEE_Manuscript.pdf",
+    "tex": "paper/ieee.tex",
+    "pages": 10,
+    "extra": [
+      {
+        "pdf": "deliverables/01_研究成果简报.pdf",
+        "title": "研究成果简报",
+        "pages": 2
+      },
+      {
+        "pdf": "deliverables/02_研究论文初稿.pdf",
+        "title": "研究论文初稿",
+        "pages": 11
+      },
+      {
+        "pdf": "deliverables/03_实验结果与图表.pdf",
+        "title": "实验结果与图表",
+        "pages": 5
+      },
+      {
+        "pdf": "deliverables/04_理论推导与证明.pdf",
+        "title": "理论推导与证明",
+        "pages": 7
+      },
+      {
+        "pdf": "deliverables/05_文献调研与创新性分析.pdf",
+        "title": "文献调研与创新性分析",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "directory": "inertial",
+    "title": "切换惯性网络中最小干预的瞬态代价",
+    "english": "The Transient Cost of Minimal Intervention in Switched Inertial Networks",
+    "pdf": "deliverables/00_IEEE_Manuscript.pdf",
+    "tex": "paper/ieee.tex",
+    "pages": 8,
+    "extra": [
+      {
+        "pdf": "deliverables/01_研究成果简报.pdf",
+        "title": "研究成果简报",
+        "pages": 2
+      },
+      {
+        "pdf": "deliverables/02_研究论文初稿.pdf",
+        "title": "研究论文初稿",
+        "pages": 7
+      },
+      {
+        "pdf": "deliverables/03_实验结果与图表.pdf",
+        "title": "实验结果与图表",
+        "pages": 4
+      },
+      {
+        "pdf": "deliverables/04_理论推导与证明.pdf",
+        "title": "理论推导与证明",
+        "pages": 7
+      },
+      {
+        "pdf": "deliverables/05_文献调研与创新性分析.pdf",
+        "title": "文献调研与创新性分析",
+        "pages": 8
+      }
+    ]
+  },
+  {
+    "directory": "motion",
+    "title": "同步巡航中机械臂辨识的精度与力矩更新代价",
+    "english": "Accuracy and Torque Updates for Identification During Synchronized Robot Motion",
+    "pdf": "motion.pdf",
+    "tex": "paper/motion.tex",
+    "pages": 17
+  },
+  {
+    "directory": "motion/network",
+    "title": "等写入与广播预算下五臂同步辨识的误差分离",
+    "english": "Error Separation for Five Synchronized Arms at Matched Torque-Write and Broadcast Budgets",
+    "pdf": "network.pdf",
+    "tex": "paper/network.tex",
+    "pages": 8
+  },
+  {
+    "directory": "motion/latency",
+    "title": "同步辨识中的单程时延与最短力矩保持时间",
+    "english": "One-Way Delay and the Minimum Torque Dwell Time in Synchronized Identification",
+    "pdf": "latency.pdf",
+    "tex": "paper/latency.tex",
+    "pages": 15
+  },
+  {
+    "directory": "motion/roundtrip",
+    "title": "回传时机、力矩峰值与同步辨识的团队规模效应",
+    "english": "When to Wait for Feedback in Synchronized Identification: Torque Limits and Team Size",
+    "pdf": "roundtrip.pdf",
+    "tex": "paper/roundtrip.tex",
+    "pages": 19
+  },
+  {
+    "directory": "motion/causal",
+    "title": "因果改写次序与机械臂同步约束图",
+    "english": "Causal Torque Updates under Pairwise and Star-Shaped Synchronization Constraints",
+    "pdf": "causal.pdf",
+    "tex": "paper/causal.tex",
+    "pages": 20
+  },
+  {
+    "directory": "motion/topology",
+    "title": "同步辨识的图结构、树上极限与反馈轮数",
+    "english": "Tree-Depth, Exact Dwell Times on Trees and Feedback Rounds in Synchronized Identification",
+    "pdf": "topology.pdf",
+    "tex": "paper/topology.tex",
+    "pages": 18
+  },
+  {
+    "directory": "motion/pressure",
+    "title": "同步辨识的反馈批数与星形图上的一比特控制",
+    "english": "Feedback Batches and One-Bit Control on Stars for Synchronized Identification",
+    "pdf": "pressure.pdf",
+    "tex": "paper/pressure.tex",
+    "pages": 20
+  },
+  {
+    "directory": "motion/chain",
+    "title": "链式同步辨识的临界长度与有限反馈排程",
+    "english": "Critical Path Lengths and Finite Feedback Schedules for Synchronized Identification",
+    "pdf": "chain.pdf",
+    "tex": "paper/chain.tex",
+    "pages": 24
+  }
+]
